@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-04-21 13:25:00
+document_datetime: 2026-12-07 11:07:51
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/ferriprox.html
 document_name: ferriprox.html
 version: success
-processing_time: 0.1410107
-conversion_datetime: 2026-04-25 16:12:07.133611
+processing_time: 0.1899738
+conversion_datetime: 2026-12-07 23:53:43.826736
 docling_version:
-  docling-serve: 1.16.1
-  docling-jobkit: 1.17.1
-  docling: 2.90.0
-  docling-core: 2.74.0
-  docling-ibm-models: 3.13.0
-  docling-parse: 5.9.0
+  docling-serve: 1.41.0
+  docling-jobkit: 3.10.0
+  docling: 2.156.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.4.1-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Ferriprox
 
 [RSS](/en/individual-human-medicine.xml/66027)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 deferiprone
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -62,7 +62,7 @@ Expand section
 
 Collapse section
 
-## How is Ferriprox used?
+### How is Ferriprox used?
 
 Ferriprox can only be obtained with a prescription and treatment should be started and continued by a doctor who has experience in the treatment of thalassaemia. It is available as tablets (500 and 1,000 mg) and as an oral solution (100 mg/ml).
 
@@ -70,11 +70,11 @@ The usual dose of Ferriprox is 25 mg per kilogram body weight three times a day.
 
 For more information about using Ferriprox, see the package leaflet or contact your doctor or pharmacist.
 
-## How does Ferriprox work?
+### How does Ferriprox work?
 
 Patients with thalassaemia major need frequent blood transfusions. Transfused red cells bring iron into the body. With repeated transfusions, the iron builds up because the body does not have a natural way of removing excess iron. Over time, the excess iron can damage important organs such as the heart and liver. The active substance in Ferriprox, deferiprone, is an iron chelator. It attaches to iron in the body to form a compound that can be removed from the body, mainly in the urine, and to a lesser extent in the stools. Removing iron in this way helps to correct the iron overload and prevent damage from excess iron.
 
-## What benefits of Ferriprox have been shown in studies?
+### What benefits of Ferriprox have been shown in studies?
 
 Ferriprox was studied in 247 patients with thalassaemia major, aged over 6 years. The main measure of effectiveness was the change in the levels of ferritin in the blood. The blood ferritin level indicates how much iron is being stored in the body.
 
@@ -84,7 +84,7 @@ In another study involving 60 patients treated over 12 months, a combination of 
 
 In addition, published studies on Ferriprox together with deferoxamine reported greater reductions in blood ferritin levels when both medicines were used in combination compared with using either medicine on its own. In a published study, Ferriprox together with deferoxamine also led to greater decreases in iron in the heart compared with patients taking deferoxamine alone.
 
-## What are the risks associated with Ferriprox?
+### What are the risks associated with Ferriprox?
 
 The most common side effects with Ferriprox (which may affect more than 1 in 10 people) are red-brown urine (showing that iron is being removed through the urine), nausea (feeling sick), abdominal pain (stomach ache) and vomiting. Less common but more serious side effects are agranulocytosis (very low levels of granulocytes, a type of white blood cell) and neutropenia (low levels of neutrophils, a type of white blood cell that fights infections).
 
@@ -94,11 +94,11 @@ Ferriprox must not be used in women who are pregnant or breastfeeding.
 
 For the full list of restrictions and side effects of Ferriprox, see the package leaflet.
 
-## Why is Ferriprox authorised in the EU?
+### Why is Ferriprox authorised in the EU?
 
 The European Medicines Agency decided that Ferriprox's benefits are greater than its risks and it can be authorised for use in the EU.
 
-## What measures are being taken to ensure the safe and effective use of Ferriprox?
+### What measures are being taken to ensure the safe and effective use of Ferriprox?
 
 The company that markets Ferriprox must supply a reminder card for patients or their carers about the importance of regular tests for neutrophil counts, the need to watch out for symptoms of infection and for women to avoid becoming pregnant during treatment with Ferriprox.
 
@@ -106,327 +106,98 @@ Recommendations and precautions to be followed by healthcare professionals and p
 
 As for all medicines, data on the use of Ferriprox are continuously monitored. Side effects reported with Ferriprox are carefully evaluated and any necessary action taken to protect patients.
 
-## Other information about Ferriprox
+### Other information about Ferriprox
 
 Ferriprox received a marketing authorisation valid throughout the EU on 25 August 1999.
 
-Ferriprox : EPAR - Medicine overview
+##### Ferriprox : EPAR - Medicine overview
 
-Reference Number: EMA/473109/2019
+**Reference number:**EMA/473109/2019
 
-English (EN) (107.27 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 28/10/2019
-
-[View](/en/documents/overview/ferriprox-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-481)
-
-български (BG) (147.89 KB - PDF)
+[English Opens in a new window](/en/documents/overview/ferriprox-epar-medicine-overview_en.pdf) (en) (PDF - 107.27 KB)
 
 **First published:** 28/10/2009 **Last updated:** 28/10/2019
 
-[View](/bg/documents/overview/ferriprox-epar-medicine-overview_bg.pdf)
-
-español (ES) (107.91 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 28/10/2019
-
-[View](/es/documents/overview/ferriprox-epar-medicine-overview_es.pdf)
-
-čeština (CS) (131.34 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 28/10/2019
-
-[View](/cs/documents/overview/ferriprox-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (105.52 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 28/10/2019
-
-[View](/da/documents/overview/ferriprox-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (108.39 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 28/10/2019
-
-[View](/de/documents/overview/ferriprox-epar-medicine-overview_de.pdf)
-
-eesti keel (ET) (104.81 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 28/10/2019
-
-[View](/et/documents/overview/ferriprox-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (154.99 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 28/10/2019
-
-[View](/el/documents/overview/ferriprox-epar-medicine-overview_el.pdf)
-
-français (FR) (108.28 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 28/10/2019
-
-[View](/fr/documents/overview/ferriprox-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (127.63 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 28/10/2019
-
-[View](/hr/documents/overview/ferriprox-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (106.68 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 28/10/2019
-
-[View](/it/documents/overview/ferriprox-epar-medicine-overview_it.pdf)
-
-latviešu valoda (LV) (129.87 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 28/10/2019
-
-[View](/lv/documents/overview/ferriprox-epar-medicine-overview_lv.pdf)
-
-lietuvių kalba (LT) (132.49 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 28/10/2019
-
-[View](/lt/documents/overview/ferriprox-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (126.05 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 28/10/2019
-
-[View](/hu/documents/overview/ferriprox-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (146.43 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 28/10/2019
-
-[View](/mt/documents/overview/ferriprox-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (105.91 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 28/10/2019
-
-[View](/nl/documents/overview/ferriprox-epar-medicine-overview_nl.pdf)
-
-polski (PL) (132.07 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 28/10/2019
-
-[View](/pl/documents/overview/ferriprox-epar-medicine-overview_pl.pdf)
-
-português (PT) (107.93 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 28/10/2019
-
-[View](/pt/documents/overview/ferriprox-epar-medicine-overview_pt.pdf)
-
-română (RO) (137.17 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 28/10/2019
-
-[View](/ro/documents/overview/ferriprox-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (131.46 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 28/10/2019
-
-[View](/sk/documents/overview/ferriprox-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (127.27 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 28/10/2019
-
-[View](/sl/documents/overview/ferriprox-epar-medicine-overview_sl.pdf)
-
-Suomi (FI) (105.82 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 28/10/2019
-
-[View](/fi/documents/overview/ferriprox-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (106.44 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 28/10/2019
-
-[View](/sv/documents/overview/ferriprox-epar-medicine-overview_sv.pdf)
-
-Ferriprox : EPAR - Risk management plan
-
-English (EN) (732.51 KB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/ferriprox-epar-medicine-overview_bg.pdf) (bg) (PDF - 147.89 KB) **First published:** 28/10/2009 **Last updated:** 28/10/2019
+- [español Opens in a new window](/es/documents/overview/ferriprox-epar-medicine-overview_es.pdf) (es) (PDF - 107.91 KB) **First published:** 28/10/2009 **Last updated:** 28/10/2019
+- [čeština Opens in a new window](/cs/documents/overview/ferriprox-epar-medicine-overview_cs.pdf) (cs) (PDF - 131.34 KB) **First published:** 28/10/2009 **Last updated:** 28/10/2019
+- [dansk Opens in a new window](/da/documents/overview/ferriprox-epar-medicine-overview_da.pdf) (da) (PDF - 105.52 KB) **First published:** 28/10/2009 **Last updated:** 28/10/2019
+- [Deutsch Opens in a new window](/de/documents/overview/ferriprox-epar-medicine-overview_de.pdf) (de) (PDF - 108.39 KB) **First published:** 28/10/2009 **Last updated:** 28/10/2019
+- [eesti Opens in a new window](/et/documents/overview/ferriprox-epar-medicine-overview_et.pdf) (et) (PDF - 104.81 KB) **First published:** 28/10/2009 **Last updated:** 28/10/2019
+- [ελληνικά Opens in a new window](/el/documents/overview/ferriprox-epar-medicine-overview_el.pdf) (el) (PDF - 154.99 KB) **First published:** 28/10/2009 **Last updated:** 28/10/2019
+- [français Opens in a new window](/fr/documents/overview/ferriprox-epar-medicine-overview_fr.pdf) (fr) (PDF - 108.28 KB) **First published:** 28/10/2009 **Last updated:** 28/10/2019
+- [hrvatski Opens in a new window](/hr/documents/overview/ferriprox-epar-medicine-overview_hr.pdf) (hr) (PDF - 127.63 KB) **First published:** 28/10/2009 **Last updated:** 28/10/2019
+- [italiano Opens in a new window](/it/documents/overview/ferriprox-epar-medicine-overview_it.pdf) (it) (PDF - 106.68 KB) **First published:** 28/10/2009 **Last updated:** 28/10/2019
+- [latviešu Opens in a new window](/lv/documents/overview/ferriprox-epar-medicine-overview_lv.pdf) (lv) (PDF - 129.87 KB) **First published:** 28/10/2009 **Last updated:** 28/10/2019
+- [lietuvių Opens in a new window](/lt/documents/overview/ferriprox-epar-medicine-overview_lt.pdf) (lt) (PDF - 132.49 KB) **First published:** 28/10/2009 **Last updated:** 28/10/2019
+- [magyar Opens in a new window](/hu/documents/overview/ferriprox-epar-medicine-overview_hu.pdf) (hu) (PDF - 126.05 KB) **First published:** 28/10/2009 **Last updated:** 28/10/2019
+- [Malti Opens in a new window](/mt/documents/overview/ferriprox-epar-medicine-overview_mt.pdf) (mt) (PDF - 146.43 KB) **First published:** 28/10/2009 **Last updated:** 28/10/2019
+- [Nederlands Opens in a new window](/nl/documents/overview/ferriprox-epar-medicine-overview_nl.pdf) (nl) (PDF - 105.91 KB) **First published:** 28/10/2009 **Last updated:** 28/10/2019
+- [polski Opens in a new window](/pl/documents/overview/ferriprox-epar-medicine-overview_pl.pdf) (pl) (PDF - 132.07 KB) **First published:** 28/10/2009 **Last updated:** 28/10/2019
+- [português Opens in a new window](/pt/documents/overview/ferriprox-epar-medicine-overview_pt.pdf) (pt) (PDF - 107.93 KB) **First published:** 28/10/2009 **Last updated:** 28/10/2019
+- [română Opens in a new window](/ro/documents/overview/ferriprox-epar-medicine-overview_ro.pdf) (ro) (PDF - 137.17 KB) **First published:** 28/10/2009 **Last updated:** 28/10/2019
+- [slovenčina Opens in a new window](/sk/documents/overview/ferriprox-epar-medicine-overview_sk.pdf) (sk) (PDF - 131.46 KB) **First published:** 28/10/2009 **Last updated:** 28/10/2019
+- [slovenščina Opens in a new window](/sl/documents/overview/ferriprox-epar-medicine-overview_sl.pdf) (sl) (PDF - 127.27 KB) **First published:** 28/10/2009 **Last updated:** 28/10/2019
+- [suomi Opens in a new window](/fi/documents/overview/ferriprox-epar-medicine-overview_fi.pdf) (fi) (PDF - 105.82 KB) **First published:** 28/10/2009 **Last updated:** 28/10/2019
+- [svenska Opens in a new window](/sv/documents/overview/ferriprox-epar-medicine-overview_sv.pdf) (sv) (PDF - 106.44 KB) **First published:** 28/10/2009 **Last updated:** 28/10/2019
+
+Available translations: (22)
+
+##### Ferriprox : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/ferriprox-epar-risk-management-plan_en.pdf) (en) (PDF - 732.51 KB)
 
 **First published:** 26/03/2019 **Last updated:** 27/02/2023
 
-[View](/en/documents/rmp/ferriprox-epar-risk-management-plan_en.pdf)
-
 ## Product information
 
-Ferriprox : EPAR - Product Information
-
-English (EN) (560.54 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 21/04/2026
-
-[View](/en/documents/product-information/ferriprox-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-193)
-
-български (BG) (662.77 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 21/04/2026
-
-[View](/bg/documents/product-information/ferriprox-epar-product-information_bg.pdf)
-
-español (ES) (555.21 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 21/04/2026
-
-[View](/es/documents/product-information/ferriprox-epar-product-information_es.pdf)
-
-čeština (CS) (625.49 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 21/04/2026
-
-[View](/cs/documents/product-information/ferriprox-epar-product-information_cs.pdf)
-
-dansk (DA) (560.02 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 21/04/2026
-
-[View](/da/documents/product-information/ferriprox-epar-product-information_da.pdf)
-
-Deutsch (DE) (621.47 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 21/04/2026
-
-[View](/de/documents/product-information/ferriprox-epar-product-information_de.pdf)
-
-eesti keel (ET) (586.65 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 21/04/2026
-
-[View](/et/documents/product-information/ferriprox-epar-product-information_et.pdf)
-
-ελληνικά (EL) (650.59 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 21/04/2026
-
-[View](/el/documents/product-information/ferriprox-epar-product-information_el.pdf)
-
-français (FR) (596.85 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 21/04/2026
-
-[View](/fr/documents/product-information/ferriprox-epar-product-information_fr.pdf)
-
-hrvatski (HR) (605.59 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 21/04/2026
-
-[View](/hr/documents/product-information/ferriprox-epar-product-information_hr.pdf)
-
-íslenska (IS) (595.03 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 21/04/2026
-
-[View](/is/documents/product-information/ferriprox-epar-product-information_is.pdf)
-
-italiano (IT) (551.9 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 21/04/2026
-
-[View](/it/documents/product-information/ferriprox-epar-product-information_it.pdf)
-
-latviešu valoda (LV) (621.83 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 21/04/2026
-
-[View](/lv/documents/product-information/ferriprox-epar-product-information_lv.pdf)
-
-lietuvių kalba (LT) (629.17 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 21/04/2026
-
-[View](/lt/documents/product-information/ferriprox-epar-product-information_lt.pdf)
-
-magyar (HU) (645.13 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 21/04/2026
-
-[View](/hu/documents/product-information/ferriprox-epar-product-information_hu.pdf)
-
-Malti (MT) (1.29 MB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 21/04/2026
-
-[View](/mt/documents/product-information/ferriprox-epar-product-information_mt.pdf)
-
-Nederlands (NL) (584.97 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 21/04/2026
-
-[View](/nl/documents/product-information/ferriprox-epar-product-information_nl.pdf)
-
-norsk (NO) (575.96 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 21/04/2026
-
-[View](/no/documents/product-information/ferriprox-epar-product-information_no.pdf)
-
-polski (PL) (620.26 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 21/04/2026
-
-[View](/pl/documents/product-information/ferriprox-epar-product-information_pl.pdf)
-
-português (PT) (586.08 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 21/04/2026
-
-[View](/pt/documents/product-information/ferriprox-epar-product-information_pt.pdf)
-
-română (RO) (591.19 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 21/04/2026
-
-[View](/ro/documents/product-information/ferriprox-epar-product-information_ro.pdf)
-
-slovenčina (SK) (644.12 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 21/04/2026
-
-[View](/sk/documents/product-information/ferriprox-epar-product-information_sk.pdf)
-
-slovenščina (SL) (606.55 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 21/04/2026
-
-[View](/sl/documents/product-information/ferriprox-epar-product-information_sl.pdf)
-
-Suomi (FI) (562.46 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 21/04/2026
-
-[View](/fi/documents/product-information/ferriprox-epar-product-information_fi.pdf)
-
-svenska (SV) (594.33 KB - PDF)
-
-**First published:** 28/10/2009 **Last updated:** 21/04/2026
-
-[View](/sv/documents/product-information/ferriprox-epar-product-information_sv.pdf)
-
-**Latest procedure affecting product information:** VR/0000342195
-
-20/04/2026
+##### Ferriprox : EPAR - Product Information
+
+[English Opens in a new window](/en/documents/product-information/ferriprox-epar-product-information_en.pdf) (en) (PDF - 494.72 KB)
+
+**First published:** 28/10/2009 **Last updated:** 02/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/ferriprox-epar-product-information_bg.pdf) (bg) (PDF - 641.64 KB) **First published:** 28/10/2009 **Last updated:** 02/12/2026
+- [español Opens in a new window](/es/documents/product-information/ferriprox-epar-product-information_es.pdf) (es) (PDF - 549.47 KB) **First published:** 28/10/2009 **Last updated:** 02/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/ferriprox-epar-product-information_cs.pdf) (cs) (PDF - 613.59 KB) **First published:** 28/10/2009 **Last updated:** 02/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/ferriprox-epar-product-information_da.pdf) (da) (PDF - 553.19 KB) **First published:** 28/10/2009 **Last updated:** 02/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/ferriprox-epar-product-information_de.pdf) (de) (PDF - 615.29 KB) **First published:** 28/10/2009 **Last updated:** 02/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/ferriprox-epar-product-information_et.pdf) (et) (PDF - 576.97 KB) **First published:** 28/10/2009 **Last updated:** 02/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/ferriprox-epar-product-information_el.pdf) (el) (PDF - 639.7 KB) **First published:** 28/10/2009 **Last updated:** 02/12/2026
+- [français Opens in a new window](/fr/documents/product-information/ferriprox-epar-product-information_fr.pdf) (fr) (PDF - 597.2 KB) **First published:** 28/10/2009 **Last updated:** 02/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/ferriprox-epar-product-information_hr.pdf) (hr) (PDF - 594.23 KB) **First published:** 28/10/2009 **Last updated:** 02/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/ferriprox-epar-product-information_it.pdf) (it) (PDF - 597.52 KB) **First published:** 28/10/2009 **Last updated:** 02/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/ferriprox-epar-product-information_lv.pdf) (lv) (PDF - 617.04 KB) **First published:** 28/10/2009 **Last updated:** 02/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/ferriprox-epar-product-information_lt.pdf) (lt) (PDF - 597.54 KB) **First published:** 28/10/2009 **Last updated:** 02/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/ferriprox-epar-product-information_hu.pdf) (hu) (PDF - 811.72 KB) **First published:** 28/10/2009 **Last updated:** 02/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/ferriprox-epar-product-information_mt.pdf) (mt) (PDF - 685.08 KB) **First published:** 28/10/2009 **Last updated:** 02/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/ferriprox-epar-product-information_nl.pdf) (nl) (PDF - 578.89 KB) **First published:** 28/10/2009 **Last updated:** 02/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/ferriprox-epar-product-information_pl.pdf) (pl) (PDF - 614.26 KB) **First published:** 28/10/2009 **Last updated:** 02/12/2026
+- [português Opens in a new window](/pt/documents/product-information/ferriprox-epar-product-information_pt.pdf) (pt) (PDF - 590.99 KB) **First published:** 28/10/2009 **Last updated:** 02/12/2026
+- [română Opens in a new window](/ro/documents/product-information/ferriprox-epar-product-information_ro.pdf) (ro) (PDF - 586.35 KB) **First published:** 28/10/2009 **Last updated:** 02/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/ferriprox-epar-product-information_sk.pdf) (sk) (PDF - 632.94 KB) **First published:** 28/10/2009 **Last updated:** 02/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/ferriprox-epar-product-information_sl.pdf) (sl) (PDF - 1.16 MB) **First published:** 28/10/2009 **Last updated:** 02/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/ferriprox-epar-product-information_fi.pdf) (fi) (PDF - 559.17 KB) **First published:** 28/10/2009 **Last updated:** 02/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/ferriprox-epar-product-information_sv.pdf) (sv) (PDF - 579.07 KB) **First published:** 28/10/2009 **Last updated:** 02/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/ferriprox-epar-product-information_is.pdf) (is) (PDF - 738.65 KB) **First published:** 28/10/2009 **Last updated:** 02/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/ferriprox-epar-product-information_no.pdf) (no) (PDF - 580.55 KB) **First published:** 28/10/2009 **Last updated:** 02/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000393037
+
+02/12/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** . Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available languages' to access the language you need.
 
 Product information documents contain:
 
@@ -436,182 +207,54 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Ferriprox : EPAR - All Authorised presentations
+##### Ferriprox : EPAR - All Authorised presentations
 
-English (EN) (15.03 KB - PDF)
-
-**First published:** 27/11/2007 **Last updated:** 07/09/2010
-
-[View](/en/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-647)
-
-български (BG) (88.79 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_en.pdf) (en) (PDF - 15.03 KB)
 
 **First published:** 27/11/2007 **Last updated:** 07/09/2010
 
-[View](/bg/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (18.04 KB - PDF)
-
-**First published:** 27/11/2007 **Last updated:** 07/09/2010
-
-[View](/es/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (83.95 KB - PDF)
-
-**First published:** 27/11/2007 **Last updated:** 07/09/2010
-
-[View](/cs/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (17.66 KB - PDF)
-
-**First published:** 27/11/2007 **Last updated:** 07/09/2010
-
-[View](/da/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (17.9 KB - PDF)
-
-**First published:** 27/11/2007 **Last updated:** 07/09/2010
-
-[View](/de/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_de.pdf)
-
-eesti keel (ET) (18.08 KB - PDF)
-
-**First published:** 27/11/2007 **Last updated:** 07/09/2010
-
-[View](/et/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (85.61 KB - PDF)
-
-**First published:** 27/11/2007 **Last updated:** 07/09/2010
-
-[View](/el/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (18.43 KB - PDF)
-
-**First published:** 27/11/2007 **Last updated:** 07/09/2010
-
-[View](/fr/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (36.52 KB - PDF)
-
-**First published:** 27/11/2007 **Last updated:** 07/09/2010
-
-[View](/hr/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_hr.pdf)
-
-íslenska (IS) (13.42 KB - PDF)
-
-**First published:** 27/11/2007 **Last updated:** 07/09/2010
-
-[View](/is/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_is.pdf)
-
-italiano (IT) (17.47 KB - PDF)
-
-**First published:** 27/11/2007 **Last updated:** 07/09/2010
-
-[View](/it/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_it.pdf)
-
-latviešu valoda (LV) (87.97 KB - PDF)
-
-**First published:** 27/11/2007 **Last updated:** 07/09/2010
-
-[View](/lv/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių kalba (LT) (86.03 KB - PDF)
-
-**First published:** 27/11/2007 **Last updated:** 07/09/2010
-
-[View](/lt/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (88.07 KB - PDF)
-
-**First published:** 27/11/2007 **Last updated:** 07/09/2010
-
-[View](/hu/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (85.37 KB - PDF)
-
-**First published:** 27/11/2007 **Last updated:** 07/09/2010
-
-[View](/mt/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (17.29 KB - PDF)
-
-**First published:** 27/11/2007 **Last updated:** 07/09/2010
-
-[View](/nl/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_nl.pdf)
-
-norsk (NO) (13.56 KB - PDF)
-
-**First published:** 27/11/2007 **Last updated:** 07/09/2010
-
-[View](/no/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_no.pdf)
-
-polski (PL) (89.95 KB - PDF)
-
-**First published:** 27/11/2007 **Last updated:** 07/09/2010
-
-[View](/pl/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (17.87 KB - PDF)
-
-**First published:** 27/11/2007 **Last updated:** 07/09/2010
-
-[View](/pt/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (84.99 KB - PDF)
-
-**First published:** 27/11/2007 **Last updated:** 07/09/2010
-
-[View](/ro/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (86.83 KB - PDF)
-
-**First published:** 27/11/2007 **Last updated:** 07/09/2010
-
-[View](/sk/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (53.29 KB - PDF)
-
-**First published:** 27/11/2007 **Last updated:** 07/09/2010
-
-[View](/sl/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_sl.pdf)
-
-Suomi (FI) (17.53 KB - PDF)
-
-**First published:** 27/11/2007 **Last updated:** 07/09/2010
-
-[View](/fi/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (17.7 KB - PDF)
-
-**First published:** 27/11/2007 **Last updated:** 07/09/2010
-
-[View](/sv/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_sv.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 88.79 KB) **First published:** 27/11/2007 **Last updated:** 07/09/2010
+- [español Opens in a new window](/es/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_es.pdf) (es) (PDF - 18.04 KB) **First published:** 27/11/2007 **Last updated:** 07/09/2010
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 83.95 KB) **First published:** 27/11/2007 **Last updated:** 07/09/2010
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_da.pdf) (da) (PDF - 17.66 KB) **First published:** 27/11/2007 **Last updated:** 07/09/2010
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_de.pdf) (de) (PDF - 17.9 KB) **First published:** 27/11/2007 **Last updated:** 07/09/2010
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_et.pdf) (et) (PDF - 18.08 KB) **First published:** 27/11/2007 **Last updated:** 07/09/2010
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_el.pdf) (el) (PDF - 85.61 KB) **First published:** 27/11/2007 **Last updated:** 07/09/2010
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 18.43 KB) **First published:** 27/11/2007 **Last updated:** 07/09/2010
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 36.52 KB) **First published:** 27/11/2007 **Last updated:** 07/09/2010
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_it.pdf) (it) (PDF - 17.47 KB) **First published:** 27/11/2007 **Last updated:** 07/09/2010
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 87.97 KB) **First published:** 27/11/2007 **Last updated:** 07/09/2010
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 86.03 KB) **First published:** 27/11/2007 **Last updated:** 07/09/2010
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 88.07 KB) **First published:** 27/11/2007 **Last updated:** 07/09/2010
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 85.37 KB) **First published:** 27/11/2007 **Last updated:** 07/09/2010
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 17.29 KB) **First published:** 27/11/2007 **Last updated:** 07/09/2010
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 89.95 KB) **First published:** 27/11/2007 **Last updated:** 07/09/2010
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 17.87 KB) **First published:** 27/11/2007 **Last updated:** 07/09/2010
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 84.99 KB) **First published:** 27/11/2007 **Last updated:** 07/09/2010
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 86.83 KB) **First published:** 27/11/2007 **Last updated:** 07/09/2010
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 53.29 KB) **First published:** 27/11/2007 **Last updated:** 07/09/2010
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 17.53 KB) **First published:** 27/11/2007 **Last updated:** 07/09/2010
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 17.7 KB) **First published:** 27/11/2007 **Last updated:** 07/09/2010
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_is.pdf) (is) (PDF - 13.42 KB) **First published:** 27/11/2007 **Last updated:** 07/09/2010
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/ferriprox-epar-all-authorised-presentations_no.pdf) (no) (PDF - 13.56 KB) **First published:** 27/11/2007 **Last updated:** 07/09/2010
+
+Available translations: (24)
 
 ## Product details
 
-Name of medicine
-
-Ferriprox
-
-Active substance
-
-Deferiprone
-
-International non-proprietary name (INN) or common name
-
-deferiprone
-
-Therapeutic area (MeSH)
-
-- beta-Thalassemia
-- Iron Overload
-
-Anatomical therapeutic chemical (ATC) code
-
-V03AC02
+- **Name of medicine**
+    - Ferriprox
+- **Active substance**
+    - Deferiprone
+- **International non-proprietary name (INN) or common name**
+    - deferiprone
+- **Therapeutic area (MeSH)**
+    -   - beta-Thalassemia
+        - Iron Overload
+- **Anatomical therapeutic chemical (ATC) code**
+    - V03AC02
 
 ### Pharmacotherapeutic group
 
@@ -625,23 +268,16 @@ Ferriprox in combination with another chelator is indicated in patients with tha
 
 ## Authorisation details
 
-EMA product number
-
-EMEA/H/C/000236
-
-Marketing authorisation holder
-
-Chiesi Farmaceutici S.p.A.
-
-Via Palermo 26/A
-
-Marketing authorisation issued
-
-25/08/1999
-
-Revision
-
-34
+- **EMA product number**
+    - EMEA/H/C/000236
+- **Marketing authorisation holder**
+    - Chiesi Farmaceutici S.p.A. Via Palermo 26/A  
+    43122 Parma  
+    Italy
+- **Marketing authorisation issued**
+    - 25/08/1999
+- **Revision**
+    - 35
 
 ## Assessment history
 
@@ -649,79 +285,67 @@ Expand section
 
 Collapse section
 
-## Changes since initial authorisation of medicine
+### Changes since initial authorisation of medicine
 
-Ferriprox : EPAR - Procedural steps taken and scientific information after authorisation
+##### Ferriprox : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (169.09 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/ferriprox-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 200.79 KB)
 
-**First published:** 13/08/2025 **Last updated:** 21/04/2026
+**First published:** 13/08/2025 **Last updated:** 02/12/2026
 
-[View](/en/documents/procedural-steps-after/ferriprox-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Ferriprox : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Ferriprox : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (346.58 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/ferriprox-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 346.58 KB)
 
 **First published:** 28/10/2009 **Last updated:** 13/08/2025
 
-[View](/en/documents/procedural-steps-after/ferriprox-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### Ferriprox-H-C-PSUSA-00000940-201608 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation(s)
 
-Ferriprox-H-C-PSUSA-00000940-201608 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation(s)
+**Reference number:**EMA/394748/2017
 
-Reference Number: EMA/394748/2017
-
-English (EN) (69.65 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/ferriprox-h-c-psusa-00000940-201608-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisations_en.pdf) (en) (PDF - 69.65 KB)
 
 **First published:** 21/06/2017 **Last updated:** 21/06/2017
 
-[View](/en/documents/scientific-conclusion/ferriprox-h-c-psusa-00000940-201608-epar-scientific-conclusions-and-grounds-variation-terms-marketing-authorisations_en.pdf)
+##### Ferriprox-H-C-236-II-0103 : EPAR - Assessment Report - Variation
 
-Ferriprox-H-C-236-II-0103 : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/ 591403/2015
+**Reference number:**EMA/ 591403/2015
 
-English (EN) (817.78 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/ferriprox-h-c-236-ii-0103-epar-assessment-report-variation_en.pdf) (en) (PDF - 817.78 KB)
 
 **First published:** 14/07/2016 **Last updated:** 14/07/2016
 
-[View](/en/documents/variation-report/ferriprox-h-c-236-ii-0103-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Ferriprox
 
-CHMP post-authorisation summary of positive opinion for Ferriprox
+Adopted
 
-Adopted Reference Number: EMA/CHMP/284564/2016
+**Reference number:**EMA/CHMP/284564/2016
 
-English (EN) (61.46 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-ferriprox_en.pdf) (en) (PDF - 61.46 KB)
 
 **First published:** 29/04/2016 **Last updated:** 29/04/2016
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-ferriprox_en.pdf)
+##### Ferriprox : EPAR - Steps taken after authorisation when a cutoff date has been used
 
-Ferriprox : EPAR - Steps taken after authorisation when a cutoff date has been used
-
-English (EN) (104.13 KB - PDF)
+[English Opens in a new window](/en/documents/steps-after-cutoff/ferriprox-epar-steps-taken-after-authorisation-when-cutoff-date-has-been-used_en.pdf) (en) (PDF - 104.13 KB)
 
 **First published:** 10/07/2006 **Last updated:** 10/07/2006
 
-[View](/en/documents/steps-after-cutoff/ferriprox-epar-steps-taken-after-authorisation-when-cutoff-date-has-been-used_en.pdf)
+### Initial marketing authorisation documents
 
-## Initial marketing authorisation documents
+##### Ferriprox : EPAR - Procedural steps taken before authorisation
 
-Ferriprox : EPAR - Procedural steps taken before authorisation
-
-English (EN) (96.5 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps/ferriprox-epar-procedural-steps-taken-authorisation_en.pdf) (en) (PDF - 96.5 KB)
 
 **First published:** 10/07/2006 **Last updated:** 10/07/2006
 
-[View](/en/documents/procedural-steps/ferriprox-epar-procedural-steps-taken-authorisation_en.pdf)
+##### Ferriprox : EPAR - Scientific Discussion
 
-Ferriprox : EPAR - Scientific Discussion
-
-English (EN) (246.55 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-discussion/ferriprox-epar-scientific-discussion_en.pdf) (en) (PDF - 246.55 KB)
 
 **First published:** 10/07/2006 **Last updated:** 10/07/2006
-
-[View](/en/documents/scientific-discussion/ferriprox-epar-scientific-discussion_en.pdf)
 
 ## News on Ferriprox
 
@@ -741,159 +365,40 @@ English (EN) (246.55 KB - PDF)
 
 The approved product information for this medicine is available below showing the changes since the previous procedure affecting the product information. The same document without tracked changes is above under 'Product information'.
 
-Ferriprox : EPAR - Product information - tracked changes
-
-English (EN) (156.47 KB - DOCX)
-
-**First published:** 13/08/2025
-
-[View](/en/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_en.docx)
-
-[Other languages (24)](#file-language-dropdown-478)
-
-български (BG) (157.32 KB - DOCX)
-
-**First published:** 13/08/2025
-
-[View](/bg/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_bg.docx)
-
-español (ES) (141.69 KB - DOCX)
-
-**First published:** 13/08/2025
-
-[View](/es/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_es.docx)
-
-čeština (CS) (142.06 KB - DOCX)
-
-**First published:** 13/08/2025
-
-[View](/cs/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_cs.docx)
-
-dansk (DA) (139.52 KB - DOCX)
-
-**First published:** 13/08/2025
-
-[View](/da/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_da.docx)
-
-Deutsch (DE) (164.32 KB - DOCX)
-
-**First published:** 13/08/2025
-
-[View](/de/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_de.docx)
-
-eesti keel (ET) (163.72 KB - DOCX)
-
-**First published:** 13/08/2025
-
-[View](/et/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_et.docx)
-
-ελληνικά (EL) (157.87 KB - DOCX)
-
-**First published:** 13/08/2025
-
-[View](/el/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_el.docx)
-
-français (FR) (146.66 KB - DOCX)
-
-**First published:** 13/08/2025
-
-[View](/fr/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_fr.docx)
-
-hrvatski (HR) (136.06 KB - DOCX)
-
-**First published:** 13/08/2025
-
-[View](/hr/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_hr.docx)
-
-íslenska (IS) (140.61 KB - DOCX)
-
-**First published:** 13/08/2025
-
-[View](/is/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_is.docx)
-
-italiano (IT) (146.64 KB - DOCX)
-
-**First published:** 13/08/2025
-
-[View](/it/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_it.docx)
-
-latviešu valoda (LV) (171.94 KB - DOCX)
-
-**First published:** 13/08/2025
-
-[View](/lv/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_lv.docx)
-
-lietuvių kalba (LT) (166.21 KB - DOCX)
-
-**First published:** 13/08/2025
-
-[View](/lt/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_lt.docx)
-
-magyar (HU) (173.43 KB - DOCX)
-
-**First published:** 13/08/2025
-
-[View](/hu/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_hu.docx)
-
-Malti (MT) (145.09 KB - DOCX)
-
-**First published:** 13/08/2025
-
-[View](/mt/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_mt.docx)
-
-Nederlands (NL) (158.16 KB - DOCX)
-
-**First published:** 13/08/2025
-
-[View](/nl/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_nl.docx)
-
-norsk (NO) (153.69 KB - DOCX)
-
-**First published:** 13/08/2025
-
-[View](/no/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_no.docx)
-
-polski (PL) (148.41 KB - DOCX)
-
-**First published:** 13/08/2025
-
-[View](/pl/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_pl.docx)
-
-português (PT) (163.04 KB - DOCX)
-
-**First published:** 13/08/2025
-
-[View](/pt/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_pt.docx)
-
-română (RO) (139.04 KB - DOCX)
-
-**First published:** 13/08/2025
-
-[View](/ro/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_ro.docx)
-
-slovenčina (SK) (165.13 KB - DOCX)
-
-**First published:** 13/08/2025
-
-[View](/sk/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_sk.docx)
-
-slovenščina (SL) (143.2 KB - DOCX)
-
-**First published:** 13/08/2025
-
-[View](/sl/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_sl.docx)
-
-Suomi (FI) (155.77 KB - DOCX)
-
-**First published:** 13/08/2025
-
-[View](/fi/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_fi.docx)
-
-svenska (SV) (139.5 KB - DOCX)
-
-**First published:** 13/08/2025
-
-[View](/sv/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_sv.docx)
+##### Ferriprox : EPAR - Product information - tracked changes
+
+[English Opens in a new window](/en/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_en.docx) (en) (DOCX - 165.19 KB)
+
+**First published:** 13/08/2025 **Last updated:** 02/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_bg.docx) (bg) (DOCX - 160.68 KB) **First published:** 13/08/2025 **Last updated:** 02/12/2026
+- [español Opens in a new window](/es/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_es.docx) (es) (DOCX - 140.91 KB) **First published:** 13/08/2025 **Last updated:** 02/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_cs.docx) (cs) (DOCX - 144.94 KB) **First published:** 13/08/2025 **Last updated:** 02/12/2026
+- [dansk Opens in a new window](/da/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_da.docx) (da) (DOCX - 142.98 KB) **First published:** 13/08/2025 **Last updated:** 02/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_de.docx) (de) (DOCX - 169.68 KB) **First published:** 13/08/2025 **Last updated:** 02/12/2026
+- [eesti Opens in a new window](/et/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_et.docx) (et) (DOCX - 171.06 KB) **First published:** 13/08/2025 **Last updated:** 02/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_el.docx) (el) (DOCX - 162.66 KB) **First published:** 13/08/2025 **Last updated:** 02/12/2026
+- [français Opens in a new window](/fr/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_fr.docx) (fr) (DOCX - 149.19 KB) **First published:** 13/08/2025 **Last updated:** 02/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_hr.docx) (hr) (DOCX - 139.24 KB) **First published:** 13/08/2025 **Last updated:** 02/12/2026
+- [italiano Opens in a new window](/it/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_it.docx) (it) (DOCX - 150.59 KB) **First published:** 13/08/2025 **Last updated:** 02/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_lv.docx) (lv) (DOCX - 177.45 KB) **First published:** 13/08/2025 **Last updated:** 02/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_lt.docx) (lt) (DOCX - 170.37 KB) **First published:** 13/08/2025 **Last updated:** 02/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_hu.docx) (hu) (DOCX - 178.81 KB) **First published:** 13/08/2025 **Last updated:** 02/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_mt.docx) (mt) (DOCX - 148 KB) **First published:** 13/08/2025 **Last updated:** 02/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_nl.docx) (nl) (DOCX - 164.37 KB) **First published:** 13/08/2025 **Last updated:** 02/12/2026
+- [polski Opens in a new window](/pl/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_pl.docx) (pl) (DOCX - 150.56 KB) **First published:** 13/08/2025 **Last updated:** 02/12/2026
+- [português Opens in a new window](/pt/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_pt.docx) (pt) (DOCX - 166.83 KB) **First published:** 13/08/2025 **Last updated:** 02/12/2026
+- [română Opens in a new window](/ro/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_ro.docx) (ro) (DOCX - 141.2 KB) **First published:** 13/08/2025 **Last updated:** 02/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_sk.docx) (sk) (DOCX - 168.85 KB) **First published:** 13/08/2025 **Last updated:** 02/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_sl.docx) (sl) (DOCX - 146.14 KB) **First published:** 13/08/2025 **Last updated:** 02/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_fi.docx) (fi) (DOCX - 159.68 KB) **First published:** 13/08/2025 **Last updated:** 02/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_sv.docx) (sv) (DOCX - 142.1 KB) **First published:** 13/08/2025 **Last updated:** 02/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_is.docx) (is) (DOCX - 144.24 KB) **First published:** 13/08/2025 **Last updated:** 02/12/2026
+- [norsk Opens in a new window](/no/documents/product-information-tracked-changes/ferriprox-epar-product-information-tracked-changes_no.docx) (no) (DOCX - 157.44 KB) **First published:** 13/08/2025 **Last updated:** 02/12/2026
+
+Available translations: (24)
 
 ## More information on Ferriprox
 
@@ -901,10 +406,10 @@ svenska (SV) (139.5 KB - DOCX)
 
 ## Topics
 
-- [Medicines](https://www.ema.europa.eu/en/search?f%5B0%5D=ema_search_topics%3A61)
+- [Medicines](https://www.ema.europa.eu/en/search?f%5B0%5D=topics%3A61)
 
 **This page was last updated on**
 
-21/04/2026
+02/12/2026
 
 ## Share this page

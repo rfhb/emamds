@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-11-23 10:01:00
+document_datetime: 2026-12-07 11:10:29
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/kalydeco.html
 document_name: kalydeco.html
 version: success
-processing_time: 0.218426
-conversion_datetime: 2026-11-27 15:28:53.270678
+processing_time: 0.4683993
+conversion_datetime: 2026-12-07 23:56:05.043601
 docling_version:
-  docling-serve: 1.40.0
+  docling-serve: 1.41.0
   docling-jobkit: 3.10.0
-  docling: 2.154.0
-  docling-core: 2.108.0
+  docling: 2.156.0
+  docling-core: 2.110.0
   docling-ibm-models: 4.0.5
   docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.3-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Kalydeco
 
@@ -190,42 +190,42 @@ Available translations: (22)
 
 ##### Kalydeco : EPAR - Product information
 
-[English Opens in a new window](/en/documents/product-information/kalydeco-epar-product-information_en.pdf) (en) (PDF - 865.02 KB)
+[English Opens in a new window](/en/documents/product-information/kalydeco-epar-product-information_en.pdf) (en) (PDF - 1022.94 KB)
 
-**First published:** 06/08/2012 **Last updated:** 23/11/2026
-
-Available translations: (24)
-
-- [български Opens in a new window](/bg/documents/product-information/kalydeco-epar-product-information_bg.pdf) (bg) (PDF - 1.02 MB) **First published:** 06/08/2012 **Last updated:** 23/11/2026
-- [español Opens in a new window](/es/documents/product-information/kalydeco-epar-product-information_es.pdf) (es) (PDF - 725.15 KB) **First published:** 06/08/2012 **Last updated:** 23/11/2026
-- [čeština Opens in a new window](/cs/documents/product-information/kalydeco-epar-product-information_cs.pdf) (cs) (PDF - 975.01 KB) **First published:** 06/08/2012 **Last updated:** 23/11/2026
-- [dansk Opens in a new window](/da/documents/product-information/kalydeco-epar-product-information_da.pdf) (da) (PDF - 774.28 KB) **First published:** 06/08/2012 **Last updated:** 23/11/2026
-- [Deutsch Opens in a new window](/de/documents/product-information/kalydeco-epar-product-information_de.pdf) (de) (PDF - 783.66 KB) **First published:** 06/08/2012 **Last updated:** 23/11/2026
-- [eesti Opens in a new window](/et/documents/product-information/kalydeco-epar-product-information_et.pdf) (et) (PDF - 826.86 KB) **First published:** 06/08/2012 **Last updated:** 23/11/2026
-- [ελληνικά Opens in a new window](/el/documents/product-information/kalydeco-epar-product-information_el.pdf) (el) (PDF - 1.06 MB) **First published:** 06/08/2012 **Last updated:** 23/11/2026
-- [français Opens in a new window](/fr/documents/product-information/kalydeco-epar-product-information_fr.pdf) (fr) (PDF - 918.67 KB) **First published:** 06/08/2012 **Last updated:** 23/11/2026
-- [hrvatski Opens in a new window](/hr/documents/product-information/kalydeco-epar-product-information_hr.pdf) (hr) (PDF - 941.82 KB) **First published:** 06/08/2012 **Last updated:** 23/11/2026
-- [italiano Opens in a new window](/it/documents/product-information/kalydeco-epar-product-information_it.pdf) (it) (PDF - 816.18 KB) **First published:** 06/08/2012 **Last updated:** 23/11/2026
-- [latviešu Opens in a new window](/lv/documents/product-information/kalydeco-epar-product-information_lv.pdf) (lv) (PDF - 979.84 KB) **First published:** 06/08/2012 **Last updated:** 23/11/2026
-- [lietuvių Opens in a new window](/lt/documents/product-information/kalydeco-epar-product-information_lt.pdf) (lt) (PDF - 883.36 KB) **First published:** 06/08/2012 **Last updated:** 23/11/2026
-- [magyar Opens in a new window](/hu/documents/product-information/kalydeco-epar-product-information_hu.pdf) (hu) (PDF - 1 MB) **First published:** 06/08/2012 **Last updated:** 23/11/2026
-- [Malti Opens in a new window](/mt/documents/product-information/kalydeco-epar-product-information_mt.pdf) (mt) (PDF - 986.26 KB) **First published:** 06/08/2012 **Last updated:** 23/11/2026
-- [Nederlands Opens in a new window](/nl/documents/product-information/kalydeco-epar-product-information_nl.pdf) (nl) (PDF - 712.69 KB) **First published:** 06/08/2012 **Last updated:** 23/11/2026
-- [polski Opens in a new window](/pl/documents/product-information/kalydeco-epar-product-information_pl.pdf) (pl) (PDF - 985.57 KB) **First published:** 06/08/2012 **Last updated:** 23/11/2026
-- [português Opens in a new window](/pt/documents/product-information/kalydeco-epar-product-information_pt.pdf) (pt) (PDF - 814.68 KB) **First published:** 06/08/2012 **Last updated:** 23/11/2026
-- [română Opens in a new window](/ro/documents/product-information/kalydeco-epar-product-information_ro.pdf) (ro) (PDF - 1.01 MB) **First published:** 06/08/2012 **Last updated:** 23/11/2026
-- [slovenčina Opens in a new window](/sk/documents/product-information/kalydeco-epar-product-information_sk.pdf) (sk) (PDF - 858.94 KB) **First published:** 06/08/2012 **Last updated:** 23/11/2026
-- [slovenščina Opens in a new window](/sl/documents/product-information/kalydeco-epar-product-information_sl.pdf) (sl) (PDF - 860.2 KB) **First published:** 06/08/2012 **Last updated:** 23/11/2026
-- [suomi Opens in a new window](/fi/documents/product-information/kalydeco-epar-product-information_fi.pdf) (fi) (PDF - 812.67 KB) **First published:** 06/08/2012 **Last updated:** 23/11/2026
-- [svenska Opens in a new window](/sv/documents/product-information/kalydeco-epar-product-information_sv.pdf) (sv) (PDF - 809.03 KB) **First published:** 06/08/2012 **Last updated:** 23/11/2026
-- [Íslenska Opens in a new window](/is/documents/product-information/kalydeco-epar-product-information_is.pdf) (is) (PDF - 862.06 KB) **First published:** 06/08/2012 **Last updated:** 23/11/2026
-- [norsk Opens in a new window](/no/documents/product-information/kalydeco-epar-product-information_no.pdf) (no) (PDF - 723.86 KB) **First published:** 06/08/2012 **Last updated:** 23/11/2026
+**First published:** 06/08/2012 **Last updated:** 02/12/2026
 
 Available translations: (24)
 
-**Latest procedure affecting product information:**N/0000384560
+- [български Opens in a new window](/bg/documents/product-information/kalydeco-epar-product-information_bg.pdf) (bg) (PDF - 1.22 MB) **First published:** 06/08/2012 **Last updated:** 02/12/2026
+- [español Opens in a new window](/es/documents/product-information/kalydeco-epar-product-information_es.pdf) (es) (PDF - 941.04 KB) **First published:** 06/08/2012 **Last updated:** 02/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/kalydeco-epar-product-information_cs.pdf) (cs) (PDF - 1.05 MB) **First published:** 06/08/2012 **Last updated:** 02/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/kalydeco-epar-product-information_da.pdf) (da) (PDF - 941.1 KB) **First published:** 06/08/2012 **Last updated:** 02/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/kalydeco-epar-product-information_de.pdf) (de) (PDF - 949.13 KB) **First published:** 06/08/2012 **Last updated:** 02/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/kalydeco-epar-product-information_et.pdf) (et) (PDF - 992.12 KB) **First published:** 06/08/2012 **Last updated:** 02/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/kalydeco-epar-product-information_el.pdf) (el) (PDF - 1.28 MB) **First published:** 06/08/2012 **Last updated:** 02/12/2026
+- [français Opens in a new window](/fr/documents/product-information/kalydeco-epar-product-information_fr.pdf) (fr) (PDF - 1.08 MB) **First published:** 06/08/2012 **Last updated:** 02/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/kalydeco-epar-product-information_hr.pdf) (hr) (PDF - 1.08 MB) **First published:** 06/08/2012 **Last updated:** 02/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/kalydeco-epar-product-information_it.pdf) (it) (PDF - 1.39 MB) **First published:** 06/08/2012 **Last updated:** 02/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/kalydeco-epar-product-information_lv.pdf) (lv) (PDF - 1.39 MB) **First published:** 06/08/2012 **Last updated:** 02/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/kalydeco-epar-product-information_lt.pdf) (lt) (PDF - 1.06 MB) **First published:** 06/08/2012 **Last updated:** 02/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/kalydeco-epar-product-information_hu.pdf) (hu) (PDF - 1.15 MB) **First published:** 06/08/2012 **Last updated:** 02/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/kalydeco-epar-product-information_mt.pdf) (mt) (PDF - 1.45 MB) **First published:** 06/08/2012 **Last updated:** 02/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/kalydeco-epar-product-information_nl.pdf) (nl) (PDF - 925.18 KB) **First published:** 06/08/2012 **Last updated:** 02/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/kalydeco-epar-product-information_pl.pdf) (pl) (PDF - 907.84 KB) **First published:** 06/08/2012 **Last updated:** 02/12/2026
+- [português Opens in a new window](/pt/documents/product-information/kalydeco-epar-product-information_pt.pdf) (pt) (PDF - 740.23 KB) **First published:** 06/08/2012 **Last updated:** 02/12/2026
+- [română Opens in a new window](/ro/documents/product-information/kalydeco-epar-product-information_ro.pdf) (ro) (PDF - 950.08 KB) **First published:** 06/08/2012 **Last updated:** 02/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/kalydeco-epar-product-information_sk.pdf) (sk) (PDF - 1.42 MB) **First published:** 06/08/2012 **Last updated:** 02/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/kalydeco-epar-product-information_sl.pdf) (sl) (PDF - 1.37 MB) **First published:** 06/08/2012 **Last updated:** 02/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/kalydeco-epar-product-information_fi.pdf) (fi) (PDF - 996.51 KB) **First published:** 06/08/2012 **Last updated:** 02/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/kalydeco-epar-product-information_sv.pdf) (sv) (PDF - 758.06 KB) **First published:** 06/08/2012 **Last updated:** 02/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/kalydeco-epar-product-information_is.pdf) (is) (PDF - 1.01 MB) **First published:** 06/08/2012 **Last updated:** 02/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/kalydeco-epar-product-information_no.pdf) (no) (PDF - 1.21 MB) **First published:** 06/08/2012 **Last updated:** 02/12/2026
 
-13/11/2025
+Available translations: (24)
+
+**Latest procedure affecting product information:**PSUR/0000344411
+
+13/11/2026
 
 icon globe
 
@@ -316,17 +316,17 @@ Kalydeco granules are indicated:
     - This medicine had an accelerated assessment. This means that it is a medicine of major interest for public health, so its timeframe for review was 150 evaluation days rather than 210. For more information, see [Accelerated assessment](/node/69621).
 - **Marketing authorisation holder**
     - Vertex Pharmaceuticals (Ireland) Limited Unit 49, Block 5  
-Northwood Court  
-Northwood Crescent  
-Dublin 9  
-D09 T665  
-Ireland
+    Northwood Court  
+    Northwood Crescent  
+    Dublin 9  
+    D09 T665  
+    Ireland
 - **Opinion adopted**
     - 24/05/2012
 - **Marketing authorisation issued**
     - 23/07/2012
 - **Revision**
-    - 48
+    - 49
 
 ## Assessment history
 
@@ -338,15 +338,23 @@ Collapse section
 
 ##### Kalydeco : EPAR - Procedural steps taken and scientific information after authorisation
 
-[English Opens in a new window](/en/documents/procedural-steps-after/kalydeco-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 169.79 KB)
+[English Opens in a new window](/en/documents/procedural-steps-after/kalydeco-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 165.09 KB)
 
-**First published:** 04/08/2025 **Last updated:** 23/11/2026
+**First published:** 04/08/2025 **Last updated:** 02/12/2026
 
 ##### Kalydeco : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
 [English Opens in a new window](/en/documents/procedural-steps-after/kalydeco-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 390.06 KB)
 
 **First published:** 22/04/2013 **Last updated:** 04/08/2025
+
+##### Kalydeco-PSUSA-00009204-202601 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+
+**Reference number:**EMADOC-1700519818-3603459
+
+[English Opens in a new window](/en/documents/scientific-conclusion/kalydeco-psusa-00009204-202601-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 142.93 KB)
+
+**First published:** 02/12/2026
 
 ##### Kalydeco : EPAR - Statement indicating compliance with the agreed completed paediatric investigation plan
 
@@ -828,6 +836,6 @@ Adopted
 
 **This page was last updated on**
 
-23/11/2026
+02/12/2026
 
 ## Share this page

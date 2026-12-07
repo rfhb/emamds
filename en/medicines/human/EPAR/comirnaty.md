@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-11-06 16:26:00
+document_datetime: 2026-12-07 11:03:10
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/comirnaty.html
 document_name: comirnaty.html
 version: success
-processing_time: 0.3942528
-conversion_datetime: 2026-11-09 13:00:55.827653
+processing_time: 0.2943685
+conversion_datetime: 2026-12-07 23:51:22.770959
 docling_version:
-  docling-serve: 1.38.2
-  docling-jobkit: 3.9.1
-  docling: 2.149.0
-  docling-core: 2.106.0
-  docling-ibm-models: 4.0.4
-  docling-parse: 7.25.0
+  docling-serve: 1.41.0
+  docling-jobkit: 3.10.0
+  docling: 2.156.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Comirnaty
 
@@ -218,313 +218,83 @@ The 'Assessment history' section contains a complete list of developments since 
 
 The 'News' section contains information on manufacturing changes before 2022.
 
-Comirnaty : EPAR - Medicine overview
+##### Comirnaty : EPAR - Medicine overview
 
-Reference Number: EMADOC-1829012207-27807
+**Reference number:**EMADOC-1829012207-27807
 
-English (EN) (165.99 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 10/09/2025
-
-[View](/en/documents/overview/comirnaty-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-939)
-
-български (BG) (204.05 KB - PDF)
+[English Opens in a new window](/en/documents/overview/comirnaty-epar-medicine-overview_en.pdf) (en) (PDF - 165.99 KB)
 
 **First published:** 23/12/2020 **Last updated:** 10/09/2025
 
-[View](/bg/documents/overview/comirnaty-epar-medicine-overview_bg.pdf)
-
-español (ES) (171.43 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 10/09/2025
-
-[View](/es/documents/overview/comirnaty-epar-medicine-overview_es.pdf)
-
-čeština (CS) (202.52 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 10/09/2025
-
-[View](/cs/documents/overview/comirnaty-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (165.62 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 10/09/2025
-
-[View](/da/documents/overview/comirnaty-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (172.24 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 10/09/2025
-
-[View](/de/documents/overview/comirnaty-epar-medicine-overview_de.pdf)
-
-eesti (ET) (174.55 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 10/09/2025
-
-[View](/et/documents/overview/comirnaty-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (206.93 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 10/09/2025
-
-[View](/el/documents/overview/comirnaty-epar-medicine-overview_el.pdf)
-
-français (FR) (173.27 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 10/09/2025
-
-[View](/fr/documents/overview/comirnaty-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (196.53 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 10/09/2025
-
-[View](/hr/documents/overview/comirnaty-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (167.73 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 10/09/2025
-
-[View](/it/documents/overview/comirnaty-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (199.53 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 10/09/2025
-
-[View](/lv/documents/overview/comirnaty-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (194.3 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 10/09/2025
-
-[View](/lt/documents/overview/comirnaty-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (195.63 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 10/09/2025
-
-[View](/hu/documents/overview/comirnaty-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (208.02 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 10/09/2025
-
-[View](/mt/documents/overview/comirnaty-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (169.99 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 10/09/2025
-
-[View](/nl/documents/overview/comirnaty-epar-medicine-overview_nl.pdf)
-
-polski (PL) (203.31 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 10/09/2025
-
-[View](/pl/documents/overview/comirnaty-epar-medicine-overview_pl.pdf)
-
-português (PT) (167.67 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 10/09/2025
-
-[View](/pt/documents/overview/comirnaty-epar-medicine-overview_pt.pdf)
-
-română (RO) (195.42 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 10/09/2025
-
-[View](/ro/documents/overview/comirnaty-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (203.15 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 10/09/2025
-
-[View](/sk/documents/overview/comirnaty-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (195.63 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 10/09/2025
-
-[View](/sl/documents/overview/comirnaty-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (165.23 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 10/09/2025
-
-[View](/fi/documents/overview/comirnaty-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (177.37 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 10/09/2025
-
-[View](/sv/documents/overview/comirnaty-epar-medicine-overview_sv.pdf)
-
-Comirnaty : EPAR - Risk management plan
-
-English (EN) (2.24 MB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/comirnaty-epar-medicine-overview_bg.pdf) (bg) (PDF - 204.05 KB) **First published:** 23/12/2020 **Last updated:** 10/09/2025
+- [español Opens in a new window](/es/documents/overview/comirnaty-epar-medicine-overview_es.pdf) (es) (PDF - 171.43 KB) **First published:** 23/12/2020 **Last updated:** 10/09/2025
+- [čeština Opens in a new window](/cs/documents/overview/comirnaty-epar-medicine-overview_cs.pdf) (cs) (PDF - 202.52 KB) **First published:** 23/12/2020 **Last updated:** 10/09/2025
+- [dansk Opens in a new window](/da/documents/overview/comirnaty-epar-medicine-overview_da.pdf) (da) (PDF - 165.62 KB) **First published:** 23/12/2020 **Last updated:** 10/09/2025
+- [Deutsch Opens in a new window](/de/documents/overview/comirnaty-epar-medicine-overview_de.pdf) (de) (PDF - 172.24 KB) **First published:** 23/12/2020 **Last updated:** 10/09/2025
+- [eesti Opens in a new window](/et/documents/overview/comirnaty-epar-medicine-overview_et.pdf) (et) (PDF - 174.55 KB) **First published:** 23/12/2020 **Last updated:** 10/09/2025
+- [ελληνικά Opens in a new window](/el/documents/overview/comirnaty-epar-medicine-overview_el.pdf) (el) (PDF - 206.93 KB) **First published:** 23/12/2020 **Last updated:** 10/09/2025
+- [français Opens in a new window](/fr/documents/overview/comirnaty-epar-medicine-overview_fr.pdf) (fr) (PDF - 173.27 KB) **First published:** 23/12/2020 **Last updated:** 10/09/2025
+- [hrvatski Opens in a new window](/hr/documents/overview/comirnaty-epar-medicine-overview_hr.pdf) (hr) (PDF - 196.53 KB) **First published:** 23/12/2020 **Last updated:** 10/09/2025
+- [italiano Opens in a new window](/it/documents/overview/comirnaty-epar-medicine-overview_it.pdf) (it) (PDF - 167.73 KB) **First published:** 23/12/2020 **Last updated:** 10/09/2025
+- [latviešu Opens in a new window](/lv/documents/overview/comirnaty-epar-medicine-overview_lv.pdf) (lv) (PDF - 199.53 KB) **First published:** 23/12/2020 **Last updated:** 10/09/2025
+- [lietuvių Opens in a new window](/lt/documents/overview/comirnaty-epar-medicine-overview_lt.pdf) (lt) (PDF - 194.3 KB) **First published:** 23/12/2020 **Last updated:** 10/09/2025
+- [magyar Opens in a new window](/hu/documents/overview/comirnaty-epar-medicine-overview_hu.pdf) (hu) (PDF - 195.63 KB) **First published:** 23/12/2020 **Last updated:** 10/09/2025
+- [Malti Opens in a new window](/mt/documents/overview/comirnaty-epar-medicine-overview_mt.pdf) (mt) (PDF - 208.02 KB) **First published:** 23/12/2020 **Last updated:** 10/09/2025
+- [Nederlands Opens in a new window](/nl/documents/overview/comirnaty-epar-medicine-overview_nl.pdf) (nl) (PDF - 169.99 KB) **First published:** 23/12/2020 **Last updated:** 10/09/2025
+- [polski Opens in a new window](/pl/documents/overview/comirnaty-epar-medicine-overview_pl.pdf) (pl) (PDF - 203.31 KB) **First published:** 23/12/2020 **Last updated:** 10/09/2025
+- [português Opens in a new window](/pt/documents/overview/comirnaty-epar-medicine-overview_pt.pdf) (pt) (PDF - 167.67 KB) **First published:** 23/12/2020 **Last updated:** 10/09/2025
+- [română Opens in a new window](/ro/documents/overview/comirnaty-epar-medicine-overview_ro.pdf) (ro) (PDF - 195.42 KB) **First published:** 23/12/2020 **Last updated:** 10/09/2025
+- [slovenčina Opens in a new window](/sk/documents/overview/comirnaty-epar-medicine-overview_sk.pdf) (sk) (PDF - 203.15 KB) **First published:** 23/12/2020 **Last updated:** 10/09/2025
+- [slovenščina Opens in a new window](/sl/documents/overview/comirnaty-epar-medicine-overview_sl.pdf) (sl) (PDF - 195.63 KB) **First published:** 23/12/2020 **Last updated:** 10/09/2025
+- [suomi Opens in a new window](/fi/documents/overview/comirnaty-epar-medicine-overview_fi.pdf) (fi) (PDF - 165.23 KB) **First published:** 23/12/2020 **Last updated:** 10/09/2025
+- [svenska Opens in a new window](/sv/documents/overview/comirnaty-epar-medicine-overview_sv.pdf) (sv) (PDF - 177.37 KB) **First published:** 23/12/2020 **Last updated:** 10/09/2025
+
+Available translations: (22)
+
+##### Comirnaty : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/comirnaty-epar-risk-management-plan_en.pdf) (en) (PDF - 2.24 MB)
 
 **First published:** 23/12/2020 **Last updated:** 06/11/2026
 
-[View](/en/documents/rmp/comirnaty-epar-risk-management-plan_en.pdf)
-
 ## Product information
 
-Comirnaty : EPAR - Product information
+##### Comirnaty : EPAR - Product information
 
-English (EN) (1.19 MB - PDF)
-
-**First published:** 12/01/2021 **Last updated:** 06/11/2026
-
-[View](/en/documents/product-information/comirnaty-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-934)
-
-български (BG) (2.15 MB - PDF)
+[English Opens in a new window](/en/documents/product-information/comirnaty-epar-product-information_en.pdf) (en) (PDF - 1.19 MB)
 
 **First published:** 12/01/2021 **Last updated:** 06/11/2026
 
-[View](/bg/documents/product-information/comirnaty-epar-product-information_bg.pdf)
-
-español (ES) (2.14 MB - PDF)
-
-**First published:** 12/01/2021 **Last updated:** 06/11/2026
-
-[View](/es/documents/product-information/comirnaty-epar-product-information_es.pdf)
-
-čeština (CS) (2.36 MB - PDF)
-
-**First published:** 12/01/2021 **Last updated:** 06/11/2026
-
-[View](/cs/documents/product-information/comirnaty-epar-product-information_cs.pdf)
-
-dansk (DA) (2.12 MB - PDF)
-
-**First published:** 12/01/2021 **Last updated:** 06/11/2026
-
-[View](/da/documents/product-information/comirnaty-epar-product-information_da.pdf)
-
-Deutsch (DE) (1.79 MB - PDF)
-
-**First published:** 12/01/2021 **Last updated:** 06/11/2026
-
-[View](/de/documents/product-information/comirnaty-epar-product-information_de.pdf)
-
-eesti (ET) (2.08 MB - PDF)
-
-**First published:** 12/01/2021 **Last updated:** 06/11/2026
-
-[View](/et/documents/product-information/comirnaty-epar-product-information_et.pdf)
-
-ελληνικά (EL) (2.27 MB - PDF)
-
-**First published:** 12/01/2021 **Last updated:** 06/11/2026
-
-[View](/el/documents/product-information/comirnaty-epar-product-information_el.pdf)
-
-français (FR) (2.28 MB - PDF)
-
-**First published:** 12/01/2021 **Last updated:** 06/11/2026
-
-[View](/fr/documents/product-information/comirnaty-epar-product-information_fr.pdf)
-
-hrvatski (HR) (2.16 MB - PDF)
-
-**First published:** 12/01/2021 **Last updated:** 06/11/2026
-
-[View](/hr/documents/product-information/comirnaty-epar-product-information_hr.pdf)
-
-italiano (IT) (2.26 MB - PDF)
-
-**First published:** 12/01/2021 **Last updated:** 06/11/2026
-
-[View](/it/documents/product-information/comirnaty-epar-product-information_it.pdf)
-
-latviešu (LV) (2.2 MB - PDF)
-
-**First published:** 12/01/2021 **Last updated:** 06/11/2026
-
-[View](/lv/documents/product-information/comirnaty-epar-product-information_lv.pdf)
-
-lietuvių (LT) (2.29 MB - PDF)
-
-**First published:** 12/01/2021 **Last updated:** 06/11/2026
-
-[View](/lt/documents/product-information/comirnaty-epar-product-information_lt.pdf)
-
-magyar (HU) (2.29 MB - PDF)
-
-**First published:** 12/01/2021 **Last updated:** 06/11/2026
-
-[View](/hu/documents/product-information/comirnaty-epar-product-information_hu.pdf)
-
-Malti (MT) (2.51 MB - PDF)
-
-**First published:** 12/01/2021 **Last updated:** 06/11/2026
-
-[View](/mt/documents/product-information/comirnaty-epar-product-information_mt.pdf)
-
-Nederlands (NL) (2.1 MB - PDF)
-
-**First published:** 12/01/2021 **Last updated:** 06/11/2026
-
-[View](/nl/documents/product-information/comirnaty-epar-product-information_nl.pdf)
-
-polski (PL) (2.38 MB - PDF)
-
-**First published:** 12/01/2021 **Last updated:** 06/11/2026
-
-[View](/pl/documents/product-information/comirnaty-epar-product-information_pl.pdf)
-
-português (PT) (2.13 MB - PDF)
-
-**First published:** 12/01/2021 **Last updated:** 06/11/2026
-
-[View](/pt/documents/product-information/comirnaty-epar-product-information_pt.pdf)
-
-română (RO) (2.26 MB - PDF)
-
-**First published:** 12/01/2021 **Last updated:** 06/11/2026
-
-[View](/ro/documents/product-information/comirnaty-epar-product-information_ro.pdf)
-
-slovenčina (SK) (2.34 MB - PDF)
-
-**First published:** 12/01/2021 **Last updated:** 06/11/2026
-
-[View](/sk/documents/product-information/comirnaty-epar-product-information_sk.pdf)
-
-slovenščina (SL) (2.19 MB - PDF)
-
-**First published:** 12/01/2021 **Last updated:** 06/11/2026
-
-[View](/sl/documents/product-information/comirnaty-epar-product-information_sl.pdf)
-
-suomi (FI) (2.2 MB - PDF)
-
-**First published:** 12/01/2021 **Last updated:** 06/11/2026
-
-[View](/fi/documents/product-information/comirnaty-epar-product-information_fi.pdf)
-
-svenska (SV) (2.07 MB - PDF)
-
-**First published:** 12/01/2021 **Last updated:** 06/11/2026
-
-[View](/sv/documents/product-information/comirnaty-epar-product-information_sv.pdf)
-
-Íslenska (IS) (2.12 MB - PDF)
-
-**First published:** 12/01/2021 **Last updated:** 06/11/2026
-
-[View](/is/documents/product-information/comirnaty-epar-product-information_is.pdf)
-
-norsk (NO) (2.06 MB - PDF)
-
-**First published:** 12/01/2021 **Last updated:** 06/11/2026
-
-[View](/no/documents/product-information/comirnaty-epar-product-information_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/comirnaty-epar-product-information_bg.pdf) (bg) (PDF - 2.15 MB) **First published:** 12/01/2021 **Last updated:** 06/11/2026
+- [español Opens in a new window](/es/documents/product-information/comirnaty-epar-product-information_es.pdf) (es) (PDF - 2.14 MB) **First published:** 12/01/2021 **Last updated:** 06/11/2026
+- [čeština Opens in a new window](/cs/documents/product-information/comirnaty-epar-product-information_cs.pdf) (cs) (PDF - 2.36 MB) **First published:** 12/01/2021 **Last updated:** 06/11/2026
+- [dansk Opens in a new window](/da/documents/product-information/comirnaty-epar-product-information_da.pdf) (da) (PDF - 2.12 MB) **First published:** 12/01/2021 **Last updated:** 06/11/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/comirnaty-epar-product-information_de.pdf) (de) (PDF - 1.79 MB) **First published:** 12/01/2021 **Last updated:** 06/11/2026
+- [eesti Opens in a new window](/et/documents/product-information/comirnaty-epar-product-information_et.pdf) (et) (PDF - 2.08 MB) **First published:** 12/01/2021 **Last updated:** 06/11/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/comirnaty-epar-product-information_el.pdf) (el) (PDF - 2.27 MB) **First published:** 12/01/2021 **Last updated:** 06/11/2026
+- [français Opens in a new window](/fr/documents/product-information/comirnaty-epar-product-information_fr.pdf) (fr) (PDF - 2.28 MB) **First published:** 12/01/2021 **Last updated:** 06/11/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/comirnaty-epar-product-information_hr.pdf) (hr) (PDF - 2.16 MB) **First published:** 12/01/2021 **Last updated:** 06/11/2026
+- [italiano Opens in a new window](/it/documents/product-information/comirnaty-epar-product-information_it.pdf) (it) (PDF - 2.26 MB) **First published:** 12/01/2021 **Last updated:** 06/11/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/comirnaty-epar-product-information_lv.pdf) (lv) (PDF - 2.2 MB) **First published:** 12/01/2021 **Last updated:** 06/11/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/comirnaty-epar-product-information_lt.pdf) (lt) (PDF - 2.29 MB) **First published:** 12/01/2021 **Last updated:** 06/11/2026
+- [magyar Opens in a new window](/hu/documents/product-information/comirnaty-epar-product-information_hu.pdf) (hu) (PDF - 2.29 MB) **First published:** 12/01/2021 **Last updated:** 06/11/2026
+- [Malti Opens in a new window](/mt/documents/product-information/comirnaty-epar-product-information_mt.pdf) (mt) (PDF - 2.51 MB) **First published:** 12/01/2021 **Last updated:** 06/11/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/comirnaty-epar-product-information_nl.pdf) (nl) (PDF - 2.1 MB) **First published:** 12/01/2021 **Last updated:** 06/11/2026
+- [polski Opens in a new window](/pl/documents/product-information/comirnaty-epar-product-information_pl.pdf) (pl) (PDF - 2.38 MB) **First published:** 12/01/2021 **Last updated:** 06/11/2026
+- [português Opens in a new window](/pt/documents/product-information/comirnaty-epar-product-information_pt.pdf) (pt) (PDF - 2.13 MB) **First published:** 12/01/2021 **Last updated:** 06/11/2026
+- [română Opens in a new window](/ro/documents/product-information/comirnaty-epar-product-information_ro.pdf) (ro) (PDF - 2.26 MB) **First published:** 12/01/2021 **Last updated:** 06/11/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/comirnaty-epar-product-information_sk.pdf) (sk) (PDF - 2.34 MB) **First published:** 12/01/2021 **Last updated:** 06/11/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/comirnaty-epar-product-information_sl.pdf) (sl) (PDF - 2.19 MB) **First published:** 12/01/2021 **Last updated:** 06/11/2026
+- [suomi Opens in a new window](/fi/documents/product-information/comirnaty-epar-product-information_fi.pdf) (fi) (PDF - 2.2 MB) **First published:** 12/01/2021 **Last updated:** 06/11/2026
+- [svenska Opens in a new window](/sv/documents/product-information/comirnaty-epar-product-information_sv.pdf) (sv) (PDF - 2.07 MB) **First published:** 12/01/2021 **Last updated:** 06/11/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/comirnaty-epar-product-information_is.pdf) (is) (PDF - 2.12 MB) **First published:** 12/01/2021 **Last updated:** 06/11/2026
+- [norsk Opens in a new window](/no/documents/product-information/comirnaty-epar-product-information_no.pdf) (no) (PDF - 2.06 MB) **First published:** 12/01/2021 **Last updated:** 06/11/2026
+
+Available translations: (24)
 
 **Latest procedure affecting product information:**VR/0000378722
 
@@ -545,159 +315,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Comirnaty : EPAR - All authorised presentations
+##### Comirnaty : EPAR - All authorised presentations
 
-English (EN) (85.12 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 06/11/2026
-
-[View](/en/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-186)
-
-български (BG) (89.71 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_en.pdf) (en) (PDF - 85.12 KB)
 
 **First published:** 23/12/2020 **Last updated:** 06/11/2026
 
-[View](/bg/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (79.81 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 06/11/2026
-
-[View](/es/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (83.24 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 06/11/2026
-
-[View](/cs/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (84.95 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 06/11/2026
-
-[View](/da/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (82.54 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 06/11/2026
-
-[View](/de/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (81.11 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 06/11/2026
-
-[View](/et/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (75.93 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 06/11/2026
-
-[View](/el/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (81.3 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 06/11/2026
-
-[View](/fr/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (78.86 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 06/11/2026
-
-[View](/hr/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (82.97 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 06/11/2026
-
-[View](/it/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (74.33 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 06/11/2026
-
-[View](/lv/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (88.24 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 06/11/2026
-
-[View](/lt/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (83.65 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 06/11/2026
-
-[View](/hu/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (85.77 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 06/11/2026
-
-[View](/mt/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (79.16 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 06/11/2026
-
-[View](/nl/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (84.85 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 06/11/2026
-
-[View](/pl/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (80.27 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 06/11/2026
-
-[View](/pt/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (82.31 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 06/11/2026
-
-[View](/ro/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (85.15 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 06/11/2026
-
-[View](/sk/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (80.21 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 06/11/2026
-
-[View](/sl/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (77.24 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 06/11/2026
-
-[View](/fi/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (79.51 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 06/11/2026
-
-[View](/sv/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (81.68 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 06/11/2026
-
-[View](/is/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (81.48 KB - PDF)
-
-**First published:** 23/12/2020 **Last updated:** 06/11/2026
-
-[View](/no/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 89.71 KB) **First published:** 23/12/2020 **Last updated:** 06/11/2026
+- [español Opens in a new window](/es/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_es.pdf) (es) (PDF - 79.81 KB) **First published:** 23/12/2020 **Last updated:** 06/11/2026
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 83.24 KB) **First published:** 23/12/2020 **Last updated:** 06/11/2026
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_da.pdf) (da) (PDF - 84.95 KB) **First published:** 23/12/2020 **Last updated:** 06/11/2026
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_de.pdf) (de) (PDF - 82.54 KB) **First published:** 23/12/2020 **Last updated:** 06/11/2026
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_et.pdf) (et) (PDF - 81.11 KB) **First published:** 23/12/2020 **Last updated:** 06/11/2026
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_el.pdf) (el) (PDF - 75.93 KB) **First published:** 23/12/2020 **Last updated:** 06/11/2026
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 81.3 KB) **First published:** 23/12/2020 **Last updated:** 06/11/2026
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 78.86 KB) **First published:** 23/12/2020 **Last updated:** 06/11/2026
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_it.pdf) (it) (PDF - 82.97 KB) **First published:** 23/12/2020 **Last updated:** 06/11/2026
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 74.33 KB) **First published:** 23/12/2020 **Last updated:** 06/11/2026
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 88.24 KB) **First published:** 23/12/2020 **Last updated:** 06/11/2026
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 83.65 KB) **First published:** 23/12/2020 **Last updated:** 06/11/2026
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 85.77 KB) **First published:** 23/12/2020 **Last updated:** 06/11/2026
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 79.16 KB) **First published:** 23/12/2020 **Last updated:** 06/11/2026
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 84.85 KB) **First published:** 23/12/2020 **Last updated:** 06/11/2026
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 80.27 KB) **First published:** 23/12/2020 **Last updated:** 06/11/2026
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 82.31 KB) **First published:** 23/12/2020 **Last updated:** 06/11/2026
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 85.15 KB) **First published:** 23/12/2020 **Last updated:** 06/11/2026
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 80.21 KB) **First published:** 23/12/2020 **Last updated:** 06/11/2026
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 77.24 KB) **First published:** 23/12/2020 **Last updated:** 06/11/2026
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 79.51 KB) **First published:** 23/12/2020 **Last updated:** 06/11/2026
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_is.pdf) (is) (PDF - 81.68 KB) **First published:** 23/12/2020 **Last updated:** 06/11/2026
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/comirnaty-epar-all-authorised-presentations_no.pdf) (no) (PDF - 81.48 KB) **First published:** 23/12/2020 **Last updated:** 06/11/2026
+
+Available translations: (24)
 
 ## Product details
 
@@ -730,8 +381,8 @@ Comirnaty XFG dispersion for injection is indicated for active immunisation to p
     - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
 - **Marketing authorisation holder**
     - BioNTech Manufacturing GmbH An der Goldgrube 12  
-55131 Mainz  
-Germany
+    55131 Mainz  
+    Germany
 - **Opinion adopted**
     - 21/12/2020
 - **Marketing authorisation issued**
@@ -747,695 +398,627 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Comirnaty : EPAR - Procedural steps taken and scientific information after authorisation
+##### Comirnaty : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (339.09 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/comirnaty-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 339.09 KB)
 
 **First published:** 08/10/2024 **Last updated:** 06/11/2026
 
-[View](/en/documents/procedural-steps-after/comirnaty-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Comirnaty : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Comirnaty : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (637.91 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/comirnaty-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 637.91 KB)
 
 **First published:** 12/01/2021 **Last updated:** 28/11/2024
 
-[View](/en/documents/procedural-steps-after/comirnaty-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### Comirnaty-VR-0000320534 : EPAR - Assessment report - Variation
 
-Comirnaty-VR-0000320534 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-3039666
+**Reference number:**EMADOC-1700519818-3039666
 
-English (EN) (2.51 MB - PDF)
-
-**First published:** 29/05/2026
-
-[View](/en/documents/variation-report/comirnaty-vr-0000320534-epar-assessment-report-variation_en.pdf)
-
-Comirnaty-VR-0000332196 : EPAR - Assessment report - Variation
-
-Adopted Reference Number: EMADOC-1700519818-2925080
-
-English (EN) (3.43 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/comirnaty-vr-0000320534-epar-assessment-report-variation_en.pdf) (en) (PDF - 2.51 MB)
 
 **First published:** 29/05/2026
 
-[View](/en/documents/variation-report/comirnaty-vr-0000332196-epar-assessment-report-variation_en.pdf)
+##### Comirnaty-VR-0000332196 : EPAR - Assessment report - Variation
 
-Comirnaty-VR-0000302705 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-2492155
+**Reference number:**EMADOC-1700519818-2925080
 
-English (EN) (2.84 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/comirnaty-vr-0000332196-epar-assessment-report-variation_en.pdf) (en) (PDF - 3.43 MB)
+
+**First published:** 29/05/2026
+
+##### Comirnaty-VR-0000302705 : EPAR - Assessment report - Variation
+
+Adopted
+
+**Reference number:**EMADOC-1700519818-2492155
+
+[English Opens in a new window](/en/documents/variation-report/comirnaty-vr-0000302705-epar-assessment-report-variation_en.pdf) (en) (PDF - 2.84 MB)
 
 **First published:** 05/05/2026
 
-[View](/en/documents/variation-report/comirnaty-vr-0000302705-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Comirnaty (VR-0000320534)
 
-CHMP post-authorisation summary of positive opinion for Comirnaty (VR-0000320534)
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-3080442
+**Reference number:**EMADOC-1700519818-3080442
 
-English (EN) (148.4 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-comirnaty-vr-0000320534_en.pdf) (en) (PDF - 148.4 KB)
 
 **First published:** 24/04/2026
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-comirnaty-vr-0000320534_en.pdf)
+##### Comirnaty-PAM-0000316475 : EPAR - Assessment report
 
-Comirnaty-PAM-0000316475 : EPAR - Assessment report
+**Reference number:**EMADOC-1700519818-2693539
 
-Reference Number: EMADOC-1700519818-2693539
-
-English (EN) (1.15 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/comirnaty-pam-0000316475-epar-assessment-report_en.pdf) (en) (PDF - 1.15 MB)
 
 **First published:** 07/04/2026
 
-[View](/en/documents/variation-report/comirnaty-pam-0000316475-epar-assessment-report_en.pdf)
+##### Comirnaty-PAM-0000309529 : EPAR - Assessment report
 
-Comirnaty-PAM-0000309529 : EPAR - Assessment report
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-2611525
+**Reference number:**EMADOC-1700519818-2611525
 
-English (EN) (741.18 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/comirnaty-pam-0000309529-epar-assessment-report_en.pdf) (en) (PDF - 741.18 KB)
 
 **First published:** 17/03/2026
 
-[View](/en/documents/variation-report/comirnaty-pam-0000309529-epar-assessment-report_en.pdf)
+##### Comirnaty-VR-0000231586 : EPAR - Assessment report - Variation
 
-Comirnaty-VR-0000231586 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-1717428
+**Reference number:**EMADOC-1700519818-1717428
 
-English (EN) (2.32 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/comirnaty-vr-0000231586-epar-assessment-report-variation_en.pdf) (en) (PDF - 2.32 MB)
 
 **First published:** 25/03/2025
 
-[View](/en/documents/variation-report/comirnaty-vr-0000231586-epar-assessment-report-variation_en.pdf)
+##### Comirnaty-VR-0000224683 : EPAR - Assessment report
 
-Comirnaty-VR-0000224683 : EPAR - Assessment report
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-1645300
+**Reference number:**EMADOC-1700519818-1645300
 
-English (EN) (5.14 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/comirnaty-vr-0000224683-epar-assessment-report_en.pdf) (en) (PDF - 5.14 MB)
 
 **First published:** 23/01/2025
 
-[View](/en/documents/variation-report/comirnaty-vr-0000224683-epar-assessment-report_en.pdf)
+##### Comirnaty-H-C-005735-P46-070 : EPAR - Assessment report
 
-Comirnaty-H-C-005735-P46-070 : EPAR - Assessment report
+**Reference number:**EMA/379189/2024
 
-Reference Number: EMA/379189/2024
-
-English (EN) (2.43 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/comirnaty-h-c-005735-p46-070-epar-assessment-report_en.pdf) (en) (PDF - 2.43 MB)
 
 **First published:** 19/08/2024
 
-[View](/en/documents/variation-report/comirnaty-h-c-005735-p46-070-epar-assessment-report_en.pdf)
+##### Comirnaty-H-C-005735-II-0188-G : EPAR - Assessment report - Variation
 
-Comirnaty-H-C-005735-II-0188-G : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/CHMP/446369/2023
+**Reference number:**EMA/CHMP/446369/2023
 
-English (EN) (5.23 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/comirnaty-h-c-005735-ii-0188-g-epar-assessment-report-variation_en.pdf) (en) (PDF - 5.23 MB)
 
 **First published:** 15/12/2023
 
-[View](/en/documents/variation-report/comirnaty-h-c-005735-ii-0188-g-epar-assessment-report-variation_en.pdf)
+##### Comirnaty-H-C-005735-II-0183 : EPAR - Assessment report - variation
 
-Comirnaty-H-C-005735-II-0183 : EPAR - Assessment report - variation
+**Reference number:**EMA/417361/2023
 
-Reference Number: EMA/417361/2023
-
-English (EN) (1.15 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/comirnaty-h-c-005735-ii-0183-epar-assessment-report-variation_en.pdf) (en) (PDF - 1.15 MB)
 
 **First published:** 10/10/2023
 
-[View](/en/documents/variation-report/comirnaty-h-c-005735-ii-0183-epar-assessment-report-variation_en.pdf)
+##### Comirnaty-H-C-005735-P46-067 : EPAR - Assessment report
 
-Comirnaty-H-C-005735-P46-067 : EPAR - Assessment report
+Adopted
 
-Adopted Reference Number: EMA/440372/2023
+**Reference number:**EMA/440372/2023
 
-English (EN) (1.72 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/comirnaty-h-c-005735-p46-067-epar-assessment-report_en.pdf) (en) (PDF - 1.72 MB)
 
 **First published:** 10/10/2023
 
-[View](/en/documents/variation-report/comirnaty-h-c-005735-p46-067-epar-assessment-report_en.pdf)
+##### Comirnaty-H-C-PSUSA-00010898-202212 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation(s)
 
-Comirnaty-H-C-PSUSA-00010898-202212 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation(s)
+Adopted
 
-Adopted Reference Number: EMA/355994/2023
+**Reference number:**EMA/355994/2023
 
-English (EN) (168.05 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/comirnaty-h-c-psusa-00010898-202212-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisations_en.pdf) (en) (PDF - 168.05 KB)
 
 **First published:** 11/09/2023
 
-[View](/en/documents/variation-report/comirnaty-h-c-psusa-00010898-202212-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisations_en.pdf)
+##### Comirnaty-H-C-005735-X-0180 : EPAR - Assessment report - Extension
 
-Comirnaty-H-C-005735-X-0180 : EPAR - Assessment report - Extension
+Adopted
 
-Adopted Reference Number: EMA/355551/2023
+**Reference number:**EMA/355551/2023
 
-English (EN) (324.53 KB - PDF)
-
-**First published:** 11/08/2023
-
-[View](/en/documents/variation-report/comirnaty-h-c-005735-x-0180-epar-assessment-report-extension_en.pdf)
-
-Comirnaty-H-C-005735-X-0176 : EPAR - Assessment report - Extension
-
-Adopted Reference Number: EMA/355550/2023
-
-English (EN) (5.96 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/comirnaty-h-c-005735-x-0180-epar-assessment-report-extension_en.pdf) (en) (PDF - 324.53 KB)
 
 **First published:** 11/08/2023
 
-[View](/en/documents/variation-report/comirnaty-h-c-005735-x-0176-epar-assessment-report-extension_en.pdf)
+##### Comirnaty-H-C-005735-X-0176 : EPAR - Assessment report - Extension
 
-Comirnaty-H-C-005735-II-0177-G : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/355553/2023
+**Reference number:**EMA/355550/2023
 
-English (EN) (6.57 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/comirnaty-h-c-005735-x-0176-epar-assessment-report-extension_en.pdf) (en) (PDF - 5.96 MB)
+
+**First published:** 11/08/2023
+
+##### Comirnaty-H-C-005735-II-0177-G : EPAR - Assessment report - Variation
+
+Adopted
+
+**Reference number:**EMA/355553/2023
+
+[English Opens in a new window](/en/documents/variation-report/comirnaty-h-c-005735-ii-0177-g-epar-assessment-report-variation_en.pdf) (en) (PDF - 6.57 MB)
 
 **First published:** 10/08/2023
 
-[View](/en/documents/variation-report/comirnaty-h-c-005735-ii-0177-g-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Comirnaty (I-177-G-X-176)
 
-CHMP post-authorisation summary of positive opinion for Comirnaty (I-177-G-X-176)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/284978/2023
+**Reference number:**EMA/CHMP/284978/2023
 
-English (EN) (147.47 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-comirnaty-i-177-g-x-176_en.pdf) (en) (PDF - 147.47 KB)
 
 **First published:** 26/06/2023
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-comirnaty-i-177-g-x-176_en.pdf)
+##### Comirnaty-H-C-005735-P46-046: EPAR - Assessment report
 
-Comirnaty-H-C-005735-P46-046: EPAR - Assessment report
+Adopted
 
-Adopted Reference Number: EMA/287266/2022
+**Reference number:**EMA/287266/2022
 
-English (EN) (1.43 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/comirnaty-h-c-005735-p46-046-epar-assessment-report_en.pdf) (en) (PDF - 1.43 MB)
 
 **First published:** 01/03/2023
 
-[View](/en/documents/variation-report/comirnaty-h-c-005735-p46-046-epar-assessment-report_en.pdf)
+##### Comirnaty-H-C-005735-II-0129 : EPAR - Assessment report - Variation
 
-Comirnaty-H-C-005735-II-0129 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/890825/2022
+**Reference number:**EMA/890825/2022
 
-English (EN) (3.26 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/comirnaty-h-c-005735-ii-0129-epar-assessment-report-variation_en.pdf) (en) (PDF - 3.26 MB)
 
 **First published:** 08/12/2022
 
-[View](/en/documents/variation-report/comirnaty-h-c-005735-ii-0129-epar-assessment-report-variation_en.pdf)
+##### Comirnaty-H-C-005735-II-0140 : EPAR - Assessment report - Variation
 
-Comirnaty-H-C-005735-II-0140 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/890789/2022
+**Reference number:**EMA/890789/2022
 
-English (EN) (9.32 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/comirnaty-h-c-005735-ii-0140-epar-assessment-report-variation_en.pdf) (en) (PDF - 9.32 MB)
 
 **First published:** 07/12/2022
 
-[View](/en/documents/variation-report/comirnaty-h-c-005735-ii-0140-epar-assessment-report-variation_en.pdf)
+##### Comirnaty-H-C-005735-X-0138 : EPAR - Assessment report - Extension
 
-Comirnaty-H-C-005735-X-0138 : EPAR - Assessment report - Extension
+Adopted
 
-Adopted Reference Number: EMA/890761/2022
+**Reference number:**EMA/890761/2022
 
-English (EN) (5.43 MB - PDF)
-
-**First published:** 25/11/2022
-
-[View](/en/documents/variation-report/comirnaty-h-c-005735-x-0138-epar-assessment-report-extension_en.pdf)
-
-Comirnaty-H-C-005735-II-0143 : EPAR - Assessment report - Variation
-
-Adopted Reference Number: EMA/895061/2022
-
-English (EN) (3.52 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/comirnaty-h-c-005735-x-0138-epar-assessment-report-extension_en.pdf) (en) (PDF - 5.43 MB)
 
 **First published:** 25/11/2022
 
-[View](/en/documents/variation-report/comirnaty-h-c-005735-ii-0143-epar-assessment-report-variation_en.pdf)
+##### Comirnaty-H-C-005735-II-0143 : EPAR - Assessment report - Variation
 
-Comirnaty-H-C-5735-X-0147 : EPAR - Assessment report - Extension
+Adopted
 
-Adopted Reference Number: EMA/889536/2022
+**Reference number:**EMA/895061/2022
 
-English (EN) (1.01 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/comirnaty-h-c-005735-ii-0143-epar-assessment-report-variation_en.pdf) (en) (PDF - 3.52 MB)
 
 **First published:** 25/11/2022
 
-[View](/en/documents/variation-report/comirnaty-h-c-5735-x-0147-epar-assessment-report-extension_en.pdf)
+##### Comirnaty-H-C-5735-X-0147 : EPAR - Assessment report - Extension
 
-CHMP post-authorisation summary of positive opinion for Comirnaty (X-147)
+Adopted
 
-Adopted Reference Number: EMA/873797/2022
+**Reference number:**EMA/889536/2022
 
-English (EN) (132.71 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/comirnaty-h-c-5735-x-0147-epar-assessment-report-extension_en.pdf) (en) (PDF - 1.01 MB)
+
+**First published:** 25/11/2022
+
+##### CHMP post-authorisation summary of positive opinion for Comirnaty (X-147)
+
+Adopted
+
+**Reference number:**EMA/873797/2022
+
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-comirnaty-x-147_en.pdf) (en) (PDF - 132.71 KB)
 
 **First published:** 11/11/2022
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-comirnaty-x-147_en.pdf)
+##### Comirnaty-H-C-5735-R-0137 : EPAR - Assessment report - Renewal
 
-Comirnaty-H-C-5735-R-0137 : EPAR - Assessment report - Renewal
+Adopted
 
-Adopted Reference Number: EMA/853699/2022
+**Reference number:**EMA/853699/2022
 
-English (EN) (956.53 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/comirnaty-h-c-5735-r-0137-epar-assessment-report-renewal_en.pdf) (en) (PDF - 956.53 KB)
 
 **First published:** 28/10/2022
 
-[View](/en/documents/variation-report/comirnaty-h-c-5735-r-0137-epar-assessment-report-renewal_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Comirnaty (X-0138)
 
-CHMP post-authorisation summary of positive opinion for Comirnaty (X-0138)
+Adopted
 
-Adopted Reference Number: EMA/838787/2022
+**Reference number:**EMA/838787/2022
 
-English (EN) (132.12 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-comirnaty-x-0138_en.pdf) (en) (PDF - 132.12 KB)
 
 **First published:** 19/10/2022
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-comirnaty-x-0138_en.pdf)
+##### Comirnaty-H-C-5735-II-0111 : EPAR - Assessment report - Variation
 
-Comirnaty-H-C-5735-II-0111 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/134030/2022
+**Reference number:**EMA/134030/2022
 
-English (EN) (272.3 KB - PDF)
-
-**First published:** 23/08/2022
-
-[View](/en/documents/variation-report/comirnaty-h-c-5735-ii-0111-epar-assessment-report-variation_en.pdf)
-
-Comirnaty-H-C-5735-II-0093 : EPAR - Assessment report - Variation
-
-Adopted Reference Number: EMA/134008/2022
-
-English (EN) (2.36 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/comirnaty-h-c-5735-ii-0111-epar-assessment-report-variation_en.pdf) (en) (PDF - 272.3 KB)
 
 **First published:** 23/08/2022
 
-[View](/en/documents/variation-report/comirnaty-h-c-5735-ii-0093-epar-assessment-report-variation_en.pdf)
+##### Comirnaty-H-C-5735-II-0093 : EPAR - Assessment report - Variation
 
-Comirnaty-H-C-5735-X-0077 : EPAR - Assessment report - Extension
+Adopted
 
-Adopted Reference Number: EMA/719541/2021 Corr.
+**Reference number:**EMA/134008/2022
 
-English (EN) (4.9 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/comirnaty-h-c-5735-ii-0093-epar-assessment-report-variation_en.pdf) (en) (PDF - 2.36 MB)
+
+**First published:** 23/08/2022
+
+##### Comirnaty-H-C-5735-X-0077 : EPAR - Assessment report - Extension
+
+Adopted
+
+**Reference number:**EMA/719541/2021 Corr.
+
+[English Opens in a new window](/en/documents/variation-report/comirnaty-h-c-5735-x-0077-epar-assessment-report-extension_en.pdf) (en) (PDF - 4.9 MB)
 
 **First published:** 15/12/2021 **Last updated:** 07/01/2022
 
-[View](/en/documents/variation-report/comirnaty-h-c-5735-x-0077-epar-assessment-report-extension_en.pdf)
+##### Comirnaty-H-C-5735-X-0044-G : EPAR - Assessment report - Extension
 
-Comirnaty-H-C-5735-X-0044-G : EPAR - Assessment report - Extension
+Adopted
 
-Adopted Reference Number: EMA/594686/2021
+**Reference number:**EMA/594686/2021
 
-English (EN) (470.38 KB - PDF)
-
-**First published:** 15/11/2021
-
-[View](/en/documents/variation-report/comirnaty-h-c-5735-x-0044-g-epar-assessment-report-extension_en.pdf)
-
-Comirnaty-H-C-5735-R-0046 : EPAR - Assessment report - Renewal
-
-Adopted Reference Number: EMA/596333/2021
-
-English (EN) (1.57 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/comirnaty-h-c-5735-x-0044-g-epar-assessment-report-extension_en.pdf) (en) (PDF - 470.38 KB)
 
 **First published:** 15/11/2021
 
-[View](/en/documents/variation-report/comirnaty-h-c-5735-r-0046-epar-assessment-report-renewal_en.pdf)
+##### Comirnaty-H-C-5735-R-0046 : EPAR - Assessment report - Renewal
 
-Comirnaty-H-C-5735-II-0067 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/497785/2021
+**Reference number:**EMA/596333/2021
 
-English (EN) (2.26 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/comirnaty-h-c-5735-r-0046-epar-assessment-report-renewal_en.pdf) (en) (PDF - 1.57 MB)
+
+**First published:** 15/11/2021
+
+##### Comirnaty-H-C-5735-II-0067 : EPAR - Assessment report - Variation
+
+Adopted
+
+**Reference number:**EMA/497785/2021
+
+[English Opens in a new window](/en/documents/variation-report/comirnaty-h-c-5735-ii-0067-epar-assessment-report-variation_en.pdf) (en) (PDF - 2.26 MB)
 
 **First published:** 28/10/2021
 
-[View](/en/documents/variation-report/comirnaty-h-c-5735-ii-0067-epar-assessment-report-variation_en.pdf)
+##### Comirnaty-H-C-5735-II-0062 : EPAR - Assessment report - Variation
 
-Comirnaty-H-C-5735-II-0062 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/472994/2021
+**Reference number:**EMA/472994/2021
 
-English (EN) (461.93 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/comirnaty-h-c-5735-ii-0062-epar-assessment-report-variation_en.pdf) (en) (PDF - 461.93 KB)
 
 **First published:** 28/10/2021
 
-[View](/en/documents/variation-report/comirnaty-h-c-5735-ii-0062-epar-assessment-report-variation_en.pdf)
+##### Comirnaty-H-C-5735-II-0030 : EPAR - Assessment report - Variation
 
-Comirnaty-H-C-5735-II-0030 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/CHMP/282047/2021 Rev.1
+**Reference number:**EMA/CHMP/282047/2021 Rev.1
 
-English (EN) (6.78 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/comirnaty-h-c-5735-ii-0030-epar-assessment-report-variation_en.pdf) (en) (PDF - 6.78 MB)
 
 **First published:** 30/06/2021 **Last updated:** 24/08/2021
 
-[View](/en/documents/variation-report/comirnaty-h-c-5735-ii-0030-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Comirnaty (II-30)
 
-CHMP post-authorisation summary of positive opinion for Comirnaty (II-30)
+Adopted
 
-Adopted Reference Number: EMA/303424/2021
+**Reference number:**EMA/303424/2021
 
-English (EN) (153.07 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-comirnaty-ii-30_en.pdf) (en) (PDF - 153.07 KB)
 
 **First published:** 28/05/2021
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-comirnaty-ii-30_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Comirnaty : EPAR - Public assessment report
+##### Comirnaty : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/707383/2020 Corr.2
+Adopted
 
-English (EN) (3.77 MB - PDF)
+**Reference number:**EMA/707383/2020 Corr.2
+
+[English Opens in a new window](/en/documents/assessment-report/comirnaty-epar-public-assessment-report_en.pdf) (en) (PDF - 3.77 MB)
 
 **First published:** 23/12/2020 **Last updated:** 23/10/2023
 
-[View](/en/documents/assessment-report/comirnaty-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Comirnaty
 
-CHMP summary of positive opinion for Comirnaty
+Adopted
 
-Adopted Reference Number: EMA/660602/2020
+**Reference number:**EMA/660602/2020
 
-English (EN) (130.67 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-comirnaty_en.pdf) (en) (PDF - 130.67 KB)
 
 **First published:** 21/12/2020
 
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-comirnaty_en.pdf)
-
 ## Safety updates
 
-Comirnaty : Periodic safety update report assessment 19 December 2023 to 18 December 2024
+##### Comirnaty : Periodic safety update report assessment 19 December 2023 to 18 December 2024
 
 Adopted
 
-English (EN) (183.4 MB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/comirnaty-periodic-safety-update-report-assessment-19-december-2023-18-december-2024_en.pdf) (en) (PDF - 183.4 MB)
 
 **First published:** 20/11/2025
 
-[View](/en/documents/covid-19-vaccine-safety-update/comirnaty-periodic-safety-update-report-assessment-19-december-2023-18-december-2024_en.pdf)
-
-Comirnaty : Periodic safety update report assessment 19 December 2020 to 18 June 2021
+##### Comirnaty : Periodic safety update report assessment 19 December 2020 to 18 June 2021
 
 Adopted
 
-English (EN) (26.58 MB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/comirnaty-periodic-safety-update-report-assessment-19-december-2020-18-june-2021_en.pdf) (en) (PDF - 26.58 MB)
 
 **First published:** 27/02/2025
 
-[View](/en/documents/covid-19-vaccine-safety-update/comirnaty-periodic-safety-update-report-assessment-19-december-2020-18-june-2021_en.pdf)
-
-Comirnaty : Periodic safety update report assessment 19 June 2023 to 18 December 2023
+##### Comirnaty : Periodic safety update report assessment 19 June 2023 to 18 December 2023
 
 Adopted
 
-English (EN) (9.1 MB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/comirnaty-periodic-safety-update-report-assessment-19-june-2023-18-december-2023_en.pdf) (en) (PDF - 9.1 MB)
 
 **First published:** 27/09/2024
 
-[View](/en/documents/covid-19-vaccine-safety-update/comirnaty-periodic-safety-update-report-assessment-19-june-2023-18-december-2023_en.pdf)
-
-Comirnaty : Periodic safety update report assessment 19 June 2021 to 18 December 2021
+##### Comirnaty : Periodic safety update report assessment 19 June 2021 to 18 December 2021
 
 Adopted
 
-English (EN) (35.69 MB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/comirnaty-periodic-safety-update-report-assessment-19-june-2021-18-december-2021_en.pdf) (en) (PDF - 35.69 MB)
 
 **First published:** 29/08/2024
 
-[View](/en/documents/covid-19-vaccine-safety-update/comirnaty-periodic-safety-update-report-assessment-19-june-2021-18-december-2021_en.pdf)
+##### COVID-19 vaccines - Safety update: 14 July 2022
 
-COVID-19 vaccines - Safety update: 14 July 2022
+Adopted
 
-Adopted Reference Number: Rev. 1
+**Reference number:**Rev. 1
 
-English (EN) (263.34 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-14-july-2022_en.pdf) (en) (PDF - 263.34 KB)
 
 **First published:** 14/07/2022 **Last updated:** 09/08/2024
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-14-july-2022_en.pdf)
-
-COVID-19 vaccines - Safety update: 8 September 2022
+##### COVID-19 vaccines - Safety update: 8 September 2022
 
 Adopted
 
-English (EN) (257.73 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-8-september-2022_en.pdf) (en) (PDF - 257.73 KB)
 
 **First published:** 08/09/2022 **Last updated:** 09/08/2024
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-8-september-2022_en.pdf)
-
-COVID-19 vaccines - Safety update: 17 March 2022
+##### COVID-19 vaccines - Safety update: 17 March 2022
 
 Adopted
 
-English (EN) (237.65 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-17-march-2022_en.pdf) (en) (PDF - 237.65 KB)
 
 **First published:** 17/03/2022 **Last updated:** 09/08/2024
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-17-march-2022_en.pdf)
-
-COVID-19 vaccines - Safety update: 6 October 2022
+##### COVID-19 vaccines - Safety update: 6 October 2022
 
 Adopted
 
-English (EN) (237.46 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-6-october-2022_en.pdf) (en) (PDF - 237.46 KB)
 
 **First published:** 06/10/2022 **Last updated:** 09/08/2024
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-6-october-2022_en.pdf)
-
-COVID-19 vaccines - Safety update: 8 December 2022
+##### COVID-19 vaccines - Safety update: 8 December 2022
 
 Adopted
 
-English (EN) (239.73 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-8-december-2022_en.pdf) (en) (PDF - 239.73 KB)
 
 **First published:** 08/12/2022 **Last updated:** 09/08/2024
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-8-december-2022_en.pdf)
-
-COVID-19 vaccines - Safety update: 10 November 2022
+##### COVID-19 vaccines - Safety update: 10 November 2022
 
 Adopted
 
-English (EN) (254.94 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-10-november-2022_en.pdf) (en) (PDF - 254.94 KB)
 
 **First published:** 10/11/2022 **Last updated:** 09/08/2024
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-10-november-2022_en.pdf)
-
-COVID-19 vaccines - Safety update: 12 May 2022
+##### COVID-19 vaccines - Safety update: 12 May 2022
 
 Adopted
 
-English (EN) (214.22 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-12-may-2022_en.pdf) (en) (PDF - 214.22 KB)
 
 **First published:** 12/05/2022 **Last updated:** 09/08/2024
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-12-may-2022_en.pdf)
-
-COVID-19 vaccines - Safety update: 13 April 2022
+##### COVID-19 vaccines - Safety update: 13 April 2022
 
 Adopted
 
-English (EN) (228.5 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-13-april-2022_en.pdf) (en) (PDF - 228.5 KB)
 
 **First published:** 13/04/2022 **Last updated:** 09/08/2024
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-13-april-2022_en.pdf)
-
-COVID-19 vaccines - Safety update: 17 February 2022
+##### COVID-19 vaccines - Safety update: 17 February 2022
 
 Adopted
 
-English (EN) (226.15 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-17-february-2022_en.pdf) (en) (PDF - 226.15 KB)
 
 **First published:** 17/02/2022 **Last updated:** 09/08/2024
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-17-february-2022_en.pdf)
-
-COVID-19 vaccines - Safety update: 17 June 2022
+##### COVID-19 vaccines - Safety update: 17 June 2022
 
 Adopted
 
-English (EN) (249.16 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-17-june-2022_en.pdf) (en) (PDF - 249.16 KB)
 
 **First published:** 17/06/2022 **Last updated:** 09/08/2024
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-17-june-2022_en.pdf)
-
-COVID-19 vaccines - Safety update: 20 January 2022
+##### COVID-19 vaccines - Safety update: 20 January 2022
 
 Adopted
 
-English (EN) (251.15 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-20-january-2022_en.pdf) (en) (PDF - 251.15 KB)
 
 **First published:** 20/01/2022 **Last updated:** 09/08/2024
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-20-january-2022_en.pdf)
-
-Comirnaty : Periodic safety update report assessment 19 December 2022 to 18 June 2023
+##### Comirnaty : Periodic safety update report assessment 19 December 2022 to 18 June 2023
 
 Adopted
 
-English (EN) (14.82 MB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/comirnaty-periodic-safety-update-report-assessment-19-december-2022-18-june-2023_en.pdf) (en) (PDF - 14.82 MB)
 
 **First published:** 11/03/2024
 
-[View](/en/documents/covid-19-vaccine-safety-update/comirnaty-periodic-safety-update-report-assessment-19-december-2022-18-june-2023_en.pdf)
-
-Comirnaty : Periodic safety update report assessment 19 June 2022 to 18 December 2022
+##### Comirnaty : Periodic safety update report assessment 19 June 2022 to 18 December 2022
 
 Adopted
 
-English (EN) (8.8 MB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/comirnaty-periodic-safety-update-report-assessment-19-june-2022-18-december-2022_en.pdf) (en) (PDF - 8.8 MB)
 
 **First published:** 18/12/2023
 
-[View](/en/documents/covid-19-vaccine-safety-update/comirnaty-periodic-safety-update-report-assessment-19-june-2022-18-december-2022_en.pdf)
-
-Comirnaty : Periodic safety update report assessment 19 December 2021 to 18 June 2022
+##### Comirnaty : Periodic safety update report assessment 19 December 2021 to 18 June 2022
 
 Adopted
 
-English (EN) (12.79 MB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/comirnaty-periodic-safety-update-report-assessment-19-december-2021-18-june-2022_en.pdf-0) (en) (PDF - 12.79 MB)
 
 **First published:** 14/08/2023 **Last updated:** 12/10/2023
 
-[View](/en/documents/covid-19-vaccine-safety-update/comirnaty-periodic-safety-update-report-assessment-19-december-2021-18-june-2022_en.pdf-0)
-
-COVID-19 vaccine safety update for Comirnaty: 9 December 2021
+##### COVID-19 vaccine safety update for Comirnaty: 9 December 2021
 
 Adopted
 
-English (EN) (192.42 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-comirnaty-9-december-2021_en.pdf) (en) (PDF - 192.42 KB)
 
 **First published:** 09/12/2021
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-comirnaty-9-december-2021_en.pdf)
-
-COVID-19 vaccine safety update for Comirnaty: 11 November 2021
+##### COVID-19 vaccine safety update for Comirnaty: 11 November 2021
 
 Adopted
 
-English (EN) (88.55 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-comirnaty-11-november-2021_en.pdf) (en) (PDF - 88.55 KB)
 
 **First published:** 11/11/2021
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-comirnaty-11-november-2021_en.pdf)
-
-COVID-19 vaccine safety update for Comirnaty: 6 October 2021
+##### COVID-19 vaccine safety update for Comirnaty: 6 October 2021
 
 Adopted
 
-English (EN) (141.93 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-comirnaty-6-october-2021_en.pdf) (en) (PDF - 141.93 KB)
 
 **First published:** 06/10/2021
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-comirnaty-6-october-2021_en.pdf)
-
-COVID-19 vaccine safety update for Comirnaty: 8 September 2021
+##### COVID-19 vaccine safety update for Comirnaty: 8 September 2021
 
 Adopted
 
-English (EN) (104.84 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-comirnaty-8-september-2021_en.pdf) (en) (PDF - 104.84 KB)
 
 **First published:** 08/09/2021
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-comirnaty-8-september-2021_en.pdf)
-
-COVID-19 vaccine safety update for Comirnaty: 11 August 2021
+##### COVID-19 vaccine safety update for Comirnaty: 11 August 2021
 
 Adopted
 
-English (EN) (88.96 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-comirnaty-11-august-2021_en.pdf) (en) (PDF - 88.96 KB)
 
 **First published:** 11/08/2021
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-comirnaty-11-august-2021_en.pdf)
-
-COVID-19 vaccine safety update for Comirnaty: 14 July 2021
+##### COVID-19 vaccine safety update for Comirnaty: 14 July 2021
 
 Adopted
 
-English (EN) (97.84 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-comirnaty-14-july-2021_en.pdf) (en) (PDF - 97.84 KB)
 
 **First published:** 14/07/2021
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-comirnaty-14-july-2021_en.pdf)
-
-COVID-19 vaccine safety update for Comirnaty: 18 June 2021
+##### COVID-19 vaccine safety update for Comirnaty: 18 June 2021
 
 Adopted
 
-English (EN) (171.28 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-comirnaty-18-june-2021_en.pdf) (en) (PDF - 171.28 KB)
 
 **First published:** 18/06/2021
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-comirnaty-18-june-2021_en.pdf)
-
-COVID-19 vaccine safety update for Comirnaty: 11 May 2021
+##### COVID-19 vaccine safety update for Comirnaty: 11 May 2021
 
 Adopted
 
-English (EN) (80.68 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-comirnaty-11-may-2021_en.pdf) (en) (PDF - 80.68 KB)
 
 **First published:** 12/05/2021
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-comirnaty-11-may-2021_en.pdf)
-
-COVID-19 vaccine safety update for Comirnaty: 14 April 2021
+##### COVID-19 vaccine safety update for Comirnaty: 14 April 2021
 
 Adopted
 
-English (EN) (77.06 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-comirnaty-14-april-2021_en.pdf) (en) (PDF - 77.06 KB)
 
 **First published:** 16/04/2021
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-comirnaty-14-april-2021_en.pdf)
-
-COVID-19 vaccine safety update for Comirnaty: 29 March 2021
+##### COVID-19 vaccine safety update for Comirnaty: 29 March 2021
 
 Adopted
 
-English (EN) (172.68 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-comirnaty-29-march-2021_en.pdf) (en) (PDF - 172.68 KB)
 
 **First published:** 30/03/2021
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-comirnaty-29-march-2021_en.pdf)
-
-COVID-19 vaccine safety update for Comirnaty: 4 March 2021
+##### COVID-19 vaccine safety update for Comirnaty: 4 March 2021
 
 Adopted
 
-English (EN) (85.12 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-comirnaty-4-march-2021_en.pdf) (en) (PDF - 85.12 KB)
 
 **First published:** 04/03/2021
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-comirnaty-4-march-2021_en.pdf)
-
-COVID-19 vaccine safety update for Comirnaty: 28 January 2021
+##### COVID-19 vaccine safety update for Comirnaty: 28 January 2021
 
 Adopted
 
-English (EN) (163.12 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-comirnaty-28-january-2021_en.pdf) (en) (PDF - 163.12 KB)
 
 **First published:** 29/01/2021
-
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-comirnaty-28-january-2021_en.pdf)
 
 ## News on Comirnaty
 
@@ -1641,35 +1224,35 @@ English (EN) (163.12 KB - PDF)
 
 ## Signal assessment report
 
-Signal assessment report on myocarditis, pericarditis with Tozinameran (COVID-19 mRNA vaccine (nucleosidemodified) - Comirnaty)
+##### Signal assessment report on myocarditis, pericarditis with Tozinameran (COVID-19 mRNA vaccine (nucleosidemodified) - Comirnaty)
 
-Adopted Reference Number: EMA/PRAC/575791/2021
+Adopted
 
-English (EN) (1.62 MB - PDF)
+**Reference number:**EMA/PRAC/575791/2021
+
+[English Opens in a new window](/en/documents/prac-recommendation/signal-assessment-report-myocarditis-pericarditis-tozinameran-covid-19-mrna-vaccine-nucleosidemodified-comirnaty_en.pdf) (en) (PDF - 1.62 MB)
 
 **First published:** 19/01/2022
 
-[View](/en/documents/prac-recommendation/signal-assessment-report-myocarditis-pericarditis-tozinameran-covid-19-mrna-vaccine-nucleosidemodified-comirnaty_en.pdf)
+##### Updated signal assessment report on myocarditis, pericarditis with Tozinameran (COVID-19 mRNA vaccine (nucleoside-modified) - Comirnaty)
 
-Updated signal assessment report on myocarditis, pericarditis with Tozinameran (COVID-19 mRNA vaccine (nucleoside-modified) - Comirnaty)
+Adopted
 
-Adopted Reference Number: EMA/PRAC/325882/2021
+**Reference number:**EMA/PRAC/325882/2021
 
-English (EN) (2.02 MB - PDF)
+[English Opens in a new window](/en/documents/prac-recommendation/updated-signal-assessment-report-myocarditis-pericarditis-tozinameran-covid-19-mrna-vaccine-nucleoside-modified-comirnaty_en.pdf) (en) (PDF - 2.02 MB)
 
 **First published:** 17/09/2021
 
-[View](/en/documents/prac-recommendation/updated-signal-assessment-report-myocarditis-pericarditis-tozinameran-covid-19-mrna-vaccine-nucleoside-modified-comirnaty_en.pdf)
+##### Signal assessment report on heavy menstrual bleeding with tozinameran / Comirnaty (COVID-19 mRNA vaccine)
 
-Signal assessment report on heavy menstrual bleeding with tozinameran / Comirnaty (COVID-19 mRNA vaccine)
+Adopted
 
-Adopted Reference Number: EMA/PRAC/897622/2022
+**Reference number:**EMA/PRAC/897622/2022
 
-English (EN) (1.39 MB - PDF)
+[English Opens in a new window](/en/documents/prac-recommendation/signal-assessment-report-heavy-menstrual-bleeding-tozinameran-comirnaty-covid-19-mrna-vaccine_en.pdf) (en) (PDF - 1.39 MB)
 
 **First published:** 03/02/2023
-
-[View](/en/documents/prac-recommendation/signal-assessment-report-heavy-menstrual-bleeding-tozinameran-comirnaty-covid-19-mrna-vaccine_en.pdf)
 
 ## Exceptional transparency measures
 
@@ -1715,115 +1298,91 @@ Documents published within the scope of the exceptional transparency measures th
 
 **Module 2.3 - quality overall summary**
 
-Comirnaty : 2.3.P drug product
+##### Comirnaty : 2.3.P drug product
 
-English (EN) (3.83 MB - ZIP)
+[English Opens in a new window](/en/documents/other/comirnaty-23p-drug-product_en.zip) (en) (ZIP - 3.83 MB)
 
 **First published:** 25/07/2025 **Last updated:** 24/07/2026
 
-[View](/en/documents/other/comirnaty-23p-drug-product_en.zip)
+##### Comirnaty : 2.3.S drug substance
 
-Comirnaty : 2.3.S drug substance
-
-English (EN) (28.06 MB - ZIP)
+[English Opens in a new window](/en/documents/other/comirnaty-23s-drug-substance_en.zip) (en) (ZIP - 28.06 MB)
 
 **First published:** 25/07/2025 **Last updated:** 30/10/2026
 
-[View](/en/documents/other/comirnaty-23s-drug-substance_en.zip)
+##### Comirnaty : 2.3.R general information
 
-Comirnaty : 2.3.R general information
-
-English (EN) (3.29 MB - ZIP)
+[English Opens in a new window](/en/documents/other/comirnaty-23r-general-information_en.zip) (en) (ZIP - 3.29 MB)
 
 **First published:** 24/07/2026
 
-[View](/en/documents/other/comirnaty-23r-general-information_en.zip)
-
 **Module 2.4 non-clinical overview**
 
-Comirnaty : 2.4 non-clinical overview
+##### Comirnaty : 2.4 non-clinical overview
 
-English (EN) (8.19 MB - ZIP)
+[English Opens in a new window](/en/documents/other/comirnaty-24-non-clinical-overview_en.zip) (en) (ZIP - 8.19 MB)
 
 **First published:** 09/10/2025
 
-[View](/en/documents/other/comirnaty-24-non-clinical-overview_en.zip)
-
 **Module 2.6 non-clinical summary**
 
-Comirnaty : 2.6. non-clinical summary
+##### Comirnaty : 2.6. non-clinical summary
 
-English (EN) (10.54 MB - ZIP)
+[English Opens in a new window](/en/documents/other/comirnaty-26-non-clinical-summary_en.zip) (en) (ZIP - 10.54 MB)
 
 **First published:** 30/06/2025 **Last updated:** 28/11/2025
-
-[View](/en/documents/other/comirnaty-26-non-clinical-summary_en.zip)
 
 **Module 3.2 body of quality data**
 
 Additional sub-modules to be added in due course
 
-Comirnaty : 3.2.A appendices
+##### Comirnaty : 3.2.A appendices
 
-English (EN) (8.39 MB - ZIP)
+[English Opens in a new window](/en/documents/other/comirnaty-32a-appendices_en.zip) (en) (ZIP - 8.39 MB)
 
 **First published:** 27/08/2025
 
-[View](/en/documents/other/comirnaty-32a-appendices_en.zip)
+##### Comirnaty : 3.2.P drug product
 
-Comirnaty : 3.2.P drug product
+[English Opens in a new window](/en/documents/other/comirnaty-32p-drug-product_en.zip) (en) (ZIP - 109.55 MB)
 
-English (EN) (102.81 MB - ZIP)
+**First published:** 20/08/2025 **Last updated:** 25/11/2026
 
-**First published:** 20/08/2025 **Last updated:** 30/09/2026
+##### Comirnaty : 3.2.S Drug substance
 
-[View](/en/documents/other/comirnaty-32p-drug-product_en.zip)
-
-Comirnaty : 3.2.S Drug substance
-
-English (EN) (109.75 MB - ZIP)
+[English Opens in a new window](/en/documents/other/comirnaty-32s-drug-substance_en.zip) (en) (ZIP - 109.75 MB)
 
 **First published:** 02/09/2025 **Last updated:** 30/09/2026
-
-[View](/en/documents/other/comirnaty-32s-drug-substance_en.zip)
 
 **Module 4.2 study reports**
 
 Additional sub-modules to be added in due course
 
-Comirnaty : 4.2.3.2 repeat-dose toxicity
+##### Comirnaty : 4.2.3.2 repeat-dose toxicity
 
-English (EN) (3.55 MB - ZIP)
-
-**First published:** 30/06/2025
-
-[View](/en/documents/other/comirnaty-4232-repeat-dose-toxicity_en.zip)
-
-Comirnaty : 4.2.3.5.1 fertility and early embryonic development
-
-English (EN) (1.56 MB - ZIP)
+[English Opens in a new window](/en/documents/other/comirnaty-4232-repeat-dose-toxicity_en.zip) (en) (ZIP - 3.55 MB)
 
 **First published:** 30/06/2025
 
-[View](/en/documents/other/comirnaty-42351-fertility-early-embryonic-development_en.zip)
+##### Comirnaty : 4.2.3.5.1 fertility and early embryonic development
+
+[English Opens in a new window](/en/documents/other/comirnaty-42351-fertility-early-embryonic-development_en.zip) (en) (ZIP - 1.56 MB)
+
+**First published:** 30/06/2025
 
 The set of documents published below provides information about how the residual DNA was measured in the final product. These documents relate to the qPCR assay and were provided in procedure EMEA/H/C/005735/II/0202, 29 February 2024.
 
-Comirnaty : residual DNA characterization report
+##### Comirnaty : residual DNA characterization report
 
-English (EN) (4.29 MB - PDF)
-
-**First published:** 12/08/2025
-
-[View](/en/documents/other/comirnaty-residual-dna-characterization-report_en.pdf)
-
-Comirnaty: response to EMA request for supplementary information
-
-English (EN) (813.79 KB - PDF)
+[English Opens in a new window](/en/documents/other/comirnaty-residual-dna-characterization-report_en.pdf) (en) (PDF - 4.29 MB)
 
 **First published:** 12/08/2025
 
-[View](/en/documents/other/comirnaty-response-ema-request-supplementary-information_en.pdf)
+##### Comirnaty: response to EMA request for supplementary information
+
+[English Opens in a new window](/en/documents/other/comirnaty-response-ema-request-supplementary-information_en.pdf) (en) (PDF - 813.79 KB)
+
+**First published:** 12/08/2025
 
 ## Related content
 
@@ -1841,14 +1400,14 @@ English (EN) (813.79 KB - PDF)
 
 - [EMA/PE/0000221583 - paediatric investigation plan](/en/medicines/human/paediatric-investigation-plans/ema-pe-0000221583)
 - [Comirnaty / Spikevax (previously COVID-19 Vaccine Moderna) - direct healthcare professional communication (DHPC)](/en/medicines/dhpc/comirnaty-spikevax-previously-covid-19-vaccine-moderna)
+- [Human genetics of myocarditis: overall, after mRNA COVID-19 vaccination, and after SARS-CoV-2 infection - post-authorisation study](https://catalogues.ema.europa.eu/study/1000000728)
+- [TARGET-EU: Effectiveness of BNT162b2 mRNA COVID-19 vaccine in healthy individuals or with stable pre-existing medical conditions against SARS-CoV-2 infection - post-authorisation study](https://catalogues.ema.europa.eu/study/1000000995)
 - [Real-World Effectiveness of COVID-19 Vaccines in the Netherlands: Causal Inference From A Retrospective Cohort Study Using the Target Trial Emulation framework Within the PharmLines Initiative - post-authorisation study](https://catalogues.ema.europa.eu/study/1000000785)
 - [Study of brand-specific COVID-19 vaccine effectiveness against severe COVID-19 disease in Europe (former COVIDRIVE) - post-authorisation study](https://catalogues.ema.europa.eu/study/49374)
 - [DARWIN EU® Effectiveness of COVID-19 vaccines on severe COVID-19 and post acute outcomes of SARS-CoV-2 infection - post-authorisation study](https://catalogues.ema.europa.eu/study/107616)
 - [Interim Analysis of Myocarditis and Pericarditis Associated with COMIRNATY in Persons Less Than 21 Years of Age - post-authorisation study](https://catalogues.ema.europa.eu/study/1000000600)
 - [Non-Interventional Postmarketing Safety Study to Evaluate the COMIRNATY 2024-2025 Formula (monovalent KP.2) in the United States - post-authorisation study](https://catalogues.ema.europa.eu/study/1000000476)
-- [TARGET-EU: Effectiveness of BNT162b2 mRNA COVID-19 vaccine in healthy individuals or with stable pre-existing medical conditions against SARS-CoV-2 infection - post-authorisation study](https://catalogues.ema.europa.eu/study/1000000995)
 - [Post Conditional Approval Active Surveillance Study Among Individuals in Europe Receiving the Pfizer-BioNTech Coronavirus Disease 2019 (COVID-19) Vaccine - post-authorisation study](https://catalogues.ema.europa.eu/study/46939)
-- [Human genetics of myocarditis: overall, after mRNA COVID-19 vaccination, and after SARS-CoV-2 infection - post-authorisation study](https://catalogues.ema.europa.eu/study/1000000728)
 - [Non-Interventional Postmarketing Safety Study of the COMIRNATY 2025-2026 Formula (LP.8.1) in the United States - post-authorisation study](https://catalogues.ema.europa.eu/study/1000000932)
 - [Assessment of risk factors for Myocarditis in the United States (US) using Electronic Health Records and Claims data - post-authorisation study](https://catalogues.ema.europa.eu/study/104404)
 - [Post-Authorisation Active Surveillance Study of Myocarditis and Pericarditis Among Individuals in Europe Receiving the Pfizer-BioNTech Coronavirus Disease 2019 (COVID-19) Vaccine - post-authorisation study](https://catalogues.ema.europa.eu/study/47709)
@@ -1870,6 +1429,6 @@ English (EN) (813.79 KB - PDF)
 
 **This page was last updated on**
 
-06/11/2026
+25/11/2026
 
 ## Share this page

@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-11-13 15:05:00
+document_datetime: 2026-12-07 11:57:37
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/spevigo.html
 document_name: spevigo.html
 version: success
-processing_time: 0.195563
-conversion_datetime: 2026-11-20 19:25:12.487167
+processing_time: 0.1561868
+conversion_datetime: 2026-12-08 00:04:37.800591
 docling_version:
-  docling-serve: 1.38.2
-  docling-jobkit: 3.9.1
-  docling: 2.151.1
-  docling-core: 2.108.0
-  docling-ibm-models: 4.0.4
-  docling-parse: 7.27.0
+  docling-serve: 1.41.0
+  docling-jobkit: 3.10.0
+  docling: 2.156.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.3-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Spevigo
 
@@ -106,317 +106,87 @@ As for all medicines, data on the use of Spevigo are continuously monitored. Sus
 
 Spevigo received a conditional marketing authorisation valid throughout the EU on 09 December 2022.
 
-Spevigo : EPAR - Medicine Overview
+##### Spevigo : EPAR - Medicine Overview
 
-Reference Number: EMA/361482/2024
+**Reference number:**EMA/361482/2024
 
-English (EN) (112.25 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 10/10/2024
-
-[View](/en/documents/overview/spevigo-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-778)
-
-български (BG) (138.4 KB - PDF)
+[English Opens in a new window](/en/documents/overview/spevigo-epar-medicine-overview_en.pdf) (en) (PDF - 112.25 KB)
 
 **First published:** 08/02/2023 **Last updated:** 10/10/2024
 
-[View](/bg/documents/overview/spevigo-epar-medicine-overview_bg.pdf)
-
-español (ES) (111.54 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 10/10/2024
-
-[View](/es/documents/overview/spevigo-epar-medicine-overview_es.pdf)
-
-čeština (CS) (135.3 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 10/10/2024
-
-[View](/cs/documents/overview/spevigo-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (110.02 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 10/10/2024
-
-[View](/da/documents/overview/spevigo-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (114.03 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 10/10/2024
-
-[View](/de/documents/overview/spevigo-epar-medicine-overview_de.pdf)
-
-eesti (ET) (108.91 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 10/10/2024
-
-[View](/et/documents/overview/spevigo-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (136.16 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 10/10/2024
-
-[View](/el/documents/overview/spevigo-epar-medicine-overview_el.pdf)
-
-français (FR) (112.82 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 10/10/2024
-
-[View](/fr/documents/overview/spevigo-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (133.97 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 10/10/2024
-
-[View](/hr/documents/overview/spevigo-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (110.71 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 10/10/2024
-
-[View](/it/documents/overview/spevigo-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (141.56 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 10/10/2024
-
-[View](/lv/documents/overview/spevigo-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (133.59 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 10/10/2024
-
-[View](/lt/documents/overview/spevigo-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (134.66 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 10/10/2024
-
-[View](/hu/documents/overview/spevigo-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (136.26 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 10/10/2024
-
-[View](/mt/documents/overview/spevigo-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (110.39 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 10/10/2024
-
-[View](/nl/documents/overview/spevigo-epar-medicine-overview_nl.pdf)
-
-polski (PL) (137.11 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 10/10/2024
-
-[View](/pl/documents/overview/spevigo-epar-medicine-overview_pl.pdf)
-
-português (PT) (112.79 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 10/10/2024
-
-[View](/pt/documents/overview/spevigo-epar-medicine-overview_pt.pdf)
-
-română (RO) (132.86 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 10/10/2024
-
-[View](/ro/documents/overview/spevigo-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (134.42 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 10/10/2024
-
-[View](/sk/documents/overview/spevigo-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (132.36 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 10/10/2024
-
-[View](/sl/documents/overview/spevigo-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (109.17 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 10/10/2024
-
-[View](/fi/documents/overview/spevigo-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (109.44 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 10/10/2024
-
-[View](/sv/documents/overview/spevigo-epar-medicine-overview_sv.pdf)
-
-Spevigo : EPAR - Risk Management Plan
-
-English (EN) (2.44 MB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/spevigo-epar-medicine-overview_bg.pdf) (bg) (PDF - 138.4 KB) **First published:** 08/02/2023 **Last updated:** 10/10/2024
+- [español Opens in a new window](/es/documents/overview/spevigo-epar-medicine-overview_es.pdf) (es) (PDF - 111.54 KB) **First published:** 08/02/2023 **Last updated:** 10/10/2024
+- [čeština Opens in a new window](/cs/documents/overview/spevigo-epar-medicine-overview_cs.pdf) (cs) (PDF - 135.3 KB) **First published:** 08/02/2023 **Last updated:** 10/10/2024
+- [dansk Opens in a new window](/da/documents/overview/spevigo-epar-medicine-overview_da.pdf) (da) (PDF - 110.02 KB) **First published:** 08/02/2023 **Last updated:** 10/10/2024
+- [Deutsch Opens in a new window](/de/documents/overview/spevigo-epar-medicine-overview_de.pdf) (de) (PDF - 114.03 KB) **First published:** 08/02/2023 **Last updated:** 10/10/2024
+- [eesti Opens in a new window](/et/documents/overview/spevigo-epar-medicine-overview_et.pdf) (et) (PDF - 108.91 KB) **First published:** 08/02/2023 **Last updated:** 10/10/2024
+- [ελληνικά Opens in a new window](/el/documents/overview/spevigo-epar-medicine-overview_el.pdf) (el) (PDF - 136.16 KB) **First published:** 08/02/2023 **Last updated:** 10/10/2024
+- [français Opens in a new window](/fr/documents/overview/spevigo-epar-medicine-overview_fr.pdf) (fr) (PDF - 112.82 KB) **First published:** 08/02/2023 **Last updated:** 10/10/2024
+- [hrvatski Opens in a new window](/hr/documents/overview/spevigo-epar-medicine-overview_hr.pdf) (hr) (PDF - 133.97 KB) **First published:** 08/02/2023 **Last updated:** 10/10/2024
+- [italiano Opens in a new window](/it/documents/overview/spevigo-epar-medicine-overview_it.pdf) (it) (PDF - 110.71 KB) **First published:** 08/02/2023 **Last updated:** 10/10/2024
+- [latviešu Opens in a new window](/lv/documents/overview/spevigo-epar-medicine-overview_lv.pdf) (lv) (PDF - 141.56 KB) **First published:** 08/02/2023 **Last updated:** 10/10/2024
+- [lietuvių Opens in a new window](/lt/documents/overview/spevigo-epar-medicine-overview_lt.pdf) (lt) (PDF - 133.59 KB) **First published:** 08/02/2023 **Last updated:** 10/10/2024
+- [magyar Opens in a new window](/hu/documents/overview/spevigo-epar-medicine-overview_hu.pdf) (hu) (PDF - 134.66 KB) **First published:** 08/02/2023 **Last updated:** 10/10/2024
+- [Malti Opens in a new window](/mt/documents/overview/spevigo-epar-medicine-overview_mt.pdf) (mt) (PDF - 136.26 KB) **First published:** 08/02/2023 **Last updated:** 10/10/2024
+- [Nederlands Opens in a new window](/nl/documents/overview/spevigo-epar-medicine-overview_nl.pdf) (nl) (PDF - 110.39 KB) **First published:** 08/02/2023 **Last updated:** 10/10/2024
+- [polski Opens in a new window](/pl/documents/overview/spevigo-epar-medicine-overview_pl.pdf) (pl) (PDF - 137.11 KB) **First published:** 08/02/2023 **Last updated:** 10/10/2024
+- [português Opens in a new window](/pt/documents/overview/spevigo-epar-medicine-overview_pt.pdf) (pt) (PDF - 112.79 KB) **First published:** 08/02/2023 **Last updated:** 10/10/2024
+- [română Opens in a new window](/ro/documents/overview/spevigo-epar-medicine-overview_ro.pdf) (ro) (PDF - 132.86 KB) **First published:** 08/02/2023 **Last updated:** 10/10/2024
+- [slovenčina Opens in a new window](/sk/documents/overview/spevigo-epar-medicine-overview_sk.pdf) (sk) (PDF - 134.42 KB) **First published:** 08/02/2023 **Last updated:** 10/10/2024
+- [slovenščina Opens in a new window](/sl/documents/overview/spevigo-epar-medicine-overview_sl.pdf) (sl) (PDF - 132.36 KB) **First published:** 08/02/2023 **Last updated:** 10/10/2024
+- [suomi Opens in a new window](/fi/documents/overview/spevigo-epar-medicine-overview_fi.pdf) (fi) (PDF - 109.17 KB) **First published:** 08/02/2023 **Last updated:** 10/10/2024
+- [svenska Opens in a new window](/sv/documents/overview/spevigo-epar-medicine-overview_sv.pdf) (sv) (PDF - 109.44 KB) **First published:** 08/02/2023 **Last updated:** 10/10/2024
+
+Available translations: (22)
+
+##### Spevigo : EPAR - Risk Management Plan
+
+[English Opens in a new window](/en/documents/rmp/spevigo-epar-risk-management-plan_en.pdf) (en) (PDF - 2.44 MB)
 
 **First published:** 08/02/2023 **Last updated:** 21/08/2025
 
-[View](/en/documents/rmp/spevigo-epar-risk-management-plan_en.pdf)
-
 ## Product information
 
-Spevigo : EPAR - Product Information
-
-English (EN) (1.73 MB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 14/04/2026
-
-[View](/en/documents/product-information/spevigo-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-710)
-
-български (BG) (1.85 MB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 14/04/2026
-
-[View](/bg/documents/product-information/spevigo-epar-product-information_bg.pdf)
-
-español (ES) (1.68 MB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 14/04/2026
-
-[View](/es/documents/product-information/spevigo-epar-product-information_es.pdf)
-
-čeština (CS) (1.82 MB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 14/04/2026
-
-[View](/cs/documents/product-information/spevigo-epar-product-information_cs.pdf)
-
-dansk (DA) (1.73 MB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 14/04/2026
-
-[View](/da/documents/product-information/spevigo-epar-product-information_da.pdf)
-
-Deutsch (DE) (1.73 MB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 14/04/2026
-
-[View](/de/documents/product-information/spevigo-epar-product-information_de.pdf)
-
-eesti (ET) (1.57 MB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 14/04/2026
-
-[View](/et/documents/product-information/spevigo-epar-product-information_et.pdf)
-
-ελληνικά (EL) (1.82 MB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 14/04/2026
-
-[View](/el/documents/product-information/spevigo-epar-product-information_el.pdf)
-
-français (FR) (1.61 MB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 14/04/2026
-
-[View](/fr/documents/product-information/spevigo-epar-product-information_fr.pdf)
-
-hrvatski (HR) (1.61 MB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 14/04/2026
-
-[View](/hr/documents/product-information/spevigo-epar-product-information_hr.pdf)
-
-italiano (IT) (1.83 MB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 14/04/2026
-
-[View](/it/documents/product-information/spevigo-epar-product-information_it.pdf)
-
-latviešu (LV) (1.63 MB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 14/04/2026
-
-[View](/lv/documents/product-information/spevigo-epar-product-information_lv.pdf)
-
-lietuvių (LT) (1.76 MB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 14/04/2026
-
-[View](/lt/documents/product-information/spevigo-epar-product-information_lt.pdf)
-
-magyar (HU) (1.73 MB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 14/04/2026
-
-[View](/hu/documents/product-information/spevigo-epar-product-information_hu.pdf)
-
-Malti (MT) (1.91 MB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 14/04/2026
-
-[View](/mt/documents/product-information/spevigo-epar-product-information_mt.pdf)
-
-Nederlands (NL) (1.66 MB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 14/04/2026
-
-[View](/nl/documents/product-information/spevigo-epar-product-information_nl.pdf)
-
-polski (PL) (1.9 MB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 14/04/2026
-
-[View](/pl/documents/product-information/spevigo-epar-product-information_pl.pdf)
-
-português (PT) (2.05 MB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 14/04/2026
-
-[View](/pt/documents/product-information/spevigo-epar-product-information_pt.pdf)
-
-română (RO) (1.81 MB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 14/04/2026
-
-[View](/ro/documents/product-information/spevigo-epar-product-information_ro.pdf)
-
-slovenčina (SK) (2.01 MB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 14/04/2026
-
-[View](/sk/documents/product-information/spevigo-epar-product-information_sk.pdf)
-
-slovenščina (SL) (1.83 MB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 14/04/2026
-
-[View](/sl/documents/product-information/spevigo-epar-product-information_sl.pdf)
-
-suomi (FI) (1.61 MB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 14/04/2026
-
-[View](/fi/documents/product-information/spevigo-epar-product-information_fi.pdf)
-
-svenska (SV) (1.72 MB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 14/04/2026
-
-[View](/sv/documents/product-information/spevigo-epar-product-information_sv.pdf)
-
-Íslenska (IS) (1.63 MB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 14/04/2026
-
-[View](/is/documents/product-information/spevigo-epar-product-information_is.pdf)
-
-norsk (NO) (1.73 MB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 14/04/2026
-
-[View](/no/documents/product-information/spevigo-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:**VR/0000337921
-
-14/04/2026
+##### Spevigo : EPAR - Product Information
+
+[English Opens in a new window](/en/documents/product-information/spevigo-epar-product-information_en.pdf) (en) (PDF - 5.57 MB)
+
+**First published:** 08/02/2023 **Last updated:** 26/11/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/spevigo-epar-product-information_bg.pdf) (bg) (PDF - 13.22 MB) **First published:** 08/02/2023 **Last updated:** 26/11/2026
+- [español Opens in a new window](/es/documents/product-information/spevigo-epar-product-information_es.pdf) (es) (PDF - 12.45 MB) **First published:** 08/02/2023 **Last updated:** 26/11/2026
+- [čeština Opens in a new window](/cs/documents/product-information/spevigo-epar-product-information_cs.pdf) (cs) (PDF - 13.57 MB) **First published:** 08/02/2023 **Last updated:** 26/11/2026
+- [dansk Opens in a new window](/da/documents/product-information/spevigo-epar-product-information_da.pdf) (da) (PDF - 19.68 MB) **First published:** 08/02/2023 **Last updated:** 26/11/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/spevigo-epar-product-information_de.pdf) (de) (PDF - 5.09 MB) **First published:** 08/02/2023 **Last updated:** 26/11/2026
+- [eesti Opens in a new window](/et/documents/product-information/spevigo-epar-product-information_et.pdf) (et) (PDF - 4.96 MB) **First published:** 08/02/2023 **Last updated:** 26/11/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/spevigo-epar-product-information_el.pdf) (el) (PDF - 6.55 MB) **First published:** 08/02/2023 **Last updated:** 26/11/2026
+- [français Opens in a new window](/fr/documents/product-information/spevigo-epar-product-information_fr.pdf) (fr) (PDF - 5.13 MB) **First published:** 08/02/2023 **Last updated:** 26/11/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/spevigo-epar-product-information_hr.pdf) (hr) (PDF - 5.57 MB) **First published:** 08/02/2023 **Last updated:** 26/11/2026
+- [italiano Opens in a new window](/it/documents/product-information/spevigo-epar-product-information_it.pdf) (it) (PDF - 6.49 MB) **First published:** 08/02/2023 **Last updated:** 26/11/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/spevigo-epar-product-information_lv.pdf) (lv) (PDF - 5.74 MB) **First published:** 08/02/2023 **Last updated:** 26/11/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/spevigo-epar-product-information_lt.pdf) (lt) (PDF - 5.71 MB) **First published:** 08/02/2023 **Last updated:** 26/11/2026
+- [magyar Opens in a new window](/hu/documents/product-information/spevigo-epar-product-information_hu.pdf) (hu) (PDF - 5.56 MB) **First published:** 08/02/2023 **Last updated:** 26/11/2026
+- [Malti Opens in a new window](/mt/documents/product-information/spevigo-epar-product-information_mt.pdf) (mt) (PDF - 16.39 MB) **First published:** 08/02/2023 **Last updated:** 26/11/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/spevigo-epar-product-information_nl.pdf) (nl) (PDF - 5.05 MB) **First published:** 08/02/2023 **Last updated:** 26/11/2026
+- [polski Opens in a new window](/pl/documents/product-information/spevigo-epar-product-information_pl.pdf) (pl) (PDF - 13.48 MB) **First published:** 08/02/2023 **Last updated:** 26/11/2026
+- [português Opens in a new window](/pt/documents/product-information/spevigo-epar-product-information_pt.pdf) (pt) (PDF - 5.66 MB) **First published:** 08/02/2023 **Last updated:** 26/11/2026
+- [română Opens in a new window](/ro/documents/product-information/spevigo-epar-product-information_ro.pdf) (ro) (PDF - 13.07 MB) **First published:** 08/02/2023 **Last updated:** 26/11/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/spevigo-epar-product-information_sk.pdf) (sk) (PDF - 19.2 MB) **First published:** 08/02/2023 **Last updated:** 26/11/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/spevigo-epar-product-information_sl.pdf) (sl) (PDF - 5.62 MB) **First published:** 08/02/2023 **Last updated:** 26/11/2026
+- [suomi Opens in a new window](/fi/documents/product-information/spevigo-epar-product-information_fi.pdf) (fi) (PDF - 12.34 MB) **First published:** 08/02/2023 **Last updated:** 26/11/2026
+- [svenska Opens in a new window](/sv/documents/product-information/spevigo-epar-product-information_sv.pdf) (sv) (PDF - 12.87 MB) **First published:** 08/02/2023 **Last updated:** 26/11/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/spevigo-epar-product-information_is.pdf) (is) (PDF - 12.25 MB) **First published:** 08/02/2023 **Last updated:** 26/11/2026
+- [norsk Opens in a new window](/no/documents/product-information/spevigo-epar-product-information_no.pdf) (no) (PDF - 5.47 MB) **First published:** 08/02/2023 **Last updated:** 26/11/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000384114
+
+24/11/2026
 
 icon globe
 
@@ -433,159 +203,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Spevigo : EPAR - All authorised presentations
+##### Spevigo : EPAR - All authorised presentations
 
-English (EN) (47.88 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 21/08/2025
-
-[View](/en/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-61)
-
-български (BG) (55.13 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_en.pdf) (en) (PDF - 47.88 KB)
 
 **First published:** 08/02/2023 **Last updated:** 21/08/2025
 
-[View](/bg/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (47.81 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 21/08/2025
-
-[View](/es/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (52.5 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 21/08/2025
-
-[View](/cs/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (50.34 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 21/08/2025
-
-[View](/da/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (50.42 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 21/08/2025
-
-[View](/de/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (45.48 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 21/08/2025
-
-[View](/et/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (50.99 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 21/08/2025
-
-[View](/el/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (48.16 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 21/08/2025
-
-[View](/fr/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (48.93 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 21/08/2025
-
-[View](/hr/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (46.37 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 21/08/2025
-
-[View](/it/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (51.42 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 21/08/2025
-
-[View](/lv/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (51.39 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 21/08/2025
-
-[View](/lt/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (50.96 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 21/08/2025
-
-[View](/hu/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (85.88 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 21/08/2025
-
-[View](/mt/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (45.94 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 21/08/2025
-
-[View](/nl/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (53.09 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 21/08/2025
-
-[View](/pl/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (48.63 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 21/08/2025
-
-[View](/pt/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (49.66 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 21/08/2025
-
-[View](/ro/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (52.54 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 21/08/2025
-
-[View](/sk/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (47.35 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 21/08/2025
-
-[View](/sl/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (45.62 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 21/08/2025
-
-[View](/fi/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (47.81 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 21/08/2025
-
-[View](/sv/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (49.68 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 21/08/2025
-
-[View](/is/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (49.43 KB - PDF)
-
-**First published:** 08/02/2023 **Last updated:** 21/08/2025
-
-[View](/no/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 55.13 KB) **First published:** 08/02/2023 **Last updated:** 21/08/2025
+- [español Opens in a new window](/es/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_es.pdf) (es) (PDF - 47.81 KB) **First published:** 08/02/2023 **Last updated:** 21/08/2025
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 52.5 KB) **First published:** 08/02/2023 **Last updated:** 21/08/2025
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_da.pdf) (da) (PDF - 50.34 KB) **First published:** 08/02/2023 **Last updated:** 21/08/2025
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_de.pdf) (de) (PDF - 50.42 KB) **First published:** 08/02/2023 **Last updated:** 21/08/2025
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_et.pdf) (et) (PDF - 45.48 KB) **First published:** 08/02/2023 **Last updated:** 21/08/2025
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_el.pdf) (el) (PDF - 50.99 KB) **First published:** 08/02/2023 **Last updated:** 21/08/2025
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 48.16 KB) **First published:** 08/02/2023 **Last updated:** 21/08/2025
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 48.93 KB) **First published:** 08/02/2023 **Last updated:** 21/08/2025
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_it.pdf) (it) (PDF - 46.37 KB) **First published:** 08/02/2023 **Last updated:** 21/08/2025
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 51.42 KB) **First published:** 08/02/2023 **Last updated:** 21/08/2025
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 51.39 KB) **First published:** 08/02/2023 **Last updated:** 21/08/2025
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 50.96 KB) **First published:** 08/02/2023 **Last updated:** 21/08/2025
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 85.88 KB) **First published:** 08/02/2023 **Last updated:** 21/08/2025
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 45.94 KB) **First published:** 08/02/2023 **Last updated:** 21/08/2025
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 53.09 KB) **First published:** 08/02/2023 **Last updated:** 21/08/2025
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 48.63 KB) **First published:** 08/02/2023 **Last updated:** 21/08/2025
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 49.66 KB) **First published:** 08/02/2023 **Last updated:** 21/08/2025
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 52.54 KB) **First published:** 08/02/2023 **Last updated:** 21/08/2025
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 47.35 KB) **First published:** 08/02/2023 **Last updated:** 21/08/2025
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 45.62 KB) **First published:** 08/02/2023 **Last updated:** 21/08/2025
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 47.81 KB) **First published:** 08/02/2023 **Last updated:** 21/08/2025
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_is.pdf) (is) (PDF - 49.68 KB) **First published:** 08/02/2023 **Last updated:** 21/08/2025
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/spevigo-epar-all-authorised-presentations_no.pdf) (no) (PDF - 49.43 KB) **First published:** 08/02/2023 **Last updated:** 21/08/2025
+
+Available translations: (24)
 
 ## Product details
 
@@ -620,14 +271,14 @@ Spevigo is indicated for the treatment of generalised pustular psoriasis (GPP) f
     - This medicine received a conditional marketing authorisation. This was granted in the interest of public health because the medicine addresses an unmet medical need and the benefit of immediate availability outweighs the risk from less comprehensive data than normally required. For more information, see [Conditional marketing authorisation](/node/68774).
 - **Marketing authorisation holder**
     - LEO Pharma A/S Industriparken 55  
-2750 Ballerup  
-Denmark
+    2750 Ballerup  
+    Denmark
 - **Opinion adopted**
     - 13/10/2022
 - **Marketing authorisation issued**
     - 09/12/2022
 - **Revision**
-    - 6
+    - 7
 
 ## Assessment history
 
@@ -637,81 +288,75 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Spevigo : EPAR - Procedural steps taken and scientific information after authorisation
+##### Spevigo : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (157.36 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/spevigo-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 147.12 KB)
 
-**First published:** 16/06/2025 **Last updated:** 13/11/2026
+**First published:** 16/06/2025 **Last updated:** 26/11/2026
 
-[View](/en/documents/procedural-steps-after/spevigo-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Spevigo : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Spevigo : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (157.89 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/spevigo-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 157.89 KB)
 
 **First published:** 10/10/2024 **Last updated:** 21/08/2025
 
-[View](/en/documents/procedural-steps-after/spevigo-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### Spevigo-H-C-005874-X-0011 : EPAR - Assessment report
 
-Spevigo-H-C-005874-X-0011 : EPAR - Assessment report
+Adopted
 
-Adopted Reference Number: EMA/222233/2025
+**Reference number:**EMA/222233/2025
 
-English (EN) (1.18 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/spevigo-h-c-005874-x-0011-epar-assessment-report_en.pdf) (en) (PDF - 1.18 MB)
 
 **First published:** 21/08/2025
 
-[View](/en/documents/variation-report/spevigo-h-c-005874-x-0011-epar-assessment-report_en.pdf)
+##### Spevigo-H-C-005874-X-0006-G : EPAR - Assessment report
 
-Spevigo-H-C-005874-X-0006-G : EPAR - Assessment report
+Adopted
 
-Adopted Reference Number: EMA/372955/2024
+**Reference number:**EMA/372955/2024
 
-English (EN) (6.61 MB - PDF)
-
-**First published:** 10/10/2024
-
-[View](/en/documents/variation-report/spevigo-h-c-005874-x-0006-g-epar-assessment-report_en.pdf)
-
-Spevigo : EPAR - Statement indicating compliance with the agreed completed paediatric investigation plan
-
-English (EN) (113.17 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/spevigo-h-c-005874-x-0006-g-epar-assessment-report_en.pdf) (en) (PDF - 6.61 MB)
 
 **First published:** 10/10/2024
 
-[View](/en/documents/pip-compliance/spevigo-epar-statement-indicating-compliance-agreed-completed-paediatric-investigation-plan_en.pdf)
+##### Spevigo : EPAR - Statement indicating compliance with the agreed completed paediatric investigation plan
 
-CHMP post-authorisation summary of opinion for Spevigo (X-06-G)
+[English Opens in a new window](/en/documents/pip-compliance/spevigo-epar-statement-indicating-compliance-agreed-completed-paediatric-investigation-plan_en.pdf) (en) (PDF - 113.17 KB)
 
-Adopted Reference Number: EMA/331897/2024
+**First published:** 10/10/2024
 
-English (EN) (121.99 KB - PDF)
+##### CHMP post-authorisation summary of opinion for Spevigo (X-06-G)
+
+Adopted
+
+**Reference number:**EMA/331897/2024
+
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-opinion-spevigo-x-06-g_en.pdf) (en) (PDF - 121.99 KB)
 
 **First published:** 26/07/2024
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-opinion-spevigo-x-06-g_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Spevigo : EPAR - Public assessment report
+##### Spevigo : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/50357/2023
+Adopted
 
-English (EN) (4.7 MB - PDF)
+**Reference number:**EMA/50357/2023
+
+[English Opens in a new window](/en/documents/assessment-report/spevigo-epar-public-assessment-report_en.pdf) (en) (PDF - 4.7 MB)
 
 **First published:** 08/02/2023
 
-[View](/en/documents/assessment-report/spevigo-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Spevigo
 
-CHMP summary of positive opinion for Spevigo
+Adopted
 
-Adopted Reference Number: EMA/CHMP/804058/2022
+**Reference number:**EMA/CHMP/804058/2022
 
-English (EN) (98.55 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-spevigo_en.pdf) (en) (PDF - 98.55 KB)
 
 **First published:** 14/10/2022
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-spevigo_en.pdf)
 
 ## News on Spevigo
 
@@ -732,6 +377,6 @@ English (EN) (98.55 KB - PDF)
 
 **This page was last updated on**
 
-13/11/2026
+26/11/2026
 
 ## Share this page

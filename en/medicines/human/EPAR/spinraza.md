@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-11-10 14:15:00
+document_datetime: 2026-12-07 11:52:09
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/spinraza.html
 document_name: spinraza.html
 version: success
-processing_time: 0.1906223
-conversion_datetime: 2026-11-20 19:25:28.075286
+processing_time: 0.1593725
+conversion_datetime: 2026-12-08 00:04:53.740551
 docling_version:
-  docling-serve: 1.38.2
-  docling-jobkit: 3.9.1
-  docling: 2.151.1
-  docling-core: 2.108.0
-  docling-ibm-models: 4.0.4
-  docling-parse: 7.27.0
+  docling-serve: 1.41.0
+  docling-jobkit: 3.10.0
+  docling: 2.156.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.3-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Spinraza
 
@@ -111,313 +111,83 @@ As for all medicines, data on the use of Spinraza are continuously monitored. Su
 
 Spinraza received a marketing authorisation valid throughout the EU on 30 May 2017.
 
-Spinraza : EPAR - Medicine overview
+##### Spinraza : EPAR - Medicine overview
 
-Reference Number: EMA/59031/2026
+**Reference number:**EMA/59031/2026
 
-English (EN) (126.38 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 26/03/2026
-
-[View](/en/documents/overview/spinraza-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-97)
-
-български (BG) (132.17 KB - PDF)
+[English Opens in a new window](/en/documents/overview/spinraza-epar-medicine-overview_en.pdf) (en) (PDF - 126.38 KB)
 
 **First published:** 21/06/2017 **Last updated:** 26/03/2026
 
-[View](/bg/documents/overview/spinraza-epar-medicine-overview_bg.pdf)
-
-español (ES) (119.05 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 26/03/2026
-
-[View](/es/documents/overview/spinraza-epar-medicine-overview_es.pdf)
-
-čeština (CS) (131.4 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 26/03/2026
-
-[View](/cs/documents/overview/spinraza-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (117.28 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 26/03/2026
-
-[View](/da/documents/overview/spinraza-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (121.95 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 26/03/2026
-
-[View](/de/documents/overview/spinraza-epar-medicine-overview_de.pdf)
-
-eesti (ET) (117.2 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 26/03/2026
-
-[View](/et/documents/overview/spinraza-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (130.62 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 26/03/2026
-
-[View](/el/documents/overview/spinraza-epar-medicine-overview_el.pdf)
-
-français (FR) (119.56 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 26/03/2026
-
-[View](/fr/documents/overview/spinraza-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (131.55 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 26/03/2026
-
-[View](/hr/documents/overview/spinraza-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (118.45 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 26/03/2026
-
-[View](/it/documents/overview/spinraza-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (146.17 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 26/03/2026
-
-[View](/lv/documents/overview/spinraza-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (132.49 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 26/03/2026
-
-[View](/lt/documents/overview/spinraza-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (131.14 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 26/03/2026
-
-[View](/hu/documents/overview/spinraza-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (134.5 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 26/03/2026
-
-[View](/mt/documents/overview/spinraza-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (117.67 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 26/03/2026
-
-[View](/nl/documents/overview/spinraza-epar-medicine-overview_nl.pdf)
-
-polski (PL) (136.18 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 26/03/2026
-
-[View](/pl/documents/overview/spinraza-epar-medicine-overview_pl.pdf)
-
-português (PT) (120.65 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 26/03/2026
-
-[View](/pt/documents/overview/spinraza-epar-medicine-overview_pt.pdf)
-
-română (RO) (129.6 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 26/03/2026
-
-[View](/ro/documents/overview/spinraza-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (130.4 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 26/03/2026
-
-[View](/sk/documents/overview/spinraza-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (129.51 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 26/03/2026
-
-[View](/sl/documents/overview/spinraza-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (115.57 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 26/03/2026
-
-[View](/fi/documents/overview/spinraza-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (116.48 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 26/03/2026
-
-[View](/sv/documents/overview/spinraza-epar-medicine-overview_sv.pdf)
-
-Spinraza : EPAR - Risk management plan
-
-English (EN) (2.63 MB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/spinraza-epar-medicine-overview_bg.pdf) (bg) (PDF - 132.17 KB) **First published:** 21/06/2017 **Last updated:** 26/03/2026
+- [español Opens in a new window](/es/documents/overview/spinraza-epar-medicine-overview_es.pdf) (es) (PDF - 119.05 KB) **First published:** 21/06/2017 **Last updated:** 26/03/2026
+- [čeština Opens in a new window](/cs/documents/overview/spinraza-epar-medicine-overview_cs.pdf) (cs) (PDF - 131.4 KB) **First published:** 21/06/2017 **Last updated:** 26/03/2026
+- [dansk Opens in a new window](/da/documents/overview/spinraza-epar-medicine-overview_da.pdf) (da) (PDF - 117.28 KB) **First published:** 21/06/2017 **Last updated:** 26/03/2026
+- [Deutsch Opens in a new window](/de/documents/overview/spinraza-epar-medicine-overview_de.pdf) (de) (PDF - 121.95 KB) **First published:** 21/06/2017 **Last updated:** 26/03/2026
+- [eesti Opens in a new window](/et/documents/overview/spinraza-epar-medicine-overview_et.pdf) (et) (PDF - 117.2 KB) **First published:** 21/06/2017 **Last updated:** 26/03/2026
+- [ελληνικά Opens in a new window](/el/documents/overview/spinraza-epar-medicine-overview_el.pdf) (el) (PDF - 130.62 KB) **First published:** 21/06/2017 **Last updated:** 26/03/2026
+- [français Opens in a new window](/fr/documents/overview/spinraza-epar-medicine-overview_fr.pdf) (fr) (PDF - 119.56 KB) **First published:** 21/06/2017 **Last updated:** 26/03/2026
+- [hrvatski Opens in a new window](/hr/documents/overview/spinraza-epar-medicine-overview_hr.pdf) (hr) (PDF - 131.55 KB) **First published:** 21/06/2017 **Last updated:** 26/03/2026
+- [italiano Opens in a new window](/it/documents/overview/spinraza-epar-medicine-overview_it.pdf) (it) (PDF - 118.45 KB) **First published:** 21/06/2017 **Last updated:** 26/03/2026
+- [latviešu Opens in a new window](/lv/documents/overview/spinraza-epar-medicine-overview_lv.pdf) (lv) (PDF - 146.17 KB) **First published:** 21/06/2017 **Last updated:** 26/03/2026
+- [lietuvių Opens in a new window](/lt/documents/overview/spinraza-epar-medicine-overview_lt.pdf) (lt) (PDF - 132.49 KB) **First published:** 21/06/2017 **Last updated:** 26/03/2026
+- [magyar Opens in a new window](/hu/documents/overview/spinraza-epar-medicine-overview_hu.pdf) (hu) (PDF - 131.14 KB) **First published:** 21/06/2017 **Last updated:** 26/03/2026
+- [Malti Opens in a new window](/mt/documents/overview/spinraza-epar-medicine-overview_mt.pdf) (mt) (PDF - 134.5 KB) **First published:** 21/06/2017 **Last updated:** 26/03/2026
+- [Nederlands Opens in a new window](/nl/documents/overview/spinraza-epar-medicine-overview_nl.pdf) (nl) (PDF - 117.67 KB) **First published:** 21/06/2017 **Last updated:** 26/03/2026
+- [polski Opens in a new window](/pl/documents/overview/spinraza-epar-medicine-overview_pl.pdf) (pl) (PDF - 136.18 KB) **First published:** 21/06/2017 **Last updated:** 26/03/2026
+- [português Opens in a new window](/pt/documents/overview/spinraza-epar-medicine-overview_pt.pdf) (pt) (PDF - 120.65 KB) **First published:** 21/06/2017 **Last updated:** 26/03/2026
+- [română Opens in a new window](/ro/documents/overview/spinraza-epar-medicine-overview_ro.pdf) (ro) (PDF - 129.6 KB) **First published:** 21/06/2017 **Last updated:** 26/03/2026
+- [slovenčina Opens in a new window](/sk/documents/overview/spinraza-epar-medicine-overview_sk.pdf) (sk) (PDF - 130.4 KB) **First published:** 21/06/2017 **Last updated:** 26/03/2026
+- [slovenščina Opens in a new window](/sl/documents/overview/spinraza-epar-medicine-overview_sl.pdf) (sl) (PDF - 129.51 KB) **First published:** 21/06/2017 **Last updated:** 26/03/2026
+- [suomi Opens in a new window](/fi/documents/overview/spinraza-epar-medicine-overview_fi.pdf) (fi) (PDF - 115.57 KB) **First published:** 21/06/2017 **Last updated:** 26/03/2026
+- [svenska Opens in a new window](/sv/documents/overview/spinraza-epar-medicine-overview_sv.pdf) (sv) (PDF - 116.48 KB) **First published:** 21/06/2017 **Last updated:** 26/03/2026
+
+Available translations: (22)
+
+##### Spinraza : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/spinraza-epar-risk-management-plan_en.pdf) (en) (PDF - 2.63 MB)
 
 **First published:** 09/10/2019 **Last updated:** 10/11/2026
 
-[View](/en/documents/rmp/spinraza-epar-risk-management-plan_en.pdf)
-
 ## Product information
 
-Spinraza : EPAR - Product Information
+##### Spinraza : EPAR - Product Information
 
-English (EN) (844.15 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 10/11/2026
-
-[View](/en/documents/product-information/spinraza-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-348)
-
-български (BG) (1.06 MB - PDF)
+[English Opens in a new window](/en/documents/product-information/spinraza-epar-product-information_en.pdf) (en) (PDF - 844.15 KB)
 
 **First published:** 21/06/2017 **Last updated:** 10/11/2026
 
-[View](/bg/documents/product-information/spinraza-epar-product-information_bg.pdf)
-
-español (ES) (1013.24 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 10/11/2026
-
-[View](/es/documents/product-information/spinraza-epar-product-information_es.pdf)
-
-čeština (CS) (1.11 MB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 10/11/2026
-
-[View](/cs/documents/product-information/spinraza-epar-product-information_cs.pdf)
-
-dansk (DA) (925.59 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 10/11/2026
-
-[View](/da/documents/product-information/spinraza-epar-product-information_da.pdf)
-
-Deutsch (DE) (1.03 MB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 10/11/2026
-
-[View](/de/documents/product-information/spinraza-epar-product-information_de.pdf)
-
-eesti (ET) (1.01 MB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 10/11/2026
-
-[View](/et/documents/product-information/spinraza-epar-product-information_et.pdf)
-
-ελληνικά (EL) (1.1 MB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 10/11/2026
-
-[View](/el/documents/product-information/spinraza-epar-product-information_el.pdf)
-
-français (FR) (1.01 MB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 10/11/2026
-
-[View](/fr/documents/product-information/spinraza-epar-product-information_fr.pdf)
-
-hrvatski (HR) (946.36 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 10/11/2026
-
-[View](/hr/documents/product-information/spinraza-epar-product-information_hr.pdf)
-
-italiano (IT) (960.67 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 10/11/2026
-
-[View](/it/documents/product-information/spinraza-epar-product-information_it.pdf)
-
-latviešu (LV) (1.03 MB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 10/11/2026
-
-[View](/lv/documents/product-information/spinraza-epar-product-information_lv.pdf)
-
-lietuvių (LT) (1.02 MB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 10/11/2026
-
-[View](/lt/documents/product-information/spinraza-epar-product-information_lt.pdf)
-
-magyar (HU) (1.08 MB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 10/11/2026
-
-[View](/hu/documents/product-information/spinraza-epar-product-information_hu.pdf)
-
-Malti (MT) (1.05 MB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 10/11/2026
-
-[View](/mt/documents/product-information/spinraza-epar-product-information_mt.pdf)
-
-Nederlands (NL) (1020.47 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 10/11/2026
-
-[View](/nl/documents/product-information/spinraza-epar-product-information_nl.pdf)
-
-polski (PL) (1.03 MB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 10/11/2026
-
-[View](/pl/documents/product-information/spinraza-epar-product-information_pl.pdf)
-
-português (PT) (965.51 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 10/11/2026
-
-[View](/pt/documents/product-information/spinraza-epar-product-information_pt.pdf)
-
-română (RO) (1 MB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 10/11/2026
-
-[View](/ro/documents/product-information/spinraza-epar-product-information_ro.pdf)
-
-slovenčina (SK) (1.07 MB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 10/11/2026
-
-[View](/sk/documents/product-information/spinraza-epar-product-information_sk.pdf)
-
-slovenščina (SL) (1.02 MB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 10/11/2026
-
-[View](/sl/documents/product-information/spinraza-epar-product-information_sl.pdf)
-
-suomi (FI) (1.04 MB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 10/11/2026
-
-[View](/fi/documents/product-information/spinraza-epar-product-information_fi.pdf)
-
-svenska (SV) (929.32 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 10/11/2026
-
-[View](/sv/documents/product-information/spinraza-epar-product-information_sv.pdf)
-
-Íslenska (IS) (942.71 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 10/11/2026
-
-[View](/is/documents/product-information/spinraza-epar-product-information_is.pdf)
-
-norsk (NO) (989.75 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 10/11/2026
-
-[View](/no/documents/product-information/spinraza-epar-product-information_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/spinraza-epar-product-information_bg.pdf) (bg) (PDF - 1.06 MB) **First published:** 21/06/2017 **Last updated:** 10/11/2026
+- [español Opens in a new window](/es/documents/product-information/spinraza-epar-product-information_es.pdf) (es) (PDF - 1013.24 KB) **First published:** 21/06/2017 **Last updated:** 10/11/2026
+- [čeština Opens in a new window](/cs/documents/product-information/spinraza-epar-product-information_cs.pdf) (cs) (PDF - 1.11 MB) **First published:** 21/06/2017 **Last updated:** 10/11/2026
+- [dansk Opens in a new window](/da/documents/product-information/spinraza-epar-product-information_da.pdf) (da) (PDF - 925.59 KB) **First published:** 21/06/2017 **Last updated:** 10/11/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/spinraza-epar-product-information_de.pdf) (de) (PDF - 1.03 MB) **First published:** 21/06/2017 **Last updated:** 10/11/2026
+- [eesti Opens in a new window](/et/documents/product-information/spinraza-epar-product-information_et.pdf) (et) (PDF - 1.01 MB) **First published:** 21/06/2017 **Last updated:** 10/11/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/spinraza-epar-product-information_el.pdf) (el) (PDF - 1.1 MB) **First published:** 21/06/2017 **Last updated:** 10/11/2026
+- [français Opens in a new window](/fr/documents/product-information/spinraza-epar-product-information_fr.pdf) (fr) (PDF - 1.01 MB) **First published:** 21/06/2017 **Last updated:** 10/11/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/spinraza-epar-product-information_hr.pdf) (hr) (PDF - 946.36 KB) **First published:** 21/06/2017 **Last updated:** 10/11/2026
+- [italiano Opens in a new window](/it/documents/product-information/spinraza-epar-product-information_it.pdf) (it) (PDF - 960.67 KB) **First published:** 21/06/2017 **Last updated:** 10/11/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/spinraza-epar-product-information_lv.pdf) (lv) (PDF - 1.03 MB) **First published:** 21/06/2017 **Last updated:** 10/11/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/spinraza-epar-product-information_lt.pdf) (lt) (PDF - 1.02 MB) **First published:** 21/06/2017 **Last updated:** 10/11/2026
+- [magyar Opens in a new window](/hu/documents/product-information/spinraza-epar-product-information_hu.pdf) (hu) (PDF - 1.08 MB) **First published:** 21/06/2017 **Last updated:** 10/11/2026
+- [Malti Opens in a new window](/mt/documents/product-information/spinraza-epar-product-information_mt.pdf) (mt) (PDF - 1.05 MB) **First published:** 21/06/2017 **Last updated:** 10/11/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/spinraza-epar-product-information_nl.pdf) (nl) (PDF - 1020.47 KB) **First published:** 21/06/2017 **Last updated:** 10/11/2026
+- [polski Opens in a new window](/pl/documents/product-information/spinraza-epar-product-information_pl.pdf) (pl) (PDF - 1.03 MB) **First published:** 21/06/2017 **Last updated:** 10/11/2026
+- [português Opens in a new window](/pt/documents/product-information/spinraza-epar-product-information_pt.pdf) (pt) (PDF - 965.51 KB) **First published:** 21/06/2017 **Last updated:** 10/11/2026
+- [română Opens in a new window](/ro/documents/product-information/spinraza-epar-product-information_ro.pdf) (ro) (PDF - 1 MB) **First published:** 21/06/2017 **Last updated:** 10/11/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/spinraza-epar-product-information_sk.pdf) (sk) (PDF - 1.07 MB) **First published:** 21/06/2017 **Last updated:** 10/11/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/spinraza-epar-product-information_sl.pdf) (sl) (PDF - 1.02 MB) **First published:** 21/06/2017 **Last updated:** 10/11/2026
+- [suomi Opens in a new window](/fi/documents/product-information/spinraza-epar-product-information_fi.pdf) (fi) (PDF - 1.04 MB) **First published:** 21/06/2017 **Last updated:** 10/11/2026
+- [svenska Opens in a new window](/sv/documents/product-information/spinraza-epar-product-information_sv.pdf) (sv) (PDF - 929.32 KB) **First published:** 21/06/2017 **Last updated:** 10/11/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/spinraza-epar-product-information_is.pdf) (is) (PDF - 942.71 KB) **First published:** 21/06/2017 **Last updated:** 10/11/2026
+- [norsk Opens in a new window](/no/documents/product-information/spinraza-epar-product-information_no.pdf) (no) (PDF - 989.75 KB) **First published:** 21/06/2017 **Last updated:** 10/11/2026
+
+Available translations: (24)
 
 **Latest procedure affecting product information:**VR/0000343403
 
@@ -438,153 +208,39 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Spinraza : EPAR - All Authorised presentations
+##### Spinraza : EPAR - All Authorised presentations
 
-English (EN) (63.67 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 29/01/2026
-
-[View](/en/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (23)](#file-language-dropdown-557)
-
-български (BG) (47.05 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_en.pdf) (en) (PDF - 63.67 KB)
 
 **First published:** 21/06/2017 **Last updated:** 29/01/2026
 
-[View](/bg/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (43.6 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 29/01/2026
-
-[View](/es/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (42.26 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 29/01/2026
-
-[View](/cs/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (43.75 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 29/01/2026
-
-[View](/da/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (46.06 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 29/01/2026
-
-[View](/de/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (40.68 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 29/01/2026
-
-[View](/et/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (45.85 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 29/01/2026
-
-[View](/el/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (44.33 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 29/01/2026
-
-[View](/fr/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (43.62 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 29/01/2026
-
-[View](/hr/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (43.88 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 29/01/2026
-
-[View](/it/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (46.09 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 29/01/2026
-
-[View](/lv/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (46.03 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 29/01/2026
-
-[View](/lt/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (45.86 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 29/01/2026
-
-[View](/hu/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (45.2 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 29/01/2026
-
-[View](/mt/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (40.7 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 29/01/2026
-
-[View](/nl/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (46.6 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 29/01/2026
-
-[View](/pl/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (45.91 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 29/01/2026
-
-[View](/pt/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (41.38 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 29/01/2026
-
-[View](/ro/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (45.09 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 29/01/2026
-
-[View](/sk/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (43.51 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 29/01/2026
-
-[View](/sl/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (41.09 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 29/01/2026
-
-[View](/fi/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (44.73 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 29/01/2026
-
-[View](/sv/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_sv.pdf)
-
-norsk (NO) (45.26 KB - PDF)
-
-**First published:** 21/06/2017 **Last updated:** 29/01/2026
-
-[View](/no/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_no.pdf)
+Available translations: (23)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 47.05 KB) **First published:** 21/06/2017 **Last updated:** 29/01/2026
+- [español Opens in a new window](/es/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_es.pdf) (es) (PDF - 43.6 KB) **First published:** 21/06/2017 **Last updated:** 29/01/2026
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 42.26 KB) **First published:** 21/06/2017 **Last updated:** 29/01/2026
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_da.pdf) (da) (PDF - 43.75 KB) **First published:** 21/06/2017 **Last updated:** 29/01/2026
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_de.pdf) (de) (PDF - 46.06 KB) **First published:** 21/06/2017 **Last updated:** 29/01/2026
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_et.pdf) (et) (PDF - 40.68 KB) **First published:** 21/06/2017 **Last updated:** 29/01/2026
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_el.pdf) (el) (PDF - 45.85 KB) **First published:** 21/06/2017 **Last updated:** 29/01/2026
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 44.33 KB) **First published:** 21/06/2017 **Last updated:** 29/01/2026
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 43.62 KB) **First published:** 21/06/2017 **Last updated:** 29/01/2026
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_it.pdf) (it) (PDF - 43.88 KB) **First published:** 21/06/2017 **Last updated:** 29/01/2026
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 46.09 KB) **First published:** 21/06/2017 **Last updated:** 29/01/2026
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 46.03 KB) **First published:** 21/06/2017 **Last updated:** 29/01/2026
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 45.86 KB) **First published:** 21/06/2017 **Last updated:** 29/01/2026
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 45.2 KB) **First published:** 21/06/2017 **Last updated:** 29/01/2026
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 40.7 KB) **First published:** 21/06/2017 **Last updated:** 29/01/2026
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 46.6 KB) **First published:** 21/06/2017 **Last updated:** 29/01/2026
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 45.91 KB) **First published:** 21/06/2017 **Last updated:** 29/01/2026
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 41.38 KB) **First published:** 21/06/2017 **Last updated:** 29/01/2026
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 45.09 KB) **First published:** 21/06/2017 **Last updated:** 29/01/2026
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 43.51 KB) **First published:** 21/06/2017 **Last updated:** 29/01/2026
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 41.09 KB) **First published:** 21/06/2017 **Last updated:** 29/01/2026
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 44.73 KB) **First published:** 21/06/2017 **Last updated:** 29/01/2026
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/spinraza-epar-all-authorised-presentations_no.pdf) (no) (PDF - 45.26 KB) **First published:** 21/06/2017 **Last updated:** 29/01/2026
+
+Available translations: (23)
 
 ## Product details
 
@@ -617,14 +273,14 @@ Spinraza is indicated for the treatment of 5q Spinal Muscular Atrophy.
     - This medicine was designated an orphan medicine. This means that it was developed for use against a rare, life-threatening or chronically debilitating condition or, for economic reasons, it would be unlikely to have been developed without incentives. For more information, see [Orphan designation](/node/69983).
 - **Marketing authorisation holder**
     - Biogen Netherlands B.V. Prins Mauritslaan 13  
-1171 LP Badhoevedorp  
-The Netherlands
+    1171 LP Badhoevedorp  
+    The Netherlands
 - **Opinion adopted**
     - 21/04/2017
 - **Marketing authorisation issued**
     - 30/05/2017
 - **Revision**
-    - 22
+    - 23
 
 ## Assessment history
 
@@ -634,85 +290,91 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Spinraza : EPAR - Procedural steps taken and scientific information after authorisation
+##### Spinraza : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (152.11 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/spinraza-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 152.11 KB)
 
 **First published:** 11/01/2018 **Last updated:** 10/11/2026
 
-[View](/en/documents/procedural-steps-after/spinraza-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Spinraza-PAM-0000337245 : EPAR - Assessment report
 
-Spinraza-H-C-004312-X-0038 : EPAR - Assessment report
+Adopted
 
-Adopted Reference Number: EMA/CHMP/379593/2025
+**Reference number:**EMADOC-1700519818-3068583
 
-English (EN) (8.09 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/spinraza-pam-0000337245-epar-assessment-report_en.pdf) (en) (PDF - 2.98 MB)
+
+**First published:** 25/11/2026
+
+##### Spinraza-H-C-004312-X-0038 : EPAR - Assessment report
+
+Adopted
+
+**Reference number:**EMA/CHMP/379593/2025
+
+[English Opens in a new window](/en/documents/variation-report/spinraza-h-c-004312-x-0038-epar-assessment-report_en.pdf) (en) (PDF - 8.09 MB)
 
 **First published:** 29/01/2026
 
-[View](/en/documents/variation-report/spinraza-h-c-004312-x-0038-epar-assessment-report_en.pdf)
+##### Spinraza-PAM-0000279100 : EPAR - Assessment report
 
-Spinraza-PAM-0000279100 : EPAR - Assessment report
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-2209709
+**Reference number:**EMADOC-1700519818-2209709
 
-English (EN) (3.28 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/spinraza-pam-0000279100-epar-assessment-report_en.pdf) (en) (PDF - 3.28 MB)
 
 **First published:** 22/10/2025
 
-[View](/en/documents/variation-report/spinraza-pam-0000279100-epar-assessment-report_en.pdf)
+##### Spinraza-H-C-PSUSA-00010595-201811 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Spinraza-H-C-PSUSA-00010595-201811 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/404821/2019
 
-Reference Number: EMA/404821/2019
-
-English (EN) (68.56 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/spinraza-h-c-psusa-00010595-201811-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 68.56 KB)
 
 **First published:** 19/09/2019
 
-[View](/en/documents/scientific-conclusion/spinraza-h-c-psusa-00010595-201811-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Spinraza-H-C-PSUSA-00010595-201805 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Spinraza-H-C-PSUSA-00010595-201805 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+Adopted
 
-Adopted Reference Number: EMA/CHMP/161360/2019
+**Reference number:**EMA/CHMP/161360/2019
 
-English (EN) (68.88 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/spinraza-h-c-psusa-00010595-201805-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 68.88 KB)
 
 **First published:** 03/04/2019
 
-[View](/en/documents/scientific-conclusion/spinraza-h-c-psusa-00010595-201805-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Spinraza -H-C-004312-P46-007: EPAR - Assessment Report
 
-Spinraza -H-C-004312-P46-007: EPAR - Assessment Report
+Adopted
 
-Adopted Reference Number: EMA/286159/2018
+**Reference number:**EMA/286159/2018
 
-English (EN) (546.05 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/spinraza-h-c-004312-p46-007-epar-assessment-report_en.pdf) (en) (PDF - 546.05 KB)
 
 **First published:** 02/07/2018 **Last updated:** 02/07/2018
 
-[View](/en/documents/variation-report/spinraza-h-c-004312-p46-007-epar-assessment-report_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Spinraza : EPAR - Public Assessment Report
+##### Spinraza : EPAR - Public Assessment Report
 
-Adopted Reference Number: EMA/289068/2017
+Adopted
 
-English (EN) (2.18 MB - PDF)
+**Reference number:**EMA/289068/2017
+
+[English Opens in a new window](/en/documents/assessment-report/spinraza-epar-public-assessment-report_en.pdf-0) (en) (PDF - 2.18 MB)
 
 **First published:** 21/06/2017
 
-[View](/en/documents/assessment-report/spinraza-epar-public-assessment-report_en.pdf-0)
+##### CHMP summary of positive opinion for Spinraza
 
-CHMP summary of positive opinion for Spinraza
+Adopted
 
-Adopted Reference Number: EMA/181654/2017
+**Reference number:**EMA/181654/2017
 
-English (EN) (112.75 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-spinraza_en.pdf) (en) (PDF - 112.75 KB)
 
 **First published:** 21/04/2017 **Last updated:** 21/04/2017
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-spinraza_en.pdf)
 
 ## News on Spinraza
 
@@ -736,6 +398,6 @@ English (EN) (112.75 KB - PDF)
 
 **This page was last updated on**
 
-10/11/2026
+25/11/2026
 
 ## Share this page

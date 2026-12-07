@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-08-04 13:12:00
+document_datetime: 2026-12-07 11:17:20
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/leflunomide-medac.html
 document_name: leflunomide-medac.html
 version: success
-processing_time: 0.1335511
-conversion_datetime: 2026-08-07 13:52:54.194662
+processing_time: 0.1927463
+conversion_datetime: 2026-12-07 23:56:52.591648
 docling_version:
-  docling-serve: 1.30.0
-  docling-jobkit: 3.3.1
-  docling: 2.118.0
-  docling-core: 2.91.0
-  docling-ibm-models: 3.13.3
-  docling-parse: 7.10.0
+  docling-serve: 1.41.0
+  docling-jobkit: 3.10.0
+  docling: 2.156.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.6-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Leflunomide medac
 
 [RSS](/en/individual-human-medicine.xml/65909)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 leflunomide
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -93,313 +93,85 @@ A risk management plan has been developed to ensure that Leflunomide medac is us
 
 The European Commission granted a marketing authorisation valid throughout the European Union for Leflunomide medac on 27 July 2010.
 
-Leflunomide medac : EPAR - Summary for the public
+##### Leflunomide medac : EPAR - Summary for the public
 
-English (EN) (79.19 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 12/08/2014
-
-[View](/en/documents/overview/leflunomide-medac-epar-summary-public_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-83)
-
-български (BG) (131.97 KB - PDF)
+[English Opens in a new window](/en/documents/overview/leflunomide-medac-epar-summary-public_en.pdf) (en) (PDF - 79.19 KB)
 
 **First published:** 05/08/2010 **Last updated:** 12/08/2014
 
-[View](/bg/documents/overview/leflunomide-medac-epar-summary-public_bg.pdf)
+Available translations: (22)
 
-español (ES) (103.64 KB - PDF)
+- [български Opens in a new window](/bg/documents/overview/leflunomide-medac-epar-summary-public_bg.pdf) (bg) (PDF - 131.97 KB) **First published:** 05/08/2010 **Last updated:** 12/08/2014
+- [español Opens in a new window](/es/documents/overview/leflunomide-medac-epar-summary-public_es.pdf) (es) (PDF - 103.64 KB) **First published:** 05/08/2010 **Last updated:** 12/08/2014
+- [čeština Opens in a new window](/cs/documents/overview/leflunomide-medac-epar-summary-public_cs.pdf) (cs) (PDF - 104.71 KB) **First published:** 05/08/2010 **Last updated:** 12/08/2014
+- [dansk Opens in a new window](/da/documents/overview/leflunomide-medac-epar-summary-public_da.pdf) (da) (PDF - 80.44 KB) **First published:** 05/08/2010 **Last updated:** 12/08/2014
+- [Deutsch Opens in a new window](/de/documents/overview/leflunomide-medac-epar-summary-public_de.pdf) (de) (PDF - 83.14 KB) **First published:** 05/08/2010 **Last updated:** 12/08/2014
+- [eesti Opens in a new window](/et/documents/overview/leflunomide-medac-epar-summary-public_et.pdf) (et) (PDF - 81.28 KB) **First published:** 05/08/2010 **Last updated:** 12/08/2014
+- [ελληνικά Opens in a new window](/el/documents/overview/leflunomide-medac-epar-summary-public_el.pdf) (el) (PDF - 133.55 KB) **First published:** 05/08/2010 **Last updated:** 12/08/2014
+- [français Opens in a new window](/fr/documents/overview/leflunomide-medac-epar-summary-public_fr.pdf) (fr) (PDF - 82.97 KB) **First published:** 05/08/2010 **Last updated:** 12/08/2014
+- [hrvatski Opens in a new window](/hr/documents/overview/leflunomide-medac-epar-summary-public_hr.pdf) (hr) (PDF - 100.55 KB) **First published:** 05/08/2010 **Last updated:** 12/08/2014
+- [italiano Opens in a new window](/it/documents/overview/leflunomide-medac-epar-summary-public_it.pdf) (it) (PDF - 81.6 KB) **First published:** 05/08/2010 **Last updated:** 12/08/2014
+- [latviešu Opens in a new window](/lv/documents/overview/leflunomide-medac-epar-summary-public_lv.pdf) (lv) (PDF - 101.19 KB) **First published:** 05/08/2010 **Last updated:** 12/08/2014
+- [lietuvių Opens in a new window](/lt/documents/overview/leflunomide-medac-epar-summary-public_lt.pdf) (lt) (PDF - 103.57 KB) **First published:** 05/08/2010 **Last updated:** 12/08/2014
+- [magyar Opens in a new window](/hu/documents/overview/leflunomide-medac-epar-summary-public_hu.pdf) (hu) (PDF - 102.44 KB) **First published:** 05/08/2010 **Last updated:** 12/08/2014
+- [Malti Opens in a new window](/mt/documents/overview/leflunomide-medac-epar-summary-public_mt.pdf) (mt) (PDF - 106.92 KB) **First published:** 05/08/2010 **Last updated:** 12/08/2014
+- [Nederlands Opens in a new window](/nl/documents/overview/leflunomide-medac-epar-summary-public_nl.pdf) (nl) (PDF - 82.07 KB) **First published:** 05/08/2010 **Last updated:** 12/08/2014
+- [polski Opens in a new window](/pl/documents/overview/leflunomide-medac-epar-summary-public_pl.pdf) (pl) (PDF - 106.66 KB) **First published:** 05/08/2010 **Last updated:** 12/08/2014
+- [português Opens in a new window](/pt/documents/overview/leflunomide-medac-epar-summary-public_pt.pdf) (pt) (PDF - 82.08 KB) **First published:** 05/08/2010 **Last updated:** 12/08/2014
+- [română Opens in a new window](/ro/documents/overview/leflunomide-medac-epar-summary-public_ro.pdf) (ro) (PDF - 126.31 KB) **First published:** 05/08/2010 **Last updated:** 12/08/2014
+- [slovenčina Opens in a new window](/sk/documents/overview/leflunomide-medac-epar-summary-public_sk.pdf) (sk) (PDF - 105.24 KB) **First published:** 05/08/2010 **Last updated:** 12/08/2014
+- [slovenščina Opens in a new window](/sl/documents/overview/leflunomide-medac-epar-summary-public_sl.pdf) (sl) (PDF - 98.18 KB) **First published:** 05/08/2010 **Last updated:** 12/08/2014
+- [suomi Opens in a new window](/fi/documents/overview/leflunomide-medac-epar-summary-public_fi.pdf) (fi) (PDF - 80.43 KB) **First published:** 05/08/2010 **Last updated:** 12/08/2014
+- [svenska Opens in a new window](/sv/documents/overview/leflunomide-medac-epar-summary-public_sv.pdf) (sv) (PDF - 82.12 KB) **First published:** 05/08/2010 **Last updated:** 12/08/2014
 
-**First published:** 05/08/2010 **Last updated:** 12/08/2014
-
-[View](/es/documents/overview/leflunomide-medac-epar-summary-public_es.pdf)
-
-čeština (CS) (104.71 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 12/08/2014
-
-[View](/cs/documents/overview/leflunomide-medac-epar-summary-public_cs.pdf)
-
-dansk (DA) (80.44 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 12/08/2014
-
-[View](/da/documents/overview/leflunomide-medac-epar-summary-public_da.pdf)
-
-Deutsch (DE) (83.14 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 12/08/2014
-
-[View](/de/documents/overview/leflunomide-medac-epar-summary-public_de.pdf)
-
-eesti (ET) (81.28 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 12/08/2014
-
-[View](/et/documents/overview/leflunomide-medac-epar-summary-public_et.pdf)
-
-ελληνικά (EL) (133.55 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 12/08/2014
-
-[View](/el/documents/overview/leflunomide-medac-epar-summary-public_el.pdf)
-
-français (FR) (82.97 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 12/08/2014
-
-[View](/fr/documents/overview/leflunomide-medac-epar-summary-public_fr.pdf)
-
-hrvatski (HR) (100.55 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 12/08/2014
-
-[View](/hr/documents/overview/leflunomide-medac-epar-summary-public_hr.pdf)
-
-italiano (IT) (81.6 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 12/08/2014
-
-[View](/it/documents/overview/leflunomide-medac-epar-summary-public_it.pdf)
-
-latviešu (LV) (101.19 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 12/08/2014
-
-[View](/lv/documents/overview/leflunomide-medac-epar-summary-public_lv.pdf)
-
-lietuvių (LT) (103.57 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 12/08/2014
-
-[View](/lt/documents/overview/leflunomide-medac-epar-summary-public_lt.pdf)
-
-magyar (HU) (102.44 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 12/08/2014
-
-[View](/hu/documents/overview/leflunomide-medac-epar-summary-public_hu.pdf)
-
-Malti (MT) (106.92 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 12/08/2014
-
-[View](/mt/documents/overview/leflunomide-medac-epar-summary-public_mt.pdf)
-
-Nederlands (NL) (82.07 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 12/08/2014
-
-[View](/nl/documents/overview/leflunomide-medac-epar-summary-public_nl.pdf)
-
-polski (PL) (106.66 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 12/08/2014
-
-[View](/pl/documents/overview/leflunomide-medac-epar-summary-public_pl.pdf)
-
-português (PT) (82.08 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 12/08/2014
-
-[View](/pt/documents/overview/leflunomide-medac-epar-summary-public_pt.pdf)
-
-română (RO) (126.31 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 12/08/2014
-
-[View](/ro/documents/overview/leflunomide-medac-epar-summary-public_ro.pdf)
-
-slovenčina (SK) (105.24 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 12/08/2014
-
-[View](/sk/documents/overview/leflunomide-medac-epar-summary-public_sk.pdf)
-
-slovenščina (SL) (98.18 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 12/08/2014
-
-[View](/sl/documents/overview/leflunomide-medac-epar-summary-public_sl.pdf)
-
-suomi (FI) (80.43 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 12/08/2014
-
-[View](/fi/documents/overview/leflunomide-medac-epar-summary-public_fi.pdf)
-
-svenska (SV) (82.12 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 12/08/2014
-
-[View](/sv/documents/overview/leflunomide-medac-epar-summary-public_sv.pdf)
+Available translations: (22)
 
 ## Product information
 
-Leflunomide medac : EPAR - Product Information
-
-English (EN) (468.12 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 04/08/2026
-
-[View](/en/documents/product-information/leflunomide-medac-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-679)
-
-български (BG) (583.46 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 04/08/2026
-
-[View](/bg/documents/product-information/leflunomide-medac-epar-product-information_bg.pdf)
-
-español (ES) (449.52 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 04/08/2026
-
-[View](/es/documents/product-information/leflunomide-medac-epar-product-information_es.pdf)
-
-čeština (CS) (517.41 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 04/08/2026
-
-[View](/cs/documents/product-information/leflunomide-medac-epar-product-information_cs.pdf)
-
-dansk (DA) (527.91 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 04/08/2026
-
-[View](/da/documents/product-information/leflunomide-medac-epar-product-information_da.pdf)
-
-Deutsch (DE) (438.93 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 04/08/2026
-
-[View](/de/documents/product-information/leflunomide-medac-epar-product-information_de.pdf)
-
-eesti (ET) (412.35 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 04/08/2026
-
-[View](/et/documents/product-information/leflunomide-medac-epar-product-information_et.pdf)
-
-ελληνικά (EL) (600.84 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 04/08/2026
-
-[View](/el/documents/product-information/leflunomide-medac-epar-product-information_el.pdf)
-
-français (FR) (459.9 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 04/08/2026
-
-[View](/fr/documents/product-information/leflunomide-medac-epar-product-information_fr.pdf)
-
-hrvatski (HR) (525 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 04/08/2026
-
-[View](/hr/documents/product-information/leflunomide-medac-epar-product-information_hr.pdf)
-
-italiano (IT) (431.85 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 04/08/2026
-
-[View](/it/documents/product-information/leflunomide-medac-epar-product-information_it.pdf)
-
-latviešu (LV) (541.79 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 04/08/2026
-
-[View](/lv/documents/product-information/leflunomide-medac-epar-product-information_lv.pdf)
-
-lietuvių (LT) (527.54 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 04/08/2026
-
-[View](/lt/documents/product-information/leflunomide-medac-epar-product-information_lt.pdf)
-
-magyar (HU) (543.85 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 04/08/2026
-
-[View](/hu/documents/product-information/leflunomide-medac-epar-product-information_hu.pdf)
-
-Malti (MT) (593.87 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 04/08/2026
-
-[View](/mt/documents/product-information/leflunomide-medac-epar-product-information_mt.pdf)
-
-Nederlands (NL) (422.37 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 04/08/2026
-
-[View](/nl/documents/product-information/leflunomide-medac-epar-product-information_nl.pdf)
-
-polski (PL) (552.13 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 04/08/2026
-
-[View](/pl/documents/product-information/leflunomide-medac-epar-product-information_pl.pdf)
-
-português (PT) (434.47 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 04/08/2026
-
-[View](/pt/documents/product-information/leflunomide-medac-epar-product-information_pt.pdf)
-
-română (RO) (567.15 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 04/08/2026
-
-[View](/ro/documents/product-information/leflunomide-medac-epar-product-information_ro.pdf)
-
-slovenčina (SK) (516.46 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 04/08/2026
-
-[View](/sk/documents/product-information/leflunomide-medac-epar-product-information_sk.pdf)
-
-slovenščina (SL) (519 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 04/08/2026
-
-[View](/sl/documents/product-information/leflunomide-medac-epar-product-information_sl.pdf)
-
-suomi (FI) (421.92 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 04/08/2026
-
-[View](/fi/documents/product-information/leflunomide-medac-epar-product-information_fi.pdf)
-
-svenska (SV) (411.02 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 04/08/2026
-
-[View](/sv/documents/product-information/leflunomide-medac-epar-product-information_sv.pdf)
-
-Íslenska (IS) (411.45 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 04/08/2026
-
-[View](/is/documents/product-information/leflunomide-medac-epar-product-information_is.pdf)
-
-norsk (NO) (407.99 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 04/08/2026
-
-[View](/no/documents/product-information/leflunomide-medac-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000361880
-
-31/07/2026
+##### Leflunomide medac : EPAR - Product Information
+
+[English Opens in a new window](/en/documents/product-information/leflunomide-medac-epar-product-information_en.pdf) (en) (PDF - 390.8 KB)
+
+**First published:** 05/08/2010 **Last updated:** 26/11/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/leflunomide-medac-epar-product-information_bg.pdf) (bg) (PDF - 518.46 KB) **First published:** 05/08/2010 **Last updated:** 26/11/2026
+- [español Opens in a new window](/es/documents/product-information/leflunomide-medac-epar-product-information_es.pdf) (es) (PDF - 454.04 KB) **First published:** 05/08/2010 **Last updated:** 26/11/2026
+- [čeština Opens in a new window](/cs/documents/product-information/leflunomide-medac-epar-product-information_cs.pdf) (cs) (PDF - 612.09 KB) **First published:** 05/08/2010 **Last updated:** 26/11/2026
+- [dansk Opens in a new window](/da/documents/product-information/leflunomide-medac-epar-product-information_da.pdf) (da) (PDF - 350.39 KB) **First published:** 05/08/2010 **Last updated:** 26/11/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/leflunomide-medac-epar-product-information_de.pdf) (de) (PDF - 396.24 KB) **First published:** 05/08/2010 **Last updated:** 26/11/2026
+- [eesti Opens in a new window](/et/documents/product-information/leflunomide-medac-epar-product-information_et.pdf) (et) (PDF - 421.69 KB) **First published:** 05/08/2010 **Last updated:** 26/11/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/leflunomide-medac-epar-product-information_el.pdf) (el) (PDF - 586.57 KB) **First published:** 05/08/2010 **Last updated:** 26/11/2026
+- [français Opens in a new window](/fr/documents/product-information/leflunomide-medac-epar-product-information_fr.pdf) (fr) (PDF - 411.41 KB) **First published:** 05/08/2010 **Last updated:** 26/11/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/leflunomide-medac-epar-product-information_hr.pdf) (hr) (PDF - 533.93 KB) **First published:** 05/08/2010 **Last updated:** 26/11/2026
+- [italiano Opens in a new window](/it/documents/product-information/leflunomide-medac-epar-product-information_it.pdf) (it) (PDF - 437.29 KB) **First published:** 05/08/2010 **Last updated:** 26/11/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/leflunomide-medac-epar-product-information_lv.pdf) (lv) (PDF - 547.19 KB) **First published:** 05/08/2010 **Last updated:** 26/11/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/leflunomide-medac-epar-product-information_lt.pdf) (lt) (PDF - 533.08 KB) **First published:** 05/08/2010 **Last updated:** 26/11/2026
+- [magyar Opens in a new window](/hu/documents/product-information/leflunomide-medac-epar-product-information_hu.pdf) (hu) (PDF - 548.72 KB) **First published:** 05/08/2010 **Last updated:** 26/11/2026
+- [Malti Opens in a new window](/mt/documents/product-information/leflunomide-medac-epar-product-information_mt.pdf) (mt) (PDF - 601.56 KB) **First published:** 05/08/2010 **Last updated:** 26/11/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/leflunomide-medac-epar-product-information_nl.pdf) (nl) (PDF - 375.59 KB) **First published:** 05/08/2010 **Last updated:** 26/11/2026
+- [polski Opens in a new window](/pl/documents/product-information/leflunomide-medac-epar-product-information_pl.pdf) (pl) (PDF - 557.65 KB) **First published:** 05/08/2010 **Last updated:** 26/11/2026
+- [português Opens in a new window](/pt/documents/product-information/leflunomide-medac-epar-product-information_pt.pdf) (pt) (PDF - 436.08 KB) **First published:** 05/08/2010 **Last updated:** 26/11/2026
+- [română Opens in a new window](/ro/documents/product-information/leflunomide-medac-epar-product-information_ro.pdf) (ro) (PDF - 572.51 KB) **First published:** 05/08/2010 **Last updated:** 26/11/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/leflunomide-medac-epar-product-information_sk.pdf) (sk) (PDF - 521.75 KB) **First published:** 05/08/2010 **Last updated:** 26/11/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/leflunomide-medac-epar-product-information_sl.pdf) (sl) (PDF - 523.64 KB) **First published:** 05/08/2010 **Last updated:** 26/11/2026
+- [suomi Opens in a new window](/fi/documents/product-information/leflunomide-medac-epar-product-information_fi.pdf) (fi) (PDF - 428.26 KB) **First published:** 05/08/2010 **Last updated:** 26/11/2026
+- [svenska Opens in a new window](/sv/documents/product-information/leflunomide-medac-epar-product-information_sv.pdf) (sv) (PDF - 412.92 KB) **First published:** 05/08/2010 **Last updated:** 26/11/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/leflunomide-medac-epar-product-information_is.pdf) (is) (PDF - 415.51 KB) **First published:** 05/08/2010 **Last updated:** 26/11/2026
+- [norsk Opens in a new window](/no/documents/product-information/leflunomide-medac-epar-product-information_no.pdf) (no) (PDF - 409.35 KB) **First published:** 05/08/2010 **Last updated:** 26/11/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000386306
+
+26/11/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .
+This medicine's product information is available in all **official EU languages**.  
 Select 'available languages' to access the language you need.
 
 Product information documents contain:
@@ -410,295 +182,72 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Leflunomide medac : EPAR - All Authorised presentations
+##### Leflunomide medac : EPAR - All Authorised presentations
 
-English (EN) (25.06 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 02/08/2017
-
-[View](/en/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-321)
-
-български (BG) (53.44 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_en.pdf) (en) (PDF - 25.06 KB)
 
 **First published:** 05/08/2010 **Last updated:** 02/08/2017
 
-[View](/bg/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (27.81 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 02/08/2017
-
-[View](/es/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (34.78 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 02/08/2017
-
-[View](/cs/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (27.72 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 02/08/2017
-
-[View](/da/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (26.32 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 02/08/2017
-
-[View](/de/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (27.17 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 02/08/2017
-
-[View](/et/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (50.03 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 02/08/2017
-
-[View](/el/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (27.67 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 02/08/2017
-
-[View](/fr/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (38.56 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 02/08/2017
-
-[View](/hr/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (28.05 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 02/08/2017
-
-[View](/it/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (45.75 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 02/08/2017
-
-[View](/lv/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (44.48 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 02/08/2017
-
-[View](/lt/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (33.22 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 02/08/2017
-
-[View](/hu/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (40.62 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 02/08/2017
-
-[View](/mt/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (26.75 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 02/08/2017
-
-[View](/nl/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (35.5 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 02/08/2017
-
-[View](/pl/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (27.4 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 02/08/2017
-
-[View](/pt/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (44.33 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 02/08/2017
-
-[View](/ro/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (42.91 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 02/08/2017
-
-[View](/sk/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (42.02 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 02/08/2017
-
-[View](/sl/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (27.75 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 02/08/2017
-
-[View](/fi/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (27.74 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 02/08/2017
-
-[View](/sv/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (27.34 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 02/08/2017
-
-[View](/is/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (28.68 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 02/08/2017
-
-[View](/no/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_no.pdf)
-
-Leflunomide medac : EPAR - Conditions imposed on member states for safe and effective use - Annex IV
-
-English (EN) (19.14 KB - PDF)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 53.44 KB) **First published:** 05/08/2010 **Last updated:** 02/08/2017
+- [español Opens in a new window](/es/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_es.pdf) (es) (PDF - 27.81 KB) **First published:** 05/08/2010 **Last updated:** 02/08/2017
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 34.78 KB) **First published:** 05/08/2010 **Last updated:** 02/08/2017
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_da.pdf) (da) (PDF - 27.72 KB) **First published:** 05/08/2010 **Last updated:** 02/08/2017
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_de.pdf) (de) (PDF - 26.32 KB) **First published:** 05/08/2010 **Last updated:** 02/08/2017
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_et.pdf) (et) (PDF - 27.17 KB) **First published:** 05/08/2010 **Last updated:** 02/08/2017
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_el.pdf) (el) (PDF - 50.03 KB) **First published:** 05/08/2010 **Last updated:** 02/08/2017
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 27.67 KB) **First published:** 05/08/2010 **Last updated:** 02/08/2017
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 38.56 KB) **First published:** 05/08/2010 **Last updated:** 02/08/2017
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_it.pdf) (it) (PDF - 28.05 KB) **First published:** 05/08/2010 **Last updated:** 02/08/2017
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 45.75 KB) **First published:** 05/08/2010 **Last updated:** 02/08/2017
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 44.48 KB) **First published:** 05/08/2010 **Last updated:** 02/08/2017
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 33.22 KB) **First published:** 05/08/2010 **Last updated:** 02/08/2017
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 40.62 KB) **First published:** 05/08/2010 **Last updated:** 02/08/2017
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 26.75 KB) **First published:** 05/08/2010 **Last updated:** 02/08/2017
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 35.5 KB) **First published:** 05/08/2010 **Last updated:** 02/08/2017
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 27.4 KB) **First published:** 05/08/2010 **Last updated:** 02/08/2017
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 44.33 KB) **First published:** 05/08/2010 **Last updated:** 02/08/2017
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 42.91 KB) **First published:** 05/08/2010 **Last updated:** 02/08/2017
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 42.02 KB) **First published:** 05/08/2010 **Last updated:** 02/08/2017
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 27.75 KB) **First published:** 05/08/2010 **Last updated:** 02/08/2017
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 27.74 KB) **First published:** 05/08/2010 **Last updated:** 02/08/2017
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_is.pdf) (is) (PDF - 27.34 KB) **First published:** 05/08/2010 **Last updated:** 02/08/2017
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/leflunomide-medac-epar-all-authorised-presentations_no.pdf) (no) (PDF - 28.68 KB) **First published:** 05/08/2010 **Last updated:** 02/08/2017
+
+Available translations: (24)
+
+##### Leflunomide medac : EPAR - Conditions imposed on member states for safe and effective use - Annex IV
+
+[English Opens in a new window](/en/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-effective-use-annex-iv_en.pdf) (en) (PDF - 19.14 KB)
 
 **First published:** 05/08/2010 **Last updated:** 05/08/2010
 
-[View](/en/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-effective-use-annex-iv_en.pdf)
-
-[Other languages (21)](#file-language-dropdown-540)
-
-български (BG) (105.97 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 05/08/2010
-
-[View](/bg/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_bg.pdf)
-
-español (ES) (18.71 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 05/08/2010
-
-[View](/es/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_es.pdf)
-
-čeština (CS) (93.76 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 05/08/2010
-
-[View](/cs/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_cs.pdf)
-
-dansk (DA) (19.81 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 05/08/2010
-
-[View](/da/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_da.pdf)
-
-Deutsch (DE) (23.57 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 05/08/2010
-
-[View](/de/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_de.pdf)
-
-eesti (ET) (23.22 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 05/08/2010
-
-[View](/et/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_et.pdf)
-
-ελληνικά (EL) (89.13 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 05/08/2010
-
-[View](/el/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_el.pdf)
-
-français (FR) (23.43 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 05/08/2010
-
-[View](/fr/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_fr.pdf)
-
-italiano (IT) (18.89 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 05/08/2010
-
-[View](/it/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_it.pdf)
-
-latviešu (LV) (90.74 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 05/08/2010
-
-[View](/lv/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_lv.pdf)
-
-lietuvių (LT) (88.7 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 05/08/2010
-
-[View](/lt/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_lt.pdf)
-
-magyar (HU) (63.43 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 05/08/2010
-
-[View](/hu/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_hu.pdf)
-
-Malti (MT) (92.84 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 05/08/2010
-
-[View](/mt/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_mt.pdf)
-
-Nederlands (NL) (19.3 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 05/08/2010
-
-[View](/nl/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_nl.pdf)
-
-polski (PL) (91.97 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 05/08/2010
-
-[View](/pl/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_pl.pdf)
-
-português (PT) (23.41 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 05/08/2010
-
-[View](/pt/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_pt.pdf)
-
-română (RO) (88.54 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 05/08/2010
-
-[View](/ro/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_ro.pdf)
-
-slovenčina (SK) (90.25 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 05/08/2010
-
-[View](/sk/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_sk.pdf)
-
-slovenščina (SL) (88.21 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 05/08/2010
-
-[View](/sl/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_sl.pdf)
-
-suomi (FI) (18.58 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 05/08/2010
-
-[View](/fi/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_fi.pdf)
-
-svenska (SV) (22.56 KB - PDF)
-
-**First published:** 05/08/2010 **Last updated:** 05/08/2010
-
-[View](/sv/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_sv.pdf)
+Available translations: (21)
+
+- [български Opens in a new window](/bg/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_bg.pdf) (bg) (PDF - 105.97 KB) **First published:** 05/08/2010 **Last updated:** 05/08/2010
+- [español Opens in a new window](/es/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_es.pdf) (es) (PDF - 18.71 KB) **First published:** 05/08/2010 **Last updated:** 05/08/2010
+- [čeština Opens in a new window](/cs/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_cs.pdf) (cs) (PDF - 93.76 KB) **First published:** 05/08/2010 **Last updated:** 05/08/2010
+- [dansk Opens in a new window](/da/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_da.pdf) (da) (PDF - 19.81 KB) **First published:** 05/08/2010 **Last updated:** 05/08/2010
+- [Deutsch Opens in a new window](/de/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_de.pdf) (de) (PDF - 23.57 KB) **First published:** 05/08/2010 **Last updated:** 05/08/2010
+- [eesti Opens in a new window](/et/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_et.pdf) (et) (PDF - 23.22 KB) **First published:** 05/08/2010 **Last updated:** 05/08/2010
+- [ελληνικά Opens in a new window](/el/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_el.pdf) (el) (PDF - 89.13 KB) **First published:** 05/08/2010 **Last updated:** 05/08/2010
+- [français Opens in a new window](/fr/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_fr.pdf) (fr) (PDF - 23.43 KB) **First published:** 05/08/2010 **Last updated:** 05/08/2010
+- [italiano Opens in a new window](/it/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_it.pdf) (it) (PDF - 18.89 KB) **First published:** 05/08/2010 **Last updated:** 05/08/2010
+- [latviešu Opens in a new window](/lv/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_lv.pdf) (lv) (PDF - 90.74 KB) **First published:** 05/08/2010 **Last updated:** 05/08/2010
+- [lietuvių Opens in a new window](/lt/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_lt.pdf) (lt) (PDF - 88.7 KB) **First published:** 05/08/2010 **Last updated:** 05/08/2010
+- [magyar Opens in a new window](/hu/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_hu.pdf) (hu) (PDF - 63.43 KB) **First published:** 05/08/2010 **Last updated:** 05/08/2010
+- [Malti Opens in a new window](/mt/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_mt.pdf) (mt) (PDF - 92.84 KB) **First published:** 05/08/2010 **Last updated:** 05/08/2010
+- [Nederlands Opens in a new window](/nl/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_nl.pdf) (nl) (PDF - 19.3 KB) **First published:** 05/08/2010 **Last updated:** 05/08/2010
+- [polski Opens in a new window](/pl/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_pl.pdf) (pl) (PDF - 91.97 KB) **First published:** 05/08/2010 **Last updated:** 05/08/2010
+- [português Opens in a new window](/pt/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_pt.pdf) (pt) (PDF - 23.41 KB) **First published:** 05/08/2010 **Last updated:** 05/08/2010
+- [română Opens in a new window](/ro/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_ro.pdf) (ro) (PDF - 88.54 KB) **First published:** 05/08/2010 **Last updated:** 05/08/2010
+- [slovenčina Opens in a new window](/sk/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_sk.pdf) (sk) (PDF - 90.25 KB) **First published:** 05/08/2010 **Last updated:** 05/08/2010
+- [slovenščina Opens in a new window](/sl/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_sl.pdf) (sl) (PDF - 88.21 KB) **First published:** 05/08/2010 **Last updated:** 05/08/2010
+- [suomi Opens in a new window](/fi/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_fi.pdf) (fi) (PDF - 18.58 KB) **First published:** 05/08/2010 **Last updated:** 05/08/2010
+- [svenska Opens in a new window](/sv/documents/conditions-member-states/leflunomide-medac-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_sv.pdf) (sv) (PDF - 22.56 KB) **First published:** 05/08/2010 **Last updated:** 05/08/2010
+
+Available translations: (21)
 
 ## Product details
 
@@ -732,13 +281,17 @@ Moreover, switching from leflunomide to another DMARD without following the wash
 - **EMA product number**
     - EMEA/H/C/001227
 - **Generic**
-    - This is a generic medicine, which is developed to be the same as a medicine that has already been authorised, called the reference medicine. A generic medicine contains the same active substance(s) as the reference medicine, and is used at the same dose(s) to treat the same disease(s). For more information, see [Generic and hybrid medicines](/node/69107) .
+    - This is a generic medicine, which is developed to be the same as a medicine that has already been authorised, called the reference medicine. A generic medicine contains the same active substance(s) as the reference medicine, and is used at the same dose(s) to treat the same disease(s). For more information, see [Generic and hybrid medicines](/node/69107).
 - **Marketing authorisation holder**
-    - medac Gesellschaft für klinische Spezialpräparate mbH Theaterstrasse 6  22880 Wedel  Germany
+    - medac Gesellschaft für klinische Spezialpräparate mbH Theaterstrasse 6  
+    22880 Wedel  
+    Germany
+- **Opinion adopted**
+    - 20/05/2010
 - **Marketing authorisation issued**
     - 27/07/2010
 - **Revision**
-    - 26
+    - 27
 
 ## Assessment history
 
@@ -748,69 +301,61 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Leflunomide medac : EPAR - Procedural steps taken and scientific information after authorisation
+##### Leflunomide medac : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (153.03 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/leflunomide-medac-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 154.26 KB)
 
-**First published:** 04/07/2025 **Last updated:** 04/08/2026
+**First published:** 04/07/2025 **Last updated:** 26/11/2026
 
-[View](/en/documents/procedural-steps-after/leflunomide-medac-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Leflunomide medac : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Leflunomide medac : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (141.02 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/leflunomide-medac-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 141.02 KB)
 
 **First published:** 26/09/2011 **Last updated:** 04/07/2025
 
-[View](/en/documents/procedural-steps-after/leflunomide-medac-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### Leflunomide medac-H-C-PSUSA-00001837-202309 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Leflunomide medac-H-C-PSUSA-00001837-202309 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/352161/2024
 
-Reference Number: EMA/352161/2024
-
-English (EN) (91.27 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/leflunomide-medac-h-c-psusa-00001837-202309-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 91.27 KB)
 
 **First published:** 30/07/2024
 
-[View](/en/documents/scientific-conclusion/leflunomide-medac-h-c-psusa-00001837-202309-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Leflunomide medac-H-C-1227-X-0012-G : EPAR - Assessment Report - Extension
 
-Leflunomide medac-H-C-1227-X-0012-G : EPAR - Assessment Report - Extension
+Adopted
 
-Adopted Reference Number: EMA/CHMP/478482/2013
+**Reference number:**EMA/CHMP/478482/2013
 
-English (EN) (243.72 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/leflunomide-medac-h-c-1227-x-0012-g-epar-assessment-report-extension_en.pdf) (en) (PDF - 243.72 KB)
 
 **First published:** 08/10/2013 **Last updated:** 08/10/2013
 
-[View](/en/documents/variation-report/leflunomide-medac-h-c-1227-x-0012-g-epar-assessment-report-extension_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Leflunomide medac : EPAR - Public assessment report
+##### Leflunomide medac : EPAR - Public assessment report
 
-English (EN) (324.42 KB - PDF)
+[English Opens in a new window](/en/documents/assessment-report/leflunomide-medac-epar-public-assessment-report_en.pdf) (en) (PDF - 324.42 KB)
 
 **First published:** 05/08/2010 **Last updated:** 05/08/2010
 
-[View](/en/documents/assessment-report/leflunomide-medac-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Leflunomide medac
 
-CHMP summary of positive opinion for Leflunomide medac
+Adopted
 
-Adopted Reference Number: EMA/CHMP/291554/2010
+**Reference number:**EMA/CHMP/291554/2010
 
-English (EN) (77.29 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-leflunomide-medac_en.pdf) (en) (PDF - 77.29 KB)
 
 **First published:** 21/05/2010 **Last updated:** 21/05/2010
 
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-leflunomide-medac_en.pdf)
-
 ## Topics
 
-- [Generic and hybrid medicines](https://www.ema.europa.eu/en/search?f%5B0%5D=ema_search_topics%3A54)
-- [Medicines](https://www.ema.europa.eu/en/search?f%5B0%5D=ema_search_topics%3A61)
+- [Generic and hybrid medicines](https://www.ema.europa.eu/en/search?f%5B0%5D=topics%3A54)
+- [Medicines](https://www.ema.europa.eu/en/search?f%5B0%5D=topics%3A61)
 
 **This page was last updated on**
 
-04/08/2026
+26/11/2026
 
 ## Share this page

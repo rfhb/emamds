@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-09-30 08:31:00
+document_datetime: 2026-12-07 10:46:59
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/xalkori.html
 document_name: xalkori.html
 version: success
-processing_time: 0.6294571
-conversion_datetime: 2026-10-01 18:29:32.200037
+processing_time: 0.1978004
+conversion_datetime: 2026-12-08 00:07:48.703436
 docling_version:
-  docling-serve: 1.36.0
-  docling-jobkit: 3.8.1
-  docling: 2.132.0
-  docling-core: 2.99.0
-  docling-ibm-models: 4.0.3
-  docling-parse: 7.22.1
+  docling-serve: 1.41.0
+  docling-jobkit: 3.10.0
+  docling: 2.156.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.1-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Xalkori
 
@@ -26,7 +26,7 @@ This medicine is authorised for use in the European Union
 
 crizotinib
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -118,315 +118,85 @@ As for all medicines, data on the use of Xalkori are continuously monitored. Sus
 
 Xalkori received a marketing authorisation valid throughout the EU on 23 October 2012.
 
-Xalkori : EPAR - Medicine overview
+##### Xalkori : EPAR - Medicine overview
 
-Reference Number: EMA/321838/2024
+**Reference number:**EMA/321838/2024
 
-English (EN) (123.55 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/en/documents/overview/xalkori-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-221)
-
-български (BG) (148.3 KB - PDF)
+[English Opens in a new window](/en/documents/overview/xalkori-epar-medicine-overview_en.pdf) (en) (PDF - 123.55 KB)
 
 **First published:** 14/11/2012 **Last updated:** 24/09/2024
 
-[View](/bg/documents/overview/xalkori-epar-medicine-overview_bg.pdf)
-
-español (ES) (123.06 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/es/documents/overview/xalkori-epar-medicine-overview_es.pdf)
-
-čeština (CS) (147.54 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/cs/documents/overview/xalkori-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (122.35 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/da/documents/overview/xalkori-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (125.3 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/de/documents/overview/xalkori-epar-medicine-overview_de.pdf)
-
-eesti (ET) (120.86 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/et/documents/overview/xalkori-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (147.58 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/el/documents/overview/xalkori-epar-medicine-overview_el.pdf)
-
-français (FR) (124.49 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/fr/documents/overview/xalkori-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (148.29 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/hr/documents/overview/xalkori-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (120.85 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/it/documents/overview/xalkori-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (156.46 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/lv/documents/overview/xalkori-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (146.27 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/lt/documents/overview/xalkori-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (147.13 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/hu/documents/overview/xalkori-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (151.07 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/mt/documents/overview/xalkori-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (121.86 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/nl/documents/overview/xalkori-epar-medicine-overview_nl.pdf)
-
-polski (PL) (151.35 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/pl/documents/overview/xalkori-epar-medicine-overview_pl.pdf)
-
-português (PT) (123.27 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/pt/documents/overview/xalkori-epar-medicine-overview_pt.pdf)
-
-română (RO) (145.43 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/ro/documents/overview/xalkori-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (146.46 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/sk/documents/overview/xalkori-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (145.96 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/sl/documents/overview/xalkori-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (120.88 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/fi/documents/overview/xalkori-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (120.56 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/sv/documents/overview/xalkori-epar-medicine-overview_sv.pdf)
-
-Xalkori : EPAR - Risk management plan
-
-English (EN) (1.77 MB - PDF)
-
-**First published:** 02/12/2022 **Last updated:** 08/01/2026
-
-[View](/en/documents/rmp/xalkori-epar-risk-management-plan_en.pdf)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/xalkori-epar-medicine-overview_bg.pdf) (bg) (PDF - 148.3 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [español Opens in a new window](/es/documents/overview/xalkori-epar-medicine-overview_es.pdf) (es) (PDF - 123.06 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [čeština Opens in a new window](/cs/documents/overview/xalkori-epar-medicine-overview_cs.pdf) (cs) (PDF - 147.54 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [dansk Opens in a new window](/da/documents/overview/xalkori-epar-medicine-overview_da.pdf) (da) (PDF - 122.35 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [Deutsch Opens in a new window](/de/documents/overview/xalkori-epar-medicine-overview_de.pdf) (de) (PDF - 125.3 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [eesti Opens in a new window](/et/documents/overview/xalkori-epar-medicine-overview_et.pdf) (et) (PDF - 120.86 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [ελληνικά Opens in a new window](/el/documents/overview/xalkori-epar-medicine-overview_el.pdf) (el) (PDF - 147.58 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [français Opens in a new window](/fr/documents/overview/xalkori-epar-medicine-overview_fr.pdf) (fr) (PDF - 124.49 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [hrvatski Opens in a new window](/hr/documents/overview/xalkori-epar-medicine-overview_hr.pdf) (hr) (PDF - 148.29 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [italiano Opens in a new window](/it/documents/overview/xalkori-epar-medicine-overview_it.pdf) (it) (PDF - 120.85 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [latviešu Opens in a new window](/lv/documents/overview/xalkori-epar-medicine-overview_lv.pdf) (lv) (PDF - 156.46 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [lietuvių Opens in a new window](/lt/documents/overview/xalkori-epar-medicine-overview_lt.pdf) (lt) (PDF - 146.27 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [magyar Opens in a new window](/hu/documents/overview/xalkori-epar-medicine-overview_hu.pdf) (hu) (PDF - 147.13 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [Malti Opens in a new window](/mt/documents/overview/xalkori-epar-medicine-overview_mt.pdf) (mt) (PDF - 151.07 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [Nederlands Opens in a new window](/nl/documents/overview/xalkori-epar-medicine-overview_nl.pdf) (nl) (PDF - 121.86 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [polski Opens in a new window](/pl/documents/overview/xalkori-epar-medicine-overview_pl.pdf) (pl) (PDF - 151.35 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [português Opens in a new window](/pt/documents/overview/xalkori-epar-medicine-overview_pt.pdf) (pt) (PDF - 123.27 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [română Opens in a new window](/ro/documents/overview/xalkori-epar-medicine-overview_ro.pdf) (ro) (PDF - 145.43 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [slovenčina Opens in a new window](/sk/documents/overview/xalkori-epar-medicine-overview_sk.pdf) (sk) (PDF - 146.46 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [slovenščina Opens in a new window](/sl/documents/overview/xalkori-epar-medicine-overview_sl.pdf) (sl) (PDF - 145.96 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [suomi Opens in a new window](/fi/documents/overview/xalkori-epar-medicine-overview_fi.pdf) (fi) (PDF - 120.88 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [svenska Opens in a new window](/sv/documents/overview/xalkori-epar-medicine-overview_sv.pdf) (sv) (PDF - 120.56 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+
+Available translations: (22)
+
+##### Xalkori : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/xalkori-epar-risk-management-plan_en.pdf) (en) (PDF - 1.88 MB)
+
+**First published:** 02/12/2022 **Last updated:** 26/11/2026
 
 ## Product information
 
-Xalkori : EPAR - Product Information
+##### Xalkori : EPAR - Product Information
 
-English (EN) (717.06 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 17/09/2025
-
-[View](/en/documents/product-information/xalkori-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-660)
-
-български (BG) (1.27 MB - PDF)
+[English Opens in a new window](/en/documents/product-information/xalkori-epar-product-information_en.pdf) (en) (PDF - 717.06 KB)
 
 **First published:** 14/11/2012 **Last updated:** 17/09/2025
 
-[View](/bg/documents/product-information/xalkori-epar-product-information_bg.pdf)
-
-español (ES) (1.01 MB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 17/09/2025
-
-[View](/es/documents/product-information/xalkori-epar-product-information_es.pdf)
-
-čeština (CS) (1.23 MB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 17/09/2025
-
-[View](/cs/documents/product-information/xalkori-epar-product-information_cs.pdf)
-
-dansk (DA) (1.06 MB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 17/09/2025
-
-[View](/da/documents/product-information/xalkori-epar-product-information_da.pdf)
-
-Deutsch (DE) (973.5 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 17/09/2025
-
-[View](/de/documents/product-information/xalkori-epar-product-information_de.pdf)
-
-eesti (ET) (1.01 MB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 17/09/2025
-
-[View](/et/documents/product-information/xalkori-epar-product-information_et.pdf)
-
-ελληνικά (EL) (1.19 MB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 17/09/2025
-
-[View](/el/documents/product-information/xalkori-epar-product-information_el.pdf)
-
-français (FR) (1.15 MB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 17/09/2025
-
-[View](/fr/documents/product-information/xalkori-epar-product-information_fr.pdf)
-
-hrvatski (HR) (1.08 MB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 17/09/2025
-
-[View](/hr/documents/product-information/xalkori-epar-product-information_hr.pdf)
-
-italiano (IT) (1.1 MB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 17/09/2025
-
-[View](/it/documents/product-information/xalkori-epar-product-information_it.pdf)
-
-latviešu (LV) (1.21 MB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 17/09/2025
-
-[View](/lv/documents/product-information/xalkori-epar-product-information_lv.pdf)
-
-lietuvių (LT) (954.78 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 17/09/2025
-
-[View](/lt/documents/product-information/xalkori-epar-product-information_lt.pdf)
-
-magyar (HU) (1.16 MB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 17/09/2025
-
-[View](/hu/documents/product-information/xalkori-epar-product-information_hu.pdf)
-
-Malti (MT) (1.12 MB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 17/09/2025
-
-[View](/mt/documents/product-information/xalkori-epar-product-information_mt.pdf)
-
-Nederlands (NL) (1.48 MB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 17/09/2025
-
-[View](/nl/documents/product-information/xalkori-epar-product-information_nl.pdf)
-
-polski (PL) (1.18 MB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 17/09/2025
-
-[View](/pl/documents/product-information/xalkori-epar-product-information_pl.pdf)
-
-português (PT) (1.18 MB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 17/09/2025
-
-[View](/pt/documents/product-information/xalkori-epar-product-information_pt.pdf)
-
-română (RO) (1.21 MB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 17/09/2025
-
-[View](/ro/documents/product-information/xalkori-epar-product-information_ro.pdf)
-
-slovenčina (SK) (1.24 MB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 17/09/2025
-
-[View](/sk/documents/product-information/xalkori-epar-product-information_sk.pdf)
-
-slovenščina (SL) (1.02 MB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 17/09/2025
-
-[View](/sl/documents/product-information/xalkori-epar-product-information_sl.pdf)
-
-suomi (FI) (1.34 MB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 17/09/2025
-
-[View](/fi/documents/product-information/xalkori-epar-product-information_fi.pdf)
-
-svenska (SV) (1.16 MB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 17/09/2025
-
-[View](/sv/documents/product-information/xalkori-epar-product-information_sv.pdf)
-
-Íslenska (IS) (1.04 MB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 17/09/2025
-
-[View](/is/documents/product-information/xalkori-epar-product-information_is.pdf)
-
-norsk (NO) (1.09 MB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 17/09/2025
-
-[View](/no/documents/product-information/xalkori-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000317352
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/xalkori-epar-product-information_bg.pdf) (bg) (PDF - 1.27 MB) **First published:** 14/11/2012 **Last updated:** 17/09/2025
+- [español Opens in a new window](/es/documents/product-information/xalkori-epar-product-information_es.pdf) (es) (PDF - 1.01 MB) **First published:** 14/11/2012 **Last updated:** 17/09/2025
+- [čeština Opens in a new window](/cs/documents/product-information/xalkori-epar-product-information_cs.pdf) (cs) (PDF - 1.23 MB) **First published:** 14/11/2012 **Last updated:** 17/09/2025
+- [dansk Opens in a new window](/da/documents/product-information/xalkori-epar-product-information_da.pdf) (da) (PDF - 1.06 MB) **First published:** 14/11/2012 **Last updated:** 17/09/2025
+- [Deutsch Opens in a new window](/de/documents/product-information/xalkori-epar-product-information_de.pdf) (de) (PDF - 973.5 KB) **First published:** 14/11/2012 **Last updated:** 17/09/2025
+- [eesti Opens in a new window](/et/documents/product-information/xalkori-epar-product-information_et.pdf) (et) (PDF - 1.01 MB) **First published:** 14/11/2012 **Last updated:** 17/09/2025
+- [ελληνικά Opens in a new window](/el/documents/product-information/xalkori-epar-product-information_el.pdf) (el) (PDF - 1.19 MB) **First published:** 14/11/2012 **Last updated:** 17/09/2025
+- [français Opens in a new window](/fr/documents/product-information/xalkori-epar-product-information_fr.pdf) (fr) (PDF - 1.15 MB) **First published:** 14/11/2012 **Last updated:** 17/09/2025
+- [hrvatski Opens in a new window](/hr/documents/product-information/xalkori-epar-product-information_hr.pdf) (hr) (PDF - 1.08 MB) **First published:** 14/11/2012 **Last updated:** 17/09/2025
+- [italiano Opens in a new window](/it/documents/product-information/xalkori-epar-product-information_it.pdf) (it) (PDF - 1.1 MB) **First published:** 14/11/2012 **Last updated:** 17/09/2025
+- [latviešu Opens in a new window](/lv/documents/product-information/xalkori-epar-product-information_lv.pdf) (lv) (PDF - 1.21 MB) **First published:** 14/11/2012 **Last updated:** 17/09/2025
+- [lietuvių Opens in a new window](/lt/documents/product-information/xalkori-epar-product-information_lt.pdf) (lt) (PDF - 954.78 KB) **First published:** 14/11/2012 **Last updated:** 17/09/2025
+- [magyar Opens in a new window](/hu/documents/product-information/xalkori-epar-product-information_hu.pdf) (hu) (PDF - 1.16 MB) **First published:** 14/11/2012 **Last updated:** 17/09/2025
+- [Malti Opens in a new window](/mt/documents/product-information/xalkori-epar-product-information_mt.pdf) (mt) (PDF - 1.12 MB) **First published:** 14/11/2012 **Last updated:** 17/09/2025
+- [Nederlands Opens in a new window](/nl/documents/product-information/xalkori-epar-product-information_nl.pdf) (nl) (PDF - 1.48 MB) **First published:** 14/11/2012 **Last updated:** 17/09/2025
+- [polski Opens in a new window](/pl/documents/product-information/xalkori-epar-product-information_pl.pdf) (pl) (PDF - 1.18 MB) **First published:** 14/11/2012 **Last updated:** 17/09/2025
+- [português Opens in a new window](/pt/documents/product-information/xalkori-epar-product-information_pt.pdf) (pt) (PDF - 1.18 MB) **First published:** 14/11/2012 **Last updated:** 17/09/2025
+- [română Opens in a new window](/ro/documents/product-information/xalkori-epar-product-information_ro.pdf) (ro) (PDF - 1.21 MB) **First published:** 14/11/2012 **Last updated:** 17/09/2025
+- [slovenčina Opens in a new window](/sk/documents/product-information/xalkori-epar-product-information_sk.pdf) (sk) (PDF - 1.24 MB) **First published:** 14/11/2012 **Last updated:** 17/09/2025
+- [slovenščina Opens in a new window](/sl/documents/product-information/xalkori-epar-product-information_sl.pdf) (sl) (PDF - 1.02 MB) **First published:** 14/11/2012 **Last updated:** 17/09/2025
+- [suomi Opens in a new window](/fi/documents/product-information/xalkori-epar-product-information_fi.pdf) (fi) (PDF - 1.34 MB) **First published:** 14/11/2012 **Last updated:** 17/09/2025
+- [svenska Opens in a new window](/sv/documents/product-information/xalkori-epar-product-information_sv.pdf) (sv) (PDF - 1.16 MB) **First published:** 14/11/2012 **Last updated:** 17/09/2025
+- [Íslenska Opens in a new window](/is/documents/product-information/xalkori-epar-product-information_is.pdf) (is) (PDF - 1.04 MB) **First published:** 14/11/2012 **Last updated:** 17/09/2025
+- [norsk Opens in a new window](/no/documents/product-information/xalkori-epar-product-information_no.pdf) (no) (PDF - 1.09 MB) **First published:** 14/11/2012 **Last updated:** 17/09/2025
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000317352
 
 05/01/2026
 
@@ -434,7 +204,7 @@ icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
+This medicine's product information is available in all **official EU languages**.  
 Select 'available languages' to access the language you need.
 
 Product information documents contain:
@@ -445,159 +215,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Xalkori : EPAR - All Authorised presentations
+##### Xalkori : EPAR - All Authorised presentations
 
-English (EN) (26.99 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/en/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-466)
-
-български (BG) (29.72 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_en.pdf) (en) (PDF - 26.99 KB)
 
 **First published:** 14/11/2012 **Last updated:** 24/09/2024
 
-[View](/bg/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (27.37 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/es/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (27.8 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/cs/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (28.59 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/da/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (27.72 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/de/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (27.38 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/et/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (28.64 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/el/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (27.06 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/fr/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (27.29 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/hr/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (26.61 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/it/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (27.4 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/lv/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (27.75 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/lt/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (28.91 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/hu/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (28.68 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/mt/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (27.15 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/nl/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (28.29 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/pl/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (27.7 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/pt/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (27.45 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/ro/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (28.83 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/sk/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (27.38 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/sl/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (26.17 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/fi/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (27.18 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/sv/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (27.78 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/is/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (27.6 KB - PDF)
-
-**First published:** 14/11/2012 **Last updated:** 24/09/2024
-
-[View](/no/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 29.72 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [español Opens in a new window](/es/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_es.pdf) (es) (PDF - 27.37 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 27.8 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_da.pdf) (da) (PDF - 28.59 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_de.pdf) (de) (PDF - 27.72 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_et.pdf) (et) (PDF - 27.38 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_el.pdf) (el) (PDF - 28.64 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 27.06 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 27.29 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_it.pdf) (it) (PDF - 26.61 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 27.4 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 27.75 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 28.91 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 28.68 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 27.15 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 28.29 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 27.7 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 27.45 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 28.83 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 27.38 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 26.17 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 27.18 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_is.pdf) (is) (PDF - 27.78 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/xalkori-epar-all-authorised-presentations_no.pdf) (no) (PDF - 27.6 KB) **First published:** 14/11/2012 **Last updated:** 24/09/2024
+
+Available translations: (24)
 
 ## Product details
 
@@ -631,13 +282,15 @@ Xalkori as monotherapy is indicated for:
 - **EMA product number**
     - EMEA/H/C/002489
 - **Marketing authorisation holder**
-    - Pfizer Europe MA EEIG Boulevard de la Plaine 17  1050 Bruxelles  Belgium
+    - Pfizer Europe MA EEIG Boulevard de la Plaine 17  
+    1050 Bruxelles  
+    Belgium
 - **Opinion adopted**
     - 19/07/2012
 - **Marketing authorisation issued**
     - 23/10/2012
 - **Revision**
-    - 40
+    - 41
 
 ## Assessment history
 
@@ -647,193 +300,179 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Xalkori : EPAR - Procedural steps taken and scientific information after authorisation
+##### Xalkori : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (158.04 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/xalkori-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 169.73 KB)
 
-**First published:** 27/02/2025 **Last updated:** 08/01/2026
+**First published:** 27/02/2025 **Last updated:** 26/11/2026
 
-[View](/en/documents/procedural-steps-after/xalkori-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Xalkori : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Xalkori : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (329.88 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/xalkori-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 329.88 KB)
 
 **First published:** 07/03/2013 **Last updated:** 30/09/2026
 
-[View](/en/documents/procedural-steps-after/xalkori-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### Xalkori-H-C-002489-P46-026 : EPAR - Assessment report
 
-Xalkori-H-C-002489-P46-026 : EPAR - Assessment report
+Adopted
 
-Adopted Reference Number: EMA/43612/2025
+**Reference number:**EMA/43612/2025
 
-English (EN) (755.13 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/xalkori-h-c-002489-p46-026-epar-assessment-report_en.pdf) (en) (PDF - 755.13 KB)
 
 **First published:** 06/10/2025
 
-[View](/en/documents/variation-report/xalkori-h-c-002489-p46-026-epar-assessment-report_en.pdf)
+##### Xalkori : EPAR - Statement indicating compliance with the agreed completed paediatric investigation plan
 
-Xalkori : EPAR - Statement indicating compliance with the agreed completed paediatric investigation plan
+**Reference number:**EMADOC-1700519818-2457012
 
-Reference Number: EMADOC-1700519818-2457012
-
-English (EN) (145.75 KB - PDF)
+[English Opens in a new window](/en/documents/pip-compliance/xalkori-epar-statement-indicating-compliance-agreed-completed-paediatric-investigation-plan_en.pdf) (en) (PDF - 145.75 KB)
 
 **First published:** 29/09/2025
 
-[View](/en/documents/pip-compliance/xalkori-epar-statement-indicating-compliance-agreed-completed-paediatric-investigation-plan_en.pdf)
+##### Xalkori-H-C-002489-X-0080-G : EPAR - Assessment report - Variation
 
-Xalkori-H-C-002489-X-0080-G : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/351984/2024 Rev1
+**Reference number:**EMA/351984/2024 Rev1
 
-English (EN) (887.23 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/xalkori-h-c-002489-x-0080-g-epar-assessment-report-variation_en.pdf) (en) (PDF - 887.23 KB)
 
 **First published:** 24/09/2024
 
-[View](/en/documents/variation-report/xalkori-h-c-002489-x-0080-g-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Xalkori (X-80-G)
 
-CHMP post-authorisation summary of positive opinion for Xalkori (X-80-G)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/293420/2024
+**Reference number:**EMA/CHMP/293420/2024
 
-English (EN) (151.7 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-xalkori-x-80-g_en.pdf) (en) (PDF - 151.7 KB)
 
 **First published:** 28/06/2024
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-xalkori-x-80-g_en.pdf)
+##### Xalkori-H-C-002489-II-0072 : EPAR - Assessment report - Variation
 
-Xalkori-H-C-002489-II-0072 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/846028/2022
+**Reference number:**EMA/846028/2022
 
-English (EN) (6.37 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/xalkori-h-c-002489-ii-0072-epar-assessment-report-variation_en.pdf) (en) (PDF - 6.37 MB)
 
 **First published:** 02/12/2022
 
-[View](/en/documents/variation-report/xalkori-h-c-002489-ii-0072-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Xalkori (II-0072)
 
-CHMP post-authorisation summary of positive opinion for Xalkori (II-0072)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/757723/2022
+**Reference number:**EMA/CHMP/757723/2022
 
-English (EN) (151.92 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-xalkori-ii-0072_en.pdf) (en) (PDF - 151.92 KB)
 
 **First published:** 16/09/2022
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-xalkori-ii-0072_en.pdf)
+##### Xalkori-PSUSA-00010042-202108 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Xalkori-PSUSA-00010042-202108 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/246133/2022
 
-Reference Number: EMA/246133/2022
-
-English (EN) (123.08 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/xalkori-psusa-00010042-202108-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 123.08 KB)
 
 **First published:** 27/06/2022
 
-[View](/en/documents/scientific-conclusion/xalkori-psusa-00010042-202108-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Xalkori-H-C-002489-P46-025 : EPAR - Assessment Report
 
-Xalkori-H-C-002489-P46-025 : EPAR - Assessment Report
+Adopted
 
-Adopted Reference Number: EMA/CHMP/443216/2021
+**Reference number:**EMA/CHMP/443216/2021
 
-English (EN) (438.63 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/xalkori-h-c-002489-p46-025-epar-assessment-report_en.pdf) (en) (PDF - 438.63 KB)
 
 **First published:** 20/08/2021
 
-[View](/en/documents/variation-report/xalkori-h-c-002489-p46-025-epar-assessment-report_en.pdf)
+##### Xalkori-H-C-2489-II-0039 : EPAR - Assessment Report - Variation
 
-Xalkori-H-C-2489-II-0039 : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/CHMP/327604/2016
+**Reference number:**EMA/CHMP/327604/2016
 
-English (EN) (2.62 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/xalkori-h-c-2489-ii-0039-epar-assessment-report-variation_en.pdf) (en) (PDF - 2.62 MB)
 
 **First published:** 29/09/2016 **Last updated:** 29/09/2016
 
-[View](/en/documents/variation-report/xalkori-h-c-2489-ii-0039-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Xalkori
 
-CHMP post-authorisation summary of positive opinion for Xalkori
+Adopted
 
-Adopted Reference Number: EMA/CHMP/488316/2016
+**Reference number:**EMA/CHMP/488316/2016
 
-English (EN) (68.21 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-xalkori_en.pdf) (en) (PDF - 68.21 KB)
 
 **First published:** 22/07/2016 **Last updated:** 22/07/2016
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-xalkori_en.pdf)
+##### Xalkori-H-C-PSUSA/00010042/201508 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation(s)
 
-Xalkori-H-C-PSUSA/00010042/201508 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation(s)
+**Reference number:**EMA/375653/2016
 
-Reference Number: EMA/375653/2016
-
-English (EN) (68.55 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/xalkori-h-c-psusa-00010042-201508-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisations_en.pdf) (en) (PDF - 68.55 KB)
 
 **First published:** 31/05/2016 **Last updated:** 31/05/2016
 
-[View](/en/documents/scientific-conclusion/xalkori-h-c-psusa-00010042-201508-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisations_en.pdf)
+##### Xalkori-H-C-2489-II-0024 : EPAR - Assessment Report - Variation
 
-Xalkori-H-C-2489-II-0024 : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/CHMP/465053/2015
+**Reference number:**EMA/CHMP/465053/2015
 
-English (EN) (5.27 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/xalkori-h-c-2489-ii-0024-epar-assessment-report-variation_en.pdf) (en) (PDF - 5.27 MB)
 
 **First published:** 26/01/2016 **Last updated:** 26/01/2016
 
-[View](/en/documents/variation-report/xalkori-h-c-2489-ii-0024-epar-assessment-report-variation_en.pdf)
+##### Xalkori-H-C-PSUSA-00010042-201502: EPAR - Scientific conclusions and grounds recommending the variation to the terms of the marketing authorisation
 
-Xalkori-H-C-PSUSA-00010042-201502: EPAR - Scientific conclusions and grounds recommending the variation to the terms of the marketing authorisation
+**Reference number:**EMA/699343/2015
 
-Reference Number: EMA/699343/2015
-
-English (EN) (67.78 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/xalkori-h-c-psusa-00010042-201502-epar-scientific-conclusions-grounds-recommending-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 67.78 KB)
 
 **First published:** 13/01/2016 **Last updated:** 13/01/2016
 
-[View](/en/documents/scientific-conclusion/xalkori-h-c-psusa-00010042-201502-epar-scientific-conclusions-grounds-recommending-variation-terms-marketing-authorisation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Xalkori
 
-CHMP post-authorisation summary of positive opinion for Xalkori
+Adopted
 
-Adopted Reference Number: EMA/CHMP/489271/2015
+**Reference number:**EMA/CHMP/489271/2015
 
-English (EN) (67.16 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-xalkori_en.pdf-0) (en) (PDF - 67.16 KB)
 
 **First published:** 23/10/2015 **Last updated:** 23/10/2015
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-xalkori_en.pdf-0)
+##### Xalkori-H-C-2489-PSUV-0012 : EPAR - Scientific conclusions and grounds for recommending the variation to the terms of the marketing authorisation
 
-Xalkori-H-C-2489-PSUV-0012 : EPAR - Scientific conclusions and grounds for recommending the variation to the terms of the marketing authorisation
+**Reference number:**EMA/342496/2014
 
-Reference Number: EMA/342496/2014
-
-English (EN) (66.65 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/xalkori-h-c-2489-psuv-0012-epar-scientific-conclusions-grounds-recommending-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 66.65 KB)
 
 **First published:** 16/06/2014 **Last updated:** 16/06/2014
 
-[View](/en/documents/scientific-conclusion/xalkori-h-c-2489-psuv-0012-epar-scientific-conclusions-grounds-recommending-variation-terms-marketing-authorisation_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Xalkori : EPAR - Public assessment report
+##### Xalkori : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/CHMP/497137/2012
+Adopted
 
-English (EN) (1.15 MB - PDF)
+**Reference number:**EMA/CHMP/497137/2012
+
+[English Opens in a new window](/en/documents/assessment-report/xalkori-epar-public-assessment-report_en.pdf) (en) (PDF - 1.15 MB)
 
 **First published:** 14/11/2012 **Last updated:** 14/11/2012
 
-[View](/en/documents/assessment-report/xalkori-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Xalkori
 
-CHMP summary of positive opinion for Xalkori
+Adopted
 
-Adopted Reference Number: EMA/CHMP/453868/2012
+**Reference number:**EMA/CHMP/453868/2012
 
-English (EN) (47.48 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-xalkori_en.pdf) (en) (PDF - 47.48 KB)
 
 **First published:** 20/07/2012 **Last updated:** 20/07/2012
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-xalkori_en.pdf)
 
 ## News on Xalkori
 
@@ -861,159 +500,40 @@ English (EN) (47.48 KB - PDF)
 
 The approved product information for this medicine is available below showing the changes since the previous procedure affecting the product information. The same document without tracked changes is above under 'Product information'.
 
-Xalkori : EPAR - Product information - tracked changes
+##### Xalkori : EPAR - Product information - tracked changes
 
-English (EN) (622.61 KB - DOCX)
-
-**First published:** 17/09/2025
-
-[View](/en/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_en.docx)
-
-[Other languages (24)](#file-language-dropdown-890)
-
-български (BG) (661.01 KB - DOCX)
+[English Opens in a new window](/en/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_en.docx) (en) (DOCX - 622.61 KB)
 
 **First published:** 17/09/2025
 
-[View](/bg/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_bg.docx)
-
-español (ES) (701.94 KB - DOCX)
-
-**First published:** 17/09/2025
-
-[View](/es/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_es.docx)
-
-čeština (CS) (706.9 KB - DOCX)
-
-**First published:** 17/09/2025
-
-[View](/cs/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_cs.docx)
-
-dansk (DA) (1.1 MB - DOCX)
-
-**First published:** 17/09/2025
-
-[View](/da/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_da.docx)
-
-Deutsch (DE) (768.06 KB - DOCX)
-
-**First published:** 17/09/2025
-
-[View](/de/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_de.docx)
-
-eesti (ET) (692.3 KB - DOCX)
-
-**First published:** 17/09/2025
-
-[View](/et/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_et.docx)
-
-ελληνικά (EL) (763.74 KB - DOCX)
-
-**First published:** 17/09/2025
-
-[View](/el/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_el.docx)
-
-français (FR) (729.15 KB - DOCX)
-
-**First published:** 17/09/2025
-
-[View](/fr/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_fr.docx)
-
-hrvatski (HR) (677.45 KB - DOCX)
-
-**First published:** 17/09/2025
-
-[View](/hr/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_hr.docx)
-
-italiano (IT) (1.23 MB - DOCX)
-
-**First published:** 17/09/2025
-
-[View](/it/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_it.docx)
-
-latviešu (LV) (998.84 KB - DOCX)
-
-**First published:** 17/09/2025
-
-[View](/lv/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_lv.docx)
-
-lietuvių (LT) (791.3 KB - DOCX)
-
-**First published:** 17/09/2025
-
-[View](/lt/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_lt.docx)
-
-magyar (HU) (812.78 KB - DOCX)
-
-**First published:** 17/09/2025
-
-[View](/hu/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_hu.docx)
-
-Malti (MT) (631.6 KB - DOCX)
-
-**First published:** 17/09/2025
-
-[View](/mt/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_mt.docx)
-
-Nederlands (NL) (716.45 KB - DOCX)
-
-**First published:** 17/09/2025
-
-[View](/nl/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_nl.docx)
-
-polski (PL) (1.22 MB - DOCX)
-
-**First published:** 17/09/2025
-
-[View](/pl/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_pl.docx)
-
-português (PT) (699.23 KB - DOCX)
-
-**First published:** 17/09/2025
-
-[View](/pt/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_pt.docx)
-
-română (RO) (731.41 KB - DOCX)
-
-**First published:** 17/09/2025
-
-[View](/ro/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_ro.docx)
-
-slovenčina (SK) (746.69 KB - DOCX)
-
-**First published:** 17/09/2025
-
-[View](/sk/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_sk.docx)
-
-slovenščina (SL) (615.27 KB - DOCX)
-
-**First published:** 17/09/2025
-
-[View](/sl/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_sl.docx)
-
-suomi (FI) (672.3 KB - DOCX)
-
-**First published:** 17/09/2025
-
-[View](/fi/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_fi.docx)
-
-svenska (SV) (685.97 KB - DOCX)
-
-**First published:** 17/09/2025
-
-[View](/sv/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_sv.docx)
-
-Íslenska (IS) (608.35 KB - DOCX)
-
-**First published:** 17/09/2025
-
-[View](/is/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_is.docx)
-
-norsk (NO) (680.09 KB - DOCX)
-
-**First published:** 17/09/2025
-
-[View](/no/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_no.docx)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_bg.docx) (bg) (DOCX - 661.01 KB) **First published:** 17/09/2025
+- [español Opens in a new window](/es/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_es.docx) (es) (DOCX - 701.94 KB) **First published:** 17/09/2025
+- [čeština Opens in a new window](/cs/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_cs.docx) (cs) (DOCX - 706.9 KB) **First published:** 17/09/2025
+- [dansk Opens in a new window](/da/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_da.docx) (da) (DOCX - 1.1 MB) **First published:** 17/09/2025
+- [Deutsch Opens in a new window](/de/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_de.docx) (de) (DOCX - 768.06 KB) **First published:** 17/09/2025
+- [eesti Opens in a new window](/et/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_et.docx) (et) (DOCX - 692.3 KB) **First published:** 17/09/2025
+- [ελληνικά Opens in a new window](/el/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_el.docx) (el) (DOCX - 763.74 KB) **First published:** 17/09/2025
+- [français Opens in a new window](/fr/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_fr.docx) (fr) (DOCX - 729.15 KB) **First published:** 17/09/2025
+- [hrvatski Opens in a new window](/hr/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_hr.docx) (hr) (DOCX - 677.45 KB) **First published:** 17/09/2025
+- [italiano Opens in a new window](/it/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_it.docx) (it) (DOCX - 1.23 MB) **First published:** 17/09/2025
+- [latviešu Opens in a new window](/lv/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_lv.docx) (lv) (DOCX - 998.84 KB) **First published:** 17/09/2025
+- [lietuvių Opens in a new window](/lt/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_lt.docx) (lt) (DOCX - 791.3 KB) **First published:** 17/09/2025
+- [magyar Opens in a new window](/hu/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_hu.docx) (hu) (DOCX - 812.78 KB) **First published:** 17/09/2025
+- [Malti Opens in a new window](/mt/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_mt.docx) (mt) (DOCX - 631.6 KB) **First published:** 17/09/2025
+- [Nederlands Opens in a new window](/nl/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_nl.docx) (nl) (DOCX - 716.45 KB) **First published:** 17/09/2025
+- [polski Opens in a new window](/pl/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_pl.docx) (pl) (DOCX - 1.22 MB) **First published:** 17/09/2025
+- [português Opens in a new window](/pt/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_pt.docx) (pt) (DOCX - 699.23 KB) **First published:** 17/09/2025
+- [română Opens in a new window](/ro/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_ro.docx) (ro) (DOCX - 731.41 KB) **First published:** 17/09/2025
+- [slovenčina Opens in a new window](/sk/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_sk.docx) (sk) (DOCX - 746.69 KB) **First published:** 17/09/2025
+- [slovenščina Opens in a new window](/sl/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_sl.docx) (sl) (DOCX - 615.27 KB) **First published:** 17/09/2025
+- [suomi Opens in a new window](/fi/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_fi.docx) (fi) (DOCX - 672.3 KB) **First published:** 17/09/2025
+- [svenska Opens in a new window](/sv/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_sv.docx) (sv) (DOCX - 685.97 KB) **First published:** 17/09/2025
+- [Íslenska Opens in a new window](/is/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_is.docx) (is) (DOCX - 608.35 KB) **First published:** 17/09/2025
+- [norsk Opens in a new window](/no/documents/product-information-tracked-changes/xalkori-epar-product-information-tracked-changes_no.docx) (no) (DOCX - 680.09 KB) **First published:** 17/09/2025
+
+Available translations: (24)
 
 ## More information on Xalkori
 
@@ -1024,6 +544,6 @@ norsk (NO) (680.09 KB - DOCX)
 
 **This page was last updated on**
 
-30/09/2026
+26/11/2026
 
 ## Share this page

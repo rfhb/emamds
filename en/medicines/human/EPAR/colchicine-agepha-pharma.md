@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-09-09 16:50:00
+document_datetime: 2026-12-07 11:07:27
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/colchicine-agepha-pharma.html
 document_name: colchicine-agepha-pharma.html
 version: success
-processing_time: 0.1109592
-conversion_datetime: 2026-09-11 17:54:50.452602
+processing_time: 0.1317145
+conversion_datetime: 2026-12-07 23:51:06.935079
 docling_version:
-  docling-serve: 1.32.0
-  docling-jobkit: 3.5.0
-  docling: 2.126.0
-  docling-core: 2.96.0
-  docling-ibm-models: 4.0.2
-  docling-parse: 7.19.1
+  docling-serve: 1.41.0
+  docling-jobkit: 3.10.0
+  docling: 2.156.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.6.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Colchicine Agepha Pharma
 
 [RSS](/en/individual-human-medicine.xml/279044)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 colchicine
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -107,171 +107,90 @@ As for all medicines, data on the use of Colchicine Agepha Pharma are continuous
 
 Colchicine Agepha Pharma received a marketing authorisation valid throughout the EU on 24 July 2026.
 
-Colchicine Agepha Pharma : EPAR - Medicine overview
+##### Colchicine Agepha Pharma : EPAR - Medicine overview
 
-English (EN) (161.27 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/en/documents/overview/colchicine-agepha-pharma-epar-medicine-overview_en.pdf)
-
-Colchicine Agepha Pharma : EPAR - Risk management plan
-
-English (EN) (497.09 KB - PDF)
+[English Opens in a new window](/en/documents/overview/colchicine-agepha-pharma-epar-medicine-overview_en.pdf) (en) (PDF - 161.27 KB)
 
 **First published:** 09/09/2026
 
-[View](/en/documents/rmp/colchicine-agepha-pharma-epar-risk-management-plan_en.pdf)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/colchicine-agepha-pharma-epar-medicine-overview_bg.pdf) (bg) (PDF - 145.52 KB) **First published:** 02/10/2026
+- [español Opens in a new window](/es/documents/overview/colchicine-agepha-pharma-epar-medicine-overview_es.pdf) (es) (PDF - 146.92 KB) **First published:** 02/10/2026
+- [čeština Opens in a new window](/cs/documents/overview/colchicine-agepha-pharma-epar-medicine-overview_cs.pdf) (cs) (PDF - 142.6 KB) **First published:** 02/10/2026
+- [dansk Opens in a new window](/da/documents/overview/colchicine-agepha-pharma-epar-medicine-overview_da.pdf) (da) (PDF - 143.63 KB) **First published:** 02/10/2026
+- [Deutsch Opens in a new window](/de/documents/overview/colchicine-agepha-pharma-epar-medicine-overview_de.pdf) (de) (PDF - 149.96 KB) **First published:** 02/10/2026
+- [eesti Opens in a new window](/et/documents/overview/colchicine-agepha-pharma-epar-medicine-overview_et.pdf) (et) (PDF - 144.36 KB) **First published:** 02/10/2026
+- [ελληνικά Opens in a new window](/el/documents/overview/colchicine-agepha-pharma-epar-medicine-overview_el.pdf) (el) (PDF - 164.58 KB) **First published:** 02/10/2026
+- [français Opens in a new window](/fr/documents/overview/colchicine-agepha-pharma-epar-medicine-overview_fr.pdf) (fr) (PDF - 147.65 KB) **First published:** 02/10/2026
+- [hrvatski Opens in a new window](/hr/documents/overview/colchicine-agepha-pharma-epar-medicine-overview_hr.pdf) (hr) (PDF - 159.64 KB) **First published:** 02/10/2026
+- [italiano Opens in a new window](/it/documents/overview/colchicine-agepha-pharma-epar-medicine-overview_it.pdf) (it) (PDF - 143.36 KB) **First published:** 02/10/2026
+- [latviešu Opens in a new window](/lv/documents/overview/colchicine-agepha-pharma-epar-medicine-overview_lv.pdf) (lv) (PDF - 169.45 KB) **First published:** 02/10/2026
+- [lietuvių Opens in a new window](/lt/documents/overview/colchicine-agepha-pharma-epar-medicine-overview_lt.pdf) (lt) (PDF - 162.87 KB) **First published:** 02/10/2026
+- [magyar Opens in a new window](/hu/documents/overview/colchicine-agepha-pharma-epar-medicine-overview_hu.pdf) (hu) (PDF - 161.35 KB) **First published:** 02/10/2026
+- [Malti Opens in a new window](/mt/documents/overview/colchicine-agepha-pharma-epar-medicine-overview_mt.pdf) (mt) (PDF - 165.57 KB) **First published:** 02/10/2026
+- [Nederlands Opens in a new window](/nl/documents/overview/colchicine-agepha-pharma-epar-medicine-overview_nl.pdf) (nl) (PDF - 145.56 KB) **First published:** 02/10/2026
+- [polski Opens in a new window](/pl/documents/overview/colchicine-agepha-pharma-epar-medicine-overview_pl.pdf) (pl) (PDF - 144.7 KB) **First published:** 02/10/2026
+- [português Opens in a new window](/pt/documents/overview/colchicine-agepha-pharma-epar-medicine-overview_pt.pdf) (pt) (PDF - 147.23 KB) **First published:** 02/10/2026
+- [română Opens in a new window](/ro/documents/overview/colchicine-agepha-pharma-epar-medicine-overview_ro.pdf) (ro) (PDF - 157.45 KB) **First published:** 02/10/2026
+- [slovenčina Opens in a new window](/sk/documents/overview/colchicine-agepha-pharma-epar-medicine-overview_sk.pdf) (sk) (PDF - 160.82 KB) **First published:** 02/10/2026
+- [slovenščina Opens in a new window](/sl/documents/overview/colchicine-agepha-pharma-epar-medicine-overview_sl.pdf) (sl) (PDF - 158.94 KB) **First published:** 02/10/2026
+- [suomi Opens in a new window](/fi/documents/overview/colchicine-agepha-pharma-epar-medicine-overview_fi.pdf) (fi) (PDF - 142.46 KB) **First published:** 02/10/2026
+- [svenska Opens in a new window](/sv/documents/overview/colchicine-agepha-pharma-epar-medicine-overview_sv.pdf) (sv) (PDF - 126.37 KB) **First published:** 02/10/2026
+
+Available translations: (22)
+
+##### Colchicine Agepha Pharma : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/colchicine-agepha-pharma-epar-risk-management-plan_en.pdf) (en) (PDF - 497.09 KB)
+
+**First published:** 09/09/2026
 
 ## Product information
 
-Colchicine Agepha Pharma : EPAR - Product information
-
-English (EN) (488.52 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/en/documents/product-information/colchicine-agepha-pharma-epar-product-information_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-210)
-
-български (BG) (602.76 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/bg/documents/product-information/colchicine-agepha-pharma-epar-product-information_bg.pdf)
-
-español (ES) (542.58 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/es/documents/product-information/colchicine-agepha-pharma-epar-product-information_es.pdf)
-
-čeština (CS) (582.54 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/cs/documents/product-information/colchicine-agepha-pharma-epar-product-information_cs.pdf)
-
-dansk (DA) (534.53 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/da/documents/product-information/colchicine-agepha-pharma-epar-product-information_da.pdf)
-
-Deutsch (DE) (559.62 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/de/documents/product-information/colchicine-agepha-pharma-epar-product-information_de.pdf)
-
-eesti (ET) (537.97 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/et/documents/product-information/colchicine-agepha-pharma-epar-product-information_et.pdf)
-
-ελληνικά (EL) (632.78 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/el/documents/product-information/colchicine-agepha-pharma-epar-product-information_el.pdf)
-
-français (FR) (530.35 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/fr/documents/product-information/colchicine-agepha-pharma-epar-product-information_fr.pdf)
-
-hrvatski (HR) (554.49 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/hr/documents/product-information/colchicine-agepha-pharma-epar-product-information_hr.pdf)
-
-italiano (IT) (537.54 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/it/documents/product-information/colchicine-agepha-pharma-epar-product-information_it.pdf)
-
-latviešu (LV) (584.11 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/lv/documents/product-information/colchicine-agepha-pharma-epar-product-information_lv.pdf)
-
-lietuvių (LT) (506.19 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/lt/documents/product-information/colchicine-agepha-pharma-epar-product-information_lt.pdf)
-
-magyar (HU) (630.82 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/hu/documents/product-information/colchicine-agepha-pharma-epar-product-information_hu.pdf)
-
-Malti (MT) (614.45 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/mt/documents/product-information/colchicine-agepha-pharma-epar-product-information_mt.pdf)
-
-Nederlands (NL) (545.51 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/nl/documents/product-information/colchicine-agepha-pharma-epar-product-information_nl.pdf)
-
-polski (PL) (601.66 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/pl/documents/product-information/colchicine-agepha-pharma-epar-product-information_pl.pdf)
-
-português (PT) (549.71 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/pt/documents/product-information/colchicine-agepha-pharma-epar-product-information_pt.pdf)
-
-română (RO) (513.52 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/ro/documents/product-information/colchicine-agepha-pharma-epar-product-information_ro.pdf)
-
-slovenčina (SK) (595.24 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/sk/documents/product-information/colchicine-agepha-pharma-epar-product-information_sk.pdf)
-
-slovenščina (SL) (597.92 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/sl/documents/product-information/colchicine-agepha-pharma-epar-product-information_sl.pdf)
-
-suomi (FI) (540.07 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/fi/documents/product-information/colchicine-agepha-pharma-epar-product-information_fi.pdf)
-
-svenska (SV) (530.72 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/sv/documents/product-information/colchicine-agepha-pharma-epar-product-information_sv.pdf)
+##### Colchicine Agepha Pharma : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/colchicine-agepha-pharma-epar-product-information_en.pdf) (en) (PDF - 492.63 KB)
+
+**First published:** 09/09/2026 **Last updated:** 30/11/2026
+
+Available translations: (23)
+
+- [български Opens in a new window](/bg/documents/product-information/colchicine-agepha-pharma-epar-product-information_bg.pdf) (bg) (PDF - 605.79 KB) **First published:** 09/09/2026 **Last updated:** 30/11/2026
+- [español Opens in a new window](/es/documents/product-information/colchicine-agepha-pharma-epar-product-information_es.pdf) (es) (PDF - 546.19 KB) **First published:** 09/09/2026 **Last updated:** 30/11/2026
+- [čeština Opens in a new window](/cs/documents/product-information/colchicine-agepha-pharma-epar-product-information_cs.pdf) (cs) (PDF - 585.65 KB) **First published:** 09/09/2026 **Last updated:** 30/11/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/colchicine-agepha-pharma-epar-product-information_de.pdf) (de) (PDF - 562.9 KB) **First published:** 09/09/2026 **Last updated:** 30/11/2026
+- [eesti Opens in a new window](/et/documents/product-information/colchicine-agepha-pharma-epar-product-information_et.pdf) (et) (PDF - 542.64 KB) **First published:** 09/09/2026 **Last updated:** 30/11/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/colchicine-agepha-pharma-epar-product-information_el.pdf) (el) (PDF - 635.81 KB) **First published:** 09/09/2026 **Last updated:** 30/11/2026
+- [français Opens in a new window](/fr/documents/product-information/colchicine-agepha-pharma-epar-product-information_fr.pdf) (fr) (PDF - 533.55 KB) **First published:** 09/09/2026 **Last updated:** 30/11/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/colchicine-agepha-pharma-epar-product-information_hr.pdf) (hr) (PDF - 557.67 KB) **First published:** 09/09/2026 **Last updated:** 30/11/2026
+- [italiano Opens in a new window](/it/documents/product-information/colchicine-agepha-pharma-epar-product-information_it.pdf) (it) (PDF - 540.96 KB) **First published:** 09/09/2026 **Last updated:** 30/11/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/colchicine-agepha-pharma-epar-product-information_lv.pdf) (lv) (PDF - 588.23 KB) **First published:** 09/09/2026 **Last updated:** 30/11/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/colchicine-agepha-pharma-epar-product-information_lt.pdf) (lt) (PDF - 535.58 KB) **First published:** 09/09/2026 **Last updated:** 30/11/2026
+- [magyar Opens in a new window](/hu/documents/product-information/colchicine-agepha-pharma-epar-product-information_hu.pdf) (hu) (PDF - 633.86 KB) **First published:** 09/09/2026 **Last updated:** 30/11/2026
+- [Malti Opens in a new window](/mt/documents/product-information/colchicine-agepha-pharma-epar-product-information_mt.pdf) (mt) (PDF - 604.85 KB) **First published:** 09/09/2026 **Last updated:** 30/11/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/colchicine-agepha-pharma-epar-product-information_nl.pdf) (nl) (PDF - 548.92 KB) **First published:** 09/09/2026 **Last updated:** 30/11/2026
+- [polski Opens in a new window](/pl/documents/product-information/colchicine-agepha-pharma-epar-product-information_pl.pdf) (pl) (PDF - 605.06 KB) **First published:** 09/09/2026 **Last updated:** 30/11/2026
+- [português Opens in a new window](/pt/documents/product-information/colchicine-agepha-pharma-epar-product-information_pt.pdf) (pt) (PDF - 553.25 KB) **First published:** 09/09/2026 **Last updated:** 30/11/2026
+- [română Opens in a new window](/ro/documents/product-information/colchicine-agepha-pharma-epar-product-information_ro.pdf) (ro) (PDF - 511.21 KB) **First published:** 09/09/2026 **Last updated:** 30/11/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/colchicine-agepha-pharma-epar-product-information_sk.pdf) (sk) (PDF - 599.62 KB) **First published:** 09/09/2026 **Last updated:** 30/11/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/colchicine-agepha-pharma-epar-product-information_sl.pdf) (sl) (PDF - 601.11 KB) **First published:** 09/09/2026 **Last updated:** 30/11/2026
+- [suomi Opens in a new window](/fi/documents/product-information/colchicine-agepha-pharma-epar-product-information_fi.pdf) (fi) (PDF - 543.53 KB) **First published:** 09/09/2026 **Last updated:** 30/11/2026
+- [svenska Opens in a new window](/sv/documents/product-information/colchicine-agepha-pharma-epar-product-information_sv.pdf) (sv) (PDF - 533.8 KB) **First published:** 09/09/2026 **Last updated:** 30/11/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/colchicine-agepha-pharma-epar-product-information_is.pdf) (is) (PDF - 448.7 KB) **First published:** 09/09/2026 **Last updated:** 30/11/2026
+- [norsk Opens in a new window](/no/documents/product-information/colchicine-agepha-pharma-epar-product-information_no.pdf) (no) (PDF - 485.77 KB) **First published:** 09/09/2026 **Last updated:** 30/11/2026
+
+Available translations: (23)
+
+**Latest procedure affecting product information:**VR/0000383544
+
+25/11/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
+This medicine's product information is available in all **official EU languages**.  
 Select 'available languages' to access the language you need.
 
 Product information documents contain:
@@ -282,147 +201,38 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Colchicine Agepha Pharma : EPAR - All authorised presentations
+##### Colchicine Agepha Pharma : EPAR - All authorised presentations
 
-English (EN) (38.65 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/en/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-934)
-
-български (BG) (57.3 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_en.pdf) (en) (PDF - 38.65 KB)
 
 **First published:** 09/09/2026
 
-[View](/bg/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_bg.pdf)
+Available translations: (22)
 
-español (ES) (38.18 KB - PDF)
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 57.3 KB) **First published:** 09/09/2026
+- [español Opens in a new window](/es/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_es.pdf) (es) (PDF - 38.18 KB) **First published:** 09/09/2026
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 45.03 KB) **First published:** 09/09/2026
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_da.pdf) (da) (PDF - 39.39 KB) **First published:** 09/09/2026
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_de.pdf) (de) (PDF - 39.37 KB) **First published:** 09/09/2026
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_et.pdf) (et) (PDF - 39.04 KB) **First published:** 09/09/2026
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_el.pdf) (el) (PDF - 54.72 KB) **First published:** 09/09/2026
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 38.52 KB) **First published:** 09/09/2026
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 46.25 KB) **First published:** 09/09/2026
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_it.pdf) (it) (PDF - 37.68 KB) **First published:** 09/09/2026
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 56.38 KB) **First published:** 09/09/2026
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 56.65 KB) **First published:** 09/09/2026
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 56.06 KB) **First published:** 09/09/2026
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 55.44 KB) **First published:** 09/09/2026
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 39.23 KB) **First published:** 09/09/2026
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 46.51 KB) **First published:** 09/09/2026
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 38.54 KB) **First published:** 09/09/2026
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 53.21 KB) **First published:** 09/09/2026
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 54.52 KB) **First published:** 09/09/2026
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 46.68 KB) **First published:** 09/09/2026
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 37.95 KB) **First published:** 09/09/2026
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 38.6 KB) **First published:** 09/09/2026
 
-**First published:** 09/09/2026
-
-[View](/es/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (45.03 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/cs/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (39.39 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/da/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (39.37 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/de/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (39.04 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/et/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (54.72 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/el/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (38.52 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/fr/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (46.25 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/hr/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (37.68 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/it/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (56.38 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/lv/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (56.65 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/lt/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (56.06 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/hu/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (55.44 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/mt/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (39.23 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/nl/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (46.51 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/pl/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (38.54 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/pt/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (53.21 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/ro/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (54.52 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/sk/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (46.68 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/sl/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (37.95 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/fi/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (38.6 KB - PDF)
-
-**First published:** 09/09/2026
-
-[View](/sv/documents/all-authorised-presentations/colchicine-agepha-pharma-epar-all-authorised-presentations_sv.pdf)
+Available translations: (22)
 
 ## Product details
 
@@ -433,7 +243,7 @@ svenska (SV) (38.6 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - colchicine
 - **Therapeutic area (MeSH)**
-        - Myocardial Infarction
+    -   - Myocardial Infarction
         - Stroke
         - Coronary Artery Disease
 - **Anatomical therapeutic chemical (ATC) code**
@@ -452,35 +262,51 @@ Colchicine AGEPHA Pharma is indicated for secondary prevention of atherothrombot
 - **EMA product number**
     - EMEA/H/C/006653
 - **Marketing authorisation holder**
-    - Agepha Pharma s.r.o. Dialnicna Cesta 5  903 01 Senec  Slovakia
+    - Agepha Pharma s.r.o. Dialnicna Cesta 5  
+    903 01 Senec  
+    Slovakia
 - **Opinion adopted**
     - 21/05/2026
 - **Marketing authorisation issued**
     - 24/07/2026
+- **Revision**
+    - 1
 
 ## Assessment history
 
+Expand section
+
+Collapse section
+
+### Changes since initial authorisation of medicine
+
+##### Colchicine Agepha Pharma : EPAR - Procedural steps taken and scientific information after authorisation
+
+[English Opens in a new window](/en/documents/procedural-steps-after/colchicine-agepha-pharma-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 135.28 KB)
+
+**First published:** 30/11/2026
+
 ### Initial marketing authorisation documents
 
-Colchicine Agepha Pharma : EPAR - Public assessment report
+##### Colchicine Agepha Pharma : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/166664/2026
+Adopted
 
-English (EN) (1.65 MB - PDF)
+**Reference number:**EMA/166664/2026
+
+[English Opens in a new window](/en/documents/assessment-report/colchicine-agepha-pharma-epar-public-assessment-report_en.pdf) (en) (PDF - 1.65 MB)
 
 **First published:** 09/09/2026
 
-[View](/en/documents/assessment-report/colchicine-agepha-pharma-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Colchicine Agepha Pharma
 
-CHMP summary of positive opinion for Colchicine Agepha Pharma
+Adopted
 
-Adopted Reference Number: EMA/CHMP/97816/202
+**Reference number:**EMA/CHMP/97816/202
 
-English (EN) (159.15 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-colchicine-agepha-pharma_en.pdf) (en) (PDF - 159.15 KB)
 
 **First published:** 22/05/2026
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-colchicine-agepha-pharma_en.pdf)
 
 ## News on Colchicine Agepha Pharma
 
@@ -490,6 +316,6 @@ English (EN) (159.15 KB - PDF)
 
 **This page was last updated on**
 
-09/09/2026
+30/11/2026
 
 ## Share this page

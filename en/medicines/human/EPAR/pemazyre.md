@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-11-10 15:03:00
+document_datetime: 2026-12-07 10:47:03
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/pemazyre.html
 document_name: pemazyre.html
 version: success
-processing_time: 0.4274646
-conversion_datetime: 2026-11-20 19:22:53.227035
+processing_time: 0.4079432
+conversion_datetime: 2026-12-08 00:00:33.992099
 docling_version:
-  docling-serve: 1.38.2
-  docling-jobkit: 3.9.1
-  docling: 2.151.1
-  docling-core: 2.108.0
-  docling-ibm-models: 4.0.4
-  docling-parse: 7.27.0
+  docling-serve: 1.41.0
+  docling-jobkit: 3.10.0
+  docling: 2.156.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.3-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Pemazyre
 
@@ -96,313 +96,83 @@ As for all medicines, data on the use of Pemazyre are continuously monitored. Si
 
 Pemazyre received a conditional marketing authorisation valid throughout the EU on 26 March 2021.
 
-Pemazyre : EPAR - Medicine overview
+##### Pemazyre : EPAR - Medicine overview
 
-Reference Number: EMA/95344/2021
+**Reference number:**EMA/95344/2021
 
-English (EN) (120.91 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/en/documents/overview/pemazyre-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-681)
-
-български (BG) (135.22 KB - PDF)
+[English Opens in a new window](/en/documents/overview/pemazyre-epar-medicine-overview_en.pdf) (en) (PDF - 120.91 KB)
 
 **First published:** 04/05/2021
 
-[View](/bg/documents/overview/pemazyre-epar-medicine-overview_bg.pdf)
-
-español (ES) (120.32 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/es/documents/overview/pemazyre-epar-medicine-overview_es.pdf)
-
-čeština (CS) (140.6 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/cs/documents/overview/pemazyre-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (118.56 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/da/documents/overview/pemazyre-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (123.04 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/de/documents/overview/pemazyre-epar-medicine-overview_de.pdf)
-
-eesti (ET) (107.91 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/et/documents/overview/pemazyre-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (143.76 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/el/documents/overview/pemazyre-epar-medicine-overview_el.pdf)
-
-français (FR) (121.25 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/fr/documents/overview/pemazyre-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (140.15 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/hr/documents/overview/pemazyre-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (118.93 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/it/documents/overview/pemazyre-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (149.1 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/lv/documents/overview/pemazyre-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (140.9 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/lt/documents/overview/pemazyre-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (140.52 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/hu/documents/overview/pemazyre-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (143.6 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/mt/documents/overview/pemazyre-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (119.15 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/nl/documents/overview/pemazyre-epar-medicine-overview_nl.pdf)
-
-polski (PL) (143.95 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/pl/documents/overview/pemazyre-epar-medicine-overview_pl.pdf)
-
-português (PT) (120.52 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/pt/documents/overview/pemazyre-epar-medicine-overview_pt.pdf)
-
-română (RO) (139.99 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/ro/documents/overview/pemazyre-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (141.22 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/sk/documents/overview/pemazyre-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (139.63 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/sl/documents/overview/pemazyre-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (117.17 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/fi/documents/overview/pemazyre-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (119.32 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/sv/documents/overview/pemazyre-epar-medicine-overview_sv.pdf)
-
-Pemazyre : EPAR - Risk management plan
-
-English (EN) (460.25 KB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/pemazyre-epar-medicine-overview_bg.pdf) (bg) (PDF - 135.22 KB) **First published:** 04/05/2021
+- [español Opens in a new window](/es/documents/overview/pemazyre-epar-medicine-overview_es.pdf) (es) (PDF - 120.32 KB) **First published:** 04/05/2021
+- [čeština Opens in a new window](/cs/documents/overview/pemazyre-epar-medicine-overview_cs.pdf) (cs) (PDF - 140.6 KB) **First published:** 04/05/2021
+- [dansk Opens in a new window](/da/documents/overview/pemazyre-epar-medicine-overview_da.pdf) (da) (PDF - 118.56 KB) **First published:** 04/05/2021
+- [Deutsch Opens in a new window](/de/documents/overview/pemazyre-epar-medicine-overview_de.pdf) (de) (PDF - 123.04 KB) **First published:** 04/05/2021
+- [eesti Opens in a new window](/et/documents/overview/pemazyre-epar-medicine-overview_et.pdf) (et) (PDF - 107.91 KB) **First published:** 04/05/2021
+- [ελληνικά Opens in a new window](/el/documents/overview/pemazyre-epar-medicine-overview_el.pdf) (el) (PDF - 143.76 KB) **First published:** 04/05/2021
+- [français Opens in a new window](/fr/documents/overview/pemazyre-epar-medicine-overview_fr.pdf) (fr) (PDF - 121.25 KB) **First published:** 04/05/2021
+- [hrvatski Opens in a new window](/hr/documents/overview/pemazyre-epar-medicine-overview_hr.pdf) (hr) (PDF - 140.15 KB) **First published:** 04/05/2021
+- [italiano Opens in a new window](/it/documents/overview/pemazyre-epar-medicine-overview_it.pdf) (it) (PDF - 118.93 KB) **First published:** 04/05/2021
+- [latviešu Opens in a new window](/lv/documents/overview/pemazyre-epar-medicine-overview_lv.pdf) (lv) (PDF - 149.1 KB) **First published:** 04/05/2021
+- [lietuvių Opens in a new window](/lt/documents/overview/pemazyre-epar-medicine-overview_lt.pdf) (lt) (PDF - 140.9 KB) **First published:** 04/05/2021
+- [magyar Opens in a new window](/hu/documents/overview/pemazyre-epar-medicine-overview_hu.pdf) (hu) (PDF - 140.52 KB) **First published:** 04/05/2021
+- [Malti Opens in a new window](/mt/documents/overview/pemazyre-epar-medicine-overview_mt.pdf) (mt) (PDF - 143.6 KB) **First published:** 04/05/2021
+- [Nederlands Opens in a new window](/nl/documents/overview/pemazyre-epar-medicine-overview_nl.pdf) (nl) (PDF - 119.15 KB) **First published:** 04/05/2021
+- [polski Opens in a new window](/pl/documents/overview/pemazyre-epar-medicine-overview_pl.pdf) (pl) (PDF - 143.95 KB) **First published:** 04/05/2021
+- [português Opens in a new window](/pt/documents/overview/pemazyre-epar-medicine-overview_pt.pdf) (pt) (PDF - 120.52 KB) **First published:** 04/05/2021
+- [română Opens in a new window](/ro/documents/overview/pemazyre-epar-medicine-overview_ro.pdf) (ro) (PDF - 139.99 KB) **First published:** 04/05/2021
+- [slovenčina Opens in a new window](/sk/documents/overview/pemazyre-epar-medicine-overview_sk.pdf) (sk) (PDF - 141.22 KB) **First published:** 04/05/2021
+- [slovenščina Opens in a new window](/sl/documents/overview/pemazyre-epar-medicine-overview_sl.pdf) (sl) (PDF - 139.63 KB) **First published:** 04/05/2021
+- [suomi Opens in a new window](/fi/documents/overview/pemazyre-epar-medicine-overview_fi.pdf) (fi) (PDF - 117.17 KB) **First published:** 04/05/2021
+- [svenska Opens in a new window](/sv/documents/overview/pemazyre-epar-medicine-overview_sv.pdf) (sv) (PDF - 119.32 KB) **First published:** 04/05/2021
+
+Available translations: (22)
+
+##### Pemazyre : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/pemazyre-epar-risk-management-plan_en.pdf) (en) (PDF - 460.25 KB)
 
 **First published:** 04/05/2021 **Last updated:** 10/11/2026
-
-[View](/en/documents/rmp/pemazyre-epar-risk-management-plan_en.pdf)
 
 ## Product information
 
-Pemazyre : EPAR - Product information
+##### Pemazyre : EPAR - Product information
 
-English (EN) (374.36 KB - PDF)
-
-**First published:** 04/05/2021 **Last updated:** 10/11/2026
-
-[View](/en/documents/product-information/pemazyre-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-370)
-
-български (BG) (436.3 KB - PDF)
+[English Opens in a new window](/en/documents/product-information/pemazyre-epar-product-information_en.pdf) (en) (PDF - 374.36 KB)
 
 **First published:** 04/05/2021 **Last updated:** 10/11/2026
 
-[View](/bg/documents/product-information/pemazyre-epar-product-information_bg.pdf)
-
-español (ES) (379.9 KB - PDF)
-
-**First published:** 04/05/2021 **Last updated:** 10/11/2026
-
-[View](/es/documents/product-information/pemazyre-epar-product-information_es.pdf)
-
-čeština (CS) (418.95 KB - PDF)
-
-**First published:** 04/05/2021 **Last updated:** 10/11/2026
-
-[View](/cs/documents/product-information/pemazyre-epar-product-information_cs.pdf)
-
-dansk (DA) (377.27 KB - PDF)
-
-**First published:** 04/05/2021 **Last updated:** 10/11/2026
-
-[View](/da/documents/product-information/pemazyre-epar-product-information_da.pdf)
-
-Deutsch (DE) (395.86 KB - PDF)
-
-**First published:** 04/05/2021 **Last updated:** 10/11/2026
-
-[View](/de/documents/product-information/pemazyre-epar-product-information_de.pdf)
-
-eesti (ET) (374.06 KB - PDF)
-
-**First published:** 04/05/2021 **Last updated:** 10/11/2026
-
-[View](/et/documents/product-information/pemazyre-epar-product-information_et.pdf)
-
-ελληνικά (EL) (449.67 KB - PDF)
-
-**First published:** 04/05/2021 **Last updated:** 10/11/2026
-
-[View](/el/documents/product-information/pemazyre-epar-product-information_el.pdf)
-
-français (FR) (377.09 KB - PDF)
-
-**First published:** 04/05/2021 **Last updated:** 10/11/2026
-
-[View](/fr/documents/product-information/pemazyre-epar-product-information_fr.pdf)
-
-hrvatski (HR) (424.24 KB - PDF)
-
-**First published:** 04/05/2021 **Last updated:** 10/11/2026
-
-[View](/hr/documents/product-information/pemazyre-epar-product-information_hr.pdf)
-
-italiano (IT) (386.13 KB - PDF)
-
-**First published:** 04/05/2021 **Last updated:** 10/11/2026
-
-[View](/it/documents/product-information/pemazyre-epar-product-information_it.pdf)
-
-latviešu (LV) (413.8 KB - PDF)
-
-**First published:** 04/05/2021 **Last updated:** 10/11/2026
-
-[View](/lv/documents/product-information/pemazyre-epar-product-information_lv.pdf)
-
-lietuvių (LT) (444.87 KB - PDF)
-
-**First published:** 04/05/2021 **Last updated:** 10/11/2026
-
-[View](/lt/documents/product-information/pemazyre-epar-product-information_lt.pdf)
-
-magyar (HU) (474.86 KB - PDF)
-
-**First published:** 04/05/2021 **Last updated:** 10/11/2026
-
-[View](/hu/documents/product-information/pemazyre-epar-product-information_hu.pdf)
-
-Malti (MT) (443.98 KB - PDF)
-
-**First published:** 04/05/2021 **Last updated:** 10/11/2026
-
-[View](/mt/documents/product-information/pemazyre-epar-product-information_mt.pdf)
-
-Nederlands (NL) (383.4 KB - PDF)
-
-**First published:** 04/05/2021 **Last updated:** 10/11/2026
-
-[View](/nl/documents/product-information/pemazyre-epar-product-information_nl.pdf)
-
-polski (PL) (452.31 KB - PDF)
-
-**First published:** 04/05/2021 **Last updated:** 10/11/2026
-
-[View](/pl/documents/product-information/pemazyre-epar-product-information_pl.pdf)
-
-português (PT) (360.36 KB - PDF)
-
-**First published:** 04/05/2021 **Last updated:** 10/11/2026
-
-[View](/pt/documents/product-information/pemazyre-epar-product-information_pt.pdf)
-
-română (RO) (435.03 KB - PDF)
-
-**First published:** 04/05/2021 **Last updated:** 10/11/2026
-
-[View](/ro/documents/product-information/pemazyre-epar-product-information_ro.pdf)
-
-slovenčina (SK) (449.86 KB - PDF)
-
-**First published:** 04/05/2021 **Last updated:** 10/11/2026
-
-[View](/sk/documents/product-information/pemazyre-epar-product-information_sk.pdf)
-
-slovenščina (SL) (440 KB - PDF)
-
-**First published:** 04/05/2021 **Last updated:** 10/11/2026
-
-[View](/sl/documents/product-information/pemazyre-epar-product-information_sl.pdf)
-
-suomi (FI) (413.32 KB - PDF)
-
-**First published:** 04/05/2021 **Last updated:** 10/11/2026
-
-[View](/fi/documents/product-information/pemazyre-epar-product-information_fi.pdf)
-
-svenska (SV) (377.44 KB - PDF)
-
-**First published:** 04/05/2021 **Last updated:** 10/11/2026
-
-[View](/sv/documents/product-information/pemazyre-epar-product-information_sv.pdf)
-
-Íslenska (IS) (377.06 KB - PDF)
-
-**First published:** 04/05/2021 **Last updated:** 10/11/2026
-
-[View](/is/documents/product-information/pemazyre-epar-product-information_is.pdf)
-
-norsk (NO) (369.43 KB - PDF)
-
-**First published:** 04/05/2021 **Last updated:** 10/11/2026
-
-[View](/no/documents/product-information/pemazyre-epar-product-information_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/pemazyre-epar-product-information_bg.pdf) (bg) (PDF - 436.3 KB) **First published:** 04/05/2021 **Last updated:** 10/11/2026
+- [español Opens in a new window](/es/documents/product-information/pemazyre-epar-product-information_es.pdf) (es) (PDF - 379.9 KB) **First published:** 04/05/2021 **Last updated:** 10/11/2026
+- [čeština Opens in a new window](/cs/documents/product-information/pemazyre-epar-product-information_cs.pdf) (cs) (PDF - 418.95 KB) **First published:** 04/05/2021 **Last updated:** 10/11/2026
+- [dansk Opens in a new window](/da/documents/product-information/pemazyre-epar-product-information_da.pdf) (da) (PDF - 377.27 KB) **First published:** 04/05/2021 **Last updated:** 10/11/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/pemazyre-epar-product-information_de.pdf) (de) (PDF - 395.86 KB) **First published:** 04/05/2021 **Last updated:** 10/11/2026
+- [eesti Opens in a new window](/et/documents/product-information/pemazyre-epar-product-information_et.pdf) (et) (PDF - 374.06 KB) **First published:** 04/05/2021 **Last updated:** 10/11/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/pemazyre-epar-product-information_el.pdf) (el) (PDF - 449.67 KB) **First published:** 04/05/2021 **Last updated:** 10/11/2026
+- [français Opens in a new window](/fr/documents/product-information/pemazyre-epar-product-information_fr.pdf) (fr) (PDF - 377.09 KB) **First published:** 04/05/2021 **Last updated:** 10/11/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/pemazyre-epar-product-information_hr.pdf) (hr) (PDF - 424.24 KB) **First published:** 04/05/2021 **Last updated:** 10/11/2026
+- [italiano Opens in a new window](/it/documents/product-information/pemazyre-epar-product-information_it.pdf) (it) (PDF - 386.13 KB) **First published:** 04/05/2021 **Last updated:** 10/11/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/pemazyre-epar-product-information_lv.pdf) (lv) (PDF - 413.8 KB) **First published:** 04/05/2021 **Last updated:** 10/11/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/pemazyre-epar-product-information_lt.pdf) (lt) (PDF - 444.87 KB) **First published:** 04/05/2021 **Last updated:** 10/11/2026
+- [magyar Opens in a new window](/hu/documents/product-information/pemazyre-epar-product-information_hu.pdf) (hu) (PDF - 474.86 KB) **First published:** 04/05/2021 **Last updated:** 10/11/2026
+- [Malti Opens in a new window](/mt/documents/product-information/pemazyre-epar-product-information_mt.pdf) (mt) (PDF - 443.98 KB) **First published:** 04/05/2021 **Last updated:** 10/11/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/pemazyre-epar-product-information_nl.pdf) (nl) (PDF - 383.4 KB) **First published:** 04/05/2021 **Last updated:** 10/11/2026
+- [polski Opens in a new window](/pl/documents/product-information/pemazyre-epar-product-information_pl.pdf) (pl) (PDF - 452.31 KB) **First published:** 04/05/2021 **Last updated:** 10/11/2026
+- [português Opens in a new window](/pt/documents/product-information/pemazyre-epar-product-information_pt.pdf) (pt) (PDF - 360.36 KB) **First published:** 04/05/2021 **Last updated:** 10/11/2026
+- [română Opens in a new window](/ro/documents/product-information/pemazyre-epar-product-information_ro.pdf) (ro) (PDF - 435.03 KB) **First published:** 04/05/2021 **Last updated:** 10/11/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/pemazyre-epar-product-information_sk.pdf) (sk) (PDF - 449.86 KB) **First published:** 04/05/2021 **Last updated:** 10/11/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/pemazyre-epar-product-information_sl.pdf) (sl) (PDF - 440 KB) **First published:** 04/05/2021 **Last updated:** 10/11/2026
+- [suomi Opens in a new window](/fi/documents/product-information/pemazyre-epar-product-information_fi.pdf) (fi) (PDF - 413.32 KB) **First published:** 04/05/2021 **Last updated:** 10/11/2026
+- [svenska Opens in a new window](/sv/documents/product-information/pemazyre-epar-product-information_sv.pdf) (sv) (PDF - 377.44 KB) **First published:** 04/05/2021 **Last updated:** 10/11/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/pemazyre-epar-product-information_is.pdf) (is) (PDF - 377.06 KB) **First published:** 04/05/2021 **Last updated:** 10/11/2026
+- [norsk Opens in a new window](/no/documents/product-information/pemazyre-epar-product-information_no.pdf) (no) (PDF - 369.43 KB) **First published:** 04/05/2021 **Last updated:** 10/11/2026
+
+Available translations: (24)
 
 **Latest procedure affecting product information:**VR/0000343983
 
@@ -423,159 +193,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Pemazyre : EPAR - All authorised presentations
+##### Pemazyre : EPAR - All authorised presentations
 
-English (EN) (46.45 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/en/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-581)
-
-български (BG) (46.74 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_en.pdf) (en) (PDF - 46.45 KB)
 
 **First published:** 04/05/2021
 
-[View](/bg/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (47.4 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/es/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (29.49 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/cs/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (48.26 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/da/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (49.22 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/de/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (95.42 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/et/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (65.08 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/el/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (47.49 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/fr/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (55.45 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/hr/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (47.56 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/it/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (65.98 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/lv/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (142.93 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/lt/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (57.45 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/hu/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (49.58 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/mt/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (20.59 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/nl/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (33.9 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/pl/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (20.29 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/pt/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (49.46 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/ro/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (33.46 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/sk/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (28.26 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/sl/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (95.35 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/fi/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (14.97 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/sv/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (94.74 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/is/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (16.08 KB - PDF)
-
-**First published:** 04/05/2021
-
-[View](/no/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 46.74 KB) **First published:** 04/05/2021
+- [español Opens in a new window](/es/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_es.pdf) (es) (PDF - 47.4 KB) **First published:** 04/05/2021
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 29.49 KB) **First published:** 04/05/2021
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_da.pdf) (da) (PDF - 48.26 KB) **First published:** 04/05/2021
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_de.pdf) (de) (PDF - 49.22 KB) **First published:** 04/05/2021
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_et.pdf) (et) (PDF - 95.42 KB) **First published:** 04/05/2021
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_el.pdf) (el) (PDF - 65.08 KB) **First published:** 04/05/2021
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 47.49 KB) **First published:** 04/05/2021
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 55.45 KB) **First published:** 04/05/2021
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_it.pdf) (it) (PDF - 47.56 KB) **First published:** 04/05/2021
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 65.98 KB) **First published:** 04/05/2021
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 142.93 KB) **First published:** 04/05/2021
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 57.45 KB) **First published:** 04/05/2021
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 49.58 KB) **First published:** 04/05/2021
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 20.59 KB) **First published:** 04/05/2021
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 33.9 KB) **First published:** 04/05/2021
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 20.29 KB) **First published:** 04/05/2021
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 49.46 KB) **First published:** 04/05/2021
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 33.46 KB) **First published:** 04/05/2021
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 28.26 KB) **First published:** 04/05/2021
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 95.35 KB) **First published:** 04/05/2021
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 14.97 KB) **First published:** 04/05/2021
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_is.pdf) (is) (PDF - 94.74 KB) **First published:** 04/05/2021
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/pemazyre-epar-all-authorised-presentations_no.pdf) (no) (PDF - 16.08 KB) **First published:** 04/05/2021
+
+Available translations: (24)
 
 ## Product details
 
@@ -610,14 +261,14 @@ Pemazyre monotherapy is indicated for the treatment of adults with locally advan
     - This medicine was designated an orphan medicine. This means that it was developed for use against a rare, life-threatening or chronically debilitating condition or, for economic reasons, it would be unlikely to have been developed without incentives. For more information, see [Orphan designation](/node/69983).
 - **Marketing authorisation holder**
     - Incyte Biosciences Distribution B.V. Paasheuvelweg 25  
-1105 BP Amsterdam  
-The Netherlands
+    1105 BP Amsterdam  
+    The Netherlands
 - **Opinion adopted**
     - 28/01/2021
 - **Marketing authorisation issued**
     - 26/03/2021
 - **Revision**
-    - 8
+    - 9
 
 ## Assessment history
 
@@ -627,83 +278,112 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Pemazyre : EPAR - Procedural steps taken and scientific information after authorisation
+##### Pemazyre : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (132.7 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/pemazyre-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 132.7 KB)
 
 **First published:** 10/11/2026
 
-[View](/en/documents/procedural-steps-after/pemazyre-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Pemazyre : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Pemazyre : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (178.68 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/pemazyre-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 178.68 KB)
 
 **First published:** 01/09/2021 **Last updated:** 10/11/2026
 
-[View](/en/documents/procedural-steps-after/pemazyre-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### Pemazyre-H-C-005266-II-0015 : EPAR - Refusal public assessment report
 
-Questions and answers on the refusal of a change to the marketing authorisation for Pemazyre (pemigatinib) (II-15)
+Adopted
 
-Reference Number: EMA/103752/2025
+**Reference number:**EMA/155430/2026
 
-English (EN) (123.85 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/pemazyre-h-c-005266-ii-0015-epar-refusal-public-assessment-report_en.pdf) (en) (PDF - 5.3 MB)
 
-**First published:** 28/03/2025
+**First published:** 26/11/2026
 
-[View](/en/documents/smop/questions-answers-refusal-change-marketing-authorisation-pemazyre-pemigatinib-ii-15_en.pdf)
+##### Questions and answers on the refusal of a change to the marketing authorisation for Pemazyre (pemigatinib) (II-15)
 
-Pemazyre-H-C-PSUSA-00010923-202210 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/103752/2025
 
-Reference Number: EMA/366120/2023
+[English Opens in a new window](/en/documents/smop/questions-answers-refusal-change-marketing-authorisation-pemazyre-pemigatinib-ii-15_en.pdf) (en) (PDF - 127.63 KB)
 
-English (EN) (126.71 KB - PDF)
+**First published:** 28/03/2025 **Last updated:** 26/11/2026
+
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/smop/questions-answers-refusal-change-marketing-authorisation-pemazyre-pemigatinib-ii-15_bg.pdf) (bg) (PDF - 153.56 KB) **First published:** 28/03/2025 **Last updated:** 26/11/2026
+- [español Opens in a new window](/es/documents/smop/questions-answers-refusal-change-marketing-authorisation-pemazyre-pemigatinib-ii-15_es.pdf) (es) (PDF - 134.95 KB) **First published:** 28/03/2025 **Last updated:** 26/11/2026
+- [čeština Opens in a new window](/cs/documents/smop/questions-answers-refusal-change-marketing-authorisation-pemazyre-pemigatinib-ii-15_cs.pdf) (cs) (PDF - 156.49 KB) **First published:** 28/03/2025 **Last updated:** 26/11/2026
+- [dansk Opens in a new window](/da/documents/smop/questions-answers-refusal-change-marketing-authorisation-pemazyre-pemigatinib-ii-15_da.pdf) (da) (PDF - 135.67 KB) **First published:** 28/03/2025 **Last updated:** 26/11/2026
+- [Deutsch Opens in a new window](/de/documents/smop/questions-answers-refusal-change-marketing-authorisation-pemazyre-pemigatinib-ii-15_de.pdf) (de) (PDF - 138.76 KB) **First published:** 28/03/2025 **Last updated:** 26/11/2026
+- [eesti Opens in a new window](/et/documents/smop/questions-answers-refusal-change-marketing-authorisation-pemazyre-pemigatinib-ii-15_et.pdf) (et) (PDF - 131.57 KB) **First published:** 28/03/2025 **Last updated:** 26/11/2026
+- [ελληνικά Opens in a new window](/el/documents/smop/questions-answers-refusal-change-marketing-authorisation-pemazyre-pemigatinib-ii-15_el.pdf) (el) (PDF - 162.43 KB) **First published:** 28/03/2025 **Last updated:** 26/11/2026
+- [français Opens in a new window](/fr/documents/smop/questions-answers-refusal-change-marketing-authorisation-pemazyre-pemigatinib-ii-15_fr.pdf) (fr) (PDF - 135.95 KB) **First published:** 28/03/2025 **Last updated:** 26/11/2026
+- [hrvatski Opens in a new window](/hr/documents/smop/questions-answers-refusal-change-marketing-authorisation-pemazyre-pemigatinib-ii-15_hr.pdf) (hr) (PDF - 158.8 KB) **First published:** 28/03/2025 **Last updated:** 26/11/2026
+- [italiano Opens in a new window](/it/documents/smop/questions-answers-refusal-change-marketing-authorisation-pemazyre-pemigatinib-ii-15_it.pdf) (it) (PDF - 133.37 KB) **First published:** 28/03/2025 **Last updated:** 26/11/2026
+- [latviešu Opens in a new window](/lv/documents/smop/questions-answers-refusal-change-marketing-authorisation-pemazyre-pemigatinib-ii-15_lv.pdf) (lv) (PDF - 164.14 KB) **First published:** 28/03/2025 **Last updated:** 26/11/2026
+- [lietuvių Opens in a new window](/lt/documents/smop/questions-answers-refusal-change-marketing-authorisation-pemazyre-pemigatinib-ii-15_lt.pdf) (lt) (PDF - 157.18 KB) **First published:** 28/03/2025 **Last updated:** 26/11/2026
+- [magyar Opens in a new window](/hu/documents/smop/questions-answers-refusal-change-marketing-authorisation-pemazyre-pemigatinib-ii-15_hu.pdf) (hu) (PDF - 155.97 KB) **First published:** 28/03/2025 **Last updated:** 26/11/2026
+- [Malti Opens in a new window](/mt/documents/smop/questions-answers-refusal-change-marketing-authorisation-pemazyre-pemigatinib-ii-15_mt.pdf) (mt) (PDF - 159.96 KB) **First published:** 28/03/2025 **Last updated:** 26/11/2026
+- [Nederlands Opens in a new window](/nl/documents/smop/questions-answers-refusal-change-marketing-authorisation-pemazyre-pemigatinib-ii-15_nl.pdf) (nl) (PDF - 136.77 KB) **First published:** 28/03/2025 **Last updated:** 26/11/2026
+- [polski Opens in a new window](/pl/documents/smop/questions-answers-refusal-change-marketing-authorisation-pemazyre-pemigatinib-ii-15_pl.pdf) (pl) (PDF - 159.63 KB) **First published:** 28/03/2025 **Last updated:** 26/11/2026
+- [português Opens in a new window](/pt/documents/smop/questions-answers-refusal-change-marketing-authorisation-pemazyre-pemigatinib-ii-15_pt.pdf) (pt) (PDF - 135.76 KB) **First published:** 28/03/2025 **Last updated:** 26/11/2026
+- [română Opens in a new window](/ro/documents/smop/questions-answers-refusal-change-marketing-authorisation-pemazyre-pemigatinib-ii-15_ro.pdf) (ro) (PDF - 154.49 KB) **First published:** 28/03/2025 **Last updated:** 26/11/2026
+- [slovenčina Opens in a new window](/sk/documents/smop/questions-answers-refusal-change-marketing-authorisation-pemazyre-pemigatinib-ii-15_sk.pdf) (sk) (PDF - 158.08 KB) **First published:** 28/03/2025 **Last updated:** 26/11/2026
+- [slovenščina Opens in a new window](/sl/documents/smop/questions-answers-refusal-change-marketing-authorisation-pemazyre-pemigatinib-ii-15_sl.pdf) (sl) (PDF - 155.59 KB) **First published:** 28/03/2025 **Last updated:** 26/11/2026
+- [suomi Opens in a new window](/fi/documents/smop/questions-answers-refusal-change-marketing-authorisation-pemazyre-pemigatinib-ii-15_fi.pdf) (fi) (PDF - 132.96 KB) **First published:** 28/03/2025 **Last updated:** 26/11/2026
+- [svenska Opens in a new window](/sv/documents/smop/questions-answers-refusal-change-marketing-authorisation-pemazyre-pemigatinib-ii-15_sv.pdf) (sv) (PDF - 134.04 KB) **First published:** 28/03/2025 **Last updated:** 26/11/2026
+
+Available translations: (22)
+
+##### Pemazyre-H-C-PSUSA-00010923-202210 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+
+**Reference number:**EMA/366120/2023
+
+[English Opens in a new window](/en/documents/scientific-conclusion/pemazyre-h-c-psusa-00010923-202210-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 126.71 KB)
 
 **First published:** 12/09/2023
 
-[View](/en/documents/scientific-conclusion/pemazyre-h-c-psusa-00010923-202210-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Pemazyre-H-C-PSUSA-00010923-202204 : EPAR - Scientific conclusions and grounds recommending the variation to the terms of the marketing authorisation new
 
-Pemazyre-H-C-PSUSA-00010923-202204 : EPAR - Scientific conclusions and grounds recommending the variation to the terms of the marketing authorisation new
+Adopted
 
-Adopted Reference Number: EMA/93779/2023
+**Reference number:**EMA/93779/2023
 
-English (EN) (125.03 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/pemazyre-h-c-psusa-00010923-202204-epar-scientific-conclusions-grounds-recommending-variation-terms-marketing-authorisation-new_en.pdf) (en) (PDF - 125.03 KB)
 
 **First published:** 02/03/2023
 
-[View](/en/documents/scientific-conclusion/pemazyre-h-c-psusa-00010923-202204-epar-scientific-conclusions-grounds-recommending-variation-terms-marketing-authorisation-new_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Pemazyre : Orphan maintenance assessment report (initial authorisation)
+##### Pemazyre : Orphan maintenance assessment report (initial authorisation)
 
-Adopted Reference Number: EMADOC-1700519818-628240
+Adopted
 
-English (EN) (279.21 KB - PDF)
+**Reference number:**EMADOC-1700519818-628240
 
-**First published:** 04/05/2021
-
-[View](/en/documents/orphan-maintenance-report/pemazyre-orphan-maintenance-assessment-report-initial-authorisation_en.pdf)
-
-Pemazyre : EPAR - Public assessment report
-
-Adopted Reference Number: EMA/CHMP/105411/2021
-
-English (EN) (3.36 MB - PDF)
+[English Opens in a new window](/en/documents/orphan-maintenance-report/pemazyre-orphan-maintenance-assessment-report-initial-authorisation_en.pdf) (en) (PDF - 279.21 KB)
 
 **First published:** 04/05/2021
 
-[View](/en/documents/assessment-report/pemazyre-epar-public-assessment-report_en.pdf)
+##### Pemazyre : EPAR - Public assessment report
 
-CHMP summary of positive opinion for Pemazyre
+Adopted
 
-Adopted Reference Number: EMA/35501/2021 Rev.1
+**Reference number:**EMA/CHMP/105411/2021
 
-English (EN) (100.16 KB - PDF)
+[English Opens in a new window](/en/documents/assessment-report/pemazyre-epar-public-assessment-report_en.pdf) (en) (PDF - 3.36 MB)
+
+**First published:** 04/05/2021
+
+##### CHMP summary of positive opinion for Pemazyre
+
+Adopted
+
+**Reference number:**EMA/35501/2021 Rev.1
+
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-pemazyre_en.pdf) (en) (PDF - 100.16 KB)
 
 **First published:** 01/02/2021 **Last updated:** 26/02/2021
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-pemazyre_en.pdf)
 
 ## News on Pemazyre
 
@@ -723,6 +403,6 @@ English (EN) (100.16 KB - PDF)
 
 **This page was last updated on**
 
-10/11/2026
+26/11/2026
 
 ## Share this page

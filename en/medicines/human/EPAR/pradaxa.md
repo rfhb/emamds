@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-10-28 15:00:00
+document_datetime: 2026-12-07 10:45:25
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/pradaxa.html
 document_name: pradaxa.html
 version: success
-processing_time: 0.3335965
-conversion_datetime: 2026-11-09 13:07:58.267686
+processing_time: 0.2623773
+conversion_datetime: 2026-12-08 00:01:22.600004
 docling_version:
-  docling-serve: 1.38.2
-  docling-jobkit: 3.9.1
-  docling: 2.149.0
-  docling-core: 2.106.0
-  docling-ibm-models: 4.0.4
-  docling-parse: 7.25.0
+  docling-serve: 1.41.0
+  docling-jobkit: 3.10.0
+  docling: 2.156.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Pradaxa
 
@@ -137,313 +137,83 @@ Pradaxa received a marketing authorisation valid throughout the EU on 18 March 2
 
 This overview was last updated in 02-2024.
 
-Pradaxa : EPAR - Medicine overview
+##### Pradaxa : EPAR - Medicine overview
 
-Reference Number: EMA/112195/2024
+**Reference number:**EMA/112195/2024
 
-English (EN) (155.33 KB - PDF)
-
-**First published:** 09/04/2008 **Last updated:** 20/03/2024
-
-[View](/en/documents/overview/pradaxa-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-987)
-
-български (BG) (180.13 KB - PDF)
+[English Opens in a new window](/en/documents/overview/pradaxa-epar-medicine-overview_en.pdf) (en) (PDF - 155.33 KB)
 
 **First published:** 09/04/2008 **Last updated:** 20/03/2024
 
-[View](/bg/documents/overview/pradaxa-epar-medicine-overview_bg.pdf)
-
-español (ES) (153.5 KB - PDF)
-
-**First published:** 09/04/2008 **Last updated:** 20/03/2024
-
-[View](/es/documents/overview/pradaxa-epar-medicine-overview_es.pdf)
-
-čeština (CS) (178.92 KB - PDF)
-
-**First published:** 09/04/2008 **Last updated:** 20/03/2024
-
-[View](/cs/documents/overview/pradaxa-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (151.91 KB - PDF)
-
-**First published:** 09/04/2008 **Last updated:** 20/03/2024
-
-[View](/da/documents/overview/pradaxa-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (158.07 KB - PDF)
-
-**First published:** 09/04/2008 **Last updated:** 20/03/2024
-
-[View](/de/documents/overview/pradaxa-epar-medicine-overview_de.pdf)
-
-eesti (ET) (150.1 KB - PDF)
-
-**First published:** 09/04/2008 **Last updated:** 20/03/2024
-
-[View](/et/documents/overview/pradaxa-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (179.03 KB - PDF)
-
-**First published:** 09/04/2008 **Last updated:** 20/03/2024
-
-[View](/el/documents/overview/pradaxa-epar-medicine-overview_el.pdf)
-
-français (FR) (155.69 KB - PDF)
-
-**First published:** 09/04/2008 **Last updated:** 20/03/2024
-
-[View](/fr/documents/overview/pradaxa-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (178.85 KB - PDF)
-
-**First published:** 09/04/2008 **Last updated:** 20/03/2024
-
-[View](/hr/documents/overview/pradaxa-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (153.12 KB - PDF)
-
-**First published:** 09/04/2008 **Last updated:** 20/03/2024
-
-[View](/it/documents/overview/pradaxa-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (184.57 KB - PDF)
-
-**First published:** 09/04/2008 **Last updated:** 20/03/2024
-
-[View](/lv/documents/overview/pradaxa-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (179.12 KB - PDF)
-
-**First published:** 09/04/2008 **Last updated:** 20/03/2024
-
-[View](/lt/documents/overview/pradaxa-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (180.5 KB - PDF)
-
-**First published:** 09/04/2008 **Last updated:** 20/03/2024
-
-[View](/hu/documents/overview/pradaxa-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (181.96 KB - PDF)
-
-**First published:** 09/04/2008 **Last updated:** 20/03/2024
-
-[View](/mt/documents/overview/pradaxa-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (153.63 KB - PDF)
-
-**First published:** 09/04/2008 **Last updated:** 20/03/2024
-
-[View](/nl/documents/overview/pradaxa-epar-medicine-overview_nl.pdf)
-
-polski (PL) (178.72 KB - PDF)
-
-**First published:** 09/04/2008 **Last updated:** 20/03/2024
-
-[View](/pl/documents/overview/pradaxa-epar-medicine-overview_pl.pdf)
-
-português (PT) (154.26 KB - PDF)
-
-**First published:** 09/04/2008 **Last updated:** 20/03/2024
-
-[View](/pt/documents/overview/pradaxa-epar-medicine-overview_pt.pdf)
-
-română (RO) (177.59 KB - PDF)
-
-**First published:** 09/04/2008 **Last updated:** 20/03/2024
-
-[View](/ro/documents/overview/pradaxa-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (178.57 KB - PDF)
-
-**First published:** 09/04/2008 **Last updated:** 20/03/2024
-
-[View](/sk/documents/overview/pradaxa-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (177.3 KB - PDF)
-
-**First published:** 09/04/2008 **Last updated:** 20/03/2024
-
-[View](/sl/documents/overview/pradaxa-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (150.85 KB - PDF)
-
-**First published:** 09/04/2008 **Last updated:** 20/03/2024
-
-[View](/fi/documents/overview/pradaxa-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (152.11 KB - PDF)
-
-**First published:** 09/04/2008 **Last updated:** 20/03/2024
-
-[View](/sv/documents/overview/pradaxa-epar-medicine-overview_sv.pdf)
-
-Pradaxa : EPAR - Risk management plan
-
-English (EN) (2.73 MB - PDF)
-
-**First published:** 22/03/2023 **Last updated:** 16/12/2025
-
-[View](/en/documents/rmp/pradaxa-epar-risk-management-plan_en.pdf)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/pradaxa-epar-medicine-overview_bg.pdf) (bg) (PDF - 180.13 KB) **First published:** 09/04/2008 **Last updated:** 20/03/2024
+- [español Opens in a new window](/es/documents/overview/pradaxa-epar-medicine-overview_es.pdf) (es) (PDF - 153.5 KB) **First published:** 09/04/2008 **Last updated:** 20/03/2024
+- [čeština Opens in a new window](/cs/documents/overview/pradaxa-epar-medicine-overview_cs.pdf) (cs) (PDF - 178.92 KB) **First published:** 09/04/2008 **Last updated:** 20/03/2024
+- [dansk Opens in a new window](/da/documents/overview/pradaxa-epar-medicine-overview_da.pdf) (da) (PDF - 151.91 KB) **First published:** 09/04/2008 **Last updated:** 20/03/2024
+- [Deutsch Opens in a new window](/de/documents/overview/pradaxa-epar-medicine-overview_de.pdf) (de) (PDF - 158.07 KB) **First published:** 09/04/2008 **Last updated:** 20/03/2024
+- [eesti Opens in a new window](/et/documents/overview/pradaxa-epar-medicine-overview_et.pdf) (et) (PDF - 150.1 KB) **First published:** 09/04/2008 **Last updated:** 20/03/2024
+- [ελληνικά Opens in a new window](/el/documents/overview/pradaxa-epar-medicine-overview_el.pdf) (el) (PDF - 179.03 KB) **First published:** 09/04/2008 **Last updated:** 20/03/2024
+- [français Opens in a new window](/fr/documents/overview/pradaxa-epar-medicine-overview_fr.pdf) (fr) (PDF - 155.69 KB) **First published:** 09/04/2008 **Last updated:** 20/03/2024
+- [hrvatski Opens in a new window](/hr/documents/overview/pradaxa-epar-medicine-overview_hr.pdf) (hr) (PDF - 178.85 KB) **First published:** 09/04/2008 **Last updated:** 20/03/2024
+- [italiano Opens in a new window](/it/documents/overview/pradaxa-epar-medicine-overview_it.pdf) (it) (PDF - 153.12 KB) **First published:** 09/04/2008 **Last updated:** 20/03/2024
+- [latviešu Opens in a new window](/lv/documents/overview/pradaxa-epar-medicine-overview_lv.pdf) (lv) (PDF - 184.57 KB) **First published:** 09/04/2008 **Last updated:** 20/03/2024
+- [lietuvių Opens in a new window](/lt/documents/overview/pradaxa-epar-medicine-overview_lt.pdf) (lt) (PDF - 179.12 KB) **First published:** 09/04/2008 **Last updated:** 20/03/2024
+- [magyar Opens in a new window](/hu/documents/overview/pradaxa-epar-medicine-overview_hu.pdf) (hu) (PDF - 180.5 KB) **First published:** 09/04/2008 **Last updated:** 20/03/2024
+- [Malti Opens in a new window](/mt/documents/overview/pradaxa-epar-medicine-overview_mt.pdf) (mt) (PDF - 181.96 KB) **First published:** 09/04/2008 **Last updated:** 20/03/2024
+- [Nederlands Opens in a new window](/nl/documents/overview/pradaxa-epar-medicine-overview_nl.pdf) (nl) (PDF - 153.63 KB) **First published:** 09/04/2008 **Last updated:** 20/03/2024
+- [polski Opens in a new window](/pl/documents/overview/pradaxa-epar-medicine-overview_pl.pdf) (pl) (PDF - 178.72 KB) **First published:** 09/04/2008 **Last updated:** 20/03/2024
+- [português Opens in a new window](/pt/documents/overview/pradaxa-epar-medicine-overview_pt.pdf) (pt) (PDF - 154.26 KB) **First published:** 09/04/2008 **Last updated:** 20/03/2024
+- [română Opens in a new window](/ro/documents/overview/pradaxa-epar-medicine-overview_ro.pdf) (ro) (PDF - 177.59 KB) **First published:** 09/04/2008 **Last updated:** 20/03/2024
+- [slovenčina Opens in a new window](/sk/documents/overview/pradaxa-epar-medicine-overview_sk.pdf) (sk) (PDF - 178.57 KB) **First published:** 09/04/2008 **Last updated:** 20/03/2024
+- [slovenščina Opens in a new window](/sl/documents/overview/pradaxa-epar-medicine-overview_sl.pdf) (sl) (PDF - 177.3 KB) **First published:** 09/04/2008 **Last updated:** 20/03/2024
+- [suomi Opens in a new window](/fi/documents/overview/pradaxa-epar-medicine-overview_fi.pdf) (fi) (PDF - 150.85 KB) **First published:** 09/04/2008 **Last updated:** 20/03/2024
+- [svenska Opens in a new window](/sv/documents/overview/pradaxa-epar-medicine-overview_sv.pdf) (sv) (PDF - 152.11 KB) **First published:** 09/04/2008 **Last updated:** 20/03/2024
+
+Available translations: (22)
+
+##### Pradaxa : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/pradaxa-epar-risk-management-plan_en.pdf) (en) (PDF - 2.59 MB)
+
+**First published:** 22/03/2023 **Last updated:** 04/12/2026
 
 ## Product information
 
-Pradaxa : EPAR - Product Information
+##### Pradaxa : EPAR - Product Information
 
-English (EN) (1.43 MB - PDF)
-
-**First published:** 15/12/2009 **Last updated:** 28/10/2026
-
-[View](/en/documents/product-information/pradaxa-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-323)
-
-български (BG) (2.16 MB - PDF)
+[English Opens in a new window](/en/documents/product-information/pradaxa-epar-product-information_en.pdf) (en) (PDF - 1.43 MB)
 
 **First published:** 15/12/2009 **Last updated:** 28/10/2026
 
-[View](/bg/documents/product-information/pradaxa-epar-product-information_bg.pdf)
-
-español (ES) (2.01 MB - PDF)
-
-**First published:** 15/12/2009 **Last updated:** 28/10/2026
-
-[View](/es/documents/product-information/pradaxa-epar-product-information_es.pdf)
-
-čeština (CS) (2.46 MB - PDF)
-
-**First published:** 15/12/2009 **Last updated:** 28/10/2026
-
-[View](/cs/documents/product-information/pradaxa-epar-product-information_cs.pdf)
-
-dansk (DA) (2.11 MB - PDF)
-
-**First published:** 15/12/2009 **Last updated:** 28/10/2026
-
-[View](/da/documents/product-information/pradaxa-epar-product-information_da.pdf)
-
-Deutsch (DE) (2.16 MB - PDF)
-
-**First published:** 15/12/2009 **Last updated:** 28/10/2026
-
-[View](/de/documents/product-information/pradaxa-epar-product-information_de.pdf)
-
-eesti (ET) (2.05 MB - PDF)
-
-**First published:** 15/12/2009 **Last updated:** 28/10/2026
-
-[View](/et/documents/product-information/pradaxa-epar-product-information_et.pdf)
-
-ελληνικά (EL) (2.28 MB - PDF)
-
-**First published:** 15/12/2009 **Last updated:** 28/10/2026
-
-[View](/el/documents/product-information/pradaxa-epar-product-information_el.pdf)
-
-français (FR) (1.88 MB - PDF)
-
-**First published:** 15/12/2009 **Last updated:** 28/10/2026
-
-[View](/fr/documents/product-information/pradaxa-epar-product-information_fr.pdf)
-
-hrvatski (HR) (2.2 MB - PDF)
-
-**First published:** 15/12/2009 **Last updated:** 28/10/2026
-
-[View](/hr/documents/product-information/pradaxa-epar-product-information_hr.pdf)
-
-italiano (IT) (2.15 MB - PDF)
-
-**First published:** 15/12/2009 **Last updated:** 28/10/2026
-
-[View](/it/documents/product-information/pradaxa-epar-product-information_it.pdf)
-
-latviešu (LV) (2.21 MB - PDF)
-
-**First published:** 15/12/2009 **Last updated:** 28/10/2026
-
-[View](/lv/documents/product-information/pradaxa-epar-product-information_lv.pdf)
-
-lietuvių (LT) (2.26 MB - PDF)
-
-**First published:** 15/12/2009 **Last updated:** 28/10/2026
-
-[View](/lt/documents/product-information/pradaxa-epar-product-information_lt.pdf)
-
-magyar (HU) (2.44 MB - PDF)
-
-**First published:** 15/12/2009 **Last updated:** 28/10/2026
-
-[View](/hu/documents/product-information/pradaxa-epar-product-information_hu.pdf)
-
-Malti (MT) (2.7 MB - PDF)
-
-**First published:** 15/12/2009 **Last updated:** 28/10/2026
-
-[View](/mt/documents/product-information/pradaxa-epar-product-information_mt.pdf)
-
-Nederlands (NL) (2.19 MB - PDF)
-
-**First published:** 15/12/2009 **Last updated:** 28/10/2026
-
-[View](/nl/documents/product-information/pradaxa-epar-product-information_nl.pdf)
-
-polski (PL) (2.45 MB - PDF)
-
-**First published:** 15/12/2009 **Last updated:** 28/10/2026
-
-[View](/pl/documents/product-information/pradaxa-epar-product-information_pl.pdf)
-
-português (PT) (2.1 MB - PDF)
-
-**First published:** 15/12/2009 **Last updated:** 28/10/2026
-
-[View](/pt/documents/product-information/pradaxa-epar-product-information_pt.pdf)
-
-română (RO) (2.24 MB - PDF)
-
-**First published:** 15/12/2009 **Last updated:** 28/10/2026
-
-[View](/ro/documents/product-information/pradaxa-epar-product-information_ro.pdf)
-
-slovenčina (SK) (2.5 MB - PDF)
-
-**First published:** 15/12/2009 **Last updated:** 28/10/2026
-
-[View](/sk/documents/product-information/pradaxa-epar-product-information_sk.pdf)
-
-slovenščina (SL) (2.23 MB - PDF)
-
-**First published:** 15/12/2009 **Last updated:** 28/10/2026
-
-[View](/sl/documents/product-information/pradaxa-epar-product-information_sl.pdf)
-
-suomi (FI) (2.08 MB - PDF)
-
-**First published:** 15/12/2009 **Last updated:** 28/10/2026
-
-[View](/fi/documents/product-information/pradaxa-epar-product-information_fi.pdf)
-
-svenska (SV) (1.99 MB - PDF)
-
-**First published:** 15/12/2009 **Last updated:** 28/10/2026
-
-[View](/sv/documents/product-information/pradaxa-epar-product-information_sv.pdf)
-
-Íslenska (IS) (2.01 MB - PDF)
-
-**First published:** 15/12/2009 **Last updated:** 28/10/2026
-
-[View](/is/documents/product-information/pradaxa-epar-product-information_is.pdf)
-
-norsk (NO) (2.04 MB - PDF)
-
-**First published:** 15/12/2009 **Last updated:** 28/10/2026
-
-[View](/no/documents/product-information/pradaxa-epar-product-information_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/pradaxa-epar-product-information_bg.pdf) (bg) (PDF - 2.16 MB) **First published:** 15/12/2009 **Last updated:** 28/10/2026
+- [español Opens in a new window](/es/documents/product-information/pradaxa-epar-product-information_es.pdf) (es) (PDF - 2.01 MB) **First published:** 15/12/2009 **Last updated:** 28/10/2026
+- [čeština Opens in a new window](/cs/documents/product-information/pradaxa-epar-product-information_cs.pdf) (cs) (PDF - 2.46 MB) **First published:** 15/12/2009 **Last updated:** 28/10/2026
+- [dansk Opens in a new window](/da/documents/product-information/pradaxa-epar-product-information_da.pdf) (da) (PDF - 2.11 MB) **First published:** 15/12/2009 **Last updated:** 28/10/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/pradaxa-epar-product-information_de.pdf) (de) (PDF - 2.16 MB) **First published:** 15/12/2009 **Last updated:** 28/10/2026
+- [eesti Opens in a new window](/et/documents/product-information/pradaxa-epar-product-information_et.pdf) (et) (PDF - 2.05 MB) **First published:** 15/12/2009 **Last updated:** 28/10/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/pradaxa-epar-product-information_el.pdf) (el) (PDF - 2.28 MB) **First published:** 15/12/2009 **Last updated:** 28/10/2026
+- [français Opens in a new window](/fr/documents/product-information/pradaxa-epar-product-information_fr.pdf) (fr) (PDF - 1.88 MB) **First published:** 15/12/2009 **Last updated:** 28/10/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/pradaxa-epar-product-information_hr.pdf) (hr) (PDF - 2.2 MB) **First published:** 15/12/2009 **Last updated:** 28/10/2026
+- [italiano Opens in a new window](/it/documents/product-information/pradaxa-epar-product-information_it.pdf) (it) (PDF - 2.15 MB) **First published:** 15/12/2009 **Last updated:** 28/10/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/pradaxa-epar-product-information_lv.pdf) (lv) (PDF - 2.21 MB) **First published:** 15/12/2009 **Last updated:** 28/10/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/pradaxa-epar-product-information_lt.pdf) (lt) (PDF - 2.26 MB) **First published:** 15/12/2009 **Last updated:** 28/10/2026
+- [magyar Opens in a new window](/hu/documents/product-information/pradaxa-epar-product-information_hu.pdf) (hu) (PDF - 2.44 MB) **First published:** 15/12/2009 **Last updated:** 28/10/2026
+- [Malti Opens in a new window](/mt/documents/product-information/pradaxa-epar-product-information_mt.pdf) (mt) (PDF - 2.7 MB) **First published:** 15/12/2009 **Last updated:** 28/10/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/pradaxa-epar-product-information_nl.pdf) (nl) (PDF - 2.19 MB) **First published:** 15/12/2009 **Last updated:** 28/10/2026
+- [polski Opens in a new window](/pl/documents/product-information/pradaxa-epar-product-information_pl.pdf) (pl) (PDF - 2.45 MB) **First published:** 15/12/2009 **Last updated:** 28/10/2026
+- [português Opens in a new window](/pt/documents/product-information/pradaxa-epar-product-information_pt.pdf) (pt) (PDF - 2.1 MB) **First published:** 15/12/2009 **Last updated:** 28/10/2026
+- [română Opens in a new window](/ro/documents/product-information/pradaxa-epar-product-information_ro.pdf) (ro) (PDF - 2.24 MB) **First published:** 15/12/2009 **Last updated:** 28/10/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/pradaxa-epar-product-information_sk.pdf) (sk) (PDF - 2.5 MB) **First published:** 15/12/2009 **Last updated:** 28/10/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/pradaxa-epar-product-information_sl.pdf) (sl) (PDF - 2.23 MB) **First published:** 15/12/2009 **Last updated:** 28/10/2026
+- [suomi Opens in a new window](/fi/documents/product-information/pradaxa-epar-product-information_fi.pdf) (fi) (PDF - 2.08 MB) **First published:** 15/12/2009 **Last updated:** 28/10/2026
+- [svenska Opens in a new window](/sv/documents/product-information/pradaxa-epar-product-information_sv.pdf) (sv) (PDF - 1.99 MB) **First published:** 15/12/2009 **Last updated:** 28/10/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/pradaxa-epar-product-information_is.pdf) (is) (PDF - 2.01 MB) **First published:** 15/12/2009 **Last updated:** 28/10/2026
+- [norsk Opens in a new window](/no/documents/product-information/pradaxa-epar-product-information_no.pdf) (no) (PDF - 2.04 MB) **First published:** 15/12/2009 **Last updated:** 28/10/2026
+
+Available translations: (24)
 
 **Latest procedure affecting product information:**VR/0000347421
 
@@ -464,307 +234,74 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Pradaxa : EPAR - All Authorised presentations
+##### Pradaxa : EPAR - All Authorised presentations
 
-English (EN) (46.68 KB - PDF)
-
-**First published:** 23/04/2008 **Last updated:** 28/10/2026
-
-[View](/en/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-855)
-
-български (BG) (70.2 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_en.pdf) (en) (PDF - 46.68 KB)
 
 **First published:** 23/04/2008 **Last updated:** 28/10/2026
 
-[View](/bg/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (52.64 KB - PDF)
-
-**First published:** 23/04/2008 **Last updated:** 28/10/2026
-
-[View](/es/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (62.59 KB - PDF)
-
-**First published:** 23/04/2008 **Last updated:** 28/10/2026
-
-[View](/cs/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (60.11 KB - PDF)
-
-**First published:** 23/04/2008 **Last updated:** 28/10/2026
-
-[View](/da/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (64.24 KB - PDF)
-
-**First published:** 23/04/2008 **Last updated:** 28/10/2026
-
-[View](/de/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (59.06 KB - PDF)
-
-**First published:** 23/04/2008 **Last updated:** 28/10/2026
-
-[View](/et/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (52.93 KB - PDF)
-
-**First published:** 23/04/2008 **Last updated:** 28/10/2026
-
-[View](/el/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (60.99 KB - PDF)
-
-**First published:** 23/04/2008 **Last updated:** 28/10/2026
-
-[View](/fr/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (60.47 KB - PDF)
-
-**First published:** 23/04/2008 **Last updated:** 28/10/2026
-
-[View](/hr/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (59.82 KB - PDF)
-
-**First published:** 23/04/2008 **Last updated:** 28/10/2026
-
-[View](/it/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (62.7 KB - PDF)
-
-**First published:** 23/04/2008 **Last updated:** 28/10/2026
-
-[View](/lv/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (62.39 KB - PDF)
-
-**First published:** 23/04/2008 **Last updated:** 28/10/2026
-
-[View](/lt/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (66.92 KB - PDF)
-
-**First published:** 23/04/2008 **Last updated:** 28/10/2026
-
-[View](/hu/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (64.16 KB - PDF)
-
-**First published:** 23/04/2008 **Last updated:** 28/10/2026
-
-[View](/mt/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (59.19 KB - PDF)
-
-**First published:** 23/04/2008 **Last updated:** 28/10/2026
-
-[View](/nl/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (64.12 KB - PDF)
-
-**First published:** 23/04/2008 **Last updated:** 28/10/2026
-
-[View](/pl/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (60 KB - PDF)
-
-**First published:** 23/04/2008 **Last updated:** 28/10/2026
-
-[View](/pt/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (65.72 KB - PDF)
-
-**First published:** 23/04/2008 **Last updated:** 28/10/2026
-
-[View](/ro/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (62.23 KB - PDF)
-
-**First published:** 23/04/2008 **Last updated:** 28/10/2026
-
-[View](/sk/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (62.01 KB - PDF)
-
-**First published:** 23/04/2008 **Last updated:** 28/10/2026
-
-[View](/sl/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (57.57 KB - PDF)
-
-**First published:** 23/04/2008 **Last updated:** 28/10/2026
-
-[View](/fi/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (74.7 KB - PDF)
-
-**First published:** 23/04/2008 **Last updated:** 28/10/2026
-
-[View](/sv/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (58.25 KB - PDF)
-
-**First published:** 23/04/2008 **Last updated:** 28/10/2026
-
-[View](/is/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (55.38 KB - PDF)
-
-**First published:** 23/04/2008 **Last updated:** 28/10/2026
-
-[View](/no/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_no.pdf)
-
-Pradaxa : EPAR - Conditions imposed on member states for safe and effective use
-
-English (EN) (116.82 KB - PDF)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 70.2 KB) **First published:** 23/04/2008 **Last updated:** 28/10/2026
+- [español Opens in a new window](/es/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_es.pdf) (es) (PDF - 52.64 KB) **First published:** 23/04/2008 **Last updated:** 28/10/2026
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 62.59 KB) **First published:** 23/04/2008 **Last updated:** 28/10/2026
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_da.pdf) (da) (PDF - 60.11 KB) **First published:** 23/04/2008 **Last updated:** 28/10/2026
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_de.pdf) (de) (PDF - 64.24 KB) **First published:** 23/04/2008 **Last updated:** 28/10/2026
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_et.pdf) (et) (PDF - 59.06 KB) **First published:** 23/04/2008 **Last updated:** 28/10/2026
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_el.pdf) (el) (PDF - 52.93 KB) **First published:** 23/04/2008 **Last updated:** 28/10/2026
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 60.99 KB) **First published:** 23/04/2008 **Last updated:** 28/10/2026
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 60.47 KB) **First published:** 23/04/2008 **Last updated:** 28/10/2026
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_it.pdf) (it) (PDF - 59.82 KB) **First published:** 23/04/2008 **Last updated:** 28/10/2026
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 62.7 KB) **First published:** 23/04/2008 **Last updated:** 28/10/2026
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 62.39 KB) **First published:** 23/04/2008 **Last updated:** 28/10/2026
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 66.92 KB) **First published:** 23/04/2008 **Last updated:** 28/10/2026
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 64.16 KB) **First published:** 23/04/2008 **Last updated:** 28/10/2026
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 59.19 KB) **First published:** 23/04/2008 **Last updated:** 28/10/2026
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 64.12 KB) **First published:** 23/04/2008 **Last updated:** 28/10/2026
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 60 KB) **First published:** 23/04/2008 **Last updated:** 28/10/2026
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 65.72 KB) **First published:** 23/04/2008 **Last updated:** 28/10/2026
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 62.23 KB) **First published:** 23/04/2008 **Last updated:** 28/10/2026
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 62.01 KB) **First published:** 23/04/2008 **Last updated:** 28/10/2026
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 57.57 KB) **First published:** 23/04/2008 **Last updated:** 28/10/2026
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 74.7 KB) **First published:** 23/04/2008 **Last updated:** 28/10/2026
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_is.pdf) (is) (PDF - 58.25 KB) **First published:** 23/04/2008 **Last updated:** 28/10/2026
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/pradaxa-epar-all-authorised-presentations_no.pdf) (no) (PDF - 55.38 KB) **First published:** 23/04/2008 **Last updated:** 28/10/2026
+
+Available translations: (24)
+
+##### Pradaxa : EPAR - Conditions imposed on member states for safe and effective use
+
+[English Opens in a new window](/en/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-effective-use_en.pdf) (en) (PDF - 116.82 KB)
 
 **First published:** 23/08/2011 **Last updated:** 04/09/2012
 
-[View](/en/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-effective-use_en.pdf)
-
-[Other languages (23)](#file-language-dropdown-84)
-
-български (BG) (149.41 KB - PDF)
-
-**First published:** 23/08/2011 **Last updated:** 04/09/2012
-
-[View](/bg/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_bg.pdf)
-
-español (ES) (120.39 KB - PDF)
-
-**First published:** 23/08/2011 **Last updated:** 04/09/2012
-
-[View](/es/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_es.pdf)
-
-čeština (CS) (161.6 KB - PDF)
-
-**First published:** 23/08/2011 **Last updated:** 04/09/2012
-
-[View](/cs/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_cs.pdf)
-
-dansk (DA) (126.12 KB - PDF)
-
-**First published:** 23/08/2011 **Last updated:** 04/09/2012
-
-[View](/da/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_da.pdf)
-
-Deutsch (DE) (33.95 KB - PDF)
-
-**First published:** 23/08/2011 **Last updated:** 04/09/2012
-
-[View](/de/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_de.pdf)
-
-eesti (ET) (32.46 KB - PDF)
-
-**First published:** 23/08/2011 **Last updated:** 04/09/2012
-
-[View](/et/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_et.pdf)
-
-ελληνικά (EL) (52.92 KB - PDF)
-
-**First published:** 23/08/2011 **Last updated:** 04/09/2012
-
-[View](/el/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_el.pdf)
-
-français (FR) (40.72 KB - PDF)
-
-**First published:** 23/08/2011 **Last updated:** 04/09/2012
-
-[View](/fr/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_fr.pdf)
-
-italiano (IT) (33.38 KB - PDF)
-
-**First published:** 23/08/2011 **Last updated:** 04/09/2012
-
-[View](/it/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_it.pdf)
-
-latviešu (LV) (65.13 KB - PDF)
-
-**First published:** 23/08/2011 **Last updated:** 04/09/2012
-
-[View](/lv/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_lv.pdf)
-
-lietuvių (LT) (68.11 KB - PDF)
-
-**First published:** 23/08/2011 **Last updated:** 04/09/2012
-
-[View](/lt/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_lt.pdf)
-
-magyar (HU) (95.09 KB - PDF)
-
-**First published:** 23/08/2011 **Last updated:** 04/09/2012
-
-[View](/hu/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_hu.pdf)
-
-Malti (MT) (283.17 KB - PDF)
-
-**First published:** 23/08/2011 **Last updated:** 04/09/2012
-
-[View](/mt/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_mt.pdf)
-
-Nederlands (NL) (128.37 KB - PDF)
-
-**First published:** 23/08/2011 **Last updated:** 04/09/2012
-
-[View](/nl/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_nl.pdf)
-
-polski (PL) (161.72 KB - PDF)
-
-**First published:** 23/08/2011 **Last updated:** 04/09/2012
-
-[View](/pl/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_pl.pdf)
-
-português (PT) (127.65 KB - PDF)
-
-**First published:** 23/08/2011 **Last updated:** 04/09/2012
-
-[View](/pt/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_pt.pdf)
-
-română (RO) (79.63 KB - PDF)
-
-**First published:** 23/08/2011 **Last updated:** 04/09/2012
-
-[View](/ro/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_ro.pdf)
-
-slovenčina (SK) (55.08 KB - PDF)
-
-**First published:** 23/08/2011 **Last updated:** 04/09/2012
-
-[View](/sk/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_sk.pdf)
-
-slovenščina (SL) (73.79 KB - PDF)
-
-**First published:** 23/08/2011 **Last updated:** 04/09/2012
-
-[View](/sl/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_sl.pdf)
-
-suomi (FI) (32.24 KB - PDF)
-
-**First published:** 23/08/2011 **Last updated:** 04/09/2012
-
-[View](/fi/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_fi.pdf)
-
-svenska (SV) (25.86 KB - PDF)
-
-**First published:** 23/08/2011 **Last updated:** 04/09/2012
-
-[View](/sv/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_sv.pdf)
-
-Íslenska (IS) (158.99 KB - PDF)
-
-**First published:** 23/08/2011 **Last updated:** 04/09/2012
-
-[View](/is/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_is.pdf)
-
-norsk (NO) (73.65 KB - PDF)
-
-**First published:** 23/08/2011 **Last updated:** 04/09/2012
-
-[View](/no/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_no.pdf)
+Available translations: (23)
+
+- [български Opens in a new window](/bg/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_bg.pdf) (bg) (PDF - 149.41 KB) **First published:** 23/08/2011 **Last updated:** 04/09/2012
+- [español Opens in a new window](/es/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_es.pdf) (es) (PDF - 120.39 KB) **First published:** 23/08/2011 **Last updated:** 04/09/2012
+- [čeština Opens in a new window](/cs/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_cs.pdf) (cs) (PDF - 161.6 KB) **First published:** 23/08/2011 **Last updated:** 04/09/2012
+- [dansk Opens in a new window](/da/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_da.pdf) (da) (PDF - 126.12 KB) **First published:** 23/08/2011 **Last updated:** 04/09/2012
+- [Deutsch Opens in a new window](/de/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_de.pdf) (de) (PDF - 33.95 KB) **First published:** 23/08/2011 **Last updated:** 04/09/2012
+- [eesti Opens in a new window](/et/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_et.pdf) (et) (PDF - 32.46 KB) **First published:** 23/08/2011 **Last updated:** 04/09/2012
+- [ελληνικά Opens in a new window](/el/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_el.pdf) (el) (PDF - 52.92 KB) **First published:** 23/08/2011 **Last updated:** 04/09/2012
+- [français Opens in a new window](/fr/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_fr.pdf) (fr) (PDF - 40.72 KB) **First published:** 23/08/2011 **Last updated:** 04/09/2012
+- [italiano Opens in a new window](/it/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_it.pdf) (it) (PDF - 33.38 KB) **First published:** 23/08/2011 **Last updated:** 04/09/2012
+- [latviešu Opens in a new window](/lv/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_lv.pdf) (lv) (PDF - 65.13 KB) **First published:** 23/08/2011 **Last updated:** 04/09/2012
+- [lietuvių Opens in a new window](/lt/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_lt.pdf) (lt) (PDF - 68.11 KB) **First published:** 23/08/2011 **Last updated:** 04/09/2012
+- [magyar Opens in a new window](/hu/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_hu.pdf) (hu) (PDF - 95.09 KB) **First published:** 23/08/2011 **Last updated:** 04/09/2012
+- [Malti Opens in a new window](/mt/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_mt.pdf) (mt) (PDF - 283.17 KB) **First published:** 23/08/2011 **Last updated:** 04/09/2012
+- [Nederlands Opens in a new window](/nl/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_nl.pdf) (nl) (PDF - 128.37 KB) **First published:** 23/08/2011 **Last updated:** 04/09/2012
+- [polski Opens in a new window](/pl/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_pl.pdf) (pl) (PDF - 161.72 KB) **First published:** 23/08/2011 **Last updated:** 04/09/2012
+- [português Opens in a new window](/pt/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_pt.pdf) (pt) (PDF - 127.65 KB) **First published:** 23/08/2011 **Last updated:** 04/09/2012
+- [română Opens in a new window](/ro/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_ro.pdf) (ro) (PDF - 79.63 KB) **First published:** 23/08/2011 **Last updated:** 04/09/2012
+- [slovenčina Opens in a new window](/sk/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_sk.pdf) (sk) (PDF - 55.08 KB) **First published:** 23/08/2011 **Last updated:** 04/09/2012
+- [slovenščina Opens in a new window](/sl/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_sl.pdf) (sl) (PDF - 73.79 KB) **First published:** 23/08/2011 **Last updated:** 04/09/2012
+- [suomi Opens in a new window](/fi/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_fi.pdf) (fi) (PDF - 32.24 KB) **First published:** 23/08/2011 **Last updated:** 04/09/2012
+- [svenska Opens in a new window](/sv/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_sv.pdf) (sv) (PDF - 25.86 KB) **First published:** 23/08/2011 **Last updated:** 04/09/2012
+- [Íslenska Opens in a new window](/is/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_is.pdf) (is) (PDF - 158.99 KB) **First published:** 23/08/2011 **Last updated:** 04/09/2012
+- [norsk Opens in a new window](/no/documents/conditions-member-states/pradaxa-epar-conditions-imposed-member-states-safe-and-effective-use_no.pdf) (no) (PDF - 73.65 KB) **First published:** 23/08/2011 **Last updated:** 04/09/2012
+
+Available translations: (23)
 
 ## Product details
 
@@ -775,7 +312,7 @@ norsk (NO) (73.65 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - dabigatran etexilate
 - **Therapeutic area (MeSH)**
-        - Arthroplasty, Replacement
+    -   - Arthroplasty, Replacement
         - Venous Thromboembolism
 - **Anatomical therapeutic chemical (ATC) code**
     - B01AE07
@@ -807,11 +344,11 @@ Pradaxa 150 mg
     - EMEA/H/C/000829
 - **Marketing authorisation holder**
     - Boehringer Ingelheim International GmbH D-55216 Ingelheim am Rhein  
-Germany
+    Germany
 - **Marketing authorisation issued**
     - 17/03/2008
 - **Revision**
-    - 47
+    - 48
 
 ## Assessment history
 
@@ -821,251 +358,241 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Pradaxa : EPAR - Procedural steps taken and scientific information after authorisation
+##### Pradaxa : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (128.12 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/pradaxa-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 128.12 KB)
 
 **First published:** 24/11/2025 **Last updated:** 28/10/2026
 
-[View](/en/documents/procedural-steps-after/pradaxa-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Pradaxa : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Pradaxa : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (384.94 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/pradaxa-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 384.94 KB)
 
 **First published:** 15/12/2009 **Last updated:** 24/11/2025
 
-[View](/en/documents/procedural-steps-after/pradaxa-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
-
-Pradaxa-VR-0000256456 : EPAR - Assessment report - Variation
-
-Adopted Reference Number: EMADOC-1700519818-1955530
-
-English (EN) (516.62 KB - PDF)
-
-**First published:** 13/03/2026
-
-[View](/en/documents/variation-report/pradaxa-vr-0000256456-epar-assessment-report-variation_en.pdf)
-
-CHMP post-authorisation summary of positive opinion for Pradaxa (II-147-G)
-
-Adopted Reference Number: EMA/CHMP/498446/2023
-
-English (EN) (96.41 KB - PDF)
-
-**First published:** 10/11/2023
-
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-pradaxa-ii-147-g_en.pdf)
-
-Pradaxa H-C-829-PSUSA-00000918-202103 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
-
-Adopted Reference Number: EMA/736192/2021
-
-English (EN) (128.59 KB - PDF)
-
-**First published:** 06/01/2022
-
-[View](/en/documents/scientific-conclusion/pradaxa-h-c-829-psusa-00000918-202103-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
-
-Pradaxa-H-C-829-X-0122-G : EPAR - Assessment Report - Extension
-
-Adopted Reference Number: EMA/145360/2021
-
-English (EN) (4.45 MB - PDF)
-
-**First published:** 17/03/2021
-
-[View](/en/documents/variation-report/pradaxa-h-c-829-x-0122-g-epar-assessment-report-extension_en.pdf)
-
-CHMP post-authorisation summary of positive opinion for Pradaxa (X-122-G)
-
-Adopted Reference Number: EMA/CHMP/585170/2020
-
-English (EN) (183.68 KB - PDF)
-
-**First published:** 13/11/2020
-
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-pradaxa-x-122-g_en.pdf)
-
-Pradaxa-H-C-829-P46-046 : EPAR - Assessment Report
-
-Adopted Reference Number: EMA/171046/2017
-
-English (EN) (440.98 KB - PDF)
-
-**First published:** 13/03/2017 **Last updated:** 13/03/2017
-
-[View](/en/documents/variation-report/pradaxa-h-c-829-p46-046-epar-assessment-report_en.pdf)
-
-Pradaxa-H-C-829-P46-045.1 : EPAR - Assessment Report
+##### Pradaxa-VR-0000256456 : EPAR - Assessment report - Variation
 
 Adopted
 
-English (EN) (321.33 KB - PDF)
+**Reference number:**EMADOC-1700519818-1955530
+
+[English Opens in a new window](/en/documents/variation-report/pradaxa-vr-0000256456-epar-assessment-report-variation_en.pdf) (en) (PDF - 516.62 KB)
+
+**First published:** 13/03/2026
+
+##### CHMP post-authorisation summary of positive opinion for Pradaxa (II-147-G)
+
+Adopted
+
+**Reference number:**EMA/CHMP/498446/2023
+
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-pradaxa-ii-147-g_en.pdf) (en) (PDF - 96.41 KB)
+
+**First published:** 10/11/2023
+
+##### Pradaxa H-C-829-PSUSA-00000918-202103 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+
+Adopted
+
+**Reference number:**EMA/736192/2021
+
+[English Opens in a new window](/en/documents/scientific-conclusion/pradaxa-h-c-829-psusa-00000918-202103-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 128.59 KB)
+
+**First published:** 06/01/2022
+
+##### Pradaxa-H-C-829-X-0122-G : EPAR - Assessment Report - Extension
+
+Adopted
+
+**Reference number:**EMA/145360/2021
+
+[English Opens in a new window](/en/documents/variation-report/pradaxa-h-c-829-x-0122-g-epar-assessment-report-extension_en.pdf) (en) (PDF - 4.45 MB)
+
+**First published:** 17/03/2021
+
+##### CHMP post-authorisation summary of positive opinion for Pradaxa (X-122-G)
+
+Adopted
+
+**Reference number:**EMA/CHMP/585170/2020
+
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-pradaxa-x-122-g_en.pdf) (en) (PDF - 183.68 KB)
+
+**First published:** 13/11/2020
+
+##### Pradaxa-H-C-829-P46-046 : EPAR - Assessment Report
+
+Adopted
+
+**Reference number:**EMA/171046/2017
+
+[English Opens in a new window](/en/documents/variation-report/pradaxa-h-c-829-p46-046-epar-assessment-report_en.pdf) (en) (PDF - 440.98 KB)
+
+**First published:** 13/03/2017 **Last updated:** 13/03/2017
+
+##### Pradaxa-H-C-829-P46-045.1 : EPAR - Assessment Report
+
+Adopted
+
+[English Opens in a new window](/en/documents/variation-report/pradaxa-h-c-829-p46-0451-epar-assessment-report_en.pdf) (en) (PDF - 321.33 KB)
 
 **First published:** 10/03/2017 **Last updated:** 10/03/2017
 
-[View](/en/documents/variation-report/pradaxa-h-c-829-p46-0451-epar-assessment-report_en.pdf)
+##### Pradaxa-H-C-829-II-0048-G : EPAR - Assessment Report - Variation
 
-Pradaxa-H-C-829-II-0048-G : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/CHMP/2014
+**Reference number:**EMA/CHMP/2014
 
-English (EN) (5.45 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/pradaxa-h-c-829-ii-0048-g-epar-assessment-report-variation_en.pdf) (en) (PDF - 5.45 MB)
 
 **First published:** 17/07/2014 **Last updated:** 17/07/2014
 
-[View](/en/documents/variation-report/pradaxa-h-c-829-ii-0048-g-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Pradaxa
 
-CHMP post-authorisation summary of positive opinion for Pradaxa
+Adopted
 
-Adopted Reference Number: EMA/252976/2014
+**Reference number:**EMA/252976/2014
 
-English (EN) (97.57 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-pradaxa_en.pdf-4) (en) (PDF - 97.57 KB)
 
 **First published:** 25/04/2014 **Last updated:** 25/04/2014
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-pradaxa_en.pdf-4)
+##### Pradaxa-H-C-829-II-0055 : EPAR - Assessment Report - Variation
 
-Pradaxa-H-C-829-II-0055 : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/784266/2013
+**Reference number:**EMA/784266/2013
 
-English (EN) (137.24 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/pradaxa-h-c-829-ii-0055-epar-assessment-report-variation_en.pdf) (en) (PDF - 137.24 KB)
 
 **First published:** 19/03/2014 **Last updated:** 19/03/2014
 
-[View](/en/documents/variation-report/pradaxa-h-c-829-ii-0055-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Pradaxa
 
-CHMP post-authorisation summary of positive opinion for Pradaxa
+Adopted
 
-Adopted Reference Number: EMA/CHMP/804118/2013
+**Reference number:**EMA/CHMP/804118/2013
 
-English (EN) (66.42 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-pradaxa_en.pdf-2) (en) (PDF - 66.42 KB)
 
 **First published:** 20/12/2013 **Last updated:** 20/12/2013
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-pradaxa_en.pdf-2)
+##### Pradaxa-H-C-829-P46-0033 : EPAR - Assessment Report
 
-Pradaxa-H-C-829-P46-0033 : EPAR - Assessment Report
+Adopted
 
-Adopted Reference Number: EMA/CHMP/653299/2013
+**Reference number:**EMA/CHMP/653299/2013
 
-English (EN) (829.47 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/pradaxa-h-c-829-p46-0033-epar-assessment-report_en.pdf) (en) (PDF - 829.47 KB)
 
 **First published:** 17/12/2013 **Last updated:** 17/12/2013
 
-[View](/en/documents/variation-report/pradaxa-h-c-829-p46-0033-epar-assessment-report_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Pradaxa
 
-CHMP post-authorisation summary of positive opinion for Pradaxa
+Adopted
 
-Adopted Reference Number: EMA/CHMP/719108/2013
+**Reference number:**EMA/CHMP/719108/2013
 
-English (EN) (91.81 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-pradaxa_en.pdf-5) (en) (PDF - 91.81 KB)
 
 **First published:** 22/11/2013 **Last updated:** 22/11/2013
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-pradaxa_en.pdf-5)
+##### Pradaxa H-C-829-PSU-0034 : EPAR - Scientific conclusions and grounds recommending the variation to the terms of the marketing authorisation
 
-Pradaxa H-C-829-PSU-0034 : EPAR - Scientific conclusions and grounds recommending the variation to the terms of the marketing authorisation
+Adopted
 
-Adopted Reference Number: EMA/CHMP/229779/2013
+**Reference number:**EMA/CHMP/229779/2013
 
-English (EN) (72.23 KB - PDF)
-
-**First published:** 05/09/2013 **Last updated:** 05/09/2013
-
-[View](/en/documents/scientific-conclusion/pradaxa-h-c-829-psu-0034-epar-scientific-conclusions-grounds-recommending-variation-terms-marketing-authorisation_en.pdf)
-
-Pradaxa-H-C-829-PSU-0034 : EPAR - Assessment Report - Periodic safety update report
-
-Adopted Reference Number: EMA/PRAC/212356/2013
-
-English (EN) (679.52 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/pradaxa-h-c-829-psu-0034-epar-scientific-conclusions-grounds-recommending-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 72.23 KB)
 
 **First published:** 05/09/2013 **Last updated:** 05/09/2013
 
-[View](/en/documents/variation-report/pradaxa-h-c-829-psu-0034-epar-assessment-report-periodic-safety-update-report_en.pdf)
+##### Pradaxa-H-C-829-PSU-0034 : EPAR - Assessment Report - Periodic safety update report
 
-CHMP post-authorisation summary of positive opinion for Pradaxa
+Adopted
 
-Adopted Reference Number: EMA/CHMP/261823/2013
+**Reference number:**EMA/PRAC/212356/2013
 
-English (EN) (74.03 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/pradaxa-h-c-829-psu-0034-epar-assessment-report-periodic-safety-update-report_en.pdf) (en) (PDF - 679.52 KB)
+
+**First published:** 05/09/2013 **Last updated:** 05/09/2013
+
+##### CHMP post-authorisation summary of positive opinion for Pradaxa
+
+Adopted
+
+**Reference number:**EMA/CHMP/261823/2013
+
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-pradaxa_en.pdf-3) (en) (PDF - 74.03 KB)
 
 **First published:** 26/04/2013 **Last updated:** 26/04/2013
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-pradaxa_en.pdf-3)
+##### CHMP post-authorisation summary of positive opinion for Pradaxa
 
-CHMP post-authorisation summary of positive opinion for Pradaxa
+**Reference number:**EMA/804086/2012
 
-Reference Number: EMA/804086/2012
-
-English (EN) (74.72 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-pradaxa_en.pdf) (en) (PDF - 74.72 KB)
 
 **First published:** 14/12/2012 **Last updated:** 14/12/2012
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-pradaxa_en.pdf)
+##### Pradaxa-H-C-829-II-0031 : EPAR - Assessment Report - Variation
 
-Pradaxa-H-C-829-II-0031 : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/556143/2012
+**Reference number:**EMA/556143/2012
 
-English (EN) (495.65 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/pradaxa-h-c-829-ii-0031-epar-assessment-report-variation_en.pdf) (en) (PDF - 495.65 KB)
 
 **First published:** 04/09/2012 **Last updated:** 04/09/2012
 
-[View](/en/documents/variation-report/pradaxa-h-c-829-ii-0031-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation positive summary of opinion for Pradaxa
 
-CHMP post-authorisation positive summary of opinion for Pradaxa
+Adopted
 
-Adopted Reference Number: EMA/337034/2012
+**Reference number:**EMA/337034/2012
 
-English (EN) (96.42 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-positive-summary-opinion-pradaxa_en.pdf) (en) (PDF - 96.42 KB)
 
 **First published:** 20/07/2012 **Last updated:** 20/07/2012
 
-[View](/en/documents/smop/chmp-post-authorisation-positive-summary-opinion-pradaxa_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Pradaxa
 
-CHMP post-authorisation summary of positive opinion for Pradaxa
+Adopted
 
-Adopted Reference Number: EMA/337053/2012
+**Reference number:**EMA/337053/2012
 
-English (EN) (62.61 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-pradaxa_en.pdf-0) (en) (PDF - 62.61 KB)
 
 **First published:** 25/05/2012 **Last updated:** 04/06/2012
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-pradaxa_en.pdf-0)
+##### Pradaxa-H-C-829-X-13 : EPAR - Assessment Report - Extension
 
-Pradaxa-H-C-829-X-13 : EPAR - Assessment Report - Extension
+Adopted
 
-Adopted Reference Number: EMA/CHMP/203468/2011
+**Reference number:**EMA/CHMP/203468/2011
 
-English (EN) (1.07 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/pradaxa-h-c-829-x-13-epar-assessment-report-extension_en.pdf) (en) (PDF - 1.07 MB)
 
 **First published:** 23/08/2011 **Last updated:** 23/08/2011
 
-[View](/en/documents/variation-report/pradaxa-h-c-829-x-13-epar-assessment-report-extension_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Pradaxa
 
-CHMP post-authorisation summary of positive opinion for Pradaxa
+Adopted
 
-Adopted Reference Number: EMA/CHMP/304146/2011
+**Reference number:**EMA/CHMP/304146/2011
 
-English (EN) (78.77 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-pradaxa_en.pdf-1) (en) (PDF - 78.77 KB)
 
 **First published:** 15/04/2011 **Last updated:** 15/04/2011
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-pradaxa_en.pdf-1)
-
 ### Initial marketing authorisation documents
 
-Pradaxa : EPAR - Public assessment report
+##### Pradaxa : EPAR - Public assessment report
 
-English (EN) (274.66 KB - PDF)
+[English Opens in a new window](/en/documents/assessment-report/pradaxa-epar-public-assessment-report_en.pdf) (en) (PDF - 274.66 KB)
 
 **First published:** 23/04/2008 **Last updated:** 23/04/2008
-
-[View](/en/documents/assessment-report/pradaxa-epar-public-assessment-report_en.pdf)
 
 ## News on Pradaxa
 
@@ -1121,189 +648,64 @@ English (EN) (274.66 KB - PDF)
 
 The approved product information for this medicine is available below showing the changes since the previous procedure affecting the product information. The same document without tracked changes is above under 'Product information'.
 
-Pradaxa : EPAR - Product information - tracked changes
+##### Pradaxa : EPAR - Product information - tracked changes
 
-English (EN) (863.89 KB - DOCX)
-
-**First published:** 24/11/2025 **Last updated:** 28/10/2026
-
-[View](/en/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_en.docx)
-
-[Other languages (24)](#file-language-dropdown-919)
-
-български (BG) (776.25 KB - DOCX)
+[English Opens in a new window](/en/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_en.docx) (en) (DOCX - 863.89 KB)
 
 **First published:** 24/11/2025 **Last updated:** 28/10/2026
 
-[View](/bg/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_bg.docx)
-
-español (ES) (717 KB - DOCX)
-
-**First published:** 24/11/2025 **Last updated:** 28/10/2026
-
-[View](/es/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_es.docx)
-
-čeština (CS) (799.61 KB - DOCX)
-
-**First published:** 24/11/2025 **Last updated:** 28/10/2026
-
-[View](/cs/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_cs.docx)
-
-dansk (DA) (658.46 KB - DOCX)
-
-**First published:** 24/11/2025 **Last updated:** 28/10/2026
-
-[View](/da/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_da.docx)
-
-Deutsch (DE) (805.24 KB - DOCX)
-
-**First published:** 24/11/2025 **Last updated:** 28/10/2026
-
-[View](/de/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_de.docx)
-
-eesti (ET) (771.58 KB - DOCX)
-
-**First published:** 24/11/2025 **Last updated:** 28/10/2026
-
-[View](/et/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_et.docx)
-
-ελληνικά (EL) (711.04 KB - DOCX)
-
-**First published:** 24/11/2025 **Last updated:** 28/10/2026
-
-[View](/el/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_el.docx)
-
-français (FR) (797.31 KB - DOCX)
-
-**First published:** 24/11/2025 **Last updated:** 28/10/2026
-
-[View](/fr/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_fr.docx)
-
-hrvatski (HR) (695.19 KB - DOCX)
-
-**First published:** 24/11/2025 **Last updated:** 28/10/2026
-
-[View](/hr/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_hr.docx)
-
-italiano (IT) (682.23 KB - DOCX)
-
-**First published:** 24/11/2025 **Last updated:** 28/10/2026
-
-[View](/it/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_it.docx)
-
-latviešu (LV) (743.96 KB - DOCX)
-
-**First published:** 24/11/2025 **Last updated:** 28/10/2026
-
-[View](/lv/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_lv.docx)
-
-lietuvių (LT) (777.6 KB - DOCX)
-
-**First published:** 24/11/2025 **Last updated:** 28/10/2026
-
-[View](/lt/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_lt.docx)
-
-magyar (HU) (859.57 KB - DOCX)
-
-**First published:** 24/11/2025 **Last updated:** 28/10/2026
-
-[View](/hu/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_hu.docx)
-
-Malti (MT) (759.27 KB - DOCX)
-
-**First published:** 24/11/2025 **Last updated:** 28/10/2026
-
-[View](/mt/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_mt.docx)
-
-Nederlands (NL) (751.97 KB - DOCX)
-
-**First published:** 24/11/2025 **Last updated:** 28/10/2026
-
-[View](/nl/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_nl.docx)
-
-polski (PL) (862.78 KB - DOCX)
-
-**First published:** 24/11/2025 **Last updated:** 28/10/2026
-
-[View](/pl/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_pl.docx)
-
-português (PT) (746.47 KB - DOCX)
-
-**First published:** 24/11/2025 **Last updated:** 28/10/2026
-
-[View](/pt/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_pt.docx)
-
-română (RO) (730.39 KB - DOCX)
-
-**First published:** 24/11/2025 **Last updated:** 28/10/2026
-
-[View](/ro/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_ro.docx)
-
-slovenčina (SK) (780.54 KB - DOCX)
-
-**First published:** 24/11/2025 **Last updated:** 28/10/2026
-
-[View](/sk/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_sk.docx)
-
-slovenščina (SL) (819.28 KB - DOCX)
-
-**First published:** 24/11/2025 **Last updated:** 28/10/2026
-
-[View](/sl/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_sl.docx)
-
-suomi (FI) (766.87 KB - DOCX)
-
-**First published:** 24/11/2025 **Last updated:** 28/10/2026
-
-[View](/fi/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_fi.docx)
-
-svenska (SV) (670.31 KB - DOCX)
-
-**First published:** 24/11/2025 **Last updated:** 28/10/2026
-
-[View](/sv/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_sv.docx)
-
-Íslenska (IS) (855.5 KB - DOCX)
-
-**First published:** 24/11/2025 **Last updated:** 28/10/2026
-
-[View](/is/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_is.docx)
-
-norsk (NO) (696.54 KB - DOCX)
-
-**First published:** 24/11/2025 **Last updated:** 28/10/2026
-
-[View](/no/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_no.docx)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_bg.docx) (bg) (DOCX - 776.25 KB) **First published:** 24/11/2025 **Last updated:** 28/10/2026
+- [español Opens in a new window](/es/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_es.docx) (es) (DOCX - 717 KB) **First published:** 24/11/2025 **Last updated:** 28/10/2026
+- [čeština Opens in a new window](/cs/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_cs.docx) (cs) (DOCX - 799.61 KB) **First published:** 24/11/2025 **Last updated:** 28/10/2026
+- [dansk Opens in a new window](/da/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_da.docx) (da) (DOCX - 658.46 KB) **First published:** 24/11/2025 **Last updated:** 28/10/2026
+- [Deutsch Opens in a new window](/de/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_de.docx) (de) (DOCX - 805.24 KB) **First published:** 24/11/2025 **Last updated:** 28/10/2026
+- [eesti Opens in a new window](/et/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_et.docx) (et) (DOCX - 771.58 KB) **First published:** 24/11/2025 **Last updated:** 28/10/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_el.docx) (el) (DOCX - 711.04 KB) **First published:** 24/11/2025 **Last updated:** 28/10/2026
+- [français Opens in a new window](/fr/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_fr.docx) (fr) (DOCX - 797.31 KB) **First published:** 24/11/2025 **Last updated:** 28/10/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_hr.docx) (hr) (DOCX - 695.19 KB) **First published:** 24/11/2025 **Last updated:** 28/10/2026
+- [italiano Opens in a new window](/it/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_it.docx) (it) (DOCX - 682.23 KB) **First published:** 24/11/2025 **Last updated:** 28/10/2026
+- [latviešu Opens in a new window](/lv/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_lv.docx) (lv) (DOCX - 743.96 KB) **First published:** 24/11/2025 **Last updated:** 28/10/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_lt.docx) (lt) (DOCX - 777.6 KB) **First published:** 24/11/2025 **Last updated:** 28/10/2026
+- [magyar Opens in a new window](/hu/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_hu.docx) (hu) (DOCX - 859.57 KB) **First published:** 24/11/2025 **Last updated:** 28/10/2026
+- [Malti Opens in a new window](/mt/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_mt.docx) (mt) (DOCX - 759.27 KB) **First published:** 24/11/2025 **Last updated:** 28/10/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_nl.docx) (nl) (DOCX - 751.97 KB) **First published:** 24/11/2025 **Last updated:** 28/10/2026
+- [polski Opens in a new window](/pl/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_pl.docx) (pl) (DOCX - 862.78 KB) **First published:** 24/11/2025 **Last updated:** 28/10/2026
+- [português Opens in a new window](/pt/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_pt.docx) (pt) (DOCX - 746.47 KB) **First published:** 24/11/2025 **Last updated:** 28/10/2026
+- [română Opens in a new window](/ro/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_ro.docx) (ro) (DOCX - 730.39 KB) **First published:** 24/11/2025 **Last updated:** 28/10/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_sk.docx) (sk) (DOCX - 780.54 KB) **First published:** 24/11/2025 **Last updated:** 28/10/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_sl.docx) (sl) (DOCX - 819.28 KB) **First published:** 24/11/2025 **Last updated:** 28/10/2026
+- [suomi Opens in a new window](/fi/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_fi.docx) (fi) (DOCX - 766.87 KB) **First published:** 24/11/2025 **Last updated:** 28/10/2026
+- [svenska Opens in a new window](/sv/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_sv.docx) (sv) (DOCX - 670.31 KB) **First published:** 24/11/2025 **Last updated:** 28/10/2026
+- [Íslenska Opens in a new window](/is/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_is.docx) (is) (DOCX - 855.5 KB) **First published:** 24/11/2025 **Last updated:** 28/10/2026
+- [norsk Opens in a new window](/no/documents/product-information-tracked-changes/pradaxa-epar-product-information-tracked-changes_no.docx) (no) (DOCX - 696.54 KB) **First published:** 24/11/2025 **Last updated:** 28/10/2026
+
+Available translations: (24)
 
 ## More information on Pradaxa
 
-No change is needed in use of direct oral anticoagulants following EMA-funded study
+##### No change is needed in use of direct oral anticoagulants following EMA-funded study
 
-Reference Number: EMA/94424/2020
+**Reference number:**EMA/94424/2020
 
-English (EN) (160.71 KB - PDF)
+[English Opens in a new window](/en/documents/opinion-any-scientific-matter/no-change-needed-use-direct-oral-anticoagulants-following-ema-funded-study_en.pdf) (en) (PDF - 160.71 KB)
 
 **First published:** 27/03/2020
 
-[View](/en/documents/opinion-any-scientific-matter/no-change-needed-use-direct-oral-anticoagulants-following-ema-funded-study_en.pdf)
+##### Questions and answers on the review of bleeding risk with Pradaxa (dabigatran etexilate)
 
-Questions and answers on the review of bleeding risk with Pradaxa (dabigatran etexilate)
+**Reference number:**EMA/CHMP/333240/2012
 
-Reference Number: EMA/CHMP/333240/2012
-
-English (EN) (150.5 KB - PDF)
+[English Opens in a new window](/en/documents/medicine-qa/questions-and-answers-review-bleeding-risk-pradaxa-dabigatran-etexilate_en.pdf) (en) (PDF - 150.5 KB)
 
 **First published:** 25/05/2012 **Last updated:** 25/05/2012
 
-[View](/en/documents/medicine-qa/questions-and-answers-review-bleeding-risk-pradaxa-dabigatran-etexilate_en.pdf)
+##### Pradaxa: Product information as approved by the CHMP on 24 May 2012, pending endorsement by the European Commission
 
-Pradaxa: Product information as approved by the CHMP on 24 May 2012, pending endorsement by the European Commission
-
-English (EN) (537.56 KB - PDF)
+[English Opens in a new window](/en/documents/other/pradaxa-product-information-approved-chmp-24-may-2012-pending-endorsement-european-commission_en.pdf) (en) (PDF - 537.56 KB)
 
 **First published:** 25/05/2012 **Last updated:** 25/05/2012
-
-[View](/en/documents/other/pradaxa-product-information-approved-chmp-24-may-2012-pending-endorsement-european-commission_en.pdf)
 
 ## Related content
 
@@ -1313,6 +715,9 @@ English (EN) (537.56 KB - PDF)
 
 - [EMEA-000081-PIP01-07-M11 - paediatric investigation plan](/en/medicines/human/paediatric-investigation-plans/emea-000081-pip01-07-m11)
 - [Pradaxa - opinion on variation to marketing authorisation](/en/medicines/human/variation/pradaxa)
+- [The Comparative Safety and Effectiveness of dabigatran, versus rivaroxaban, and apixaban Utilized in the Department of Defense (DoD) Non-Valvular Atrial Fibrillation Patient Population-A Retrospective Database Analysis - post-authorisation study](https://catalogues.ema.europa.eu/study/24713)
+- [Non-interventional study describing treatment convenience in patients treated with Dabigatran for Stroke Prophylaxis in Atrial Fibrillation (SPAF) (RE-SONANCE) - post-authorisation study](https://catalogues.ema.europa.eu/study/32059)
+- [Treatment Patterns of newly initiated oral anticoagulants on Japanese non-vascular atrial fibrillation patients using a Japanese claims database - post-authorisation study](https://catalogues.ema.europa.eu/study/16393)
 - [Non-interventional study describing patients´ perception on anticoagulant treatment and treatment convenience when treated with Pradaxa® or Vitamin K Antagonist for Stroke Prophylaxis in Atrial Fibrillation (RELATE) - post-authorisation study](https://catalogues.ema.europa.eu/study/26437)
 - [The Comparative Safety and Effectiveness of Warfarin and Dabigatran Utilized in the Humana Non-Valvular Atrial Fibrillation Patient Population-A Retrospective Database Analysis (Safety of Dabigatran vs. Warfarin in NVAF Patients) - post-authorisation study](https://catalogues.ema.europa.eu/study/10946)
 - [Sequential Expansion of Comparative Effectiveness of Oral Anticoagulants: A Cohort Study - post-authorisation study](https://catalogues.ema.europa.eu/study/31545)
@@ -1328,7 +733,6 @@ English (EN) (537.56 KB - PDF)
 - [Post-Marketing Surveillance on the Use of Prazaxa® (Japanese Prazaxa PMS, second) - post-authorisation study](https://catalogues.ema.europa.eu/study/43885)
 - [Non-interventional study describing patients´ perception on anticoagulant treatment and treatment convenience when treated with Pradaxa or Vitamin K Antagonist for Stroke Prophylaxis in Atrial Fibrillation (1160.247 (RE-SONANCE)) - post-authorisation study](https://catalogues.ema.europa.eu/study/31059)
 - [Non-interventional study describing patients´ perception on anticoagulant treatment and treatment convenience when treated with Pradaxa or Vitamine K Antagonist for Stroke Prevention in Non-Valvular Atrial Fibrillation (Patient convenience study (RE-SONANCE)) - post-authorisation study](https://catalogues.ema.europa.eu/study/11925)
-- [Non-interventional study describing treatment convenience in patients treated with Dabigatran for Stroke Prophylaxis in Atrial Fibrillation (SPAF) (RE-SONANCE) - post-authorisation study](https://catalogues.ema.europa.eu/study/32059)
 - [Prospective Record Of the use of Dabigatran in patients with Acute Stroke or TIA (PRODAST) - post-authorisation study](https://catalogues.ema.europa.eu/study/26744)
 - [Venous Thromboembolism Treatment (VOLT) - post-authorisation study](https://catalogues.ema.europa.eu/study/47198)
 - [Beyond Pooled - Part of the BEYOND study program (Benefit of NOACs study of non-valvular AF patients in nordic countries) (BEYOND Pooled (Denmark, Norway, Sweden)) - post-authorisation study](https://catalogues.ema.europa.eu/study/33157)
@@ -1344,6 +748,6 @@ English (EN) (537.56 KB - PDF)
 
 **This page was last updated on**
 
-28/10/2026
+04/12/2026
 
 ## Share this page

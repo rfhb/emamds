@@ -1,109 +1,32 @@
 ---
-document_datetime: 2026-09-21 14:36:00
+document_datetime: 2026-12-07 11:10:43
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/osenvelt.html
 document_name: osenvelt.html
 version: success
-processing_time: 0.3524085
-conversion_datetime: 2026-09-23 07:35:13.108155
+processing_time: 0.1676078
+conversion_datetime: 2026-12-07 23:59:28.771979
 docling_version:
-  docling-serve: 1.34.0
-  docling-jobkit: 3.7.0
-  docling: 2.130.0
-  docling-core: 2.98.0
-  docling-ibm-models: 4.0.3
-  docling-parse: 7.21.0
+  docling-serve: 1.41.0
+  docling-jobkit: 3.10.0
+  docling: 2.156.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
-# Search
-
-- [Medicines](/en/medicines)
-    - [Find medicine](/en/medicines)
-    - [Therapeutic areas: latest updates](/en/medicines/therapeutic-areas-latest-updates)
-    - [Download medicine data](/en/medicines/download-medicine-data)
-    - [What we publish on medicines and when](/en/medicines/what-we-publish-medicines-when)
-    - [Medicines under evaluation](/en/medicines/medicines-human-use-under-evaluation)
-    - [National registers](/en/medicines/national-registers-authorised-medicines)
-- [Human regulatory](/en/human-regulatory-overview)
-    - [Overview](/en/human-regulatory-overview)
-    - [Research and development](/en/human-regulatory-overview/research-development)
-    - [Marketing authorisation](/en/human-regulatory-overview/marketing-authorisation)
-    - [Post-authorisation](/en/human-regulatory-overview/post-authorisation)
-    - [Medical devices](/en/human-regulatory-overview/medical-devices)
-    - [Herbal products](/en/human-regulatory-overview/herbal-medicinal-products)
-- [Veterinary regulatory](/en/veterinary-regulatory-overview)
-    - [Overview](/en/veterinary-regulatory-overview)
-    - [Research and development](/en/veterinary-regulatory-overview/research-development-veterinary-medicines)
-    - [Marketing authorisation](/en/veterinary-regulatory-overview/marketing-authorisation-veterinary-medicines)
-    - [Post-authorisation](/en/veterinary-regulatory-overview/post-authorisation-veterinary-medicines)
-- [Committees](/en/committees)
-    - [Overview](/en/committees)
-    - [How the committees work](/en/committees/how-committees-work)
-    - [CHMP](/en/committees/committee-medicinal-products-human-use-chmp)
-    - [CVMP](/en/committees/committee-veterinary-medicinal-products-cvmp)
-    - [PRAC](/en/committees/pharmacovigilance-risk-assessment-committee-prac)
-    - [COMP](/en/committees/committee-orphan-medicinal-products-comp)
-    - [HMPC](/en/committees/committee-herbal-medicinal-products-hmpc)
-    - [CAT](/en/committees/committee-advanced-therapies-cat)
-    - [PDCO](/en/committees/paediatric-committee-pdco)
-    - [Working parties and other groups](/en/committees/working-parties-other-groups)
-- [News &amp; events](/en/news-events)
-    - [Overview](/en/news-events)
-    - [News](/en/news)
-    - [Events](/en/events/upcoming-events)
-    - [What's new](/en/news-events/whats-new)
-    - [Committee highlights](/en/news-events/committee-highlights)
-    - [Publications](/en/news-and-events/publications)
-    - [Press and social media](/en/news-events/press-social-media)
-    - [Podcast: Inside EMA](/en/news-events/podcast-inside-ema)
-    - [Campaigns](/en/news-events/ema-campaigns)
-    - [Speeches](/en/news-events/speeches)
-    - [Open consultations](/en/news-events/open-consultations)
-    - [RSS feeds](/en/news-events/rss-feeds)
-- [Partners &amp; networks](/en/partners-networks)
-    - [Overview](/en/partners-networks)
-    - [EU partners](/en/partners-networks/eu-partners)
-    - [International activities](/en/partners-networks/international-activities)
-    - [Patients and consumers](/en/partners-networks/patients-consumers)
-    - [Healthcare professionals](/en/partners-networks/healthcare-professionals)
-    - [Academia](/en/partners-networks/academia)
-    - [Pharmaceutical industry](/en/pharmaceutical-industry)
-    - [Networks](/en/partners-networks/networks)
-    - [Health technology assessment bodies](/en/partners-networks/health-technology-assessment-bodies)
-    - [One Health approach](/en/partners-networks/one-health-approach)
-    - [Animal health professionals](/en/partners-networks/animal-health-professionals)
-    - [One substance - one assessment](/en/partners-networks/one-substance-one-assessment-osoa-eu-collaboration-chemicals-related-data)
-- [About us](/en/about-us)
-    - [Overview](/en/about-us)
-    - [What we do](/en/about-us/what-we-do)
-    - [Who we are](/en/about-us/who-we-are)
-    - [How we work](/en/about-us/how-we-work)
-    - [Fees](/en/about-us/fees-payable-european-medicines-agency)
-    - [Support to SMEs](/en/about-us/support-smes)
-    - [Annual reports and work programmes](/en/about-us/annual-reports-work-programmes)
-    - [History of EMA](/en/about-us/history-ema)
-    - [Careers](/en/about-us/careers)
-    - [Procurement](/en/about-us/procurement-grants)
-    - [About this website](/en/about-us/about-website)
-    - [Data protection and privacy](/en/about-us/data-protection-privacy-ema)
-    - [Contacts](/en/about-us/contacts-european-medicines-agency)
-
-1. [Home](/en/homepage)
-2. [Medicines](https://www.ema.europa.eu/en/medicines)
-3. Osenvelt
-
 # Osenvelt
 
 [RSS](/en/individual-human-medicine.xml/253183)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 denosumab
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -185,323 +108,93 @@ As for all medicines, data on the use of Osenvelt are continuously monitored. Su
 
 Osenvelt received a marketing authorisation valid throughout the EU on 14 February 2025.
 
-Osenvelt : EPAR - Medicine overview
+##### Osenvelt : EPAR - Medicine overview
 
-Reference Number: EMA/8715/2025
+**Reference number:**EMA/8715/2025
 
-English (EN) (122.81 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/en/documents/overview/osenvelt-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-45)
-
-български (BG) (148.9 KB - PDF)
+[English Opens in a new window](/en/documents/overview/osenvelt-epar-medicine-overview_en.pdf) (en) (PDF - 122.81 KB)
 
 **First published:** 03/04/2025
 
-[View](/bg/documents/overview/osenvelt-epar-medicine-overview_bg.pdf)
-
-español (ES) (122.31 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/es/documents/overview/osenvelt-epar-medicine-overview_es.pdf)
-
-čeština (CS) (145.18 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/cs/documents/overview/osenvelt-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (122.25 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/da/documents/overview/osenvelt-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (125.87 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/de/documents/overview/osenvelt-epar-medicine-overview_de.pdf)
-
-eesti (ET) (119.4 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/et/documents/overview/osenvelt-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (146.08 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/el/documents/overview/osenvelt-epar-medicine-overview_el.pdf)
-
-français (FR) (123.7 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/fr/documents/overview/osenvelt-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (143.28 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/hr/documents/overview/osenvelt-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (121.36 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/it/documents/overview/osenvelt-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (151.31 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/lv/documents/overview/osenvelt-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (142.71 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/lt/documents/overview/osenvelt-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (143.7 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/hu/documents/overview/osenvelt-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (146.18 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/mt/documents/overview/osenvelt-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (122.94 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/nl/documents/overview/osenvelt-epar-medicine-overview_nl.pdf)
-
-polski (PL) (147.21 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/pl/documents/overview/osenvelt-epar-medicine-overview_pl.pdf)
-
-português (PT) (122.81 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/pt/documents/overview/osenvelt-epar-medicine-overview_pt.pdf)
-
-română (RO) (140.85 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/ro/documents/overview/osenvelt-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (144.81 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/sk/documents/overview/osenvelt-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (141.58 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/sl/documents/overview/osenvelt-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (119.02 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/fi/documents/overview/osenvelt-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (120.31 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/sv/documents/overview/osenvelt-epar-medicine-overview_sv.pdf)
-
-Osenvelt : EPAR - Risk management plan
-
-English (EN) (2.54 MB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/osenvelt-epar-medicine-overview_bg.pdf) (bg) (PDF - 148.9 KB) **First published:** 03/04/2025
+- [español Opens in a new window](/es/documents/overview/osenvelt-epar-medicine-overview_es.pdf) (es) (PDF - 122.31 KB) **First published:** 03/04/2025
+- [čeština Opens in a new window](/cs/documents/overview/osenvelt-epar-medicine-overview_cs.pdf) (cs) (PDF - 145.18 KB) **First published:** 03/04/2025
+- [dansk Opens in a new window](/da/documents/overview/osenvelt-epar-medicine-overview_da.pdf) (da) (PDF - 122.25 KB) **First published:** 03/04/2025
+- [Deutsch Opens in a new window](/de/documents/overview/osenvelt-epar-medicine-overview_de.pdf) (de) (PDF - 125.87 KB) **First published:** 03/04/2025
+- [eesti Opens in a new window](/et/documents/overview/osenvelt-epar-medicine-overview_et.pdf) (et) (PDF - 119.4 KB) **First published:** 03/04/2025
+- [ελληνικά Opens in a new window](/el/documents/overview/osenvelt-epar-medicine-overview_el.pdf) (el) (PDF - 146.08 KB) **First published:** 03/04/2025
+- [français Opens in a new window](/fr/documents/overview/osenvelt-epar-medicine-overview_fr.pdf) (fr) (PDF - 123.7 KB) **First published:** 03/04/2025
+- [hrvatski Opens in a new window](/hr/documents/overview/osenvelt-epar-medicine-overview_hr.pdf) (hr) (PDF - 143.28 KB) **First published:** 03/04/2025
+- [italiano Opens in a new window](/it/documents/overview/osenvelt-epar-medicine-overview_it.pdf) (it) (PDF - 121.36 KB) **First published:** 03/04/2025
+- [latviešu Opens in a new window](/lv/documents/overview/osenvelt-epar-medicine-overview_lv.pdf) (lv) (PDF - 151.31 KB) **First published:** 03/04/2025
+- [lietuvių Opens in a new window](/lt/documents/overview/osenvelt-epar-medicine-overview_lt.pdf) (lt) (PDF - 142.71 KB) **First published:** 03/04/2025
+- [magyar Opens in a new window](/hu/documents/overview/osenvelt-epar-medicine-overview_hu.pdf) (hu) (PDF - 143.7 KB) **First published:** 03/04/2025
+- [Malti Opens in a new window](/mt/documents/overview/osenvelt-epar-medicine-overview_mt.pdf) (mt) (PDF - 146.18 KB) **First published:** 03/04/2025
+- [Nederlands Opens in a new window](/nl/documents/overview/osenvelt-epar-medicine-overview_nl.pdf) (nl) (PDF - 122.94 KB) **First published:** 03/04/2025
+- [polski Opens in a new window](/pl/documents/overview/osenvelt-epar-medicine-overview_pl.pdf) (pl) (PDF - 147.21 KB) **First published:** 03/04/2025
+- [português Opens in a new window](/pt/documents/overview/osenvelt-epar-medicine-overview_pt.pdf) (pt) (PDF - 122.81 KB) **First published:** 03/04/2025
+- [română Opens in a new window](/ro/documents/overview/osenvelt-epar-medicine-overview_ro.pdf) (ro) (PDF - 140.85 KB) **First published:** 03/04/2025
+- [slovenčina Opens in a new window](/sk/documents/overview/osenvelt-epar-medicine-overview_sk.pdf) (sk) (PDF - 144.81 KB) **First published:** 03/04/2025
+- [slovenščina Opens in a new window](/sl/documents/overview/osenvelt-epar-medicine-overview_sl.pdf) (sl) (PDF - 141.58 KB) **First published:** 03/04/2025
+- [suomi Opens in a new window](/fi/documents/overview/osenvelt-epar-medicine-overview_fi.pdf) (fi) (PDF - 119.02 KB) **First published:** 03/04/2025
+- [svenska Opens in a new window](/sv/documents/overview/osenvelt-epar-medicine-overview_sv.pdf) (sv) (PDF - 120.31 KB) **First published:** 03/04/2025
+
+Available translations: (22)
+
+##### Osenvelt : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/osenvelt-epar-risk-management-plan_en.pdf) (en) (PDF - 2.54 MB)
 
 **First published:** 03/04/2025 **Last updated:** 13/08/2026
 
-[View](/en/documents/rmp/osenvelt-epar-risk-management-plan_en.pdf)
-
 ## Product information
 
-Osenvelt : EPAR - Product information
-
-English (EN) (720.38 KB - PDF)
-
-**First published:** 03/04/2025 **Last updated:** 21/09/2026
-
-[View](/en/documents/product-information/osenvelt-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-612)
-
-български (BG) (709.13 KB - PDF)
-
-**First published:** 03/04/2025 **Last updated:** 21/09/2026
-
-[View](/bg/documents/product-information/osenvelt-epar-product-information_bg.pdf)
-
-español (ES) (645.94 KB - PDF)
-
-**First published:** 03/04/2025 **Last updated:** 21/09/2026
-
-[View](/es/documents/product-information/osenvelt-epar-product-information_es.pdf)
-
-čeština (CS) (682.69 KB - PDF)
-
-**First published:** 03/04/2025 **Last updated:** 21/09/2026
-
-[View](/cs/documents/product-information/osenvelt-epar-product-information_cs.pdf)
-
-dansk (DA) (651.18 KB - PDF)
-
-**First published:** 03/04/2025 **Last updated:** 21/09/2026
-
-[View](/da/documents/product-information/osenvelt-epar-product-information_da.pdf)
-
-Deutsch (DE) (669.88 KB - PDF)
-
-**First published:** 03/04/2025 **Last updated:** 21/09/2026
-
-[View](/de/documents/product-information/osenvelt-epar-product-information_de.pdf)
-
-eesti (ET) (639.55 KB - PDF)
-
-**First published:** 03/04/2025 **Last updated:** 21/09/2026
-
-[View](/et/documents/product-information/osenvelt-epar-product-information_et.pdf)
-
-ελληνικά (EL) (716.13 KB - PDF)
-
-**First published:** 03/04/2025 **Last updated:** 21/09/2026
-
-[View](/el/documents/product-information/osenvelt-epar-product-information_el.pdf)
-
-français (FR) (667.47 KB - PDF)
-
-**First published:** 03/04/2025 **Last updated:** 21/09/2026
-
-[View](/fr/documents/product-information/osenvelt-epar-product-information_fr.pdf)
-
-hrvatski (HR) (674.82 KB - PDF)
-
-**First published:** 03/04/2025 **Last updated:** 21/09/2026
-
-[View](/hr/documents/product-information/osenvelt-epar-product-information_hr.pdf)
-
-italiano (IT) (658.99 KB - PDF)
-
-**First published:** 03/04/2025 **Last updated:** 21/09/2026
-
-[View](/it/documents/product-information/osenvelt-epar-product-information_it.pdf)
-
-latviešu (LV) (665 KB - PDF)
-
-**First published:** 03/04/2025 **Last updated:** 21/09/2026
-
-[View](/lv/documents/product-information/osenvelt-epar-product-information_lv.pdf)
-
-lietuvių (LT) (684.05 KB - PDF)
-
-**First published:** 03/04/2025 **Last updated:** 21/09/2026
-
-[View](/lt/documents/product-information/osenvelt-epar-product-information_lt.pdf)
-
-magyar (HU) (689.54 KB - PDF)
-
-**First published:** 03/04/2025 **Last updated:** 21/09/2026
-
-[View](/hu/documents/product-information/osenvelt-epar-product-information_hu.pdf)
-
-Malti (MT) (760.59 KB - PDF)
-
-**First published:** 03/04/2025 **Last updated:** 21/09/2026
-
-[View](/mt/documents/product-information/osenvelt-epar-product-information_mt.pdf)
-
-Nederlands (NL) (656.61 KB - PDF)
-
-**First published:** 03/04/2025 **Last updated:** 21/09/2026
-
-[View](/nl/documents/product-information/osenvelt-epar-product-information_nl.pdf)
-
-polski (PL) (697.85 KB - PDF)
-
-**First published:** 03/04/2025 **Last updated:** 21/09/2026
-
-[View](/pl/documents/product-information/osenvelt-epar-product-information_pl.pdf)
-
-português (PT) (650.44 KB - PDF)
-
-**First published:** 03/04/2025 **Last updated:** 21/09/2026
-
-[View](/pt/documents/product-information/osenvelt-epar-product-information_pt.pdf)
-
-română (RO) (764.15 KB - PDF)
-
-**First published:** 03/04/2025 **Last updated:** 21/09/2026
-
-[View](/ro/documents/product-information/osenvelt-epar-product-information_ro.pdf)
-
-slovenčina (SK) (765.46 KB - PDF)
-
-**First published:** 03/04/2025 **Last updated:** 21/09/2026
-
-[View](/sk/documents/product-information/osenvelt-epar-product-information_sk.pdf)
-
-slovenščina (SL) (684.76 KB - PDF)
-
-**First published:** 03/04/2025 **Last updated:** 21/09/2026
-
-[View](/sl/documents/product-information/osenvelt-epar-product-information_sl.pdf)
-
-suomi (FI) (651.08 KB - PDF)
-
-**First published:** 03/04/2025 **Last updated:** 21/09/2026
-
-[View](/fi/documents/product-information/osenvelt-epar-product-information_fi.pdf)
-
-svenska (SV) (650.14 KB - PDF)
-
-**First published:** 03/04/2025 **Last updated:** 21/09/2026
-
-[View](/sv/documents/product-information/osenvelt-epar-product-information_sv.pdf)
-
-Íslenska (IS) (644.64 KB - PDF)
-
-**First published:** 03/04/2025 **Last updated:** 21/09/2026
-
-[View](/is/documents/product-information/osenvelt-epar-product-information_is.pdf)
-
-norsk (NO) (645.93 KB - PDF)
-
-**First published:** 03/04/2025 **Last updated:** 21/09/2026
-
-[View](/no/documents/product-information/osenvelt-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000370451
-
-21/09/2026
+##### Osenvelt : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/osenvelt-epar-product-information_en.pdf) (en) (PDF - 720.36 KB)
+
+**First published:** 03/04/2025 **Last updated:** 26/11/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/osenvelt-epar-product-information_bg.pdf) (bg) (PDF - 709.11 KB) **First published:** 03/04/2025 **Last updated:** 26/11/2026
+- [español Opens in a new window](/es/documents/product-information/osenvelt-epar-product-information_es.pdf) (es) (PDF - 645.86 KB) **First published:** 03/04/2025 **Last updated:** 26/11/2026
+- [čeština Opens in a new window](/cs/documents/product-information/osenvelt-epar-product-information_cs.pdf) (cs) (PDF - 682.66 KB) **First published:** 03/04/2025 **Last updated:** 21/09/2026
+- [dansk Opens in a new window](/da/documents/product-information/osenvelt-epar-product-information_da.pdf) (da) (PDF - 651.12 KB) **First published:** 03/04/2025 **Last updated:** 26/11/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/osenvelt-epar-product-information_de.pdf) (de) (PDF - 669.79 KB) **First published:** 03/04/2025 **Last updated:** 26/11/2026
+- [eesti Opens in a new window](/et/documents/product-information/osenvelt-epar-product-information_et.pdf) (et) (PDF - 639.89 KB) **First published:** 03/04/2025 **Last updated:** 26/11/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/osenvelt-epar-product-information_el.pdf) (el) (PDF - 716.07 KB) **First published:** 03/04/2025 **Last updated:** 26/11/2026
+- [français Opens in a new window](/fr/documents/product-information/osenvelt-epar-product-information_fr.pdf) (fr) (PDF - 668.24 KB) **First published:** 03/04/2025 **Last updated:** 26/11/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/osenvelt-epar-product-information_hr.pdf) (hr) (PDF - 674.77 KB) **First published:** 03/04/2025 **Last updated:** 26/11/2026
+- [italiano Opens in a new window](/it/documents/product-information/osenvelt-epar-product-information_it.pdf) (it) (PDF - 658.92 KB) **First published:** 03/04/2025 **Last updated:** 26/11/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/osenvelt-epar-product-information_lv.pdf) (lv) (PDF - 665.16 KB) **First published:** 03/04/2025 **Last updated:** 26/11/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/osenvelt-epar-product-information_lt.pdf) (lt) (PDF - 684.36 KB) **First published:** 03/04/2025 **Last updated:** 26/11/2026
+- [magyar Opens in a new window](/hu/documents/product-information/osenvelt-epar-product-information_hu.pdf) (hu) (PDF - 689.44 KB) **First published:** 03/04/2025 **Last updated:** 26/11/2026
+- [Malti Opens in a new window](/mt/documents/product-information/osenvelt-epar-product-information_mt.pdf) (mt) (PDF - 760.58 KB) **First published:** 03/04/2025 **Last updated:** 26/11/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/osenvelt-epar-product-information_nl.pdf) (nl) (PDF - 656.54 KB) **First published:** 03/04/2025 **Last updated:** 26/11/2026
+- [polski Opens in a new window](/pl/documents/product-information/osenvelt-epar-product-information_pl.pdf) (pl) (PDF - 697.83 KB) **First published:** 03/04/2025 **Last updated:** 26/11/2026
+- [português Opens in a new window](/pt/documents/product-information/osenvelt-epar-product-information_pt.pdf) (pt) (PDF - 650.27 KB) **First published:** 03/04/2025 **Last updated:** 26/11/2026
+- [română Opens in a new window](/ro/documents/product-information/osenvelt-epar-product-information_ro.pdf) (ro) (PDF - 764.16 KB) **First published:** 03/04/2025 **Last updated:** 26/11/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/osenvelt-epar-product-information_sk.pdf) (sk) (PDF - 765.39 KB) **First published:** 03/04/2025 **Last updated:** 26/11/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/osenvelt-epar-product-information_sl.pdf) (sl) (PDF - 684.71 KB) **First published:** 03/04/2025 **Last updated:** 26/11/2026
+- [suomi Opens in a new window](/fi/documents/product-information/osenvelt-epar-product-information_fi.pdf) (fi) (PDF - 651.03 KB) **First published:** 03/04/2025 **Last updated:** 26/11/2026
+- [svenska Opens in a new window](/sv/documents/product-information/osenvelt-epar-product-information_sv.pdf) (sv) (PDF - 650.05 KB) **First published:** 03/04/2025 **Last updated:** 26/11/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/osenvelt-epar-product-information_is.pdf) (is) (PDF - 644.61 KB) **First published:** 03/04/2025 **Last updated:** 26/11/2026
+- [norsk Opens in a new window](/no/documents/product-information/osenvelt-epar-product-information_no.pdf) (no) (PDF - 646.82 KB) **First published:** 03/04/2025 **Last updated:** 26/11/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000387416
+
+26/11/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
+This medicine's product information is available in all **official EU languages**.  
 Select 'available languages' to access the language you need.
 
 Product information documents contain:
@@ -512,159 +205,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Osenvelt : EPAR - All authorised presentations
+##### Osenvelt : EPAR - All authorised presentations
 
-English (EN) (55.79 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/en/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-849)
-
-български (BG) (65.37 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_en.pdf) (en) (PDF - 55.79 KB)
 
 **First published:** 03/04/2025
 
-[View](/bg/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (55.77 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/es/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (64.79 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/cs/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (57.54 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/da/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (58.12 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/de/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (54.27 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/et/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (71.13 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/el/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (56.06 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/fr/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (74.39 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/hr/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (55.62 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/it/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (63.71 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/lv/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (64.25 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/lt/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (73.72 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/hu/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (75.77 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/mt/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (55.73 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/nl/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (73.89 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/pl/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (57.47 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/pt/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (63.73 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/ro/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (73.58 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/sk/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (63.42 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/sl/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (54.38 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/fi/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (56.21 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/sv/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (56.33 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/is/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (57.16 KB - PDF)
-
-**First published:** 03/04/2025
-
-[View](/no/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 65.37 KB) **First published:** 03/04/2025
+- [español Opens in a new window](/es/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_es.pdf) (es) (PDF - 55.77 KB) **First published:** 03/04/2025
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 64.79 KB) **First published:** 03/04/2025
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_da.pdf) (da) (PDF - 57.54 KB) **First published:** 03/04/2025
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_de.pdf) (de) (PDF - 58.12 KB) **First published:** 03/04/2025
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_et.pdf) (et) (PDF - 54.27 KB) **First published:** 03/04/2025
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_el.pdf) (el) (PDF - 71.13 KB) **First published:** 03/04/2025
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 56.06 KB) **First published:** 03/04/2025
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 74.39 KB) **First published:** 03/04/2025
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_it.pdf) (it) (PDF - 55.62 KB) **First published:** 03/04/2025
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 63.71 KB) **First published:** 03/04/2025
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 64.25 KB) **First published:** 03/04/2025
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 73.72 KB) **First published:** 03/04/2025
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 75.77 KB) **First published:** 03/04/2025
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 55.73 KB) **First published:** 03/04/2025
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 73.89 KB) **First published:** 03/04/2025
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 57.47 KB) **First published:** 03/04/2025
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 63.73 KB) **First published:** 03/04/2025
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 73.58 KB) **First published:** 03/04/2025
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 63.42 KB) **First published:** 03/04/2025
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 54.38 KB) **First published:** 03/04/2025
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 56.21 KB) **First published:** 03/04/2025
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_is.pdf) (is) (PDF - 56.33 KB) **First published:** 03/04/2025
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/osenvelt-epar-all-authorised-presentations_no.pdf) (no) (PDF - 57.16 KB) **First published:** 03/04/2025
+
+Available translations: (24)
 
 ## Product details
 
@@ -675,7 +249,7 @@ norsk (NO) (57.16 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - denosumab
 - **Therapeutic area (MeSH)**
-        - Giant Cell Tumor of Bone
+    -   - Giant Cell Tumor of Bone
         - Neoplasms, Bone Tissue
 - **Anatomical therapeutic chemical (ATC) code**
     - M05BX04
@@ -695,17 +269,19 @@ Treatment of adults and skeletally mature adolescents with giant cell tumour of 
 - **EMA product number**
     - EMEA/H/C/006157
 - **Additional monitoring**
-    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821) .
+    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
 - **Biosimilar**
-    - This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323) .
+    - This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323).
 - **Marketing authorisation holder**
-    - Celltrion Healthcare Hungary Kft. 1062 Budapest  Váci út 1-3. WestEnd Office Building B torony  Hungary
+    - Celltrion Healthcare Hungary Kft. 1062 Budapest  
+    Váci út 1-3. WestEnd Office Building B torony  
+    Hungary
 - **Opinion adopted**
     - 12/12/2024
 - **Marketing authorisation issued**
     - 14/02/2025
 - **Revision**
-    - 6
+    - 7
 
 ## Assessment history
 
@@ -715,35 +291,33 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Osenvelt : EPAR - Procedural steps taken and scientific information after authorisation
+##### Osenvelt : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (170.45 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/osenvelt-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 173.38 KB)
 
-**First published:** 25/04/2025 **Last updated:** 21/09/2026
-
-[View](/en/documents/procedural-steps-after/osenvelt-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+**First published:** 25/04/2025 **Last updated:** 26/11/2026
 
 ### Initial marketing authorisation documents
 
-Osenvelt : EPAR - Public assessment report
+##### Osenvelt : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/51220/2025
+Adopted
 
-English (EN) (6.22 MB - PDF)
+**Reference number:**EMA/51220/2025
+
+[English Opens in a new window](/en/documents/assessment-report/osenvelt-epar-public-assessment-report_en.pdf) (en) (PDF - 6.22 MB)
 
 **First published:** 03/04/2025
 
-[View](/en/documents/assessment-report/osenvelt-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Osenvelt
 
-CHMP summary of positive opinion for Osenvelt
+Adopted
 
-Adopted Reference Number: EMA/CHMP/566643/2024
+**Reference number:**EMA/CHMP/566643/2024
 
-English (EN) (155.16 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-osenvelt_en.pdf) (en) (PDF - 155.16 KB)
 
 **First published:** 13/12/2024
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-osenvelt_en.pdf)
 
 ## News on Osenvelt
 
@@ -755,162 +329,43 @@ English (EN) (155.16 KB - PDF)
 
 The approved product information for this medicine is available below showing the changes since the previous procedure affecting the product information. The same document without tracked changes is above under 'Product information'.
 
-Osenvelt : EPAR - Product information - tracked changes
+##### Osenvelt : EPAR - Product information - tracked changes
 
-English (EN) (420.34 KB - DOCX)
-
-**First published:** 15/05/2025 **Last updated:** 19/03/2026
-
-[View](/en/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_en.docx)
-
-[Other languages (24)](#file-language-dropdown-726)
-
-български (BG) (430.8 KB - DOCX)
+[English Opens in a new window](/en/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_en.docx) (en) (DOCX - 420.34 KB)
 
 **First published:** 15/05/2025 **Last updated:** 19/03/2026
 
-[View](/bg/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_bg.docx)
-
-español (ES) (420.98 KB - DOCX)
-
-**First published:** 15/05/2025 **Last updated:** 19/03/2026
-
-[View](/es/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_es.docx)
-
-čeština (CS) (427.89 KB - DOCX)
-
-**First published:** 15/05/2025 **Last updated:** 19/03/2026
-
-[View](/cs/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_cs.docx)
-
-dansk (DA) (416.92 KB - DOCX)
-
-**First published:** 15/05/2025 **Last updated:** 19/03/2026
-
-[View](/da/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_da.docx)
-
-Deutsch (DE) (435.51 KB - DOCX)
-
-**First published:** 15/05/2025 **Last updated:** 19/03/2026
-
-[View](/de/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_de.docx)
-
-eesti (ET) (418.35 KB - DOCX)
-
-**First published:** 15/05/2025 **Last updated:** 19/03/2026
-
-[View](/et/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_et.docx)
-
-ελληνικά (EL) (435.39 KB - DOCX)
-
-**First published:** 15/05/2025 **Last updated:** 19/03/2026
-
-[View](/el/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_el.docx)
-
-français (FR) (422.09 KB - DOCX)
-
-**First published:** 15/05/2025 **Last updated:** 19/03/2026
-
-[View](/fr/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_fr.docx)
-
-hrvatski (HR) (426.97 KB - DOCX)
-
-**First published:** 15/05/2025 **Last updated:** 19/03/2026
-
-[View](/hr/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_hr.docx)
-
-italiano (IT) (423.04 KB - DOCX)
-
-**First published:** 15/05/2025 **Last updated:** 19/03/2026
-
-[View](/it/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_it.docx)
-
-latviešu (LV) (422.14 KB - DOCX)
-
-**First published:** 15/05/2025 **Last updated:** 19/03/2026
-
-[View](/lv/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_lv.docx)
-
-lietuvių (LT) (421.33 KB - DOCX)
-
-**First published:** 15/05/2025 **Last updated:** 19/03/2026
-
-[View](/lt/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_lt.docx)
-
-magyar (HU) (425.62 KB - DOCX)
-
-**First published:** 15/05/2025 **Last updated:** 19/03/2026
-
-[View](/hu/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_hu.docx)
-
-Malti (MT) (419.47 KB - DOCX)
-
-**First published:** 15/05/2025 **Last updated:** 19/03/2026
-
-[View](/mt/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_mt.docx)
-
-Nederlands (NL) (420.86 KB - DOCX)
-
-**First published:** 15/05/2025 **Last updated:** 19/03/2026
-
-[View](/nl/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_nl.docx)
-
-polski (PL) (423.42 KB - DOCX)
-
-**First published:** 15/05/2025 **Last updated:** 19/03/2026
-
-[View](/pl/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_pl.docx)
-
-português (PT) (423.56 KB - DOCX)
-
-**First published:** 15/05/2025 **Last updated:** 19/03/2026
-
-[View](/pt/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_pt.docx)
-
-română (RO) (426.66 KB - DOCX)
-
-**First published:** 15/05/2025 **Last updated:** 19/03/2026
-
-[View](/ro/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_ro.docx)
-
-slovenčina (SK) (425.32 KB - DOCX)
-
-**First published:** 15/05/2025 **Last updated:** 19/03/2026
-
-[View](/sk/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_sk.docx)
-
-slovenščina (SL) (407.09 KB - DOCX)
-
-**First published:** 15/05/2025 **Last updated:** 19/03/2026
-
-[View](/sl/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_sl.docx)
-
-suomi (FI) (458.19 KB - DOCX)
-
-**First published:** 15/05/2025 **Last updated:** 19/03/2026
-
-[View](/fi/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_fi.docx)
-
-svenska (SV) (421.62 KB - DOCX)
-
-**First published:** 15/05/2025 **Last updated:** 19/03/2026
-
-[View](/sv/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_sv.docx)
-
-Íslenska (IS) (419.08 KB - DOCX)
-
-**First published:** 15/05/2025 **Last updated:** 19/03/2026
-
-[View](/is/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_is.docx)
-
-norsk (NO) (416.46 KB - DOCX)
-
-**First published:** 15/05/2025 **Last updated:** 19/03/2026
-
-[View](/no/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_no.docx)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_bg.docx) (bg) (DOCX - 430.8 KB) **First published:** 15/05/2025 **Last updated:** 19/03/2026
+- [español Opens in a new window](/es/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_es.docx) (es) (DOCX - 420.98 KB) **First published:** 15/05/2025 **Last updated:** 19/03/2026
+- [čeština Opens in a new window](/cs/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_cs.docx) (cs) (DOCX - 427.89 KB) **First published:** 15/05/2025 **Last updated:** 19/03/2026
+- [dansk Opens in a new window](/da/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_da.docx) (da) (DOCX - 416.92 KB) **First published:** 15/05/2025 **Last updated:** 19/03/2026
+- [Deutsch Opens in a new window](/de/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_de.docx) (de) (DOCX - 435.51 KB) **First published:** 15/05/2025 **Last updated:** 19/03/2026
+- [eesti Opens in a new window](/et/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_et.docx) (et) (DOCX - 418.35 KB) **First published:** 15/05/2025 **Last updated:** 19/03/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_el.docx) (el) (DOCX - 435.39 KB) **First published:** 15/05/2025 **Last updated:** 19/03/2026
+- [français Opens in a new window](/fr/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_fr.docx) (fr) (DOCX - 422.09 KB) **First published:** 15/05/2025 **Last updated:** 19/03/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_hr.docx) (hr) (DOCX - 426.97 KB) **First published:** 15/05/2025 **Last updated:** 19/03/2026
+- [italiano Opens in a new window](/it/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_it.docx) (it) (DOCX - 423.04 KB) **First published:** 15/05/2025 **Last updated:** 19/03/2026
+- [latviešu Opens in a new window](/lv/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_lv.docx) (lv) (DOCX - 422.14 KB) **First published:** 15/05/2025 **Last updated:** 19/03/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_lt.docx) (lt) (DOCX - 421.33 KB) **First published:** 15/05/2025 **Last updated:** 19/03/2026
+- [magyar Opens in a new window](/hu/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_hu.docx) (hu) (DOCX - 425.62 KB) **First published:** 15/05/2025 **Last updated:** 19/03/2026
+- [Malti Opens in a new window](/mt/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_mt.docx) (mt) (DOCX - 419.47 KB) **First published:** 15/05/2025 **Last updated:** 19/03/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_nl.docx) (nl) (DOCX - 420.86 KB) **First published:** 15/05/2025 **Last updated:** 19/03/2026
+- [polski Opens in a new window](/pl/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_pl.docx) (pl) (DOCX - 423.42 KB) **First published:** 15/05/2025 **Last updated:** 19/03/2026
+- [português Opens in a new window](/pt/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_pt.docx) (pt) (DOCX - 423.56 KB) **First published:** 15/05/2025 **Last updated:** 19/03/2026
+- [română Opens in a new window](/ro/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_ro.docx) (ro) (DOCX - 426.66 KB) **First published:** 15/05/2025 **Last updated:** 19/03/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_sk.docx) (sk) (DOCX - 425.32 KB) **First published:** 15/05/2025 **Last updated:** 19/03/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_sl.docx) (sl) (DOCX - 407.09 KB) **First published:** 15/05/2025 **Last updated:** 19/03/2026
+- [suomi Opens in a new window](/fi/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_fi.docx) (fi) (DOCX - 458.19 KB) **First published:** 15/05/2025 **Last updated:** 19/03/2026
+- [svenska Opens in a new window](/sv/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_sv.docx) (sv) (DOCX - 421.62 KB) **First published:** 15/05/2025 **Last updated:** 19/03/2026
+- [Íslenska Opens in a new window](/is/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_is.docx) (is) (DOCX - 419.08 KB) **First published:** 15/05/2025 **Last updated:** 19/03/2026
+- [norsk Opens in a new window](/no/documents/product-information-tracked-changes/osenvelt-epar-product-information-tracked-changes_no.docx) (no) (DOCX - 416.46 KB) **First published:** 15/05/2025 **Last updated:** 19/03/2026
+
+Available translations: (24)
 
 **This page was last updated on**
 
-21/09/2026
+26/11/2026
 
 ## Share this page

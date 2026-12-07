@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-10-02 10:47:00
+document_datetime: 2026-12-07 10:46:55
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/riltrava-aerosphere.html
 document_name: riltrava-aerosphere.html
 version: success
-processing_time: 0.1492741
-conversion_datetime: 2026-10-04 16:24:14.587722
+processing_time: 0.1557128
+conversion_datetime: 2026-12-08 00:03:32.736123
 docling_version:
-  docling-serve: 1.36.0
-  docling-jobkit: 3.8.1
-  docling: 2.133.0
-  docling-core: 2.99.0
-  docling-ibm-models: 4.0.3
-  docling-parse: 7.22.1
+  docling-serve: 1.41.0
+  docling-jobkit: 3.10.0
+  docling: 2.156.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.1-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Riltrava Aerosphere
 
@@ -26,7 +26,7 @@ This medicine is authorised for use in the European Union
 
 formoterol fumarate dihydrate / glycopyrronium / budesonide
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -80,9 +80,9 @@ Budesonide belongs to a group of anti-inflammatory medicines known as corticoste
 
 COPD
 
-Two main studies involving over 10,000 patients with moderate to very severe COPD have shown that Riltrava Aerosphere is effective at improving patients' FEV 1 (the maximum volume of air they can breathe out in one second) and at reducing the number of exacerbations (flare-ups) of the disease.
+Two main studies involving over 10,000 patients with moderate to very severe COPD have shown that Riltrava Aerosphere is effective at improving patients' FEV1 (the maximum volume of air they can breathe out in one second) and at reducing the number of exacerbations (flare-ups) of the disease.
 
-In the first study, patients treated with Riltrava Aerosphere for 24 weeks had FEV 1 increases of around 147 ml, compared with 125 ml for patients treated with glycopyrronium and formoterol, and 73 ml and 88 ml for patients treated with two different inhalers containing budesonide and formoterol.
+In the first study, patients treated with Riltrava Aerosphere for 24 weeks had FEV1 increases of around 147 ml, compared with 125 ml for patients treated with glycopyrronium and formoterol, and 73 ml and 88 ml for patients treated with two different inhalers containing budesonide and formoterol.
 
 The second study, which lasted one year, showed that patients treated with Riltrava Aerosphere had fewer COPD exacerbations (1.08 per year) than patients treated with glycopyrronium and formoterol (1.42) or budesonide and formoterol (1.24).
 
@@ -90,7 +90,7 @@ Asthma
 
 Riltrava Aerosphere was investigated in two main studies involving more than 4,000 patients with asthma that was not controlled well enough by treatment combining corticosteroids and a long-acting beta-2 agonist. The studies showed that Riltrava Aerosphere improved patients' breathing and reduced the number of asthma flare ups.
 
-In the first study, after 24 weeks of treatment, FEV 1 was 56 ml higher on average in patients given Riltrava Aerosphere than in those given budesonide and formoterol. In the second study, FEV 1 was 97 ml higher on average with Riltrava Aerosphere than with budesonide and formoterol. Looking at results from both studies together, severe asthma flare-ups occurred around 15% less often in patients treated with Riltrava Aerosphere than in those treated with budesonide and formoterol.
+In the first study, after 24 weeks of treatment, FEV1 was 56 ml higher on average in patients given Riltrava Aerosphere than in those given budesonide and formoterol. In the second study, FEV1 was 97 ml higher on average with Riltrava Aerosphere than with budesonide and formoterol. Looking at results from both studies together, severe asthma flare-ups occurred around 15% less often in patients treated with Riltrava Aerosphere than in those treated with budesonide and formoterol.
 
 Studies carried out with Riltrava Aerosphere are described in more detail in the medicine's assessment reports.
 
@@ -120,327 +120,97 @@ As for all medicines, data on the use of Riltrava Aerosphere are continuously mo
 
 Riltrava Aerosphere received a marketing authorisation valid throughout the EU on 6 January 2022.
 
-For information about the availability of this medicine in your country, contact your [national competent authority](https://www.ema.europa.eu/en/partners-networks/eu-partners/eu-member-states/national-competent-authorities-human) .
+For information about the availability of this medicine in your country, contact your [national competent authority](https://www.ema.europa.eu/en/partners-networks/eu-partners/eu-member-states/national-competent-authorities-human).
 
 This overview was last updated in 08-2026.
 
-Riltrava Aerosphere : EPAR - Medicine Overview
+##### Riltrava Aerosphere : EPAR - Medicine Overview
 
-Reference Number: EMADOC-1829012207-63035
+**Reference number:**EMADOC-1829012207-63035
 
-English (EN) (129.52 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/en/documents/overview/riltrava-aerosphere-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-965)
-
-български (BG) (148.8 KB - PDF)
+[English Opens in a new window](/en/documents/overview/riltrava-aerosphere-epar-medicine-overview_en.pdf) (en) (PDF - 129.52 KB)
 
 **First published:** 04/02/2022 **Last updated:** 02/10/2026
 
-[View](/bg/documents/overview/riltrava-aerosphere-epar-medicine-overview_bg.pdf)
+Available translations: (22)
 
-español (ES) (120.38 KB - PDF)
+- [български Opens in a new window](/bg/documents/overview/riltrava-aerosphere-epar-medicine-overview_bg.pdf) (bg) (PDF - 148.8 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [español Opens in a new window](/es/documents/overview/riltrava-aerosphere-epar-medicine-overview_es.pdf) (es) (PDF - 120.38 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [čeština Opens in a new window](/cs/documents/overview/riltrava-aerosphere-epar-medicine-overview_cs.pdf) (cs) (PDF - 143.74 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [dansk Opens in a new window](/da/documents/overview/riltrava-aerosphere-epar-medicine-overview_da.pdf) (da) (PDF - 118.26 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [Deutsch Opens in a new window](/de/documents/overview/riltrava-aerosphere-epar-medicine-overview_de.pdf) (de) (PDF - 122.07 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [eesti Opens in a new window](/et/documents/overview/riltrava-aerosphere-epar-medicine-overview_et.pdf) (et) (PDF - 129.94 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [ελληνικά Opens in a new window](/el/documents/overview/riltrava-aerosphere-epar-medicine-overview_el.pdf) (el) (PDF - 147 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [français Opens in a new window](/fr/documents/overview/riltrava-aerosphere-epar-medicine-overview_fr.pdf) (fr) (PDF - 120.53 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [hrvatski Opens in a new window](/hr/documents/overview/riltrava-aerosphere-epar-medicine-overview_hr.pdf) (hr) (PDF - 141.44 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [italiano Opens in a new window](/it/documents/overview/riltrava-aerosphere-epar-medicine-overview_it.pdf) (it) (PDF - 117.67 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [latviešu Opens in a new window](/lv/documents/overview/riltrava-aerosphere-epar-medicine-overview_lv.pdf) (lv) (PDF - 160.93 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [lietuvių Opens in a new window](/lt/documents/overview/riltrava-aerosphere-epar-medicine-overview_lt.pdf) (lt) (PDF - 145 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [magyar Opens in a new window](/hu/documents/overview/riltrava-aerosphere-epar-medicine-overview_hu.pdf) (hu) (PDF - 142.02 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [Malti Opens in a new window](/mt/documents/overview/riltrava-aerosphere-epar-medicine-overview_mt.pdf) (mt) (PDF - 146.33 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [Nederlands Opens in a new window](/nl/documents/overview/riltrava-aerosphere-epar-medicine-overview_nl.pdf) (nl) (PDF - 119.35 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [polski Opens in a new window](/pl/documents/overview/riltrava-aerosphere-epar-medicine-overview_pl.pdf) (pl) (PDF - 145.09 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [português Opens in a new window](/pt/documents/overview/riltrava-aerosphere-epar-medicine-overview_pt.pdf) (pt) (PDF - 121.24 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [română Opens in a new window](/ro/documents/overview/riltrava-aerosphere-epar-medicine-overview_ro.pdf) (ro) (PDF - 141.1 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [slovenčina Opens in a new window](/sk/documents/overview/riltrava-aerosphere-epar-medicine-overview_sk.pdf) (sk) (PDF - 143.59 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [slovenščina Opens in a new window](/sl/documents/overview/riltrava-aerosphere-epar-medicine-overview_sl.pdf) (sl) (PDF - 142.22 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [suomi Opens in a new window](/fi/documents/overview/riltrava-aerosphere-epar-medicine-overview_fi.pdf) (fi) (PDF - 115.25 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [svenska Opens in a new window](/sv/documents/overview/riltrava-aerosphere-epar-medicine-overview_sv.pdf) (sv) (PDF - 118.08 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
 
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
+Available translations: (22)
 
-[View](/es/documents/overview/riltrava-aerosphere-epar-medicine-overview_es.pdf)
+##### Riltrava Aerosphere : EPAR - Risk management plan
 
-čeština (CS) (143.74 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/cs/documents/overview/riltrava-aerosphere-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (118.26 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/da/documents/overview/riltrava-aerosphere-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (122.07 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/de/documents/overview/riltrava-aerosphere-epar-medicine-overview_de.pdf)
-
-eesti (ET) (129.94 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/et/documents/overview/riltrava-aerosphere-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (147 KB - PDF)
+[English Opens in a new window](/en/documents/rmp/riltrava-aerosphere-epar-risk-management-plan_en.pdf) (en) (PDF - 401.07 KB)
 
 **First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/el/documents/overview/riltrava-aerosphere-epar-medicine-overview_el.pdf)
-
-français (FR) (120.53 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/fr/documents/overview/riltrava-aerosphere-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (141.44 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/hr/documents/overview/riltrava-aerosphere-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (117.67 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/it/documents/overview/riltrava-aerosphere-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (160.93 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/lv/documents/overview/riltrava-aerosphere-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (145 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/lt/documents/overview/riltrava-aerosphere-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (142.02 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/hu/documents/overview/riltrava-aerosphere-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (146.33 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/mt/documents/overview/riltrava-aerosphere-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (119.35 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/nl/documents/overview/riltrava-aerosphere-epar-medicine-overview_nl.pdf)
-
-polski (PL) (145.09 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/pl/documents/overview/riltrava-aerosphere-epar-medicine-overview_pl.pdf)
-
-português (PT) (121.24 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/pt/documents/overview/riltrava-aerosphere-epar-medicine-overview_pt.pdf)
-
-română (RO) (141.1 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/ro/documents/overview/riltrava-aerosphere-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (143.59 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/sk/documents/overview/riltrava-aerosphere-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (142.22 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/sl/documents/overview/riltrava-aerosphere-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (115.25 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/fi/documents/overview/riltrava-aerosphere-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (118.08 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/sv/documents/overview/riltrava-aerosphere-epar-medicine-overview_sv.pdf)
-
-Riltrava Aerosphere : EPAR - Risk management plan
-
-English (EN) (401.07 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/en/documents/rmp/riltrava-aerosphere-epar-risk-management-plan_en.pdf)
 
 ## Product information
 
-Riltrava Aerosphere : EPAR - Product Information
-
-English (EN) (2.15 MB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/en/documents/product-information/riltrava-aerosphere-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-122)
-
-български (BG) (826.82 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/bg/documents/product-information/riltrava-aerosphere-epar-product-information_bg.pdf)
-
-español (ES) (734.2 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/es/documents/product-information/riltrava-aerosphere-epar-product-information_es.pdf)
-
-čeština (CS) (749.3 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/cs/documents/product-information/riltrava-aerosphere-epar-product-information_cs.pdf)
-
-dansk (DA) (715.14 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/da/documents/product-information/riltrava-aerosphere-epar-product-information_da.pdf)
-
-Deutsch (DE) (772.3 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/de/documents/product-information/riltrava-aerosphere-epar-product-information_de.pdf)
-
-eesti (ET) (686.5 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/et/documents/product-information/riltrava-aerosphere-epar-product-information_et.pdf)
-
-ελληνικά (EL) (819.38 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/el/documents/product-information/riltrava-aerosphere-epar-product-information_el.pdf)
-
-français (FR) (868.48 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/fr/documents/product-information/riltrava-aerosphere-epar-product-information_fr.pdf)
-
-hrvatski (HR) (719.27 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/hr/documents/product-information/riltrava-aerosphere-epar-product-information_hr.pdf)
-
-italiano (IT) (765.22 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/it/documents/product-information/riltrava-aerosphere-epar-product-information_it.pdf)
-
-latviešu (LV) (819.69 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/lv/documents/product-information/riltrava-aerosphere-epar-product-information_lv.pdf)
-
-lietuvių (LT) (979.27 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/lt/documents/product-information/riltrava-aerosphere-epar-product-information_lt.pdf)
-
-magyar (HU) (785.92 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/hu/documents/product-information/riltrava-aerosphere-epar-product-information_hu.pdf)
-
-Malti (MT) (819.09 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/mt/documents/product-information/riltrava-aerosphere-epar-product-information_mt.pdf)
-
-Nederlands (NL) (887.87 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/nl/documents/product-information/riltrava-aerosphere-epar-product-information_nl.pdf)
-
-polski (PL) (2.53 MB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/pl/documents/product-information/riltrava-aerosphere-epar-product-information_pl.pdf)
-
-português (PT) (1.37 MB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/pt/documents/product-information/riltrava-aerosphere-epar-product-information_pt.pdf)
-
-română (RO) (891.14 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/ro/documents/product-information/riltrava-aerosphere-epar-product-information_ro.pdf)
-
-slovenčina (SK) (734.63 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/sk/documents/product-information/riltrava-aerosphere-epar-product-information_sk.pdf)
-
-slovenščina (SL) (768.55 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/sl/documents/product-information/riltrava-aerosphere-epar-product-information_sl.pdf)
-
-suomi (FI) (668.14 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/fi/documents/product-information/riltrava-aerosphere-epar-product-information_fi.pdf)
-
-svenska (SV) (656.5 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/sv/documents/product-information/riltrava-aerosphere-epar-product-information_sv.pdf)
-
-Íslenska (IS) (714.36 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/is/documents/product-information/riltrava-aerosphere-epar-product-information_is.pdf)
-
-norsk (NO) (605.1 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/no/documents/product-information/riltrava-aerosphere-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** X/0000287672
-
-18/09/2026
+##### Riltrava Aerosphere : EPAR - Product Information
+
+[English Opens in a new window](/en/documents/product-information/riltrava-aerosphere-epar-product-information_en.pdf) (en) (PDF - 2.15 MB)
+
+**First published:** 04/02/2022 **Last updated:** 26/11/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/riltrava-aerosphere-epar-product-information_bg.pdf) (bg) (PDF - 827.05 KB) **First published:** 04/02/2022 **Last updated:** 26/11/2026
+- [español Opens in a new window](/es/documents/product-information/riltrava-aerosphere-epar-product-information_es.pdf) (es) (PDF - 735.56 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [čeština Opens in a new window](/cs/documents/product-information/riltrava-aerosphere-epar-product-information_cs.pdf) (cs) (PDF - 749.44 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [dansk Opens in a new window](/da/documents/product-information/riltrava-aerosphere-epar-product-information_da.pdf) (da) (PDF - 715.27 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/riltrava-aerosphere-epar-product-information_de.pdf) (de) (PDF - 772.38 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [eesti Opens in a new window](/et/documents/product-information/riltrava-aerosphere-epar-product-information_et.pdf) (et) (PDF - 686.56 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/riltrava-aerosphere-epar-product-information_el.pdf) (el) (PDF - 819.54 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [français Opens in a new window](/fr/documents/product-information/riltrava-aerosphere-epar-product-information_fr.pdf) (fr) (PDF - 868.62 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/riltrava-aerosphere-epar-product-information_hr.pdf) (hr) (PDF - 719.33 KB) **First published:** 04/02/2022 **Last updated:** 26/11/2026
+- [italiano Opens in a new window](/it/documents/product-information/riltrava-aerosphere-epar-product-information_it.pdf) (it) (PDF - 741.72 KB) **First published:** 04/02/2022 **Last updated:** 26/11/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/riltrava-aerosphere-epar-product-information_lv.pdf) (lv) (PDF - 819.9 KB) **First published:** 04/02/2022 **Last updated:** 26/11/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/riltrava-aerosphere-epar-product-information_lt.pdf) (lt) (PDF - 979.45 KB) **First published:** 04/02/2022 **Last updated:** 26/11/2026
+- [magyar Opens in a new window](/hu/documents/product-information/riltrava-aerosphere-epar-product-information_hu.pdf) (hu) (PDF - 786.73 KB) **First published:** 04/02/2022 **Last updated:** 26/11/2026
+- [Malti Opens in a new window](/mt/documents/product-information/riltrava-aerosphere-epar-product-information_mt.pdf) (mt) (PDF - 819.35 KB) **First published:** 04/02/2022 **Last updated:** 26/11/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/riltrava-aerosphere-epar-product-information_nl.pdf) (nl) (PDF - 887.95 KB) **First published:** 04/02/2022 **Last updated:** 26/11/2026
+- [polski Opens in a new window](/pl/documents/product-information/riltrava-aerosphere-epar-product-information_pl.pdf) (pl) (PDF - 2.51 MB) **First published:** 04/02/2022 **Last updated:** 26/11/2026
+- [português Opens in a new window](/pt/documents/product-information/riltrava-aerosphere-epar-product-information_pt.pdf) (pt) (PDF - 1.37 MB) **First published:** 04/02/2022 **Last updated:** 26/11/2026
+- [română Opens in a new window](/ro/documents/product-information/riltrava-aerosphere-epar-product-information_ro.pdf) (ro) (PDF - 867.54 KB) **First published:** 04/02/2022 **Last updated:** 26/11/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/riltrava-aerosphere-epar-product-information_sk.pdf) (sk) (PDF - 734.68 KB) **First published:** 04/02/2022 **Last updated:** 26/11/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/riltrava-aerosphere-epar-product-information_sl.pdf) (sl) (PDF - 768.76 KB) **First published:** 04/02/2022 **Last updated:** 26/11/2026
+- [suomi Opens in a new window](/fi/documents/product-information/riltrava-aerosphere-epar-product-information_fi.pdf) (fi) (PDF - 645.28 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [svenska Opens in a new window](/sv/documents/product-information/riltrava-aerosphere-epar-product-information_sv.pdf) (sv) (PDF - 656.57 KB) **First published:** 04/02/2022 **Last updated:** 26/11/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/riltrava-aerosphere-epar-product-information_is.pdf) (is) (PDF - 714.55 KB) **First published:** 04/02/2022 **Last updated:** 26/11/2026
+- [norsk Opens in a new window](/no/documents/product-information/riltrava-aerosphere-epar-product-information_no.pdf) (no) (PDF - 583 KB) **First published:** 04/02/2022 **Last updated:** 26/11/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000373595
+
+26/11/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
+This medicine's product information is available in all **official EU languages**.  
 Select 'available languages' to access the language you need.
 
 Product information documents contain:
@@ -451,170 +221,51 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Riltrava Aerosphere : EPAR - All authorised presentations
+##### Riltrava Aerosphere : EPAR - All authorised presentations
 
-English (EN) (36.52 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/en/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-4)
-
-български (BG) (44.63 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_en.pdf) (en) (PDF - 36.52 KB)
 
 **First published:** 04/02/2022 **Last updated:** 02/10/2026
 
-[View](/bg/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (36.04 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/es/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (41.46 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/cs/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (36.99 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/da/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (38.91 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/de/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (34.65 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/et/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (41.51 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/el/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (37.96 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/fr/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (37.93 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/hr/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (36.49 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/it/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (38.87 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/lv/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (38.41 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/lt/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (39.75 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/hu/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (40.8 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/mt/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (35.24 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/nl/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (39.3 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/pl/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (37.21 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/pt/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (37.58 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/ro/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (39.2 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/sk/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (36.47 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/sl/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (33.39 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/fi/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (36.31 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/sv/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (38.77 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/is/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (35.88 KB - PDF)
-
-**First published:** 04/02/2022 **Last updated:** 02/10/2026
-
-[View](/no/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 44.63 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [español Opens in a new window](/es/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_es.pdf) (es) (PDF - 36.04 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 41.46 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_da.pdf) (da) (PDF - 36.99 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_de.pdf) (de) (PDF - 38.91 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_et.pdf) (et) (PDF - 34.65 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_el.pdf) (el) (PDF - 41.51 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 37.96 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 37.93 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_it.pdf) (it) (PDF - 36.49 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 38.87 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 38.41 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 39.75 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 40.8 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 35.24 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 39.3 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 37.21 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 37.58 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 39.2 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 36.47 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 33.39 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 36.31 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_is.pdf) (is) (PDF - 38.77 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/riltrava-aerosphere-epar-all-authorised-presentations_no.pdf) (no) (PDF - 35.88 KB) **First published:** 04/02/2022 **Last updated:** 02/10/2026
+
+Available translations: (24)
 
 ## Product details
 
 - **Name of medicine**
     - Riltrava Aerosphere
 - **Active substance**
-        - Budesonide
+    -   - budesonide
         - formoterol fumarate dihydrate
         - glycopyrronium bromide
 - **International non-proprietary name (INN) or common name**
-        - formoterol fumarate dihydrate
+    -   - formoterol fumarate dihydrate
         - glycopyrronium
         - budesonide
 - **Therapeutic area (MeSH)**
@@ -637,13 +288,14 @@ Riltrava Aerosphere is indicated as a maintenance treatment in adult patients wi
 - **EMA product number**
     - EMEA/H/C/005311
 - **Marketing authorisation holder**
-    - AstraZeneca AB SE-151 85 Sodertalje  Sweden
+    - AstraZeneca AB 151 85 Sodertalje  
+    Sweden
 - **Opinion adopted**
     - 11/11/2021
 - **Marketing authorisation issued**
     - 06/01/2022
 - **Revision**
-    - 7
+    - 8
 
 ## Assessment history
 
@@ -653,53 +305,49 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Riltrava Aerosphere : EPAR - Procedural steps taken and scientific information after authorisation
+##### Riltrava Aerosphere : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (181.07 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/riltrava-aerosphere-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 182.53 KB)
 
-**First published:** 30/09/2025 **Last updated:** 02/10/2026
+**First published:** 30/09/2025 **Last updated:** 26/11/2026
 
-[View](/en/documents/procedural-steps-after/riltrava-aerosphere-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Riltrava Aerosphere : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Riltrava Aerosphere : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (174.48 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/riltrava-aerosphere-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 174.48 KB)
 
 **First published:** 20/05/2022 **Last updated:** 30/09/2025
 
-[View](/en/documents/procedural-steps-after/riltrava-aerosphere-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### Riltrava Aerosphere-X-0000287672 : EPAR - Assessment report - variation
 
-Riltrava Aerosphere-X-0000287672 : EPAR - Assessment report - variation
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-3392940
+**Reference number:**EMADOC-1700519818-3392940
 
-English (EN) (3.67 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/riltrava-aerosphere-x-0000287672-epar-assessment-report-variation_en.pdf) (en) (PDF - 3.67 MB)
 
 **First published:** 02/10/2026
 
-[View](/en/documents/variation-report/riltrava-aerosphere-x-0000287672-epar-assessment-report-variation_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Riltrava Aerosphere : EPAR - Public Assessment Report
+##### Riltrava Aerosphere : EPAR - Public Assessment Report
 
-Adopted Reference Number: EMA/622167/2021
+Adopted
 
-English (EN) (301.34 KB - PDF)
+**Reference number:**EMA/622167/2021
+
+[English Opens in a new window](/en/documents/assessment-report/riltrava-aerosphere-epar-public-assessment-report_en.pdf) (en) (PDF - 301.34 KB)
 
 **First published:** 04/02/2022
 
-[View](/en/documents/assessment-report/riltrava-aerosphere-epar-public-assessment-report_en.pdf)
+##### CHMP summary of opinion for Riltrava Aerosphere
 
-CHMP summary of opinion for Riltrava Aerosphere
+Adopted
 
-Adopted Reference Number: EMA/CHMP/627233/2021
+**Reference number:**EMA/CHMP/627233/2021
 
-English (EN) (143.74 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-opinion-riltrava-aerosphere_en.pdf) (en) (PDF - 143.74 KB)
 
 **First published:** 12/11/2021
-
-[View](/en/documents/smop-initial/chmp-summary-opinion-riltrava-aerosphere_en.pdf)
 
 ## News on Riltrava Aerosphere
 
@@ -721,6 +369,6 @@ English (EN) (143.74 KB - PDF)
 
 **This page was last updated on**
 
-02/10/2026
+26/11/2026
 
 ## Share this page

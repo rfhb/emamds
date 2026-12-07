@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-10-30 10:06:00
+document_datetime: 2026-12-07 11:50:20
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/oxlumo.html
 document_name: oxlumo.html
 version: success
-processing_time: 0.1511569
-conversion_datetime: 2026-11-09 13:07:43.184693
+processing_time: 0.1211605
+conversion_datetime: 2026-12-07 23:59:44.508063
 docling_version:
-  docling-serve: 1.38.2
-  docling-jobkit: 3.9.1
-  docling: 2.149.0
-  docling-core: 2.106.0
-  docling-ibm-models: 4.0.4
-  docling-parse: 7.25.0
+  docling-serve: 1.41.0
+  docling-jobkit: 3.10.0
+  docling: 2.156.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Oxlumo
 
@@ -96,179 +96,58 @@ As for all medicines, data on the use of Oxlumo are continuously monitored. Side
 
 Oxlumo received a marketing authorisation valid throughout the EU on 19 November 2020.
 
-Oxlumo : EPAR - Medicine overview
+##### Oxlumo : EPAR - Medicine overview
 
-Adopted Reference Number: EMA/561348/2020
+Adopted
 
-English (EN) (102.36 KB - PDF)
+**Reference number:**EMA/561348/2020
+
+[English Opens in a new window](/en/documents/overview/oxlumo-epar-medicine-overview_en.pdf) (en) (PDF - 102.36 KB)
 
 **First published:** 25/11/2020
 
-[View](/en/documents/overview/oxlumo-epar-medicine-overview_en.pdf)
+##### Oxlumo : EPAR - Risk management plan
 
-Oxlumo : EPAR - Risk-management-plan summary
+[English Opens in a new window](/en/documents/rmp/oxlumo-epar-risk-management-plan_en.pdf) (en) (PDF - 1013.24 KB)
 
-English (EN) (261.52 KB - PDF)
-
-**First published:** 25/11/2020 **Last updated:** 13/10/2022
-
-[View](/en/documents/rmp-summary/oxlumo-epar-risk-management-plan-summary_en.pdf)
+**First published:** 25/11/2020 **Last updated:** 30/11/2026
 
 ## Product information
 
-Oxlumo : EPAR - Product information
+##### Oxlumo : EPAR - Product information
 
-English (EN) (524.12 KB - PDF)
-
-**First published:** 25/11/2020 **Last updated:** 30/10/2026
-
-[View](/en/documents/product-information/oxlumo-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-67)
-
-български (BG) (657.98 KB - PDF)
+[English Opens in a new window](/en/documents/product-information/oxlumo-epar-product-information_en.pdf) (en) (PDF - 524.12 KB)
 
 **First published:** 25/11/2020 **Last updated:** 30/10/2026
 
-[View](/bg/documents/product-information/oxlumo-epar-product-information_bg.pdf)
-
-español (ES) (578.16 KB - PDF)
-
-**First published:** 25/11/2020 **Last updated:** 30/10/2026
-
-[View](/es/documents/product-information/oxlumo-epar-product-information_es.pdf)
-
-čeština (CS) (593.23 KB - PDF)
-
-**First published:** 25/11/2020 **Last updated:** 30/10/2026
-
-[View](/cs/documents/product-information/oxlumo-epar-product-information_cs.pdf)
-
-dansk (DA) (579.88 KB - PDF)
-
-**First published:** 25/11/2020 **Last updated:** 30/10/2026
-
-[View](/da/documents/product-information/oxlumo-epar-product-information_da.pdf)
-
-Deutsch (DE) (625.13 KB - PDF)
-
-**First published:** 25/11/2020 **Last updated:** 30/10/2026
-
-[View](/de/documents/product-information/oxlumo-epar-product-information_de.pdf)
-
-eesti (ET) (523.02 KB - PDF)
-
-**First published:** 25/11/2020 **Last updated:** 30/10/2026
-
-[View](/et/documents/product-information/oxlumo-epar-product-information_et.pdf)
-
-ελληνικά (EL) (664.32 KB - PDF)
-
-**First published:** 25/11/2020 **Last updated:** 30/10/2026
-
-[View](/el/documents/product-information/oxlumo-epar-product-information_el.pdf)
-
-français (FR) (579.17 KB - PDF)
-
-**First published:** 25/11/2020 **Last updated:** 30/10/2026
-
-[View](/fr/documents/product-information/oxlumo-epar-product-information_fr.pdf)
-
-hrvatski (HR) (593.95 KB - PDF)
-
-**First published:** 25/11/2020 **Last updated:** 30/10/2026
-
-[View](/hr/documents/product-information/oxlumo-epar-product-information_hr.pdf)
-
-italiano (IT) (671.32 KB - PDF)
-
-**First published:** 25/11/2020 **Last updated:** 30/10/2026
-
-[View](/it/documents/product-information/oxlumo-epar-product-information_it.pdf)
-
-latviešu (LV) (653.25 KB - PDF)
-
-**First published:** 25/11/2020 **Last updated:** 30/10/2026
-
-[View](/lv/documents/product-information/oxlumo-epar-product-information_lv.pdf)
-
-lietuvių (LT) (688.92 KB - PDF)
-
-**First published:** 25/11/2020 **Last updated:** 30/10/2026
-
-[View](/lt/documents/product-information/oxlumo-epar-product-information_lt.pdf)
-
-magyar (HU) (662.61 KB - PDF)
-
-**First published:** 25/11/2020 **Last updated:** 30/10/2026
-
-[View](/hu/documents/product-information/oxlumo-epar-product-information_hu.pdf)
-
-Malti (MT) (729.2 KB - PDF)
-
-**First published:** 25/11/2020 **Last updated:** 30/10/2026
-
-[View](/mt/documents/product-information/oxlumo-epar-product-information_mt.pdf)
-
-Nederlands (NL) (652.43 KB - PDF)
-
-**First published:** 25/11/2020 **Last updated:** 30/10/2026
-
-[View](/nl/documents/product-information/oxlumo-epar-product-information_nl.pdf)
-
-polski (PL) (635.93 KB - PDF)
-
-**First published:** 25/11/2020 **Last updated:** 30/10/2026
-
-[View](/pl/documents/product-information/oxlumo-epar-product-information_pl.pdf)
-
-português (PT) (599.5 KB - PDF)
-
-**First published:** 25/11/2020 **Last updated:** 30/10/2026
-
-[View](/pt/documents/product-information/oxlumo-epar-product-information_pt.pdf)
-
-română (RO) (677.72 KB - PDF)
-
-**First published:** 25/11/2020 **Last updated:** 30/10/2026
-
-[View](/ro/documents/product-information/oxlumo-epar-product-information_ro.pdf)
-
-slovenčina (SK) (716.53 KB - PDF)
-
-**First published:** 25/11/2020 **Last updated:** 30/10/2026
-
-[View](/sk/documents/product-information/oxlumo-epar-product-information_sk.pdf)
-
-slovenščina (SL) (663.11 KB - PDF)
-
-**First published:** 25/11/2020 **Last updated:** 30/10/2026
-
-[View](/sl/documents/product-information/oxlumo-epar-product-information_sl.pdf)
-
-suomi (FI) (517.56 KB - PDF)
-
-**First published:** 25/11/2020 **Last updated:** 30/10/2026
-
-[View](/fi/documents/product-information/oxlumo-epar-product-information_fi.pdf)
-
-svenska (SV) (601.04 KB - PDF)
-
-**First published:** 25/11/2020 **Last updated:** 30/10/2026
-
-[View](/sv/documents/product-information/oxlumo-epar-product-information_sv.pdf)
-
-Íslenska (IS) (613.2 KB - PDF)
-
-**First published:** 25/11/2020 **Last updated:** 30/10/2026
-
-[View](/is/documents/product-information/oxlumo-epar-product-information_is.pdf)
-
-norsk (NO) (582.09 KB - PDF)
-
-**First published:** 25/11/2020 **Last updated:** 30/10/2026
-
-[View](/no/documents/product-information/oxlumo-epar-product-information_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/oxlumo-epar-product-information_bg.pdf) (bg) (PDF - 657.98 KB) **First published:** 25/11/2020 **Last updated:** 30/10/2026
+- [español Opens in a new window](/es/documents/product-information/oxlumo-epar-product-information_es.pdf) (es) (PDF - 578.16 KB) **First published:** 25/11/2020 **Last updated:** 30/10/2026
+- [čeština Opens in a new window](/cs/documents/product-information/oxlumo-epar-product-information_cs.pdf) (cs) (PDF - 593.23 KB) **First published:** 25/11/2020 **Last updated:** 30/10/2026
+- [dansk Opens in a new window](/da/documents/product-information/oxlumo-epar-product-information_da.pdf) (da) (PDF - 579.88 KB) **First published:** 25/11/2020 **Last updated:** 30/10/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/oxlumo-epar-product-information_de.pdf) (de) (PDF - 625.13 KB) **First published:** 25/11/2020 **Last updated:** 30/10/2026
+- [eesti Opens in a new window](/et/documents/product-information/oxlumo-epar-product-information_et.pdf) (et) (PDF - 523.02 KB) **First published:** 25/11/2020 **Last updated:** 30/10/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/oxlumo-epar-product-information_el.pdf) (el) (PDF - 664.32 KB) **First published:** 25/11/2020 **Last updated:** 30/10/2026
+- [français Opens in a new window](/fr/documents/product-information/oxlumo-epar-product-information_fr.pdf) (fr) (PDF - 579.17 KB) **First published:** 25/11/2020 **Last updated:** 30/10/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/oxlumo-epar-product-information_hr.pdf) (hr) (PDF - 593.95 KB) **First published:** 25/11/2020 **Last updated:** 30/10/2026
+- [italiano Opens in a new window](/it/documents/product-information/oxlumo-epar-product-information_it.pdf) (it) (PDF - 671.32 KB) **First published:** 25/11/2020 **Last updated:** 30/10/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/oxlumo-epar-product-information_lv.pdf) (lv) (PDF - 653.25 KB) **First published:** 25/11/2020 **Last updated:** 30/10/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/oxlumo-epar-product-information_lt.pdf) (lt) (PDF - 688.92 KB) **First published:** 25/11/2020 **Last updated:** 30/10/2026
+- [magyar Opens in a new window](/hu/documents/product-information/oxlumo-epar-product-information_hu.pdf) (hu) (PDF - 662.61 KB) **First published:** 25/11/2020 **Last updated:** 30/10/2026
+- [Malti Opens in a new window](/mt/documents/product-information/oxlumo-epar-product-information_mt.pdf) (mt) (PDF - 729.2 KB) **First published:** 25/11/2020 **Last updated:** 30/10/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/oxlumo-epar-product-information_nl.pdf) (nl) (PDF - 652.43 KB) **First published:** 25/11/2020 **Last updated:** 30/10/2026
+- [polski Opens in a new window](/pl/documents/product-information/oxlumo-epar-product-information_pl.pdf) (pl) (PDF - 635.93 KB) **First published:** 25/11/2020 **Last updated:** 30/10/2026
+- [português Opens in a new window](/pt/documents/product-information/oxlumo-epar-product-information_pt.pdf) (pt) (PDF - 599.5 KB) **First published:** 25/11/2020 **Last updated:** 30/10/2026
+- [română Opens in a new window](/ro/documents/product-information/oxlumo-epar-product-information_ro.pdf) (ro) (PDF - 677.72 KB) **First published:** 25/11/2020 **Last updated:** 30/10/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/oxlumo-epar-product-information_sk.pdf) (sk) (PDF - 716.53 KB) **First published:** 25/11/2020 **Last updated:** 30/10/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/oxlumo-epar-product-information_sl.pdf) (sl) (PDF - 663.11 KB) **First published:** 25/11/2020 **Last updated:** 30/10/2026
+- [suomi Opens in a new window](/fi/documents/product-information/oxlumo-epar-product-information_fi.pdf) (fi) (PDF - 517.56 KB) **First published:** 25/11/2020 **Last updated:** 30/10/2026
+- [svenska Opens in a new window](/sv/documents/product-information/oxlumo-epar-product-information_sv.pdf) (sv) (PDF - 601.04 KB) **First published:** 25/11/2020 **Last updated:** 30/10/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/oxlumo-epar-product-information_is.pdf) (is) (PDF - 613.2 KB) **First published:** 25/11/2020 **Last updated:** 30/10/2026
+- [norsk Opens in a new window](/no/documents/product-information/oxlumo-epar-product-information_no.pdf) (no) (PDF - 582.09 KB) **First published:** 25/11/2020 **Last updated:** 30/10/2026
+
+Available translations: (24)
 
 **Latest procedure affecting product information:**VR/0000326573
 
@@ -289,159 +168,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Oxlumo : EPAR - All authorised presentations
+##### Oxlumo : EPAR - All authorised presentations
 
-English (EN) (46.21 KB - PDF)
-
-**First published:** 25/11/2020
-
-[View](/en/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-298)
-
-български (BG) (62.35 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_en.pdf) (en) (PDF - 46.21 KB)
 
 **First published:** 25/11/2020
 
-[View](/bg/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (46.05 KB - PDF)
-
-**First published:** 25/11/2020
-
-[View](/es/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (61.47 KB - PDF)
-
-**First published:** 25/11/2020
-
-[View](/cs/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (47.9 KB - PDF)
-
-**First published:** 25/11/2020
-
-[View](/da/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (48.1 KB - PDF)
-
-**First published:** 25/11/2020
-
-[View](/de/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (45.35 KB - PDF)
-
-**First published:** 25/11/2020
-
-[View](/et/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (59.8 KB - PDF)
-
-**First published:** 25/11/2020
-
-[View](/el/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (46.53 KB - PDF)
-
-**First published:** 25/11/2020
-
-[View](/fr/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (62.23 KB - PDF)
-
-**First published:** 25/11/2020
-
-[View](/hr/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (45.48 KB - PDF)
-
-**First published:** 25/11/2020
-
-[View](/it/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (62.06 KB - PDF)
-
-**First published:** 25/11/2020
-
-[View](/lv/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (55.16 KB - PDF)
-
-**First published:** 25/11/2020
-
-[View](/lt/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (53.9 KB - PDF)
-
-**First published:** 25/11/2020
-
-[View](/hu/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (63.89 KB - PDF)
-
-**First published:** 25/11/2020
-
-[View](/mt/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (46.75 KB - PDF)
-
-**First published:** 25/11/2020
-
-[View](/nl/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (65.32 KB - PDF)
-
-**First published:** 25/11/2020
-
-[View](/pl/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (48.03 KB - PDF)
-
-**First published:** 25/11/2020
-
-[View](/pt/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (61.08 KB - PDF)
-
-**First published:** 25/11/2020
-
-[View](/ro/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (61.68 KB - PDF)
-
-**First published:** 25/11/2020
-
-[View](/sk/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (54.32 KB - PDF)
-
-**First published:** 25/11/2020
-
-[View](/sl/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (42.88 KB - PDF)
-
-**First published:** 25/11/2020
-
-[View](/fi/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (46.15 KB - PDF)
-
-**First published:** 25/11/2020
-
-[View](/sv/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (47.6 KB - PDF)
-
-**First published:** 25/11/2020
-
-[View](/is/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (47.34 KB - PDF)
-
-**First published:** 25/11/2020
-
-[View](/no/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 62.35 KB) **First published:** 25/11/2020
+- [español Opens in a new window](/es/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_es.pdf) (es) (PDF - 46.05 KB) **First published:** 25/11/2020
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 61.47 KB) **First published:** 25/11/2020
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_da.pdf) (da) (PDF - 47.9 KB) **First published:** 25/11/2020
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_de.pdf) (de) (PDF - 48.1 KB) **First published:** 25/11/2020
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_et.pdf) (et) (PDF - 45.35 KB) **First published:** 25/11/2020
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_el.pdf) (el) (PDF - 59.8 KB) **First published:** 25/11/2020
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 46.53 KB) **First published:** 25/11/2020
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 62.23 KB) **First published:** 25/11/2020
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_it.pdf) (it) (PDF - 45.48 KB) **First published:** 25/11/2020
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 62.06 KB) **First published:** 25/11/2020
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 55.16 KB) **First published:** 25/11/2020
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 53.9 KB) **First published:** 25/11/2020
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 63.89 KB) **First published:** 25/11/2020
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 46.75 KB) **First published:** 25/11/2020
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 65.32 KB) **First published:** 25/11/2020
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 48.03 KB) **First published:** 25/11/2020
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 61.08 KB) **First published:** 25/11/2020
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 61.68 KB) **First published:** 25/11/2020
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 54.32 KB) **First published:** 25/11/2020
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 42.88 KB) **First published:** 25/11/2020
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 46.15 KB) **First published:** 25/11/2020
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_is.pdf) (is) (PDF - 47.6 KB) **First published:** 25/11/2020
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/oxlumo-epar-all-authorised-presentations_no.pdf) (no) (PDF - 47.34 KB) **First published:** 25/11/2020
+
+Available translations: (24)
 
 ## Product details
 
@@ -474,15 +234,15 @@ Treatment of primary hyperoxaluria type 1 (PH1) in all age groups.
     - This medicine was granted entry to the EMA Priority Medicines (PRIME) scheme during its development. PRIME is a scheme launched by EMA to enhance support for the development of medicines that target an unmet medical need. This voluntary scheme is based on enhanced interaction and early dialogue with developers of promising medicines, to optimise development plans and speed up evaluation so these medicines can reach patients earlier. For more information, see [PRIME: priority medicines](/node/69853).
 - **Marketing authorisation holder**
     - Alnylam Netherlands B.V. Antonio Vivaldistraat 150  
-Cross Towers, 20th floor  
-1083 HP Amsterdam  
-The Netherlands
+    Cross Towers, 20th floor  
+    1083 HP Amsterdam  
+    The Netherlands
 - **Opinion adopted**
     - 15/10/2020
 - **Marketing authorisation issued**
     - 19/11/2020
 - **Revision**
-    - 7
+    - 8
 
 ## Assessment history
 
@@ -492,53 +252,49 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Oxlumo : EPAR - Procedural steps taken and scientific information after authorisation
+##### Oxlumo : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (191.37 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/oxlumo-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 195.64 KB)
 
-**First published:** 02/10/2025 **Last updated:** 30/10/2026
+**First published:** 02/10/2025 **Last updated:** 30/11/2026
 
-[View](/en/documents/procedural-steps-after/oxlumo-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Oxlumo : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Oxlumo : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (177.7 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/oxlumo-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 177.7 KB)
 
 **First published:** 13/09/2021 **Last updated:** 02/10/2025
 
-[View](/en/documents/procedural-steps-after/oxlumo-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Oxlumo : EPAR - Public assessment report
+##### Oxlumo : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/568312/2020
+Adopted
 
-English (EN) (3.57 MB - PDF)
+**Reference number:**EMA/568312/2020
 
-**First published:** 25/11/2020
-
-[View](/en/documents/assessment-report/oxlumo-epar-public-assessment-report_en.pdf)
-
-Oxlumo : Orphan maintenance assessment report (initial authorisation)
-
-Adopted Reference Number: EMA/OD/0000034914
-
-English (EN) (251.25 KB - PDF)
+[English Opens in a new window](/en/documents/assessment-report/oxlumo-epar-public-assessment-report_en.pdf) (en) (PDF - 3.57 MB)
 
 **First published:** 25/11/2020
 
-[View](/en/documents/orphan-maintenance-report/oxlumo-orphan-maintenance-assessment-report-initial-authorisation_en.pdf)
+##### Oxlumo : Orphan maintenance assessment report (initial authorisation)
 
-CHMP summary of positive opinion for Oxlumo
+Adopted
 
-Adopted Reference Number: EMA/CHMP/529305/2020
+**Reference number:**EMA/OD/0000034914
 
-English (EN) (132.62 KB - PDF)
+[English Opens in a new window](/en/documents/orphan-maintenance-report/oxlumo-orphan-maintenance-assessment-report-initial-authorisation_en.pdf) (en) (PDF - 251.25 KB)
+
+**First published:** 25/11/2020
+
+##### CHMP summary of positive opinion for Oxlumo
+
+Adopted
+
+**Reference number:**EMA/CHMP/529305/2020
+
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-oxlumo_en.pdf) (en) (PDF - 132.62 KB)
 
 **First published:** 16/10/2020
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-oxlumo_en.pdf)
 
 ## News on Oxlumo
 
@@ -557,6 +313,6 @@ English (EN) (132.62 KB - PDF)
 
 **This page was last updated on**
 
-30/10/2026
+30/11/2026
 
 ## Share this page

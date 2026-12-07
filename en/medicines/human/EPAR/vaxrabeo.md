@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-11-24 16:36:00
+document_datetime: 2026-12-07 11:09:49
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/vaxrabeo.html
 document_name: vaxrabeo.html
 version: success
-processing_time: 0.1233492
-conversion_datetime: 2026-11-27 15:31:36.332429
+processing_time: 0.1268977
+conversion_datetime: 2026-12-08 00:06:29.634602
 docling_version:
-  docling-serve: 1.40.0
+  docling-serve: 1.41.0
   docling-jobkit: 3.10.0
-  docling: 2.154.0
-  docling-core: 2.108.0
+  docling: 2.156.0
+  docling-core: 2.110.0
   docling-ibm-models: 4.0.5
   docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.3-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # VaxRabeo
 
@@ -195,6 +195,8 @@ Available translations: (24)
 
 Available translations: (24)
 
+17/09/2026
+
 icon globe
 
 <!-- image -->
@@ -276,12 +278,10 @@ VaxRabeo should be used in accordance with official recommendations.
     - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
 - **Marketing authorisation holder**
     - Sanofi Winthrop Industrie 82 Avenue Raspail  
-94250 Gentilly  
-FRANCE
+    94250 Gentilly  
+    FRANCE
 - **Opinion adopted**
     - 17/09/2026
-- **Opinion status**
-    - Positive
 - **Marketing authorisation issued**
     - 12/11/2026
 

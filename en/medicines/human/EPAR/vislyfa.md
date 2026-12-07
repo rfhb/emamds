@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-09-08 15:35:00
+document_datetime: 2026-12-07 11:10:39
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/vislyfa.html
 document_name: vislyfa.html
 version: success
-processing_time: 0.1430282
-conversion_datetime: 2026-09-11 18:00:40.647678
+processing_time: 0.1402962
+conversion_datetime: 2026-12-08 00:07:16.722876
 docling_version:
-  docling-serve: 1.32.0
-  docling-jobkit: 3.5.0
-  docling: 2.126.0
-  docling-core: 2.96.0
-  docling-ibm-models: 4.0.2
-  docling-parse: 7.19.1
+  docling-serve: 1.41.0
+  docling-jobkit: 3.10.0
+  docling: 2.156.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.6.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Vislyfa
 
 [RSS](/en/individual-human-medicine.xml/279056)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 ranibizumab
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -120,323 +120,93 @@ Vislyfa received a marketing authorisation valid throughout the EU on 15 July 20
 
 For information about the availability of this medicine in your country, contact your national competent authority.
 
-Vislyfa : EPAR - Medicine overview
+##### Vislyfa : EPAR - Medicine overview
 
-Reference Number: EMADOC-1829012207-55034
+**Reference number:**EMADOC-1829012207-55034
 
-English (EN) (151.2 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/en/documents/overview/vislyfa-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-745)
-
-български (BG) (164.24 KB - PDF)
+[English Opens in a new window](/en/documents/overview/vislyfa-epar-medicine-overview_en.pdf) (en) (PDF - 151.2 KB)
 
 **First published:** 18/08/2026
 
-[View](/bg/documents/overview/vislyfa-epar-medicine-overview_bg.pdf)
+Available translations: (22)
 
-español (ES) (148.57 KB - PDF)
+- [български Opens in a new window](/bg/documents/overview/vislyfa-epar-medicine-overview_bg.pdf) (bg) (PDF - 164.24 KB) **First published:** 18/08/2026
+- [español Opens in a new window](/es/documents/overview/vislyfa-epar-medicine-overview_es.pdf) (es) (PDF - 148.57 KB) **First published:** 18/08/2026
+- [čeština Opens in a new window](/cs/documents/overview/vislyfa-epar-medicine-overview_cs.pdf) (cs) (PDF - 161.06 KB) **First published:** 18/08/2026
+- [dansk Opens in a new window](/da/documents/overview/vislyfa-epar-medicine-overview_da.pdf) (da) (PDF - 149.98 KB) **First published:** 18/08/2026
+- [Deutsch Opens in a new window](/de/documents/overview/vislyfa-epar-medicine-overview_de.pdf) (de) (PDF - 154.66 KB) **First published:** 18/08/2026
+- [eesti Opens in a new window](/et/documents/overview/vislyfa-epar-medicine-overview_et.pdf) (et) (PDF - 146.68 KB) **First published:** 18/08/2026
+- [ελληνικά Opens in a new window](/el/documents/overview/vislyfa-epar-medicine-overview_el.pdf) (el) (PDF - 166.66 KB) **First published:** 18/08/2026
+- [français Opens in a new window](/fr/documents/overview/vislyfa-epar-medicine-overview_fr.pdf) (fr) (PDF - 150.07 KB) **First published:** 18/08/2026
+- [hrvatski Opens in a new window](/hr/documents/overview/vislyfa-epar-medicine-overview_hr.pdf) (hr) (PDF - 171.27 KB) **First published:** 18/08/2026
+- [italiano Opens in a new window](/it/documents/overview/vislyfa-epar-medicine-overview_it.pdf) (it) (PDF - 147.75 KB) **First published:** 18/08/2026
+- [latviešu Opens in a new window](/lv/documents/overview/vislyfa-epar-medicine-overview_lv.pdf) (lv) (PDF - 177.03 KB) **First published:** 18/08/2026
+- [lietuvių Opens in a new window](/lt/documents/overview/vislyfa-epar-medicine-overview_lt.pdf) (lt) (PDF - 159.43 KB) **First published:** 18/08/2026
+- [magyar Opens in a new window](/hu/documents/overview/vislyfa-epar-medicine-overview_hu.pdf) (hu) (PDF - 160.43 KB) **First published:** 18/08/2026
+- [Malti Opens in a new window](/mt/documents/overview/vislyfa-epar-medicine-overview_mt.pdf) (mt) (PDF - 170.5 KB) **First published:** 18/08/2026
+- [Nederlands Opens in a new window](/nl/documents/overview/vislyfa-epar-medicine-overview_nl.pdf) (nl) (PDF - 149.54 KB) **First published:** 18/08/2026
+- [polski Opens in a new window](/pl/documents/overview/vislyfa-epar-medicine-overview_pl.pdf) (pl) (PDF - 164.19 KB) **First published:** 18/08/2026
+- [português Opens in a new window](/pt/documents/overview/vislyfa-epar-medicine-overview_pt.pdf) (pt) (PDF - 149.19 KB) **First published:** 18/08/2026
+- [română Opens in a new window](/ro/documents/overview/vislyfa-epar-medicine-overview_ro.pdf) (ro) (PDF - 156.33 KB) **First published:** 18/08/2026
+- [slovenčina Opens in a new window](/sk/documents/overview/vislyfa-epar-medicine-overview_sk.pdf) (sk) (PDF - 161.76 KB) **First published:** 18/08/2026
+- [slovenščina Opens in a new window](/sl/documents/overview/vislyfa-epar-medicine-overview_sl.pdf) (sl) (PDF - 158.71 KB) **First published:** 18/08/2026
+- [suomi Opens in a new window](/fi/documents/overview/vislyfa-epar-medicine-overview_fi.pdf) (fi) (PDF - 144.92 KB) **First published:** 18/08/2026
+- [svenska Opens in a new window](/sv/documents/overview/vislyfa-epar-medicine-overview_sv.pdf) (sv) (PDF - 147.45 KB) **First published:** 18/08/2026
 
-**First published:** 18/08/2026
+Available translations: (22)
 
-[View](/es/documents/overview/vislyfa-epar-medicine-overview_es.pdf)
+##### Vislyfa : EPAR - Risk management plan
 
-čeština (CS) (161.06 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/cs/documents/overview/vislyfa-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (149.98 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/da/documents/overview/vislyfa-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (154.66 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/de/documents/overview/vislyfa-epar-medicine-overview_de.pdf)
-
-eesti (ET) (146.68 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/et/documents/overview/vislyfa-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (166.66 KB - PDF)
+[English Opens in a new window](/en/documents/rmp/vislyfa-epar-risk-management-plan_en.pdf) (en) (PDF - 2.16 MB)
 
 **First published:** 18/08/2026
-
-[View](/el/documents/overview/vislyfa-epar-medicine-overview_el.pdf)
-
-français (FR) (150.07 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/fr/documents/overview/vislyfa-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (171.27 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/hr/documents/overview/vislyfa-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (147.75 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/it/documents/overview/vislyfa-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (177.03 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/lv/documents/overview/vislyfa-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (159.43 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/lt/documents/overview/vislyfa-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (160.43 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/hu/documents/overview/vislyfa-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (170.5 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/mt/documents/overview/vislyfa-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (149.54 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/nl/documents/overview/vislyfa-epar-medicine-overview_nl.pdf)
-
-polski (PL) (164.19 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/pl/documents/overview/vislyfa-epar-medicine-overview_pl.pdf)
-
-português (PT) (149.19 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/pt/documents/overview/vislyfa-epar-medicine-overview_pt.pdf)
-
-română (RO) (156.33 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/ro/documents/overview/vislyfa-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (161.76 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/sk/documents/overview/vislyfa-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (158.71 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/sl/documents/overview/vislyfa-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (144.92 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/fi/documents/overview/vislyfa-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (147.45 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/sv/documents/overview/vislyfa-epar-medicine-overview_sv.pdf)
-
-Vislyfa : EPAR - Risk management plan
-
-English (EN) (2.16 MB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/en/documents/rmp/vislyfa-epar-risk-management-plan_en.pdf)
 
 ## Product information
 
-Vislyfa : EPAR - Product information
-
-English (EN) (1.38 MB - PDF)
-
-**First published:** 18/08/2026 **Last updated:** 08/09/2026
-
-[View](/en/documents/product-information/vislyfa-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-665)
-
-български (BG) (1.5 MB - PDF)
-
-**First published:** 18/08/2026 **Last updated:** 08/09/2026
-
-[View](/bg/documents/product-information/vislyfa-epar-product-information_bg.pdf)
-
-español (ES) (1.27 MB - PDF)
-
-**First published:** 18/08/2026 **Last updated:** 08/09/2026
-
-[View](/es/documents/product-information/vislyfa-epar-product-information_es.pdf)
-
-čeština (CS) (1.27 MB - PDF)
-
-**First published:** 18/08/2026 **Last updated:** 08/09/2026
-
-[View](/cs/documents/product-information/vislyfa-epar-product-information_cs.pdf)
-
-dansk (DA) (1.36 MB - PDF)
-
-**First published:** 18/08/2026 **Last updated:** 08/09/2026
-
-[View](/da/documents/product-information/vislyfa-epar-product-information_da.pdf)
-
-Deutsch (DE) (1.16 MB - PDF)
-
-**First published:** 18/08/2026 **Last updated:** 08/09/2026
-
-[View](/de/documents/product-information/vislyfa-epar-product-information_de.pdf)
-
-eesti (ET) (1.23 MB - PDF)
-
-**First published:** 18/08/2026 **Last updated:** 08/09/2026
-
-[View](/et/documents/product-information/vislyfa-epar-product-information_et.pdf)
-
-ελληνικά (EL) (1.51 MB - PDF)
-
-**First published:** 18/08/2026 **Last updated:** 08/09/2026
-
-[View](/el/documents/product-information/vislyfa-epar-product-information_el.pdf)
-
-français (FR) (1.46 MB - PDF)
-
-**First published:** 18/08/2026 **Last updated:** 08/09/2026
-
-[View](/fr/documents/product-information/vislyfa-epar-product-information_fr.pdf)
-
-hrvatski (HR) (1.38 MB - PDF)
-
-**First published:** 18/08/2026 **Last updated:** 08/09/2026
-
-[View](/hr/documents/product-information/vislyfa-epar-product-information_hr.pdf)
-
-italiano (IT) (1.24 MB - PDF)
-
-**First published:** 18/08/2026 **Last updated:** 08/09/2026
-
-[View](/it/documents/product-information/vislyfa-epar-product-information_it.pdf)
-
-latviešu (LV) (1.5 MB - PDF)
-
-**First published:** 18/08/2026 **Last updated:** 08/09/2026
-
-[View](/lv/documents/product-information/vislyfa-epar-product-information_lv.pdf)
-
-lietuvių (LT) (1.46 MB - PDF)
-
-**First published:** 18/08/2026 **Last updated:** 08/09/2026
-
-[View](/lt/documents/product-information/vislyfa-epar-product-information_lt.pdf)
-
-magyar (HU) (1.67 MB - PDF)
-
-**First published:** 18/08/2026 **Last updated:** 08/09/2026
-
-[View](/hu/documents/product-information/vislyfa-epar-product-information_hu.pdf)
-
-Malti (MT) (1.46 MB - PDF)
-
-**First published:** 18/08/2026 **Last updated:** 08/09/2026
-
-[View](/mt/documents/product-information/vislyfa-epar-product-information_mt.pdf)
-
-Nederlands (NL) (1.25 MB - PDF)
-
-**First published:** 18/08/2026 **Last updated:** 08/09/2026
-
-[View](/nl/documents/product-information/vislyfa-epar-product-information_nl.pdf)
-
-polski (PL) (1.4 MB - PDF)
-
-**First published:** 18/08/2026 **Last updated:** 08/09/2026
-
-[View](/pl/documents/product-information/vislyfa-epar-product-information_pl.pdf)
-
-português (PT) (1.37 MB - PDF)
-
-**First published:** 18/08/2026 **Last updated:** 08/09/2026
-
-[View](/pt/documents/product-information/vislyfa-epar-product-information_pt.pdf)
-
-română (RO) (1.29 MB - PDF)
-
-**First published:** 18/08/2026 **Last updated:** 08/09/2026
-
-[View](/ro/documents/product-information/vislyfa-epar-product-information_ro.pdf)
-
-slovenčina (SK) (1.25 MB - PDF)
-
-**First published:** 18/08/2026 **Last updated:** 08/09/2026
-
-[View](/sk/documents/product-information/vislyfa-epar-product-information_sk.pdf)
-
-slovenščina (SL) (1.28 MB - PDF)
-
-**First published:** 18/08/2026 **Last updated:** 08/09/2026
-
-[View](/sl/documents/product-information/vislyfa-epar-product-information_sl.pdf)
-
-suomi (FI) (1.21 MB - PDF)
-
-**First published:** 18/08/2026 **Last updated:** 08/09/2026
-
-[View](/fi/documents/product-information/vislyfa-epar-product-information_fi.pdf)
-
-svenska (SV) (1.18 MB - PDF)
-
-**First published:** 18/08/2026 **Last updated:** 08/09/2026
-
-[View](/sv/documents/product-information/vislyfa-epar-product-information_sv.pdf)
-
-Íslenska (IS) (1.19 MB - PDF)
-
-**First published:** 18/08/2026 **Last updated:** 08/09/2026
-
-[View](/is/documents/product-information/vislyfa-epar-product-information_is.pdf)
-
-norsk (NO) (1.17 MB - PDF)
-
-**First published:** 18/08/2026 **Last updated:** 08/09/2026
-
-[View](/no/documents/product-information/vislyfa-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000363167
-
-02/09/2026
+##### Vislyfa : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/vislyfa-epar-product-information_en.pdf) (en) (PDF - 1.37 MB)
+
+**First published:** 18/08/2026 **Last updated:** 04/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/vislyfa-epar-product-information_bg.pdf) (bg) (PDF - 1.5 MB) **First published:** 18/08/2026 **Last updated:** 04/12/2026
+- [español Opens in a new window](/es/documents/product-information/vislyfa-epar-product-information_es.pdf) (es) (PDF - 1.26 MB) **First published:** 18/08/2026 **Last updated:** 04/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/vislyfa-epar-product-information_cs.pdf) (cs) (PDF - 1.29 MB) **First published:** 18/08/2026 **Last updated:** 04/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/vislyfa-epar-product-information_da.pdf) (da) (PDF - 1.34 MB) **First published:** 18/08/2026 **Last updated:** 04/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/vislyfa-epar-product-information_de.pdf) (de) (PDF - 1.14 MB) **First published:** 18/08/2026 **Last updated:** 04/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/vislyfa-epar-product-information_et.pdf) (et) (PDF - 1.22 MB) **First published:** 18/08/2026 **Last updated:** 04/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/vislyfa-epar-product-information_el.pdf) (el) (PDF - 1.48 MB) **First published:** 18/08/2026 **Last updated:** 04/12/2026
+- [français Opens in a new window](/fr/documents/product-information/vislyfa-epar-product-information_fr.pdf) (fr) (PDF - 1.44 MB) **First published:** 18/08/2026 **Last updated:** 04/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/vislyfa-epar-product-information_hr.pdf) (hr) (PDF - 1.39 MB) **First published:** 18/08/2026 **Last updated:** 04/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/vislyfa-epar-product-information_it.pdf) (it) (PDF - 1.23 MB) **First published:** 18/08/2026 **Last updated:** 04/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/vislyfa-epar-product-information_lv.pdf) (lv) (PDF - 1.49 MB) **First published:** 18/08/2026 **Last updated:** 04/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/vislyfa-epar-product-information_lt.pdf) (lt) (PDF - 1.46 MB) **First published:** 18/08/2026 **Last updated:** 04/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/vislyfa-epar-product-information_hu.pdf) (hu) (PDF - 1.67 MB) **First published:** 18/08/2026 **Last updated:** 04/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/vislyfa-epar-product-information_mt.pdf) (mt) (PDF - 1.42 MB) **First published:** 18/08/2026 **Last updated:** 04/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/vislyfa-epar-product-information_nl.pdf) (nl) (PDF - 1.24 MB) **First published:** 18/08/2026 **Last updated:** 04/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/vislyfa-epar-product-information_pl.pdf) (pl) (PDF - 1.42 MB) **First published:** 18/08/2026 **Last updated:** 04/12/2026
+- [português Opens in a new window](/pt/documents/product-information/vislyfa-epar-product-information_pt.pdf) (pt) (PDF - 1.36 MB) **First published:** 18/08/2026 **Last updated:** 04/12/2026
+- [română Opens in a new window](/ro/documents/product-information/vislyfa-epar-product-information_ro.pdf) (ro) (PDF - 1.27 MB) **First published:** 18/08/2026 **Last updated:** 04/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/vislyfa-epar-product-information_sk.pdf) (sk) (PDF - 1.27 MB) **First published:** 18/08/2026 **Last updated:** 04/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/vislyfa-epar-product-information_sl.pdf) (sl) (PDF - 1.29 MB) **First published:** 18/08/2026 **Last updated:** 04/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/vislyfa-epar-product-information_fi.pdf) (fi) (PDF - 1.19 MB) **First published:** 18/08/2026 **Last updated:** 04/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/vislyfa-epar-product-information_sv.pdf) (sv) (PDF - 1.17 MB) **First published:** 18/08/2026 **Last updated:** 04/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/vislyfa-epar-product-information_is.pdf) (is) (PDF - 1.18 MB) **First published:** 18/08/2026 **Last updated:** 04/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/vislyfa-epar-product-information_no.pdf) (no) (PDF - 1.15 MB) **First published:** 18/08/2026 **Last updated:** 04/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000377876
+
+03/12/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
+This medicine's product information is available in all **official EU languages**.  
 Select 'available languages' to access the language you need.
 
 Product information documents contain:
@@ -447,159 +217,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Vislyfa : EPAR - All authorised presentations
+##### Vislyfa : EPAR - All authorised presentations
 
-English (EN) (74.81 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/en/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-68)
-
-български (BG) (77.51 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_en.pdf) (en) (PDF - 74.81 KB)
 
 **First published:** 18/08/2026
 
-[View](/bg/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (68.93 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/es/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (85.96 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/cs/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (71.03 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/da/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (70.44 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/de/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (66.98 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/et/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (83.05 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/el/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (68.64 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/fr/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (134.69 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/hr/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (68.56 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/it/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (88.32 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/lv/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (86.54 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/lt/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (86.24 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/hu/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (85.28 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/mt/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (68.28 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/nl/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (88.68 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/pl/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (69.74 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/pt/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (85.91 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/ro/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (85.91 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/sk/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (77.61 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/sl/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (68.15 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/fi/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (67.88 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/sv/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (68.71 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/is/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (69.87 KB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/no/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 77.51 KB) **First published:** 18/08/2026
+- [español Opens in a new window](/es/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_es.pdf) (es) (PDF - 68.93 KB) **First published:** 18/08/2026
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 85.96 KB) **First published:** 18/08/2026
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_da.pdf) (da) (PDF - 71.03 KB) **First published:** 18/08/2026
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_de.pdf) (de) (PDF - 70.44 KB) **First published:** 18/08/2026
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_et.pdf) (et) (PDF - 66.98 KB) **First published:** 18/08/2026
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_el.pdf) (el) (PDF - 83.05 KB) **First published:** 18/08/2026
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 68.64 KB) **First published:** 18/08/2026
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 134.69 KB) **First published:** 18/08/2026
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_it.pdf) (it) (PDF - 68.56 KB) **First published:** 18/08/2026
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 88.32 KB) **First published:** 18/08/2026
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 86.54 KB) **First published:** 18/08/2026
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 86.24 KB) **First published:** 18/08/2026
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 85.28 KB) **First published:** 18/08/2026
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 68.28 KB) **First published:** 18/08/2026
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 88.68 KB) **First published:** 18/08/2026
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 69.74 KB) **First published:** 18/08/2026
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 85.91 KB) **First published:** 18/08/2026
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 85.91 KB) **First published:** 18/08/2026
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 77.61 KB) **First published:** 18/08/2026
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 68.15 KB) **First published:** 18/08/2026
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 67.88 KB) **First published:** 18/08/2026
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_is.pdf) (is) (PDF - 68.71 KB) **First published:** 18/08/2026
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/vislyfa-epar-all-authorised-presentations_no.pdf) (no) (PDF - 69.87 KB) **First published:** 18/08/2026
+
+Available translations: (24)
 
 ## Product details
 
@@ -610,7 +261,7 @@ norsk (NO) (69.87 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - ranibizumab
 - **Therapeutic area (MeSH)**
-        - Wet Macular Degeneration
+    -   - Wet Macular Degeneration
         - Macular Edema
         - Diabetes Complications
         - Retinal Vein Occlusion
@@ -637,17 +288,19 @@ Vislyfa is indicated in adults for:
 - **EMA product number**
     - EMEA/H/C/006926
 - **Additional monitoring**
-    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821) .
+    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
 - **Biosimilar**
-    - This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323) .
+    - This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323).
 - **Marketing authorisation holder**
-    - Lupin Europe GmbH Hanauer Landstraße 139-143  60314 Frankfurt am Main  Germany
+    - Lupin Europe GmbH Hanauer Landstraße 139-143  
+    60314 Frankfurt am Main  
+    Germany
 - **Opinion adopted**
     - 21/05/2026
 - **Marketing authorisation issued**
     - 15/07/2026
 - **Revision**
-    - 1
+    - 2
 
 ## Assessment history
 
@@ -657,35 +310,33 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Vislyfa : EPAR - Procedural steps taken and scientific information after authorisation
+##### Vislyfa : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (125.82 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/vislyfa-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 148.87 KB)
 
-**First published:** 08/09/2026
-
-[View](/en/documents/procedural-steps-after/vislyfa-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+**First published:** 08/09/2026 **Last updated:** 04/12/2026
 
 ### Initial marketing authorisation documents
 
-Vislyfa : EPAR - Public assessment report
+##### Vislyfa : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/CHMP/116885/2026
+Adopted
 
-English (EN) (3.72 MB - PDF)
+**Reference number:**EMA/CHMP/116885/2026
+
+[English Opens in a new window](/en/documents/assessment-report/vislyfa-epar-public-assessment-report_en.pdf) (en) (PDF - 3.72 MB)
 
 **First published:** 18/08/2026
 
-[View](/en/documents/assessment-report/vislyfa-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Vislyfa
 
-CHMP summary of positive opinion for Vislyfa
+Adopted
 
-Adopted Reference Number: EMADOC-1829012207-52030
+**Reference number:**EMADOC-1829012207-52030
 
-English (EN) (148 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-vislyfa_en.pdf) (en) (PDF - 148 KB)
 
 **First published:** 22/05/2026
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-vislyfa_en.pdf)
 
 ## News on Vislyfa
 
@@ -695,6 +346,6 @@ English (EN) (148 KB - PDF)
 
 **This page was last updated on**
 
-08/09/2026
+04/12/2026
 
 ## Share this page

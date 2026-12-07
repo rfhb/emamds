@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-06-12 10:08:00
+document_datetime: 2026-12-07 11:08:24
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/posaconazole-accord.html
 document_name: posaconazole-accord.html
 version: success
-processing_time: 0.3838
-conversion_datetime: 2026-06-13 19:40:59.515864
+processing_time: 0.1639845
+conversion_datetime: 2026-12-08 00:00:50.258212
 docling_version:
-  docling-serve: 1.23.0
-  docling-jobkit: 1.23.0
-  docling: 2.102.1
-  docling-core: 2.82.0
-  docling-ibm-models: 3.13.3
-  docling-parse: 6.2.0
+  docling-serve: 1.41.0
+  docling-jobkit: 3.10.0
+  docling: 2.156.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.5.1-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Posaconazole Accord
 
 [RSS](/en/individual-human-medicine.xml/67225)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 posaconazole
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -39,8 +39,6 @@ Page contents
 - [Assessment history](#assessment-history)
 - [News on Posaconazole Accord](#news-on)
 - [Product information - with tracked changes](#product-information-with-tracked-changes-76265)
-- [More information on Posaconazole Accord](#more-information-on-posaconazole-accord-1564)
-- [Topics](#topics)
 
 - Application under evaluation
 - CHMP opinion
@@ -58,8 +56,6 @@ Posaconazole Accord is an antifungal medicine used to treat adults with the foll
 Posaconazole Accord is also used to prevent invasive fungal infections in patients whose immune system is weakened because of treatments they are receiving for blood or bone marrow cancers or medicines used in haematopoietic stem cell transplantation (a procedure where the patient's bone marrow is replaced by stem cells from a donor to form new bone marrow).
 
 Posaconazole Accord contains the active substance posaconazole and is a 'generic medicine'. This means that Posaconazole Accord contains the same active substance and works in the same way as a 'reference medicine' already authorised in the EU called Noxafil.
-
-For more information on generic medicines, see the question-and-answer document below.
 
 Expand section
 
@@ -103,315 +99,85 @@ As for all medicines, data on the use of Posaconazole Accord are continuously mo
 
 Posaconazole Accord received a marketing authorisation valid throughout the EU on 25 July 2019.
 
-Posaconazole Accord : EPAR - Medicine overview
+##### Posaconazole Accord : EPAR - Medicine overview
 
-Reference Number: EMA/320670/2019
+**Reference number:**EMA/320670/2019
 
-English (EN) (200.98 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/en/documents/overview/posaconazole-accord-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-387)
-
-български (BG) (166.66 KB - PDF)
+[English Opens in a new window](/en/documents/overview/posaconazole-accord-epar-medicine-overview_en.pdf) (en) (PDF - 200.98 KB)
 
 **First published:** 28/08/2019
 
-[View](/bg/documents/overview/posaconazole-accord-epar-medicine-overview_bg.pdf)
-
-español (ES) (145.18 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/es/documents/overview/posaconazole-accord-epar-medicine-overview_es.pdf)
-
-čeština (CS) (162.99 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/cs/documents/overview/posaconazole-accord-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (143.81 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/da/documents/overview/posaconazole-accord-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (147.9 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/de/documents/overview/posaconazole-accord-epar-medicine-overview_de.pdf)
-
-eesti (ET) (141.38 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/et/documents/overview/posaconazole-accord-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (174.11 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/el/documents/overview/posaconazole-accord-epar-medicine-overview_el.pdf)
-
-français (FR) (145.62 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/fr/documents/overview/posaconazole-accord-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (161.38 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/hr/documents/overview/posaconazole-accord-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (142.51 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/it/documents/overview/posaconazole-accord-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (170.04 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/lv/documents/overview/posaconazole-accord-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (162.42 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/lt/documents/overview/posaconazole-accord-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (164.14 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/hu/documents/overview/posaconazole-accord-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (162.62 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/mt/documents/overview/posaconazole-accord-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (144.22 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/nl/documents/overview/posaconazole-accord-epar-medicine-overview_nl.pdf)
-
-polski (PL) (166.62 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/pl/documents/overview/posaconazole-accord-epar-medicine-overview_pl.pdf)
-
-português (PT) (145.18 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/pt/documents/overview/posaconazole-accord-epar-medicine-overview_pt.pdf)
-
-română (RO) (162.22 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/ro/documents/overview/posaconazole-accord-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (163.28 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/sk/documents/overview/posaconazole-accord-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (161.51 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/sl/documents/overview/posaconazole-accord-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (142.21 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/fi/documents/overview/posaconazole-accord-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (142.38 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/sv/documents/overview/posaconazole-accord-epar-medicine-overview_sv.pdf)
-
-Posaconazole Accord : EPAR - Risk management plan
-
-English (EN) (1.19 MB - PDF)
-
-**First published:** 28/08/2019 **Last updated:** 22/04/2024
-
-[View](/en/documents/rmp/posaconazole-accord-epar-risk-management-plan_en.pdf)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/posaconazole-accord-epar-medicine-overview_bg.pdf) (bg) (PDF - 166.66 KB) **First published:** 28/08/2019
+- [español Opens in a new window](/es/documents/overview/posaconazole-accord-epar-medicine-overview_es.pdf) (es) (PDF - 145.18 KB) **First published:** 28/08/2019
+- [čeština Opens in a new window](/cs/documents/overview/posaconazole-accord-epar-medicine-overview_cs.pdf) (cs) (PDF - 162.99 KB) **First published:** 28/08/2019
+- [dansk Opens in a new window](/da/documents/overview/posaconazole-accord-epar-medicine-overview_da.pdf) (da) (PDF - 143.81 KB) **First published:** 28/08/2019
+- [Deutsch Opens in a new window](/de/documents/overview/posaconazole-accord-epar-medicine-overview_de.pdf) (de) (PDF - 147.9 KB) **First published:** 28/08/2019
+- [eesti Opens in a new window](/et/documents/overview/posaconazole-accord-epar-medicine-overview_et.pdf) (et) (PDF - 141.38 KB) **First published:** 28/08/2019
+- [ελληνικά Opens in a new window](/el/documents/overview/posaconazole-accord-epar-medicine-overview_el.pdf) (el) (PDF - 174.11 KB) **First published:** 28/08/2019
+- [français Opens in a new window](/fr/documents/overview/posaconazole-accord-epar-medicine-overview_fr.pdf) (fr) (PDF - 145.62 KB) **First published:** 28/08/2019
+- [hrvatski Opens in a new window](/hr/documents/overview/posaconazole-accord-epar-medicine-overview_hr.pdf) (hr) (PDF - 161.38 KB) **First published:** 28/08/2019
+- [italiano Opens in a new window](/it/documents/overview/posaconazole-accord-epar-medicine-overview_it.pdf) (it) (PDF - 142.51 KB) **First published:** 28/08/2019
+- [latviešu Opens in a new window](/lv/documents/overview/posaconazole-accord-epar-medicine-overview_lv.pdf) (lv) (PDF - 170.04 KB) **First published:** 28/08/2019
+- [lietuvių Opens in a new window](/lt/documents/overview/posaconazole-accord-epar-medicine-overview_lt.pdf) (lt) (PDF - 162.42 KB) **First published:** 28/08/2019
+- [magyar Opens in a new window](/hu/documents/overview/posaconazole-accord-epar-medicine-overview_hu.pdf) (hu) (PDF - 164.14 KB) **First published:** 28/08/2019
+- [Malti Opens in a new window](/mt/documents/overview/posaconazole-accord-epar-medicine-overview_mt.pdf) (mt) (PDF - 162.62 KB) **First published:** 28/08/2019
+- [Nederlands Opens in a new window](/nl/documents/overview/posaconazole-accord-epar-medicine-overview_nl.pdf) (nl) (PDF - 144.22 KB) **First published:** 28/08/2019
+- [polski Opens in a new window](/pl/documents/overview/posaconazole-accord-epar-medicine-overview_pl.pdf) (pl) (PDF - 166.62 KB) **First published:** 28/08/2019
+- [português Opens in a new window](/pt/documents/overview/posaconazole-accord-epar-medicine-overview_pt.pdf) (pt) (PDF - 145.18 KB) **First published:** 28/08/2019
+- [română Opens in a new window](/ro/documents/overview/posaconazole-accord-epar-medicine-overview_ro.pdf) (ro) (PDF - 162.22 KB) **First published:** 28/08/2019
+- [slovenčina Opens in a new window](/sk/documents/overview/posaconazole-accord-epar-medicine-overview_sk.pdf) (sk) (PDF - 163.28 KB) **First published:** 28/08/2019
+- [slovenščina Opens in a new window](/sl/documents/overview/posaconazole-accord-epar-medicine-overview_sl.pdf) (sl) (PDF - 161.51 KB) **First published:** 28/08/2019
+- [suomi Opens in a new window](/fi/documents/overview/posaconazole-accord-epar-medicine-overview_fi.pdf) (fi) (PDF - 142.21 KB) **First published:** 28/08/2019
+- [svenska Opens in a new window](/sv/documents/overview/posaconazole-accord-epar-medicine-overview_sv.pdf) (sv) (PDF - 142.38 KB) **First published:** 28/08/2019
+
+Available translations: (22)
+
+##### Posaconazole Accord : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/posaconazole-accord-epar-risk-management-plan_en.pdf) (en) (PDF - 606.26 KB)
+
+**First published:** 28/08/2019 **Last updated:** 26/11/2026
 
 ## Product information
 
-Posaconazole Accord : EPAR - Product information
+##### Posaconazole Accord : EPAR - Product information
 
-English (EN) (443.58 KB - PDF)
-
-**First published:** 28/08/2019 **Last updated:** 12/06/2026
-
-[View](/en/documents/product-information/posaconazole-accord-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-692)
-
-български (BG) (663.64 KB - PDF)
+[English Opens in a new window](/en/documents/product-information/posaconazole-accord-epar-product-information_en.pdf) (en) (PDF - 443.58 KB)
 
 **First published:** 28/08/2019 **Last updated:** 12/06/2026
 
-[View](/bg/documents/product-information/posaconazole-accord-epar-product-information_bg.pdf)
-
-español (ES) (512.92 KB - PDF)
-
-**First published:** 28/08/2019 **Last updated:** 12/06/2026
-
-[View](/es/documents/product-information/posaconazole-accord-epar-product-information_es.pdf)
-
-čeština (CS) (589.67 KB - PDF)
-
-**First published:** 28/08/2019 **Last updated:** 12/06/2026
-
-[View](/cs/documents/product-information/posaconazole-accord-epar-product-information_cs.pdf)
-
-dansk (DA) (504.47 KB - PDF)
-
-**First published:** 28/08/2019 **Last updated:** 12/06/2026
-
-[View](/da/documents/product-information/posaconazole-accord-epar-product-information_da.pdf)
-
-Deutsch (DE) (487.6 KB - PDF)
-
-**First published:** 28/08/2019 **Last updated:** 12/06/2026
-
-[View](/de/documents/product-information/posaconazole-accord-epar-product-information_de.pdf)
-
-eesti (ET) (454.25 KB - PDF)
-
-**First published:** 28/08/2019 **Last updated:** 12/06/2026
-
-[View](/et/documents/product-information/posaconazole-accord-epar-product-information_et.pdf)
-
-ελληνικά (EL) (655.3 KB - PDF)
-
-**First published:** 28/08/2019 **Last updated:** 12/06/2026
-
-[View](/el/documents/product-information/posaconazole-accord-epar-product-information_el.pdf)
-
-français (FR) (495.92 KB - PDF)
-
-**First published:** 28/08/2019 **Last updated:** 12/06/2026
-
-[View](/fr/documents/product-information/posaconazole-accord-epar-product-information_fr.pdf)
-
-hrvatski (HR) (566.56 KB - PDF)
-
-**First published:** 28/08/2019 **Last updated:** 12/06/2026
-
-[View](/hr/documents/product-information/posaconazole-accord-epar-product-information_hr.pdf)
-
-italiano (IT) (562.7 KB - PDF)
-
-**First published:** 28/08/2019 **Last updated:** 12/06/2026
-
-[View](/it/documents/product-information/posaconazole-accord-epar-product-information_it.pdf)
-
-latviešu (LV) (596.88 KB - PDF)
-
-**First published:** 28/08/2019 **Last updated:** 12/06/2026
-
-[View](/lv/documents/product-information/posaconazole-accord-epar-product-information_lv.pdf)
-
-lietuvių (LT) (554.38 KB - PDF)
-
-**First published:** 28/08/2019 **Last updated:** 12/06/2026
-
-[View](/lt/documents/product-information/posaconazole-accord-epar-product-information_lt.pdf)
-
-magyar (HU) (575.06 KB - PDF)
-
-**First published:** 28/08/2019 **Last updated:** 12/06/2026
-
-[View](/hu/documents/product-information/posaconazole-accord-epar-product-information_hu.pdf)
-
-Malti (MT) (714.69 KB - PDF)
-
-**First published:** 28/08/2019 **Last updated:** 12/06/2026
-
-[View](/mt/documents/product-information/posaconazole-accord-epar-product-information_mt.pdf)
-
-Nederlands (NL) (374.17 KB - PDF)
-
-**First published:** 28/08/2019 **Last updated:** 12/06/2026
-
-[View](/nl/documents/product-information/posaconazole-accord-epar-product-information_nl.pdf)
-
-polski (PL) (508.6 KB - PDF)
-
-**First published:** 28/08/2019 **Last updated:** 12/06/2026
-
-[View](/pl/documents/product-information/posaconazole-accord-epar-product-information_pl.pdf)
-
-português (PT) (438.63 KB - PDF)
-
-**First published:** 28/08/2019 **Last updated:** 12/06/2026
-
-[View](/pt/documents/product-information/posaconazole-accord-epar-product-information_pt.pdf)
-
-română (RO) (577.65 KB - PDF)
-
-**First published:** 28/08/2019 **Last updated:** 12/06/2026
-
-[View](/ro/documents/product-information/posaconazole-accord-epar-product-information_ro.pdf)
-
-slovenčina (SK) (572.31 KB - PDF)
-
-**First published:** 28/08/2019 **Last updated:** 12/06/2026
-
-[View](/sk/documents/product-information/posaconazole-accord-epar-product-information_sk.pdf)
-
-slovenščina (SL) (597.19 KB - PDF)
-
-**First published:** 28/08/2019 **Last updated:** 12/06/2026
-
-[View](/sl/documents/product-information/posaconazole-accord-epar-product-information_sl.pdf)
-
-suomi (FI) (539.95 KB - PDF)
-
-**First published:** 28/08/2019 **Last updated:** 12/06/2026
-
-[View](/fi/documents/product-information/posaconazole-accord-epar-product-information_fi.pdf)
-
-svenska (SV) (526.01 KB - PDF)
-
-**First published:** 28/08/2019 **Last updated:** 12/06/2026
-
-[View](/sv/documents/product-information/posaconazole-accord-epar-product-information_sv.pdf)
-
-Íslenska (IS) (484.63 KB - PDF)
-
-**First published:** 28/08/2019 **Last updated:** 12/06/2026
-
-[View](/is/documents/product-information/posaconazole-accord-epar-product-information_is.pdf)
-
-norsk (NO) (492.48 KB - PDF)
-
-**First published:** 28/08/2019 **Last updated:** 12/06/2026
-
-[View](/no/documents/product-information/posaconazole-accord-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000349122
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/posaconazole-accord-epar-product-information_bg.pdf) (bg) (PDF - 663.64 KB) **First published:** 28/08/2019 **Last updated:** 12/06/2026
+- [español Opens in a new window](/es/documents/product-information/posaconazole-accord-epar-product-information_es.pdf) (es) (PDF - 512.92 KB) **First published:** 28/08/2019 **Last updated:** 12/06/2026
+- [čeština Opens in a new window](/cs/documents/product-information/posaconazole-accord-epar-product-information_cs.pdf) (cs) (PDF - 589.67 KB) **First published:** 28/08/2019 **Last updated:** 12/06/2026
+- [dansk Opens in a new window](/da/documents/product-information/posaconazole-accord-epar-product-information_da.pdf) (da) (PDF - 504.47 KB) **First published:** 28/08/2019 **Last updated:** 12/06/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/posaconazole-accord-epar-product-information_de.pdf) (de) (PDF - 487.6 KB) **First published:** 28/08/2019 **Last updated:** 12/06/2026
+- [eesti Opens in a new window](/et/documents/product-information/posaconazole-accord-epar-product-information_et.pdf) (et) (PDF - 454.25 KB) **First published:** 28/08/2019 **Last updated:** 12/06/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/posaconazole-accord-epar-product-information_el.pdf) (el) (PDF - 655.3 KB) **First published:** 28/08/2019 **Last updated:** 12/06/2026
+- [français Opens in a new window](/fr/documents/product-information/posaconazole-accord-epar-product-information_fr.pdf) (fr) (PDF - 495.92 KB) **First published:** 28/08/2019 **Last updated:** 12/06/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/posaconazole-accord-epar-product-information_hr.pdf) (hr) (PDF - 566.56 KB) **First published:** 28/08/2019 **Last updated:** 12/06/2026
+- [italiano Opens in a new window](/it/documents/product-information/posaconazole-accord-epar-product-information_it.pdf) (it) (PDF - 562.7 KB) **First published:** 28/08/2019 **Last updated:** 12/06/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/posaconazole-accord-epar-product-information_lv.pdf) (lv) (PDF - 596.88 KB) **First published:** 28/08/2019 **Last updated:** 12/06/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/posaconazole-accord-epar-product-information_lt.pdf) (lt) (PDF - 554.38 KB) **First published:** 28/08/2019 **Last updated:** 12/06/2026
+- [magyar Opens in a new window](/hu/documents/product-information/posaconazole-accord-epar-product-information_hu.pdf) (hu) (PDF - 575.06 KB) **First published:** 28/08/2019 **Last updated:** 12/06/2026
+- [Malti Opens in a new window](/mt/documents/product-information/posaconazole-accord-epar-product-information_mt.pdf) (mt) (PDF - 714.69 KB) **First published:** 28/08/2019 **Last updated:** 12/06/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/posaconazole-accord-epar-product-information_nl.pdf) (nl) (PDF - 374.17 KB) **First published:** 28/08/2019 **Last updated:** 12/06/2026
+- [polski Opens in a new window](/pl/documents/product-information/posaconazole-accord-epar-product-information_pl.pdf) (pl) (PDF - 508.6 KB) **First published:** 28/08/2019 **Last updated:** 12/06/2026
+- [português Opens in a new window](/pt/documents/product-information/posaconazole-accord-epar-product-information_pt.pdf) (pt) (PDF - 438.63 KB) **First published:** 28/08/2019 **Last updated:** 12/06/2026
+- [română Opens in a new window](/ro/documents/product-information/posaconazole-accord-epar-product-information_ro.pdf) (ro) (PDF - 577.65 KB) **First published:** 28/08/2019 **Last updated:** 12/06/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/posaconazole-accord-epar-product-information_sk.pdf) (sk) (PDF - 572.31 KB) **First published:** 28/08/2019 **Last updated:** 12/06/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/posaconazole-accord-epar-product-information_sl.pdf) (sl) (PDF - 597.19 KB) **First published:** 28/08/2019 **Last updated:** 12/06/2026
+- [suomi Opens in a new window](/fi/documents/product-information/posaconazole-accord-epar-product-information_fi.pdf) (fi) (PDF - 539.95 KB) **First published:** 28/08/2019 **Last updated:** 12/06/2026
+- [svenska Opens in a new window](/sv/documents/product-information/posaconazole-accord-epar-product-information_sv.pdf) (sv) (PDF - 526.01 KB) **First published:** 28/08/2019 **Last updated:** 12/06/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/posaconazole-accord-epar-product-information_is.pdf) (is) (PDF - 484.63 KB) **First published:** 28/08/2019 **Last updated:** 12/06/2026
+- [norsk Opens in a new window](/no/documents/product-information/posaconazole-accord-epar-product-information_no.pdf) (no) (PDF - 492.48 KB) **First published:** 28/08/2019 **Last updated:** 12/06/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000349122
 
 09/06/2026
 
@@ -419,7 +185,8 @@ icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** . Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available languages' to access the language you need.
 
 Product information documents contain:
 
@@ -429,181 +196,53 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Posaconazole Accord : EPAR - All authorised presentations
+##### Posaconazole Accord : EPAR - All authorised presentations
 
-English (EN) (19.01 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/en/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-910)
-
-български (BG) (42.2 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_en.pdf) (en) (PDF - 19.01 KB)
 
 **First published:** 28/08/2019
 
-[View](/bg/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (25.22 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/es/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (26.74 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/cs/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (18.84 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/da/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (19.16 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/de/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (18.9 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/et/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (39.01 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/el/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (19.33 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/fr/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (34.63 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/hr/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (35.95 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/it/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (37.33 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/lv/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (36.05 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/lt/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (29.71 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/hu/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (35.86 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/mt/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (19.09 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/nl/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (27.23 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/pl/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (19.25 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/pt/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (34.52 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/ro/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (26.91 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/sk/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (25.97 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/sl/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (18.94 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/fi/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (18.98 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/sv/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (18.98 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/is/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (18.91 KB - PDF)
-
-**First published:** 28/08/2019
-
-[View](/no/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 42.2 KB) **First published:** 28/08/2019
+- [español Opens in a new window](/es/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_es.pdf) (es) (PDF - 25.22 KB) **First published:** 28/08/2019
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 26.74 KB) **First published:** 28/08/2019
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_da.pdf) (da) (PDF - 18.84 KB) **First published:** 28/08/2019
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_de.pdf) (de) (PDF - 19.16 KB) **First published:** 28/08/2019
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_et.pdf) (et) (PDF - 18.9 KB) **First published:** 28/08/2019
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_el.pdf) (el) (PDF - 39.01 KB) **First published:** 28/08/2019
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 19.33 KB) **First published:** 28/08/2019
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 34.63 KB) **First published:** 28/08/2019
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_it.pdf) (it) (PDF - 35.95 KB) **First published:** 28/08/2019
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 37.33 KB) **First published:** 28/08/2019
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 36.05 KB) **First published:** 28/08/2019
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 29.71 KB) **First published:** 28/08/2019
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 35.86 KB) **First published:** 28/08/2019
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 19.09 KB) **First published:** 28/08/2019
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 27.23 KB) **First published:** 28/08/2019
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 19.25 KB) **First published:** 28/08/2019
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 34.52 KB) **First published:** 28/08/2019
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 26.91 KB) **First published:** 28/08/2019
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 25.97 KB) **First published:** 28/08/2019
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 18.94 KB) **First published:** 28/08/2019
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 18.98 KB) **First published:** 28/08/2019
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_is.pdf) (is) (PDF - 18.98 KB) **First published:** 28/08/2019
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/posaconazole-accord-epar-all-authorised-presentations_no.pdf) (no) (PDF - 18.91 KB) **First published:** 28/08/2019
+
+Available translations: (24)
 
 ## Product details
 
-Name of medicine
-
-Posaconazole Accord
-
-Active substance
-
-posaconazole
-
-International non-proprietary name (INN) or common name
-
-posaconazole
-
-Therapeutic area (MeSH)
-
-Mycoses
-
-Anatomical therapeutic chemical (ATC) code
-
-J02AC04
+- **Name of medicine**
+    - Posaconazole Accord
+- **Active substance**
+    - posaconazole
+- **International non-proprietary name (INN) or common name**
+    - posaconazole
+- **Therapeutic area (MeSH)**
+    - Mycoses
+- **Anatomical therapeutic chemical (ATC) code**
+    - J02AC04
 
 ### Pharmacotherapeutic group
 
@@ -627,31 +266,22 @@ Posaconazole Accord is also indicated for prophylaxis of invasive fungal infecti
 
 ## Authorisation details
 
-EMA product number
-
-EMEA/H/C/005005
-
-Generic
-
-This is a generic medicine, which is developed to be the same as a medicine that has already been authorised, called the reference medicine. A generic medicine contains the same active substance(s) as the reference medicine, and is used at the same dose(s) to treat the same disease(s). For more information, see [Generic and hybrid medicines](/node/69107) .
-
-Marketing authorisation holder
-
-Accord Healthcare S.L.U.
-
-Edificio Este Planta 6a World Trade Center Moll De Barcelona S/n 08039 Barcelona SPAIN
-
-Opinion adopted
-
-29/05/2019
-
-Marketing authorisation issued
-
-25/07/2019
-
-Revision
-
-13
+- **EMA product number**
+    - EMEA/H/C/005005
+- **Generic**
+    - This is a generic medicine, which is developed to be the same as a medicine that has already been authorised, called the reference medicine. A generic medicine contains the same active substance(s) as the reference medicine, and is used at the same dose(s) to treat the same disease(s). For more information, see [Generic and hybrid medicines](/node/69107).
+- **Marketing authorisation holder**
+    - Accord Healthcare S.L.U. Edificio Este Planta 6a  
+    World Trade Center  
+    Moll De Barcelona S/n  
+    08039 Barcelona  
+    SPAIN
+- **Opinion adopted**
+    - 29/05/2019
+- **Marketing authorisation issued**
+    - 25/07/2019
+- **Revision**
+    - 14
 
 ## Assessment history
 
@@ -661,43 +291,39 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Posaconazole Accord : EPAR - Procedural steps taken and scientific information after authorisation
+##### Posaconazole Accord : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (129.56 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/posaconazole-accord-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 156.94 KB)
 
-**First published:** 21/01/2025 **Last updated:** 12/06/2026
+**First published:** 21/01/2025 **Last updated:** 26/11/2026
 
-[View](/en/documents/procedural-steps-after/posaconazole-accord-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Posaconazole Accord : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Posaconazole Accord : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (123.33 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/posaconazole-accord-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 123.33 KB)
 
 **First published:** 24/11/2020 **Last updated:** 05/12/2024
 
-[View](/en/documents/procedural-steps-after/posaconazole-accord-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Posaconazole Accord : EPAR - Assessment report
+##### Posaconazole Accord : EPAR - Assessment report
 
-Adopted Reference Number: EMA/354142/2019
+Adopted
 
-English (EN) (599.18 KB - PDF)
+**Reference number:**EMA/354142/2019
+
+[English Opens in a new window](/en/documents/assessment-report/posaconazole-accord-epar-assessment-report_en.pdf) (en) (PDF - 599.18 KB)
 
 **First published:** 28/08/2019
 
-[View](/en/documents/assessment-report/posaconazole-accord-epar-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Posaconazole Accord
 
-CHMP summary of positive opinion for Posaconazole Accord
+Adopted
 
-Adopted Reference Number: EMA/CHMP/275407/2019
+**Reference number:**EMA/CHMP/275407/2019
 
-English (EN) (105.16 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-posaconazole-accord_en.pdf) (en) (PDF - 105.16 KB)
 
 **First published:** 29/05/2019
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-posaconazole-accord_en.pdf)
 
 ## News on Posaconazole Accord
 
@@ -709,313 +335,43 @@ English (EN) (105.16 KB - PDF)
 
 The approved product information for this medicine is available below showing the changes since the previous procedure affecting the product information. The same document without tracked changes is above under 'Product information'.
 
-Posaconazole Accord : EPAR - Product information - tracked changes
+##### Posaconazole Accord : EPAR - Product information - tracked changes
 
-English (EN) (125.8 KB - DOCX)
-
-**First published:** 06/05/2025
-
-[View](/en/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_en.docx)
-
-[Other languages (24)](#file-language-dropdown-389)
-
-български (BG) (197.24 KB - DOCX)
+[English Opens in a new window](/en/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_en.docx) (en) (DOCX - 125.8 KB)
 
 **First published:** 06/05/2025
 
-[View](/bg/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_bg.docx)
-
-español (ES) (171.58 KB - DOCX)
-
-**First published:** 06/05/2025
-
-[View](/es/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_es.docx)
-
-čeština (CS) (196.89 KB - DOCX)
-
-**First published:** 06/05/2025
-
-[View](/cs/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_cs.docx)
-
-dansk (DA) (162.1 KB - DOCX)
-
-**First published:** 06/05/2025
-
-[View](/da/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_da.docx)
-
-Deutsch (DE) (145.87 KB - DOCX)
-
-**First published:** 06/05/2025
-
-[View](/de/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_de.docx)
-
-eesti (ET) (130.43 KB - DOCX)
-
-**First published:** 06/05/2025
-
-[View](/et/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_et.docx)
-
-ελληνικά (EL) (211.13 KB - DOCX)
-
-**First published:** 06/05/2025
-
-[View](/el/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_el.docx)
-
-français (FR) (150.67 KB - DOCX)
-
-**First published:** 06/05/2025
-
-[View](/fr/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_fr.docx)
-
-hrvatski (HR) (138.9 KB - DOCX)
-
-**First published:** 06/05/2025
-
-[View](/hr/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_hr.docx)
-
-italiano (IT) (195.17 KB - DOCX)
-
-**First published:** 06/05/2025
-
-[View](/it/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_it.docx)
-
-latviešu (LV) (188.94 KB - DOCX)
-
-**First published:** 06/05/2025
-
-[View](/lv/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_lv.docx)
-
-lietuvių (LT) (151.01 KB - DOCX)
-
-**First published:** 06/05/2025
-
-[View](/lt/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_lt.docx)
-
-magyar (HU) (135.97 KB - DOCX)
-
-**First published:** 06/05/2025
-
-[View](/hu/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_hu.docx)
-
-Malti (MT) (191.25 KB - DOCX)
-
-**First published:** 06/05/2025
-
-[View](/mt/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_mt.docx)
-
-Nederlands (NL) (138.34 KB - DOCX)
-
-**First published:** 06/05/2025
-
-[View](/nl/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_nl.docx)
-
-polski (PL) (187.76 KB - DOCX)
-
-**First published:** 06/05/2025
-
-[View](/pl/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_pl.docx)
-
-português (PT) (129.49 KB - DOCX)
-
-**First published:** 06/05/2025
-
-[View](/pt/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_pt.docx)
-
-română (RO) (204.92 KB - DOCX)
-
-**First published:** 06/05/2025
-
-[View](/ro/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_ro.docx)
-
-slovenčina (SK) (200.4 KB - DOCX)
-
-**First published:** 06/05/2025
-
-[View](/sk/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_sk.docx)
-
-slovenščina (SL) (126.64 KB - DOCX)
-
-**First published:** 06/05/2025
-
-[View](/sl/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_sl.docx)
-
-suomi (FI) (140.97 KB - DOCX)
-
-**First published:** 06/05/2025
-
-[View](/fi/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_fi.docx)
-
-svenska (SV) (135.05 KB - DOCX)
-
-**First published:** 06/05/2025
-
-[View](/sv/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_sv.docx)
-
-Íslenska (IS) (133.51 KB - DOCX)
-
-**First published:** 06/05/2025
-
-[View](/is/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_is.docx)
-
-norsk (NO) (142.96 KB - DOCX)
-
-**First published:** 06/05/2025
-
-[View](/no/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_no.docx)
-
-## More information on Posaconazole Accord
-
-Questions and answers on generic medicines
-
-Reference Number: EMA/393905/2006 Rev. 2
-
-English (EN) (66.45 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/en/documents/other/questions-and-answers-generic-medicines_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-817)
-
-български (BG) (93.16 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/bg/documents/other/questions-and-answers-generic-medicines_bg.pdf)
-
-español (ES) (68.3 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/es/documents/other/questions-and-answers-generic-medicines_es.pdf)
-
-čeština (CS) (87.71 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/cs/documents/other/questions-and-answers-generic-medicines_cs.pdf)
-
-dansk (DA) (66.79 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/da/documents/other/questions-and-answers-generic-medicines_da.pdf)
-
-Deutsch (DE) (67.55 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/de/documents/other/questions-and-answers-generic-medicines_de.pdf)
-
-eesti (ET) (65.21 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/et/documents/other/questions-and-answers-generic-medicines_et.pdf)
-
-ελληνικά (EL) (91.29 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/el/documents/other/questions-and-answers-generic-medicines_el.pdf)
-
-français (FR) (68.35 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/fr/documents/other/questions-and-answers-generic-medicines_fr.pdf)
-
-hrvatski (HR) (87.8 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/hr/documents/other/questions-and-answers-generic-medicines_hr.pdf)
-
-italiano (IT) (67.62 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/it/documents/other/questions-and-answers-generic-medicines_it.pdf)
-
-latviešu (LV) (111.81 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/lv/documents/other/questions-and-answers-generic-medicines_lv.pdf)
-
-lietuvių (LT) (86.76 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/lt/documents/other/questions-and-answers-generic-medicines_lt.pdf)
-
-magyar (HU) (85.76 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/hu/documents/other/questions-and-answers-generic-medicines_hu.pdf)
-
-Malti (MT) (89.35 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/mt/documents/other/questions-and-answers-generic-medicines_mt.pdf)
-
-Nederlands (NL) (66.81 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/nl/documents/other/questions-and-answers-generic-medicines_nl.pdf)
-
-polski (PL) (88.51 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/pl/documents/other/questions-and-answers-generic-medicines_pl.pdf)
-
-português (PT) (68.32 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/pt/documents/other/questions-and-answers-generic-medicines_pt.pdf)
-
-română (RO) (86.9 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/ro/documents/other/questions-and-answers-generic-medicines_ro.pdf)
-
-slovenčina (SK) (87.73 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/sk/documents/other/questions-and-answers-generic-medicines_sk.pdf)
-
-slovenščina (SL) (84.8 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/sl/documents/other/questions-and-answers-generic-medicines_sl.pdf)
-
-suomi (FI) (66.21 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/fi/documents/other/questions-and-answers-generic-medicines_fi.pdf)
-
-svenska (SV) (67.11 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/sv/documents/other/questions-and-answers-generic-medicines_sv.pdf)
-
-## Topics
-
-- [Generic and hybrid medicines](https://www.ema.europa.eu/en/search?f%5B0%5D=ema_search_topics%3A54)
-- [Medicines](https://www.ema.europa.eu/en/search?f%5B0%5D=ema_search_topics%3A61)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_bg.docx) (bg) (DOCX - 197.24 KB) **First published:** 06/05/2025
+- [español Opens in a new window](/es/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_es.docx) (es) (DOCX - 171.58 KB) **First published:** 06/05/2025
+- [čeština Opens in a new window](/cs/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_cs.docx) (cs) (DOCX - 196.89 KB) **First published:** 06/05/2025
+- [dansk Opens in a new window](/da/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_da.docx) (da) (DOCX - 162.1 KB) **First published:** 06/05/2025
+- [Deutsch Opens in a new window](/de/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_de.docx) (de) (DOCX - 145.87 KB) **First published:** 06/05/2025
+- [eesti Opens in a new window](/et/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_et.docx) (et) (DOCX - 130.43 KB) **First published:** 06/05/2025
+- [ελληνικά Opens in a new window](/el/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_el.docx) (el) (DOCX - 211.13 KB) **First published:** 06/05/2025
+- [français Opens in a new window](/fr/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_fr.docx) (fr) (DOCX - 150.67 KB) **First published:** 06/05/2025
+- [hrvatski Opens in a new window](/hr/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_hr.docx) (hr) (DOCX - 138.9 KB) **First published:** 06/05/2025
+- [italiano Opens in a new window](/it/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_it.docx) (it) (DOCX - 195.17 KB) **First published:** 06/05/2025
+- [latviešu Opens in a new window](/lv/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_lv.docx) (lv) (DOCX - 188.94 KB) **First published:** 06/05/2025
+- [lietuvių Opens in a new window](/lt/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_lt.docx) (lt) (DOCX - 151.01 KB) **First published:** 06/05/2025
+- [magyar Opens in a new window](/hu/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_hu.docx) (hu) (DOCX - 135.97 KB) **First published:** 06/05/2025
+- [Malti Opens in a new window](/mt/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_mt.docx) (mt) (DOCX - 191.25 KB) **First published:** 06/05/2025
+- [Nederlands Opens in a new window](/nl/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_nl.docx) (nl) (DOCX - 138.34 KB) **First published:** 06/05/2025
+- [polski Opens in a new window](/pl/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_pl.docx) (pl) (DOCX - 187.76 KB) **First published:** 06/05/2025
+- [português Opens in a new window](/pt/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_pt.docx) (pt) (DOCX - 129.49 KB) **First published:** 06/05/2025
+- [română Opens in a new window](/ro/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_ro.docx) (ro) (DOCX - 204.92 KB) **First published:** 06/05/2025
+- [slovenčina Opens in a new window](/sk/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_sk.docx) (sk) (DOCX - 200.4 KB) **First published:** 06/05/2025
+- [slovenščina Opens in a new window](/sl/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_sl.docx) (sl) (DOCX - 126.64 KB) **First published:** 06/05/2025
+- [suomi Opens in a new window](/fi/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_fi.docx) (fi) (DOCX - 140.97 KB) **First published:** 06/05/2025
+- [svenska Opens in a new window](/sv/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_sv.docx) (sv) (DOCX - 135.05 KB) **First published:** 06/05/2025
+- [Íslenska Opens in a new window](/is/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_is.docx) (is) (DOCX - 133.51 KB) **First published:** 06/05/2025
+- [norsk Opens in a new window](/no/documents/product-information-tracked-changes/posaconazole-accord-epar-product-information-tracked-changes_no.docx) (no) (DOCX - 142.96 KB) **First published:** 06/05/2025
+
+Available translations: (24)
 
 **This page was last updated on**
 
-12/06/2026
+26/11/2026
 
 ## Share this page

@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-08-27 15:44:00
+document_datetime: 2026-12-07 11:11:28
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/hemgenix.html
 document_name: hemgenix.html
 version: success
-processing_time: 0.1555919
-conversion_datetime: 2026-09-02 22:27:18.229325
+processing_time: 0.1521158
+conversion_datetime: 2026-12-07 23:54:30.462306
 docling_version:
-  docling-serve: 1.32.0
-  docling-jobkit: 3.5.0
-  docling: 2.124.0
-  docling-core: 2.93.0
-  docling-ibm-models: 4.0.1
-  docling-parse: 7.16.0
+  docling-serve: 1.41.0
+  docling-jobkit: 3.10.0
+  docling: 2.156.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.6.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Hemgenix
 
 [RSS](/en/individual-human-medicine.xml/67647)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 etranacogene dezaparvovec
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -110,323 +110,93 @@ As for all medicines, data on the use of Hemgenix are continuously monitored. Su
 
 Hemgenix received a conditional marketing authorisation valid throughout the EU on 20 February 2023.
 
-Hemgenix : EPAR - Medicine overview
+##### Hemgenix : EPAR - Medicine overview
 
-Reference Number: EMA/45357/2023
+**Reference number:**EMA/45357/2023
 
-English (EN) (119.47 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/en/documents/overview/hemgenix-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-759)
-
-български (BG) (138.29 KB - PDF)
+[English Opens in a new window](/en/documents/overview/hemgenix-epar-medicine-overview_en.pdf) (en) (PDF - 119.47 KB)
 
 **First published:** 28/02/2023
 
-[View](/bg/documents/overview/hemgenix-epar-medicine-overview_bg.pdf)
+Available translations: (22)
 
-español (ES) (110.29 KB - PDF)
+- [български Opens in a new window](/bg/documents/overview/hemgenix-epar-medicine-overview_bg.pdf) (bg) (PDF - 138.29 KB) **First published:** 28/02/2023
+- [español Opens in a new window](/es/documents/overview/hemgenix-epar-medicine-overview_es.pdf) (es) (PDF - 110.29 KB) **First published:** 28/02/2023
+- [čeština Opens in a new window](/cs/documents/overview/hemgenix-epar-medicine-overview_cs.pdf) (cs) (PDF - 135.8 KB) **First published:** 28/02/2023
+- [dansk Opens in a new window](/da/documents/overview/hemgenix-epar-medicine-overview_da.pdf) (da) (PDF - 111.03 KB) **First published:** 28/02/2023
+- [Deutsch Opens in a new window](/de/documents/overview/hemgenix-epar-medicine-overview_de.pdf) (de) (PDF - 115.11 KB) **First published:** 28/02/2023
+- [eesti Opens in a new window](/et/documents/overview/hemgenix-epar-medicine-overview_et.pdf) (et) (PDF - 105.62 KB) **First published:** 28/02/2023
+- [ελληνικά Opens in a new window](/el/documents/overview/hemgenix-epar-medicine-overview_el.pdf) (el) (PDF - 138.75 KB) **First published:** 28/02/2023
+- [français Opens in a new window](/fr/documents/overview/hemgenix-epar-medicine-overview_fr.pdf) (fr) (PDF - 112.03 KB) **First published:** 28/02/2023
+- [hrvatski Opens in a new window](/hr/documents/overview/hemgenix-epar-medicine-overview_hr.pdf) (hr) (PDF - 134.02 KB) **First published:** 28/02/2023
+- [italiano Opens in a new window](/it/documents/overview/hemgenix-epar-medicine-overview_it.pdf) (it) (PDF - 110.05 KB) **First published:** 28/02/2023
+- [latviešu Opens in a new window](/lv/documents/overview/hemgenix-epar-medicine-overview_lv.pdf) (lv) (PDF - 148.82 KB) **First published:** 28/02/2023
+- [lietuvių Opens in a new window](/lt/documents/overview/hemgenix-epar-medicine-overview_lt.pdf) (lt) (PDF - 133.7 KB) **First published:** 28/02/2023
+- [magyar Opens in a new window](/hu/documents/overview/hemgenix-epar-medicine-overview_hu.pdf) (hu) (PDF - 134.36 KB) **First published:** 28/02/2023
+- [Malti Opens in a new window](/mt/documents/overview/hemgenix-epar-medicine-overview_mt.pdf) (mt) (PDF - 135.75 KB) **First published:** 28/02/2023
+- [Nederlands Opens in a new window](/nl/documents/overview/hemgenix-epar-medicine-overview_nl.pdf) (nl) (PDF - 111.67 KB) **First published:** 28/02/2023
+- [polski Opens in a new window](/pl/documents/overview/hemgenix-epar-medicine-overview_pl.pdf) (pl) (PDF - 138.7 KB) **First published:** 28/02/2023
+- [português Opens in a new window](/pt/documents/overview/hemgenix-epar-medicine-overview_pt.pdf) (pt) (PDF - 111.42 KB) **First published:** 28/02/2023
+- [română Opens in a new window](/ro/documents/overview/hemgenix-epar-medicine-overview_ro.pdf) (ro) (PDF - 131.99 KB) **First published:** 28/02/2023
+- [slovenčina Opens in a new window](/sk/documents/overview/hemgenix-epar-medicine-overview_sk.pdf) (sk) (PDF - 133.35 KB) **First published:** 28/02/2023
+- [slovenščina Opens in a new window](/sl/documents/overview/hemgenix-epar-medicine-overview_sl.pdf) (sl) (PDF - 133.91 KB) **First published:** 28/02/2023
+- [suomi Opens in a new window](/fi/documents/overview/hemgenix-epar-medicine-overview_fi.pdf) (fi) (PDF - 108.28 KB) **First published:** 28/02/2023
+- [svenska Opens in a new window](/sv/documents/overview/hemgenix-epar-medicine-overview_sv.pdf) (sv) (PDF - 108.99 KB) **First published:** 28/02/2023
 
-**First published:** 28/02/2023
+Available translations: (22)
 
-[View](/es/documents/overview/hemgenix-epar-medicine-overview_es.pdf)
+##### Hemgenix : EPAR - Risk Management Plan
 
-čeština (CS) (135.8 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/cs/documents/overview/hemgenix-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (111.03 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/da/documents/overview/hemgenix-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (115.11 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/de/documents/overview/hemgenix-epar-medicine-overview_de.pdf)
-
-eesti (ET) (105.62 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/et/documents/overview/hemgenix-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (138.75 KB - PDF)
+[English Opens in a new window](/en/documents/rmp/hemgenix-epar-risk-management-plan_en.pdf) (en) (PDF - 2.24 MB)
 
 **First published:** 28/02/2023
-
-[View](/el/documents/overview/hemgenix-epar-medicine-overview_el.pdf)
-
-français (FR) (112.03 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/fr/documents/overview/hemgenix-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (134.02 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/hr/documents/overview/hemgenix-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (110.05 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/it/documents/overview/hemgenix-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (148.82 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/lv/documents/overview/hemgenix-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (133.7 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/lt/documents/overview/hemgenix-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (134.36 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/hu/documents/overview/hemgenix-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (135.75 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/mt/documents/overview/hemgenix-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (111.67 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/nl/documents/overview/hemgenix-epar-medicine-overview_nl.pdf)
-
-polski (PL) (138.7 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/pl/documents/overview/hemgenix-epar-medicine-overview_pl.pdf)
-
-português (PT) (111.42 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/pt/documents/overview/hemgenix-epar-medicine-overview_pt.pdf)
-
-română (RO) (131.99 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/ro/documents/overview/hemgenix-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (133.35 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/sk/documents/overview/hemgenix-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (133.91 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/sl/documents/overview/hemgenix-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (108.28 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/fi/documents/overview/hemgenix-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (108.99 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/sv/documents/overview/hemgenix-epar-medicine-overview_sv.pdf)
-
-Hemgenix : EPAR - Risk Management Plan
-
-English (EN) (2.24 MB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/en/documents/rmp/hemgenix-epar-risk-management-plan_en.pdf)
 
 ## Product information
 
-Hemgenix : EPAR - Product information
-
-English (EN) (531.3 KB - PDF)
-
-**First published:** 28/02/2023 **Last updated:** 27/08/2026
-
-[View](/en/documents/product-information/hemgenix-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-505)
-
-български (BG) (723.32 KB - PDF)
-
-**First published:** 28/02/2023 **Last updated:** 27/08/2026
-
-[View](/bg/documents/product-information/hemgenix-epar-product-information_bg.pdf)
-
-español (ES) (542.83 KB - PDF)
-
-**First published:** 28/02/2023 **Last updated:** 14/07/2026
-
-[View](/es/documents/product-information/hemgenix-epar-product-information_es.pdf)
-
-čeština (CS) (766.14 KB - PDF)
-
-**First published:** 28/02/2023 **Last updated:** 14/07/2026
-
-[View](/cs/documents/product-information/hemgenix-epar-product-information_cs.pdf)
-
-dansk (DA) (546.8 KB - PDF)
-
-**First published:** 28/02/2023 **Last updated:** 14/07/2026
-
-[View](/da/documents/product-information/hemgenix-epar-product-information_da.pdf)
-
-Deutsch (DE) (586.84 KB - PDF)
-
-**First published:** 28/02/2023 **Last updated:** 14/07/2026
-
-[View](/de/documents/product-information/hemgenix-epar-product-information_de.pdf)
-
-eesti (ET) (535.92 KB - PDF)
-
-**First published:** 28/02/2023 **Last updated:** 14/07/2026
-
-[View](/et/documents/product-information/hemgenix-epar-product-information_et.pdf)
-
-ελληνικά (EL) (634.43 KB - PDF)
-
-**First published:** 28/02/2023 **Last updated:** 14/07/2026
-
-[View](/el/documents/product-information/hemgenix-epar-product-information_el.pdf)
-
-français (FR) (530.48 KB - PDF)
-
-**First published:** 28/02/2023 **Last updated:** 14/07/2026
-
-[View](/fr/documents/product-information/hemgenix-epar-product-information_fr.pdf)
-
-hrvatski (HR) (989.84 KB - PDF)
-
-**First published:** 28/02/2023 **Last updated:** 27/08/2026
-
-[View](/hr/documents/product-information/hemgenix-epar-product-information_hr.pdf)
-
-italiano (IT) (613.18 KB - PDF)
-
-**First published:** 28/02/2023 **Last updated:** 27/08/2026
-
-[View](/it/documents/product-information/hemgenix-epar-product-information_it.pdf)
-
-latviešu (LV) (579.82 KB - PDF)
-
-**First published:** 28/02/2023 **Last updated:** 27/08/2026
-
-[View](/lv/documents/product-information/hemgenix-epar-product-information_lv.pdf)
-
-lietuvių (LT) (594.32 KB - PDF)
-
-**First published:** 28/02/2023 **Last updated:** 27/08/2026
-
-[View](/lt/documents/product-information/hemgenix-epar-product-information_lt.pdf)
-
-magyar (HU) (599.67 KB - PDF)
-
-**First published:** 28/02/2023 **Last updated:** 27/08/2026
-
-[View](/hu/documents/product-information/hemgenix-epar-product-information_hu.pdf)
-
-Malti (MT) (624.07 KB - PDF)
-
-**First published:** 28/02/2023 **Last updated:** 27/08/2026
-
-[View](/mt/documents/product-information/hemgenix-epar-product-information_mt.pdf)
-
-Nederlands (NL) (953.29 KB - PDF)
-
-**First published:** 28/02/2023 **Last updated:** 27/08/2026
-
-[View](/nl/documents/product-information/hemgenix-epar-product-information_nl.pdf)
-
-polski (PL) (618.9 KB - PDF)
-
-**First published:** 28/02/2023 **Last updated:** 27/08/2026
-
-[View](/pl/documents/product-information/hemgenix-epar-product-information_pl.pdf)
-
-português (PT) (614.67 KB - PDF)
-
-**First published:** 28/02/2023 **Last updated:** 27/08/2026
-
-[View](/pt/documents/product-information/hemgenix-epar-product-information_pt.pdf)
-
-română (RO) (615.46 KB - PDF)
-
-**First published:** 28/02/2023 **Last updated:** 27/08/2026
-
-[View](/ro/documents/product-information/hemgenix-epar-product-information_ro.pdf)
-
-slovenčina (SK) (709.22 KB - PDF)
-
-**First published:** 28/02/2023 **Last updated:** 27/08/2026
-
-[View](/sk/documents/product-information/hemgenix-epar-product-information_sk.pdf)
-
-slovenščina (SL) (639.96 KB - PDF)
-
-**First published:** 28/02/2023 **Last updated:** 27/08/2026
-
-[View](/sl/documents/product-information/hemgenix-epar-product-information_sl.pdf)
-
-suomi (FI) (535.76 KB - PDF)
-
-**First published:** 28/02/2023 **Last updated:** 14/07/2026
-
-[View](/fi/documents/product-information/hemgenix-epar-product-information_fi.pdf)
-
-svenska (SV) (618.13 KB - PDF)
-
-**First published:** 28/02/2023 **Last updated:** 27/08/2026
-
-[View](/sv/documents/product-information/hemgenix-epar-product-information_sv.pdf)
-
-Íslenska (IS) (554.76 KB - PDF)
-
-**First published:** 28/02/2023 **Last updated:** 27/08/2026
-
-[View](/is/documents/product-information/hemgenix-epar-product-information_is.pdf)
-
-norsk (NO) (546.42 KB - PDF)
-
-**First published:** 28/02/2023 **Last updated:** 27/08/2026
-
-[View](/no/documents/product-information/hemgenix-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000367485
-
-27/08/2026
+##### Hemgenix : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/hemgenix-epar-product-information_en.pdf) (en) (PDF - 520.02 KB)
+
+**First published:** 28/02/2023 **Last updated:** 03/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/hemgenix-epar-product-information_bg.pdf) (bg) (PDF - 722.82 KB) **First published:** 28/02/2023 **Last updated:** 03/12/2026
+- [español Opens in a new window](/es/documents/product-information/hemgenix-epar-product-information_es.pdf) (es) (PDF - 541.68 KB) **First published:** 28/02/2023 **Last updated:** 03/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/hemgenix-epar-product-information_cs.pdf) (cs) (PDF - 765.61 KB) **First published:** 28/02/2023 **Last updated:** 03/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/hemgenix-epar-product-information_da.pdf) (da) (PDF - 546.33 KB) **First published:** 28/02/2023 **Last updated:** 03/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/hemgenix-epar-product-information_de.pdf) (de) (PDF - 586.2 KB) **First published:** 28/02/2023 **Last updated:** 03/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/hemgenix-epar-product-information_et.pdf) (et) (PDF - 534.32 KB) **First published:** 28/02/2023 **Last updated:** 03/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/hemgenix-epar-product-information_el.pdf) (el) (PDF - 633.37 KB) **First published:** 28/02/2023 **Last updated:** 03/12/2026
+- [français Opens in a new window](/fr/documents/product-information/hemgenix-epar-product-information_fr.pdf) (fr) (PDF - 535.18 KB) **First published:** 28/02/2023 **Last updated:** 03/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/hemgenix-epar-product-information_hr.pdf) (hr) (PDF - 579.63 KB) **First published:** 28/02/2023 **Last updated:** 03/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/hemgenix-epar-product-information_it.pdf) (it) (PDF - 611.71 KB) **First published:** 28/02/2023 **Last updated:** 03/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/hemgenix-epar-product-information_lv.pdf) (lv) (PDF - 579.06 KB) **First published:** 28/02/2023 **Last updated:** 03/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/hemgenix-epar-product-information_lt.pdf) (lt) (PDF - 593.82 KB) **First published:** 28/02/2023 **Last updated:** 03/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/hemgenix-epar-product-information_hu.pdf) (hu) (PDF - 605.23 KB) **First published:** 28/02/2023 **Last updated:** 03/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/hemgenix-epar-product-information_mt.pdf) (mt) (PDF - 623.38 KB) **First published:** 28/02/2023 **Last updated:** 03/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/hemgenix-epar-product-information_nl.pdf) (nl) (PDF - 531.4 KB) **First published:** 28/02/2023 **Last updated:** 03/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/hemgenix-epar-product-information_pl.pdf) (pl) (PDF - 617.5 KB) **First published:** 28/02/2023 **Last updated:** 03/12/2026
+- [português Opens in a new window](/pt/documents/product-information/hemgenix-epar-product-information_pt.pdf) (pt) (PDF - 613.67 KB) **First published:** 28/02/2023 **Last updated:** 03/12/2026
+- [română Opens in a new window](/ro/documents/product-information/hemgenix-epar-product-information_ro.pdf) (ro) (PDF - 615.15 KB) **First published:** 28/02/2023 **Last updated:** 03/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/hemgenix-epar-product-information_sk.pdf) (sk) (PDF - 708.65 KB) **First published:** 28/02/2023 **Last updated:** 03/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/hemgenix-epar-product-information_sl.pdf) (sl) (PDF - 645.63 KB) **First published:** 28/02/2023 **Last updated:** 03/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/hemgenix-epar-product-information_fi.pdf) (fi) (PDF - 535.15 KB) **First published:** 28/02/2023 **Last updated:** 03/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/hemgenix-epar-product-information_sv.pdf) (sv) (PDF - 616.94 KB) **First published:** 28/02/2023 **Last updated:** 03/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/hemgenix-epar-product-information_is.pdf) (is) (PDF - 553.63 KB) **First published:** 28/02/2023 **Last updated:** 03/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/hemgenix-epar-product-information_no.pdf) (no) (PDF - 545.34 KB) **First published:** 28/02/2023 **Last updated:** 03/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000378742
+
+03/12/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
+This medicine's product information is available in all **official EU languages**.  
 Select 'available languages' to access the language you need.
 
 Product information documents contain:
@@ -437,161 +207,42 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Hemgenix : EPAR - All authorised presentations
+##### Hemgenix : EPAR - All authorised presentations
 
 Adopted
 
-English (EN) (38.88 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_en.pdf) (en) (PDF - 38.88 KB)
 
 **First published:** 28/02/2023
 
-[View](/en/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-716)
-
-български (BG) (47.95 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/bg/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (62.68 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/es/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (48.85 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/cs/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (37.34 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/da/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (41.4 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/de/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (38.13 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/et/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (54.2 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/el/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (37.5 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/fr/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (77.35 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/hr/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (38.49 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/it/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (54.33 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/lv/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (59.47 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/lt/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (131.76 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/hu/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (57.8 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/mt/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (38.79 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/nl/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (59.97 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/pl/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (39.98 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/pt/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (48.45 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/ro/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (56.37 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/sk/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (70.58 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/sl/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (35.07 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/fi/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (38.94 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/sv/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (40.03 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/is/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (39.91 KB - PDF)
-
-**First published:** 28/02/2023
-
-[View](/no/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 47.95 KB) **First published:** 28/02/2023
+- [español Opens in a new window](/es/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_es.pdf) (es) (PDF - 62.68 KB) **First published:** 28/02/2023
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 48.85 KB) **First published:** 28/02/2023
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_da.pdf) (da) (PDF - 37.34 KB) **First published:** 28/02/2023
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_de.pdf) (de) (PDF - 41.4 KB) **First published:** 28/02/2023
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_et.pdf) (et) (PDF - 38.13 KB) **First published:** 28/02/2023
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_el.pdf) (el) (PDF - 54.2 KB) **First published:** 28/02/2023
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 37.5 KB) **First published:** 28/02/2023
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 77.35 KB) **First published:** 28/02/2023
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_it.pdf) (it) (PDF - 38.49 KB) **First published:** 28/02/2023
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 54.33 KB) **First published:** 28/02/2023
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 59.47 KB) **First published:** 28/02/2023
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 131.76 KB) **First published:** 28/02/2023
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 57.8 KB) **First published:** 28/02/2023
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 38.79 KB) **First published:** 28/02/2023
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 59.97 KB) **First published:** 28/02/2023
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 39.98 KB) **First published:** 28/02/2023
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 48.45 KB) **First published:** 28/02/2023
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 56.37 KB) **First published:** 28/02/2023
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 70.58 KB) **First published:** 28/02/2023
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 35.07 KB) **First published:** 28/02/2023
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 38.94 KB) **First published:** 28/02/2023
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_is.pdf) (is) (PDF - 40.03 KB) **First published:** 28/02/2023
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/hemgenix-epar-all-authorised-presentations_no.pdf) (no) (PDF - 39.91 KB) **First published:** 28/02/2023
+
+Available translations: (24)
 
 ## Product details
 
@@ -619,23 +270,25 @@ Treatment of severe and moderately severe Haemophilia B (congenital Factor IX de
 - **EMA product number**
     - EMEA/H/C/004827
 - **Additional monitoring**
-    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821) .
+    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
 - **Advanced therapy**
-    - This medicine is classified as an advanced therapy medicinal product (ATMP): a medicine for human use that is based on genes, tissues or cells. It offers groundbreaking new opportunities for the treatment of disease and injury. For more information, see [Advanced therapy medicinal products: Overview](/node/69659) .
+    - This medicine is classified as an advanced therapy medicinal product (ATMP): a medicine for human use that is based on genes, tissues or cells. It offers groundbreaking new opportunities for the treatment of disease and injury. For more information, see [Advanced therapy medicinal products: Overview](/node/69659).
 - **Conditional approval**
-    - This medicine received a conditional marketing authorisation. This was granted in the interest of public health because the medicine addresses an unmet medical need and the benefit of immediate availability outweighs the risk from less comprehensive data than normally required. For more information, see [Conditional marketing authorisation](/node/68774) .
+    - This medicine received a conditional marketing authorisation. This was granted in the interest of public health because the medicine addresses an unmet medical need and the benefit of immediate availability outweighs the risk from less comprehensive data than normally required. For more information, see [Conditional marketing authorisation](/node/68774).
 - **Orphan**
-    - This medicine was designated an orphan medicine. This means that it was developed for use against a rare, life-threatening or chronically debilitating condition or, for economic reasons, it would be unlikely to have been developed without incentives. For more information, see [Orphan designation](/node/69983) .
+    - This medicine was designated an orphan medicine. This means that it was developed for use against a rare, life-threatening or chronically debilitating condition or, for economic reasons, it would be unlikely to have been developed without incentives. For more information, see [Orphan designation](/node/69983).
 - **PRIME: priority medicine**
-    - This medicine was granted entry to the EMA Priority Medicines (PRIME) scheme during its development. PRIME is a scheme launched by EMA to enhance support for the development of medicines that target an unmet medical need. This voluntary scheme is based on enhanced interaction and early dialogue with developers of promising medicines, to optimise development plans and speed up evaluation so these medicines can reach patients earlier. For more information, see [PRIME: priority medicines](/node/69853) .
+    - This medicine was granted entry to the EMA Priority Medicines (PRIME) scheme during its development. PRIME is a scheme launched by EMA to enhance support for the development of medicines that target an unmet medical need. This voluntary scheme is based on enhanced interaction and early dialogue with developers of promising medicines, to optimise development plans and speed up evaluation so these medicines can reach patients earlier. For more information, see [PRIME: priority medicines](/node/69853).
 - **Marketing authorisation holder**
-    - CSL Behring GmbH Emil-von-Behring-Straße 76  35041 Marburg  Germany
+    - CSL Behring GmbH Emil-von-Behring-Straße 76  
+    35041 Marburg  
+    Germany
 - **Opinion adopted**
     - 15/12/2022
 - **Marketing authorisation issued**
     - 20/02/2023
 - **Revision**
-    - 9
+    - 10
 
 ## Assessment history
 
@@ -645,53 +298,49 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Hemgenix : EPAR - Procedural steps taken and scientific information after authorisation
+##### Hemgenix : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (182.39 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/hemgenix-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 234.01 KB)
 
-**First published:** 04/03/2026 **Last updated:** 27/08/2026
+**First published:** 04/03/2026 **Last updated:** 03/12/2026
 
-[View](/en/documents/procedural-steps-after/hemgenix-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Hemgenix : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Hemgenix : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (176.31 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/hemgenix-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 176.31 KB)
 
 **First published:** 13/04/2023 **Last updated:** 04/03/2026
 
-[View](/en/documents/procedural-steps-after/hemgenix-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Hemgenix : EPAR - Orphan Maintenance Assessment Report
+##### Hemgenix : EPAR - Orphan Maintenance Assessment Report
 
-Adopted Reference Number: EMADOC-1700519818-997049
+Adopted
 
-English (EN) (666.89 KB - PDF)
+**Reference number:**EMADOC-1700519818-997049
 
-**First published:** 28/02/2023
-
-[View](/en/documents/orphan-maintenance-report/hemgenix-epar-orphan-maintenance-assessment-report_en.pdf)
-
-Hemgenix : EPAR - Public assessment report
-
-Adopted Reference Number: EMA/46569/2023
-
-English (EN) (2.82 MB - PDF)
+[English Opens in a new window](/en/documents/orphan-maintenance-report/hemgenix-epar-orphan-maintenance-assessment-report_en.pdf) (en) (PDF - 666.89 KB)
 
 **First published:** 28/02/2023
 
-[View](/en/documents/assessment-report/hemgenix-epar-public-assessment-report_en.pdf)
+##### Hemgenix : EPAR - Public assessment report
 
-CHMP summary of positive opinion for Hemgenix
+Adopted
 
-Adopted Reference Number: EMA/CHMP/916178/2022
+**Reference number:**EMA/46569/2023
 
-English (EN) (148.64 KB - PDF)
+[English Opens in a new window](/en/documents/assessment-report/hemgenix-epar-public-assessment-report_en.pdf) (en) (PDF - 2.82 MB)
+
+**First published:** 28/02/2023
+
+##### CHMP summary of positive opinion for Hemgenix
+
+Adopted
+
+**Reference number:**EMA/CHMP/916178/2022
+
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-hemgenix_en.pdf) (en) (PDF - 148.64 KB)
 
 **First published:** 16/12/2022
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-hemgenix_en.pdf)
 
 ## News on Hemgenix
 
@@ -711,6 +360,6 @@ English (EN) (148.64 KB - PDF)
 
 **This page was last updated on**
 
-27/08/2026
+03/12/2026
 
 ## Share this page

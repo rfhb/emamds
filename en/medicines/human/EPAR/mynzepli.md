@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-11-24 13:25:00
+document_datetime: 2026-12-07 11:11:49
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/mynzepli.html
 document_name: mynzepli.html
 version: success
-processing_time: 0.1306383
-conversion_datetime: 2026-11-27 15:29:25.769704
+processing_time: 0.1487577
+conversion_datetime: 2026-12-07 23:57:55.560187
 docling_version:
-  docling-serve: 1.40.0
+  docling-serve: 1.41.0
   docling-jobkit: 3.10.0
-  docling: 2.154.0
-  docling-core: 2.108.0
+  docling: 2.156.0
+  docling-core: 2.110.0
   docling-ibm-models: 4.0.5
   docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.3-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Mynzepli
 
@@ -251,7 +251,7 @@ Available translations: (24)
 - **International non-proprietary name (INN) or common name**
     - aflibercept
 - **Therapeutic area (MeSH)**
-        - Wet Macular Degeneration
+    -   - Wet Macular Degeneration
         - Macular Edema
         - Diabetes Complications
         - Retinal Vein Occlusion
@@ -281,11 +281,11 @@ Mynzepli is indicated for adults for the treatment of
     - This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323).
 - **Marketing authorisation holder**
     - Advanz Pharma Limited Unit 17  
-Northwood House  
-Northwood Crescent  
-Dublin 9  
-D09 V504  
-Ireland
+    Northwood House  
+    Northwood Crescent  
+    Dublin 9  
+    D09 V504  
+    Ireland
 - **Opinion adopted**
     - 19/06/2025
 - **Marketing authorisation issued**

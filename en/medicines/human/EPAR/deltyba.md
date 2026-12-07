@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-11-24 16:46:00
+document_datetime: 2026-12-07 11:12:19
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/deltyba.html
 document_name: deltyba.html
 version: success
-processing_time: 0.4299466
-conversion_datetime: 2026-11-27 15:28:05.645703
+processing_time: 0.161576
+conversion_datetime: 2026-12-07 23:51:54.145725
 docling_version:
-  docling-serve: 1.40.0
+  docling-serve: 1.41.0
   docling-jobkit: 3.10.0
-  docling: 2.154.0
-  docling-core: 2.108.0
+  docling: 2.156.0
+  docling-core: 2.110.0
   docling-ibm-models: 4.0.5
   docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.3-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Deltyba
 
@@ -269,8 +269,8 @@ Consideration should be given to official guidance on the appropriate use of ant
     - EMEA/H/C/002552
 - **Marketing authorisation holder**
     - Otsuka Novel Products GmbH Erika-Mann-Strasse 21  
-D-80636 München  
-Germany
+    D-80636 München  
+    Germany
 - **Opinion adopted**
     - 21/11/2013
 - **Marketing authorisation issued**

@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-11-06 16:10:00
+document_datetime: 2026-12-07 11:02:26
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/entyvio.html
 document_name: entyvio.html
 version: success
-processing_time: 0.2366489
-conversion_datetime: 2026-11-09 13:02:26.465846
+processing_time: 0.180217
+conversion_datetime: 2026-12-07 23:53:27.804275
 docling_version:
-  docling-serve: 1.38.2
-  docling-jobkit: 3.9.1
-  docling: 2.149.0
-  docling-core: 2.106.0
-  docling-ibm-models: 4.0.4
-  docling-parse: 7.25.0
+  docling-serve: 1.41.0
+  docling-jobkit: 3.10.0
+  docling: 2.156.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Entyvio
 
@@ -119,313 +119,83 @@ As for all medicines, data on the use of Entyvio are continuously monitored. Sid
 
 Entyvio received a marketing authorisation valid throughout the EU on 22 May 2014.
 
-Entyvio : EPAR - Summary for the public
+##### Entyvio : EPAR - Summary for the public
 
-Reference Number: EMA/3386/2022
+**Reference number:**EMA/3386/2022
 
-English (EN) (129.94 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 09/11/2023
-
-[View](/en/documents/overview/entyvio-epar-summary-public_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-687)
-
-български (BG) (155.39 KB - PDF)
+[English Opens in a new window](/en/documents/overview/entyvio-epar-summary-public_en.pdf) (en) (PDF - 129.94 KB)
 
 **First published:** 16/06/2014 **Last updated:** 09/11/2023
 
-[View](/bg/documents/overview/entyvio-epar-summary-public_bg.pdf)
-
-español (ES) (129.67 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 09/11/2023
-
-[View](/es/documents/overview/entyvio-epar-summary-public_es.pdf)
-
-čeština (CS) (152.57 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 09/11/2023
-
-[View](/cs/documents/overview/entyvio-epar-summary-public_cs.pdf)
-
-dansk (DA) (126.61 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 09/11/2023
-
-[View](/da/documents/overview/entyvio-epar-summary-public_da.pdf)
-
-Deutsch (DE) (133.18 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 09/11/2023
-
-[View](/de/documents/overview/entyvio-epar-summary-public_de.pdf)
-
-eesti (ET) (145.12 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 09/11/2023
-
-[View](/et/documents/overview/entyvio-epar-summary-public_et.pdf)
-
-ελληνικά (EL) (154.28 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 09/11/2023
-
-[View](/el/documents/overview/entyvio-epar-summary-public_el.pdf)
-
-français (FR) (130.84 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 09/11/2023
-
-[View](/fr/documents/overview/entyvio-epar-summary-public_fr.pdf)
-
-hrvatski (HR) (152.54 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 09/11/2023
-
-[View](/hr/documents/overview/entyvio-epar-summary-public_hr.pdf)
-
-italiano (IT) (127.75 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 09/11/2023
-
-[View](/it/documents/overview/entyvio-epar-summary-public_it.pdf)
-
-latviešu (LV) (161.9 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 09/11/2023
-
-[View](/lv/documents/overview/entyvio-epar-summary-public_lv.pdf)
-
-lietuvių (LT) (154.68 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 09/11/2023
-
-[View](/lt/documents/overview/entyvio-epar-summary-public_lt.pdf)
-
-magyar (HU) (153.56 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 09/11/2023
-
-[View](/hu/documents/overview/entyvio-epar-summary-public_hu.pdf)
-
-Malti (MT) (153.36 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 09/11/2023
-
-[View](/mt/documents/overview/entyvio-epar-summary-public_mt.pdf)
-
-Nederlands (NL) (128.96 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 09/11/2023
-
-[View](/nl/documents/overview/entyvio-epar-summary-public_nl.pdf)
-
-polski (PL) (155.61 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 09/11/2023
-
-[View](/pl/documents/overview/entyvio-epar-summary-public_pl.pdf)
-
-português (PT) (129.24 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 09/11/2023
-
-[View](/pt/documents/overview/entyvio-epar-summary-public_pt.pdf)
-
-română (RO) (153.1 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 09/11/2023
-
-[View](/ro/documents/overview/entyvio-epar-summary-public_ro.pdf)
-
-slovenčina (SK) (153.76 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 09/11/2023
-
-[View](/sk/documents/overview/entyvio-epar-summary-public_sk.pdf)
-
-slovenščina (SL) (151.41 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 09/11/2023
-
-[View](/sl/documents/overview/entyvio-epar-summary-public_sl.pdf)
-
-suomi (FI) (126.85 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 09/11/2023
-
-[View](/fi/documents/overview/entyvio-epar-summary-public_fi.pdf)
-
-svenska (SV) (126.9 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 09/11/2023
-
-[View](/sv/documents/overview/entyvio-epar-summary-public_sv.pdf)
-
-Entyvio : EPAR - Risk-management-plan
-
-English (EN) (725.22 KB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/entyvio-epar-summary-public_bg.pdf) (bg) (PDF - 155.39 KB) **First published:** 16/06/2014 **Last updated:** 09/11/2023
+- [español Opens in a new window](/es/documents/overview/entyvio-epar-summary-public_es.pdf) (es) (PDF - 129.67 KB) **First published:** 16/06/2014 **Last updated:** 09/11/2023
+- [čeština Opens in a new window](/cs/documents/overview/entyvio-epar-summary-public_cs.pdf) (cs) (PDF - 152.57 KB) **First published:** 16/06/2014 **Last updated:** 09/11/2023
+- [dansk Opens in a new window](/da/documents/overview/entyvio-epar-summary-public_da.pdf) (da) (PDF - 126.61 KB) **First published:** 16/06/2014 **Last updated:** 09/11/2023
+- [Deutsch Opens in a new window](/de/documents/overview/entyvio-epar-summary-public_de.pdf) (de) (PDF - 133.18 KB) **First published:** 16/06/2014 **Last updated:** 09/11/2023
+- [eesti Opens in a new window](/et/documents/overview/entyvio-epar-summary-public_et.pdf) (et) (PDF - 145.12 KB) **First published:** 16/06/2014 **Last updated:** 09/11/2023
+- [ελληνικά Opens in a new window](/el/documents/overview/entyvio-epar-summary-public_el.pdf) (el) (PDF - 154.28 KB) **First published:** 16/06/2014 **Last updated:** 09/11/2023
+- [français Opens in a new window](/fr/documents/overview/entyvio-epar-summary-public_fr.pdf) (fr) (PDF - 130.84 KB) **First published:** 16/06/2014 **Last updated:** 09/11/2023
+- [hrvatski Opens in a new window](/hr/documents/overview/entyvio-epar-summary-public_hr.pdf) (hr) (PDF - 152.54 KB) **First published:** 16/06/2014 **Last updated:** 09/11/2023
+- [italiano Opens in a new window](/it/documents/overview/entyvio-epar-summary-public_it.pdf) (it) (PDF - 127.75 KB) **First published:** 16/06/2014 **Last updated:** 09/11/2023
+- [latviešu Opens in a new window](/lv/documents/overview/entyvio-epar-summary-public_lv.pdf) (lv) (PDF - 161.9 KB) **First published:** 16/06/2014 **Last updated:** 09/11/2023
+- [lietuvių Opens in a new window](/lt/documents/overview/entyvio-epar-summary-public_lt.pdf) (lt) (PDF - 154.68 KB) **First published:** 16/06/2014 **Last updated:** 09/11/2023
+- [magyar Opens in a new window](/hu/documents/overview/entyvio-epar-summary-public_hu.pdf) (hu) (PDF - 153.56 KB) **First published:** 16/06/2014 **Last updated:** 09/11/2023
+- [Malti Opens in a new window](/mt/documents/overview/entyvio-epar-summary-public_mt.pdf) (mt) (PDF - 153.36 KB) **First published:** 16/06/2014 **Last updated:** 09/11/2023
+- [Nederlands Opens in a new window](/nl/documents/overview/entyvio-epar-summary-public_nl.pdf) (nl) (PDF - 128.96 KB) **First published:** 16/06/2014 **Last updated:** 09/11/2023
+- [polski Opens in a new window](/pl/documents/overview/entyvio-epar-summary-public_pl.pdf) (pl) (PDF - 155.61 KB) **First published:** 16/06/2014 **Last updated:** 09/11/2023
+- [português Opens in a new window](/pt/documents/overview/entyvio-epar-summary-public_pt.pdf) (pt) (PDF - 129.24 KB) **First published:** 16/06/2014 **Last updated:** 09/11/2023
+- [română Opens in a new window](/ro/documents/overview/entyvio-epar-summary-public_ro.pdf) (ro) (PDF - 153.1 KB) **First published:** 16/06/2014 **Last updated:** 09/11/2023
+- [slovenčina Opens in a new window](/sk/documents/overview/entyvio-epar-summary-public_sk.pdf) (sk) (PDF - 153.76 KB) **First published:** 16/06/2014 **Last updated:** 09/11/2023
+- [slovenščina Opens in a new window](/sl/documents/overview/entyvio-epar-summary-public_sl.pdf) (sl) (PDF - 151.41 KB) **First published:** 16/06/2014 **Last updated:** 09/11/2023
+- [suomi Opens in a new window](/fi/documents/overview/entyvio-epar-summary-public_fi.pdf) (fi) (PDF - 126.85 KB) **First published:** 16/06/2014 **Last updated:** 09/11/2023
+- [svenska Opens in a new window](/sv/documents/overview/entyvio-epar-summary-public_sv.pdf) (sv) (PDF - 126.9 KB) **First published:** 16/06/2014 **Last updated:** 09/11/2023
+
+Available translations: (22)
+
+##### Entyvio : EPAR - Risk-management-plan
+
+[English Opens in a new window](/en/documents/rmp/entyvio-epar-risk-management-plan_en.pdf) (en) (PDF - 725.22 KB)
 
 **First published:** 16/06/2014 **Last updated:** 03/03/2026
-
-[View](/en/documents/rmp/entyvio-epar-risk-management-plan_en.pdf)
 
 ## Product information
 
-Entyvio : EPAR - Product Information
+##### Entyvio : EPAR - Product Information
 
-English (EN) (1.41 MB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 03/03/2026
-
-[View](/en/documents/product-information/entyvio-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-418)
-
-български (BG) (1.44 MB - PDF)
+[English Opens in a new window](/en/documents/product-information/entyvio-epar-product-information_en.pdf) (en) (PDF - 1.41 MB)
 
 **First published:** 16/06/2014 **Last updated:** 03/03/2026
 
-[View](/bg/documents/product-information/entyvio-epar-product-information_bg.pdf)
-
-español (ES) (1.33 MB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 03/03/2026
-
-[View](/es/documents/product-information/entyvio-epar-product-information_es.pdf)
-
-čeština (CS) (1.28 MB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 03/03/2026
-
-[View](/cs/documents/product-information/entyvio-epar-product-information_cs.pdf)
-
-dansk (DA) (1.28 MB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 03/03/2026
-
-[View](/da/documents/product-information/entyvio-epar-product-information_da.pdf)
-
-Deutsch (DE) (1.3 MB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 03/03/2026
-
-[View](/de/documents/product-information/entyvio-epar-product-information_de.pdf)
-
-eesti (ET) (1.57 MB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 03/03/2026
-
-[View](/et/documents/product-information/entyvio-epar-product-information_et.pdf)
-
-ελληνικά (EL) (1.35 MB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 03/03/2026
-
-[View](/el/documents/product-information/entyvio-epar-product-information_el.pdf)
-
-français (FR) (1.36 MB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 03/03/2026
-
-[View](/fr/documents/product-information/entyvio-epar-product-information_fr.pdf)
-
-hrvatski (HR) (1.57 MB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 03/03/2026
-
-[View](/hr/documents/product-information/entyvio-epar-product-information_hr.pdf)
-
-italiano (IT) (1.31 MB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 03/03/2026
-
-[View](/it/documents/product-information/entyvio-epar-product-information_it.pdf)
-
-latviešu (LV) (1.81 MB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 03/03/2026
-
-[View](/lv/documents/product-information/entyvio-epar-product-information_lv.pdf)
-
-lietuvių (LT) (1.37 MB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 03/03/2026
-
-[View](/lt/documents/product-information/entyvio-epar-product-information_lt.pdf)
-
-magyar (HU) (1.59 MB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 03/03/2026
-
-[View](/hu/documents/product-information/entyvio-epar-product-information_hu.pdf)
-
-Malti (MT) (1.37 MB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 03/03/2026
-
-[View](/mt/documents/product-information/entyvio-epar-product-information_mt.pdf)
-
-Nederlands (NL) (1.72 MB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 03/03/2026
-
-[View](/nl/documents/product-information/entyvio-epar-product-information_nl.pdf)
-
-polski (PL) (1.18 MB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 03/03/2026
-
-[View](/pl/documents/product-information/entyvio-epar-product-information_pl.pdf)
-
-português (PT) (1.26 MB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 03/03/2026
-
-[View](/pt/documents/product-information/entyvio-epar-product-information_pt.pdf)
-
-română (RO) (1.28 MB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 03/03/2026
-
-[View](/ro/documents/product-information/entyvio-epar-product-information_ro.pdf)
-
-slovenčina (SK) (1.26 MB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 03/03/2026
-
-[View](/sk/documents/product-information/entyvio-epar-product-information_sk.pdf)
-
-slovenščina (SL) (1.28 MB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 03/03/2026
-
-[View](/sl/documents/product-information/entyvio-epar-product-information_sl.pdf)
-
-suomi (FI) (1.55 MB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 03/03/2026
-
-[View](/fi/documents/product-information/entyvio-epar-product-information_fi.pdf)
-
-svenska (SV) (1.23 MB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 03/03/2026
-
-[View](/sv/documents/product-information/entyvio-epar-product-information_sv.pdf)
-
-Íslenska (IS) (1.25 MB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 03/03/2026
-
-[View](/is/documents/product-information/entyvio-epar-product-information_is.pdf)
-
-norsk (NO) (1.29 MB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 03/03/2026
-
-[View](/no/documents/product-information/entyvio-epar-product-information_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/entyvio-epar-product-information_bg.pdf) (bg) (PDF - 1.44 MB) **First published:** 16/06/2014 **Last updated:** 03/03/2026
+- [español Opens in a new window](/es/documents/product-information/entyvio-epar-product-information_es.pdf) (es) (PDF - 1.33 MB) **First published:** 16/06/2014 **Last updated:** 03/03/2026
+- [čeština Opens in a new window](/cs/documents/product-information/entyvio-epar-product-information_cs.pdf) (cs) (PDF - 1.28 MB) **First published:** 16/06/2014 **Last updated:** 03/03/2026
+- [dansk Opens in a new window](/da/documents/product-information/entyvio-epar-product-information_da.pdf) (da) (PDF - 1.28 MB) **First published:** 16/06/2014 **Last updated:** 03/03/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/entyvio-epar-product-information_de.pdf) (de) (PDF - 1.3 MB) **First published:** 16/06/2014 **Last updated:** 03/03/2026
+- [eesti Opens in a new window](/et/documents/product-information/entyvio-epar-product-information_et.pdf) (et) (PDF - 1.57 MB) **First published:** 16/06/2014 **Last updated:** 03/03/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/entyvio-epar-product-information_el.pdf) (el) (PDF - 1.35 MB) **First published:** 16/06/2014 **Last updated:** 03/03/2026
+- [français Opens in a new window](/fr/documents/product-information/entyvio-epar-product-information_fr.pdf) (fr) (PDF - 1.36 MB) **First published:** 16/06/2014 **Last updated:** 03/03/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/entyvio-epar-product-information_hr.pdf) (hr) (PDF - 1.57 MB) **First published:** 16/06/2014 **Last updated:** 03/03/2026
+- [italiano Opens in a new window](/it/documents/product-information/entyvio-epar-product-information_it.pdf) (it) (PDF - 1.31 MB) **First published:** 16/06/2014 **Last updated:** 03/03/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/entyvio-epar-product-information_lv.pdf) (lv) (PDF - 1.81 MB) **First published:** 16/06/2014 **Last updated:** 03/03/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/entyvio-epar-product-information_lt.pdf) (lt) (PDF - 1.37 MB) **First published:** 16/06/2014 **Last updated:** 03/03/2026
+- [magyar Opens in a new window](/hu/documents/product-information/entyvio-epar-product-information_hu.pdf) (hu) (PDF - 1.59 MB) **First published:** 16/06/2014 **Last updated:** 03/03/2026
+- [Malti Opens in a new window](/mt/documents/product-information/entyvio-epar-product-information_mt.pdf) (mt) (PDF - 1.37 MB) **First published:** 16/06/2014 **Last updated:** 03/03/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/entyvio-epar-product-information_nl.pdf) (nl) (PDF - 1.72 MB) **First published:** 16/06/2014 **Last updated:** 03/03/2026
+- [polski Opens in a new window](/pl/documents/product-information/entyvio-epar-product-information_pl.pdf) (pl) (PDF - 1.18 MB) **First published:** 16/06/2014 **Last updated:** 03/03/2026
+- [português Opens in a new window](/pt/documents/product-information/entyvio-epar-product-information_pt.pdf) (pt) (PDF - 1.26 MB) **First published:** 16/06/2014 **Last updated:** 03/03/2026
+- [română Opens in a new window](/ro/documents/product-information/entyvio-epar-product-information_ro.pdf) (ro) (PDF - 1.28 MB) **First published:** 16/06/2014 **Last updated:** 03/03/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/entyvio-epar-product-information_sk.pdf) (sk) (PDF - 1.26 MB) **First published:** 16/06/2014 **Last updated:** 03/03/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/entyvio-epar-product-information_sl.pdf) (sl) (PDF - 1.28 MB) **First published:** 16/06/2014 **Last updated:** 03/03/2026
+- [suomi Opens in a new window](/fi/documents/product-information/entyvio-epar-product-information_fi.pdf) (fi) (PDF - 1.55 MB) **First published:** 16/06/2014 **Last updated:** 03/03/2026
+- [svenska Opens in a new window](/sv/documents/product-information/entyvio-epar-product-information_sv.pdf) (sv) (PDF - 1.23 MB) **First published:** 16/06/2014 **Last updated:** 03/03/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/entyvio-epar-product-information_is.pdf) (is) (PDF - 1.25 MB) **First published:** 16/06/2014 **Last updated:** 03/03/2026
+- [norsk Opens in a new window](/no/documents/product-information/entyvio-epar-product-information_no.pdf) (no) (PDF - 1.29 MB) **First published:** 16/06/2014 **Last updated:** 03/03/2026
+
+Available translations: (24)
 
 **Latest procedure affecting product information:**VR/0000255408
 
@@ -446,159 +216,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Entyvio : EPAR - All Authorised presentations
+##### Entyvio : EPAR - All Authorised presentations
 
-English (EN) (45.44 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 17/12/2025
-
-[View](/en/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-713)
-
-български (BG) (77.75 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_en.pdf) (en) (PDF - 45.44 KB)
 
 **First published:** 16/06/2014 **Last updated:** 17/12/2025
 
-[View](/bg/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (44.66 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 17/12/2025
-
-[View](/es/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (49.98 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 17/12/2025
-
-[View](/cs/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (46.67 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 17/12/2025
-
-[View](/da/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (47.96 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 17/12/2025
-
-[View](/de/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (42.58 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 17/12/2025
-
-[View](/et/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (48.61 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 17/12/2025
-
-[View](/el/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (45.44 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 17/12/2025
-
-[View](/fr/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (48.75 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 17/12/2025
-
-[View](/hr/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (43.52 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 17/12/2025
-
-[View](/it/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (48.99 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 17/12/2025
-
-[View](/lv/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (48.59 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 17/12/2025
-
-[View](/lt/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (49.15 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 17/12/2025
-
-[View](/hu/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (50.03 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 17/12/2025
-
-[View](/mt/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (43.47 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 17/12/2025
-
-[View](/nl/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (51.03 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 17/12/2025
-
-[View](/pl/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (45.98 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 17/12/2025
-
-[View](/pt/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (48.01 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 17/12/2025
-
-[View](/ro/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (50.54 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 17/12/2025
-
-[View](/sk/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (46.6 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 17/12/2025
-
-[View](/sl/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (42.71 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 17/12/2025
-
-[View](/fi/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (44.55 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 17/12/2025
-
-[View](/sv/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (47.2 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 17/12/2025
-
-[View](/is/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (46.44 KB - PDF)
-
-**First published:** 16/06/2014 **Last updated:** 17/12/2025
-
-[View](/no/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 77.75 KB) **First published:** 16/06/2014 **Last updated:** 17/12/2025
+- [español Opens in a new window](/es/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_es.pdf) (es) (PDF - 44.66 KB) **First published:** 16/06/2014 **Last updated:** 17/12/2025
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 49.98 KB) **First published:** 16/06/2014 **Last updated:** 17/12/2025
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_da.pdf) (da) (PDF - 46.67 KB) **First published:** 16/06/2014 **Last updated:** 17/12/2025
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_de.pdf) (de) (PDF - 47.96 KB) **First published:** 16/06/2014 **Last updated:** 17/12/2025
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_et.pdf) (et) (PDF - 42.58 KB) **First published:** 16/06/2014 **Last updated:** 17/12/2025
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_el.pdf) (el) (PDF - 48.61 KB) **First published:** 16/06/2014 **Last updated:** 17/12/2025
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 45.44 KB) **First published:** 16/06/2014 **Last updated:** 17/12/2025
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 48.75 KB) **First published:** 16/06/2014 **Last updated:** 17/12/2025
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_it.pdf) (it) (PDF - 43.52 KB) **First published:** 16/06/2014 **Last updated:** 17/12/2025
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 48.99 KB) **First published:** 16/06/2014 **Last updated:** 17/12/2025
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 48.59 KB) **First published:** 16/06/2014 **Last updated:** 17/12/2025
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 49.15 KB) **First published:** 16/06/2014 **Last updated:** 17/12/2025
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 50.03 KB) **First published:** 16/06/2014 **Last updated:** 17/12/2025
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 43.47 KB) **First published:** 16/06/2014 **Last updated:** 17/12/2025
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 51.03 KB) **First published:** 16/06/2014 **Last updated:** 17/12/2025
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 45.98 KB) **First published:** 16/06/2014 **Last updated:** 17/12/2025
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 48.01 KB) **First published:** 16/06/2014 **Last updated:** 17/12/2025
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 50.54 KB) **First published:** 16/06/2014 **Last updated:** 17/12/2025
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 46.6 KB) **First published:** 16/06/2014 **Last updated:** 17/12/2025
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 42.71 KB) **First published:** 16/06/2014 **Last updated:** 17/12/2025
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 44.55 KB) **First published:** 16/06/2014 **Last updated:** 17/12/2025
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_is.pdf) (is) (PDF - 47.2 KB) **First published:** 16/06/2014 **Last updated:** 17/12/2025
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/entyvio-epar-all-authorised-presentations_no.pdf) (no) (PDF - 46.44 KB) **First published:** 16/06/2014 **Last updated:** 17/12/2025
+
+Available translations: (24)
 
 ## Product details
 
@@ -609,7 +260,7 @@ norsk (NO) (46.44 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - vedolizumab
 - **Therapeutic area (MeSH)**
-        - Colitis, Ulcerative
+    -   - Colitis, Ulcerative
         - Crohn Disease
 
 ### Pharmacotherapeutic group
@@ -637,14 +288,14 @@ Entyvio is indicated for the treatment of adult patients with moderately to seve
     - EMEA/H/C/002782
 - **Marketing authorisation holder**
     - Takeda Pharma A/S Delta Park 45  
-2665 Vallensbaek Strand  
-Denmark
+    2665 Vallensbaek Strand  
+    Denmark
 - **Opinion adopted**
     - 20/03/2014
 - **Marketing authorisation issued**
     - 22/05/2014
 - **Revision**
-    - 34
+    - 35
 
 ## Assessment history
 
@@ -654,211 +305,205 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Entyvio : EPAR - Procedural steps taken and scientific information after authorisation
+##### Entyvio : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (159.17 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/entyvio-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 159.17 KB)
 
 **First published:** 13/03/2025 **Last updated:** 03/03/2026
 
-[View](/en/documents/procedural-steps-after/entyvio-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Entyvio : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Entyvio : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (291.83 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/entyvio-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 291.83 KB)
 
 **First published:** 20/05/2015 **Last updated:** 11/04/2025
 
-[View](/en/documents/procedural-steps-after/entyvio-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
-
-Entyvio-PAM-0000350559 : EPAR - Assessment report
-
-Adopted Reference Number: EMADOC-1700519818-3202436
-
-English (EN) (3.04 MB - PDF)
-
-**First published:** 06/11/2026
-
-[View](/en/documents/variation-report/entyvio-pam-0000350559-epar-assessment-report_en.pdf)
-
-Entyvio-PAM-0000322264 : EPAR - Assessment report
-
-Adopted Reference Number: EMADOC-1700519818-2800211
-
-English (EN) (6.98 MB - PDF)
-
-**First published:** 06/11/2026
-
-[View](/en/documents/variation-report/entyvio-pam-0000322264-epar-assessment-report_en.pdf)
-
-Entyvio-PAM-0000323359 : EPAR - Assessment report
-
-Adopted Reference Number: EMADOC-1700519818-3226014
-
-English (EN) (9.96 MB - PDF)
-
-**First published:** 15/06/2026
-
-[View](/en/documents/variation-report/entyvio-pam-0000323359-epar-assessment-report_en.pdf)
-
-Entyvio-PAM-0000291233 : EPAR - Assessment report
-
-Adopted Reference Number: EMADOC-1700519818-2408036
-
-English (EN) (1.62 MB - PDF)
-
-**First published:** 23/02/2026
-
-[View](/en/documents/variation-report/entyvio-pam-0000291233-epar-assessment-report_en.pdf)
-
-Entyvio-H-C-PSUSA-00010186-202405 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
-
-Reference Number: EMA/23738/2025
-
-English (EN) (136.76 KB - PDF)
-
-**First published:** 11/04/2025
-
-[View](/en/documents/scientific-conclusion/entyvio-h-c-psusa-00010186-202405-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
-
-Entyvio-H-C-002782-X-0075 : EPAR - Assessment report - Variation
-
-Reference Number: EMA/22098/2024
-
-English (EN) (1.1 MB - PDF)
-
-**First published:** 28/02/2024
-
-[View](/en/documents/variation-report/entyvio-h-c-002782-x-0075-epar-assessment-report-variation_en.pdf)
-
-Entyvio-H-C-002782-P46-008 : EPAR - Assessment report
-
-Adopted Reference Number: EMA/3254/2023
-
-English (EN) (3.39 MB - PDF)
-
-**First published:** 01/03/2023
-
-[View](/en/documents/variation-report/entyvio-h-c-002782-p46-008-epar-assessment-report_en.pdf)
-
-Entyvio-H-C-2782-II-0061 : EPAR - Assessment report - Variation
-
-Adopted Reference Number: EMA/13745/2022
-
-English (EN) (3.98 MB - PDF)
-
-**First published:** 01/03/2022
-
-[View](/en/documents/variation-report/entyvio-h-c-2782-ii-0061-epar-assessment-report-variation_en.pdf)
-
-CHMP post-authorisation summary of positive opinion for Entyvio (II-61)
-
-Adopted Reference Number: EMA/CHMP/748916/2021
-
-English (EN) (136.39 KB - PDF)
-
-**First published:** 17/12/2021
-
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-entyvio-ii-61_en.pdf)
-
-Entyvio-H-C-PSUSA-00010186-202005 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
-
-English (EN) (113.83 KB - PDF)
-
-**First published:** 16/07/2021
-
-[View](/en/documents/scientific-conclusion/entyvio-h-c-psusa-00010186-202005-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
-
-Entyvio-H-C-2782-X-0040 : EPAR - Assessment report - Variation
-
-Adopted Reference Number: EMA/220524/2020
-
-English (EN) (3.02 MB - PDF)
-
-**First published:** 18/05/2020
-
-[View](/en/documents/variation-report/entyvio-h-c-2782-x-0040-epar-assessment-report-variation_en.pdf)
-
-Entyvio-H-C-2782-P46-004.1 : EPAR - Assessment report
-
-Adopted Reference Number: EMA/154686/2020
-
-English (EN) (1.06 MB - PDF)
-
-**First published:** 23/04/2020
-
-[View](/en/documents/variation-report/entyvio-h-c-2782-p46-0041-epar-assessment-report_en.pdf)
-
-CHMP post-authorisation summary of positive opinion for Entyvio
-
-Adopted Reference Number: EMA/85157/2020
-
-English (EN) (129.16 KB - PDF)
-
-**First published:** 28/02/2020
-
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-entyvio_en.pdf)
-
-Entyvio-H-C-2782-P46-004 : EPAR - Assessment report
-
-Adopted Reference Number: EMA/161185/2019
-
-English (EN) (629.92 KB - PDF)
-
-**First published:** 12/08/2019
-
-[View](/en/documents/variation-report/entyvio-h-c-2782-p46-004-epar-assessment-report_en.pdf)
-
-Entyvio-H-C-PSUSA-00010186-201805 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+##### Entyvio-PAM-0000370533 : EPAR - Assessment report
 
 Adopted
 
-English (EN) (85.01 KB - PDF)
+**Reference number:**EMADOC-1700519818-3588632
+
+[English Opens in a new window](/en/documents/variation-report/entyvio-pam-0000370533-epar-assessment-report_en.pdf) (en) (PDF - 1.12 MB)
+
+**First published:** 27/11/2026
+
+##### Entyvio-PAM-0000350559 : EPAR - Assessment report
+
+Adopted
+
+**Reference number:**EMADOC-1700519818-3202436
+
+[English Opens in a new window](/en/documents/variation-report/entyvio-pam-0000350559-epar-assessment-report_en.pdf) (en) (PDF - 3.04 MB)
+
+**First published:** 06/11/2026
+
+##### Entyvio-PAM-0000322264 : EPAR - Assessment report
+
+Adopted
+
+**Reference number:**EMADOC-1700519818-2800211
+
+[English Opens in a new window](/en/documents/variation-report/entyvio-pam-0000322264-epar-assessment-report_en.pdf) (en) (PDF - 6.98 MB)
+
+**First published:** 06/11/2026
+
+##### Entyvio-PAM-0000323359 : EPAR - Assessment report
+
+Adopted
+
+**Reference number:**EMADOC-1700519818-3226014
+
+[English Opens in a new window](/en/documents/variation-report/entyvio-pam-0000323359-epar-assessment-report_en.pdf) (en) (PDF - 9.96 MB)
+
+**First published:** 15/06/2026
+
+##### Entyvio-PAM-0000291233 : EPAR - Assessment report
+
+Adopted
+
+**Reference number:**EMADOC-1700519818-2408036
+
+[English Opens in a new window](/en/documents/variation-report/entyvio-pam-0000291233-epar-assessment-report_en.pdf) (en) (PDF - 1.62 MB)
+
+**First published:** 23/02/2026
+
+##### Entyvio-H-C-PSUSA-00010186-202405 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+
+**Reference number:**EMA/23738/2025
+
+[English Opens in a new window](/en/documents/scientific-conclusion/entyvio-h-c-psusa-00010186-202405-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 136.76 KB)
+
+**First published:** 11/04/2025
+
+##### Entyvio-H-C-002782-X-0075 : EPAR - Assessment report - Variation
+
+**Reference number:**EMA/22098/2024
+
+[English Opens in a new window](/en/documents/variation-report/entyvio-h-c-002782-x-0075-epar-assessment-report-variation_en.pdf) (en) (PDF - 1.1 MB)
+
+**First published:** 28/02/2024
+
+##### Entyvio-H-C-002782-P46-008 : EPAR - Assessment report
+
+Adopted
+
+**Reference number:**EMA/3254/2023
+
+[English Opens in a new window](/en/documents/variation-report/entyvio-h-c-002782-p46-008-epar-assessment-report_en.pdf) (en) (PDF - 3.39 MB)
+
+**First published:** 01/03/2023
+
+##### Entyvio-H-C-2782-II-0061 : EPAR - Assessment report - Variation
+
+Adopted
+
+**Reference number:**EMA/13745/2022
+
+[English Opens in a new window](/en/documents/variation-report/entyvio-h-c-2782-ii-0061-epar-assessment-report-variation_en.pdf) (en) (PDF - 3.98 MB)
+
+**First published:** 01/03/2022
+
+##### CHMP post-authorisation summary of positive opinion for Entyvio (II-61)
+
+Adopted
+
+**Reference number:**EMA/CHMP/748916/2021
+
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-entyvio-ii-61_en.pdf) (en) (PDF - 136.39 KB)
+
+**First published:** 17/12/2021
+
+##### Entyvio-H-C-PSUSA-00010186-202005 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+
+[English Opens in a new window](/en/documents/scientific-conclusion/entyvio-h-c-psusa-00010186-202005-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 113.83 KB)
+
+**First published:** 16/07/2021
+
+##### Entyvio-H-C-2782-X-0040 : EPAR - Assessment report - Variation
+
+Adopted
+
+**Reference number:**EMA/220524/2020
+
+[English Opens in a new window](/en/documents/variation-report/entyvio-h-c-2782-x-0040-epar-assessment-report-variation_en.pdf) (en) (PDF - 3.02 MB)
+
+**First published:** 18/05/2020
+
+##### Entyvio-H-C-2782-P46-004.1 : EPAR - Assessment report
+
+Adopted
+
+**Reference number:**EMA/154686/2020
+
+[English Opens in a new window](/en/documents/variation-report/entyvio-h-c-2782-p46-0041-epar-assessment-report_en.pdf) (en) (PDF - 1.06 MB)
+
+**First published:** 23/04/2020
+
+##### CHMP post-authorisation summary of positive opinion for Entyvio
+
+Adopted
+
+**Reference number:**EMA/85157/2020
+
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-entyvio_en.pdf) (en) (PDF - 129.16 KB)
+
+**First published:** 28/02/2020
+
+##### Entyvio-H-C-2782-P46-004 : EPAR - Assessment report
+
+Adopted
+
+**Reference number:**EMA/161185/2019
+
+[English Opens in a new window](/en/documents/variation-report/entyvio-h-c-2782-p46-004-epar-assessment-report_en.pdf) (en) (PDF - 629.92 KB)
+
+**First published:** 12/08/2019
+
+##### Entyvio-H-C-PSUSA-00010186-201805 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+
+Adopted
+
+[English Opens in a new window](/en/documents/scientific-conclusion/entyvio-h-c-psusa-00010186-201805-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 85.01 KB)
 
 **First published:** 01/04/2019
 
-[View](/en/documents/scientific-conclusion/entyvio-h-c-psusa-00010186-201805-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Entyvio-H-C-PSUSA-00010186-201711 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Entyvio-H-C-PSUSA-00010186-201711 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/101112/2019
 
-Reference Number: EMA/101112/2019
-
-English (EN) (62.81 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/entyvio-h-c-psusa-00010186-201711-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 62.81 KB)
 
 **First published:** 12/02/2019
 
-[View](/en/documents/scientific-conclusion/entyvio-h-c-psusa-00010186-201711-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Entyvio-H-C-PSUSA-00010186-201705 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Entyvio-H-C-PSUSA-00010186-201705 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/134079/2018
 
-Reference Number: EMA/134079/2018
-
-English (EN) (63.42 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/entyvio-h-c-psusa-00010186-201705-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 63.42 KB)
 
 **First published:** 01/03/2018 **Last updated:** 01/03/2018
 
-[View](/en/documents/scientific-conclusion/entyvio-h-c-psusa-00010186-201705-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Entyvio : EPAR - Public assessment report
+##### Entyvio : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/CHMP/676643/2013
+Adopted
 
-English (EN) (8.25 MB - PDF)
+**Reference number:**EMA/CHMP/676643/2013
+
+[English Opens in a new window](/en/documents/assessment-report/entyvio-epar-public-assessment-report_en.pdf) (en) (PDF - 8.25 MB)
 
 **First published:** 16/06/2014 **Last updated:** 16/06/2014
 
-[View](/en/documents/assessment-report/entyvio-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Entyvio
 
-CHMP summary of positive opinion for Entyvio
+Adopted
 
-Adopted Reference Number: EMA/CHMP/134524/2014
+**Reference number:**EMA/CHMP/134524/2014
 
-English (EN) (94.73 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-entyvio_en.pdf) (en) (PDF - 94.73 KB)
 
 **First published:** 21/03/2014 **Last updated:** 21/03/2014
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-entyvio_en.pdf)
 
 ## News on Entyvio
 
@@ -898,6 +543,6 @@ English (EN) (94.73 KB - PDF)
 
 **This page was last updated on**
 
-06/11/2026
+27/11/2026
 
 ## Share this page

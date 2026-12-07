@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-09-15 15:55:00
+document_datetime: 2026-12-07 11:07:21
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/bekemv.html
 document_name: bekemv.html
 version: success
-processing_time: 0.126408
-conversion_datetime: 2026-09-17 20:49:12.98441
+processing_time: 0.1394855
+conversion_datetime: 2026-12-07 23:50:19.7379
 docling_version:
-  docling-serve: 1.34.0
-  docling-jobkit: 3.7.0
-  docling: 2.128.0
-  docling-core: 2.97.0
-  docling-ibm-models: 4.0.2
-  docling-parse: 7.20.0
+  docling-serve: 1.41.0
+  docling-jobkit: 3.10.0
+  docling: 2.156.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Bekemv
 
 [RSS](/en/individual-human-medicine.xml/67664)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 eculizumab
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -111,317 +111,92 @@ As for all medicines, data on the use of Bekemv are continuously monitored. Susp
 
 Bekemv received a marketing authorisation valid throughout the EU on 19 April 2023.
 
-Bekemv : EPAR - Medicine Overview
+##### Bekemv : EPAR - Medicine Overview
 
-Reference Number: EMA/110175/2023
+**Reference number:**EMA/110175/2023
 
-English (EN) (113.32 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/en/documents/overview/bekemv-epar-medicine-overview_en.pdf)
-
-[Other languages (21)](#file-language-dropdown-713)
-
-български (BG) (138.02 KB - PDF)
+[English Opens in a new window](/en/documents/overview/bekemv-epar-medicine-overview_en.pdf) (en) (PDF - 113.32 KB)
 
 **First published:** 15/05/2023
 
-[View](/bg/documents/overview/bekemv-epar-medicine-overview_bg.pdf)
+Available translations: (21)
 
-español (ES) (112.49 KB - PDF)
+- [български Opens in a new window](/bg/documents/overview/bekemv-epar-medicine-overview_bg.pdf) (bg) (PDF - 138.02 KB) **First published:** 15/05/2023
+- [español Opens in a new window](/es/documents/overview/bekemv-epar-medicine-overview_es.pdf) (es) (PDF - 112.49 KB) **First published:** 15/05/2023
+- [čeština Opens in a new window](/cs/documents/overview/bekemv-epar-medicine-overview_cs.pdf) (cs) (PDF - 136.16 KB) **First published:** 15/05/2023
+- [dansk Opens in a new window](/da/documents/overview/bekemv-epar-medicine-overview_da.pdf) (da) (PDF - 112.32 KB) **First published:** 15/05/2023
+- [Deutsch Opens in a new window](/de/documents/overview/bekemv-epar-medicine-overview_de.pdf) (de) (PDF - 115.92 KB) **First published:** 15/05/2023
+- [eesti Opens in a new window](/et/documents/overview/bekemv-epar-medicine-overview_et.pdf) (et) (PDF - 109.76 KB) **First published:** 15/05/2023
+- [ελληνικά Opens in a new window](/el/documents/overview/bekemv-epar-medicine-overview_el.pdf) (el) (PDF - 136.95 KB) **First published:** 15/05/2023
+- [français Opens in a new window](/fr/documents/overview/bekemv-epar-medicine-overview_fr.pdf) (fr) (PDF - 113.61 KB) **First published:** 15/05/2023
+- [hrvatski Opens in a new window](/hr/documents/overview/bekemv-epar-medicine-overview_hr.pdf) (hr) (PDF - 133.42 KB) **First published:** 15/05/2023
+- [italiano Opens in a new window](/it/documents/overview/bekemv-epar-medicine-overview_it.pdf) (it) (PDF - 111.37 KB) **First published:** 15/05/2023
+- [latviešu Opens in a new window](/lv/documents/overview/bekemv-epar-medicine-overview_lv.pdf) (lv) (PDF - 141.85 KB) **First published:** 15/05/2023
+- [lietuvių Opens in a new window](/lt/documents/overview/bekemv-epar-medicine-overview_lt.pdf) (lt) (PDF - 133.08 KB) **First published:** 15/05/2023
+- [magyar Opens in a new window](/hu/documents/overview/bekemv-epar-medicine-overview_hu.pdf) (hu) (PDF - 134.15 KB) **First published:** 15/05/2023
+- [Malti Opens in a new window](/mt/documents/overview/bekemv-epar-medicine-overview_mt.pdf) (mt) (PDF - 135.84 KB) **First published:** 15/05/2023
+- [Nederlands Opens in a new window](/nl/documents/overview/bekemv-epar-medicine-overview_nl.pdf) (nl) (PDF - 113.31 KB) **First published:** 15/05/2023
+- [português Opens in a new window](/pt/documents/overview/bekemv-epar-medicine-overview_pt.pdf) (pt) (PDF - 113.17 KB) **First published:** 15/05/2023
+- [română Opens in a new window](/ro/documents/overview/bekemv-epar-medicine-overview_ro.pdf) (ro) (PDF - 132.3 KB) **First published:** 15/05/2023
+- [slovenčina Opens in a new window](/sk/documents/overview/bekemv-epar-medicine-overview_sk.pdf) (sk) (PDF - 135.85 KB) **First published:** 15/05/2023
+- [slovenščina Opens in a new window](/sl/documents/overview/bekemv-epar-medicine-overview_sl.pdf) (sl) (PDF - 132.43 KB) **First published:** 15/05/2023
+- [suomi Opens in a new window](/fi/documents/overview/bekemv-epar-medicine-overview_fi.pdf) (fi) (PDF - 109.91 KB) **First published:** 15/05/2023
+- [svenska Opens in a new window](/sv/documents/overview/bekemv-epar-medicine-overview_sv.pdf) (sv) (PDF - 111.55 KB) **First published:** 15/05/2023
 
-**First published:** 15/05/2023
+Available translations: (21)
 
-[View](/es/documents/overview/bekemv-epar-medicine-overview_es.pdf)
+##### Bekemv : EPAR - Risk management plan summary
 
-čeština (CS) (136.16 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/cs/documents/overview/bekemv-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (112.32 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/da/documents/overview/bekemv-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (115.92 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/de/documents/overview/bekemv-epar-medicine-overview_de.pdf)
-
-eesti (ET) (109.76 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/et/documents/overview/bekemv-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (136.95 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/el/documents/overview/bekemv-epar-medicine-overview_el.pdf)
-
-français (FR) (113.61 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/fr/documents/overview/bekemv-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (133.42 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/hr/documents/overview/bekemv-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (111.37 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/it/documents/overview/bekemv-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (141.85 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/lv/documents/overview/bekemv-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (133.08 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/lt/documents/overview/bekemv-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (134.15 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/hu/documents/overview/bekemv-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (135.84 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/mt/documents/overview/bekemv-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (113.31 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/nl/documents/overview/bekemv-epar-medicine-overview_nl.pdf)
-
-português (PT) (113.17 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/pt/documents/overview/bekemv-epar-medicine-overview_pt.pdf)
-
-română (RO) (132.3 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/ro/documents/overview/bekemv-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (135.85 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/sk/documents/overview/bekemv-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (132.43 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/sl/documents/overview/bekemv-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (109.91 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/fi/documents/overview/bekemv-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (111.55 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/sv/documents/overview/bekemv-epar-medicine-overview_sv.pdf)
-
-Bekemv : EPAR - Risk management plan summary
-
-English (EN) (991.4 KB - PDF)
+[English Opens in a new window](/en/documents/rmp-summary/bekemv-epar-risk-management-plan-summary_en.pdf) (en) (PDF - 991.4 KB)
 
 **First published:** 15/05/2023 **Last updated:** 22/10/2025
 
-[View](/en/documents/rmp-summary/bekemv-epar-risk-management-plan-summary_en.pdf)
-
 ## Product information
 
-Bekemv : EPAR - Product Information
-
-English (EN) (523.14 KB - PDF)
-
-**First published:** 15/05/2023 **Last updated:** 15/09/2026
-
-[View](/en/documents/product-information/bekemv-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-32)
-
-български (BG) (732.76 KB - PDF)
-
-**First published:** 15/05/2023 **Last updated:** 15/01/2026
-
-[View](/bg/documents/product-information/bekemv-epar-product-information_bg.pdf)
-
-español (ES) (628.67 KB - PDF)
-
-**First published:** 15/05/2023 **Last updated:** 15/01/2026
-
-[View](/es/documents/product-information/bekemv-epar-product-information_es.pdf)
-
-čeština (CS) (634.85 KB - PDF)
-
-**First published:** 15/05/2023 **Last updated:** 15/01/2026
-
-[View](/cs/documents/product-information/bekemv-epar-product-information_cs.pdf)
-
-dansk (DA) (738.35 KB - PDF)
-
-**First published:** 15/05/2023 **Last updated:** 15/01/2026
-
-[View](/da/documents/product-information/bekemv-epar-product-information_da.pdf)
-
-Deutsch (DE) (777.04 KB - PDF)
-
-**First published:** 15/05/2023 **Last updated:** 15/01/2026
-
-[View](/de/documents/product-information/bekemv-epar-product-information_de.pdf)
-
-eesti (ET) (609.18 KB - PDF)
-
-**First published:** 15/05/2023 **Last updated:** 15/01/2026
-
-[View](/et/documents/product-information/bekemv-epar-product-information_et.pdf)
-
-ελληνικά (EL) (796.87 KB - PDF)
-
-**First published:** 15/05/2023 **Last updated:** 15/01/2026
-
-[View](/el/documents/product-information/bekemv-epar-product-information_el.pdf)
-
-français (FR) (714.35 KB - PDF)
-
-**First published:** 15/05/2023 **Last updated:** 15/01/2026
-
-[View](/fr/documents/product-information/bekemv-epar-product-information_fr.pdf)
-
-hrvatski (HR) (631.06 KB - PDF)
-
-**First published:** 15/05/2023 **Last updated:** 15/01/2026
-
-[View](/hr/documents/product-information/bekemv-epar-product-information_hr.pdf)
-
-italiano (IT) (610.21 KB - PDF)
-
-**First published:** 15/05/2023 **Last updated:** 15/01/2026
-
-[View](/it/documents/product-information/bekemv-epar-product-information_it.pdf)
-
-latviešu (LV) (714.94 KB - PDF)
-
-**First published:** 15/05/2023 **Last updated:** 15/01/2026
-
-[View](/lv/documents/product-information/bekemv-epar-product-information_lv.pdf)
-
-lietuvių (LT) (701.21 KB - PDF)
-
-**First published:** 15/05/2023 **Last updated:** 15/01/2026
-
-[View](/lt/documents/product-information/bekemv-epar-product-information_lt.pdf)
-
-magyar (HU) (647.78 KB - PDF)
-
-**First published:** 15/05/2023 **Last updated:** 15/01/2026
-
-[View](/hu/documents/product-information/bekemv-epar-product-information_hu.pdf)
-
-Malti (MT) (829.43 KB - PDF)
-
-**First published:** 15/05/2023 **Last updated:** 15/01/2026
-
-[View](/mt/documents/product-information/bekemv-epar-product-information_mt.pdf)
-
-Nederlands (NL) (658.37 KB - PDF)
-
-**First published:** 15/05/2023 **Last updated:** 15/01/2026
-
-[View](/nl/documents/product-information/bekemv-epar-product-information_nl.pdf)
-
-polski (PL) (709.55 KB - PDF)
-
-**First published:** 15/05/2023 **Last updated:** 15/01/2026
-
-[View](/pl/documents/product-information/bekemv-epar-product-information_pl.pdf)
-
-português (PT) (715.3 KB - PDF)
-
-**First published:** 15/05/2023 **Last updated:** 15/01/2026
-
-[View](/pt/documents/product-information/bekemv-epar-product-information_pt.pdf)
-
-română (RO) (674.78 KB - PDF)
-
-**First published:** 15/05/2023 **Last updated:** 15/01/2026
-
-[View](/ro/documents/product-information/bekemv-epar-product-information_ro.pdf)
-
-slovenčina (SK) (717.35 KB - PDF)
-
-**First published:** 15/05/2023 **Last updated:** 15/09/2026
-
-[View](/sk/documents/product-information/bekemv-epar-product-information_sk.pdf)
-
-slovenščina (SL) (642.44 KB - PDF)
-
-**First published:** 15/05/2023 **Last updated:** 15/09/2026
-
-[View](/sl/documents/product-information/bekemv-epar-product-information_sl.pdf)
-
-suomi (FI) (713.82 KB - PDF)
-
-**First published:** 15/05/2023 **Last updated:** 15/01/2026
-
-[View](/fi/documents/product-information/bekemv-epar-product-information_fi.pdf)
-
-svenska (SV) (662.86 KB - PDF)
-
-**First published:** 15/05/2023 **Last updated:** 15/09/2026
-
-[View](/sv/documents/product-information/bekemv-epar-product-information_sv.pdf)
-
-Íslenska (IS) (571.38 KB - PDF)
-
-**First published:** 15/05/2023 **Last updated:** 15/09/2026
-
-[View](/is/documents/product-information/bekemv-epar-product-information_is.pdf)
-
-norsk (NO) (661.34 KB - PDF)
-
-**First published:** 15/05/2023 **Last updated:** 15/01/2026
-
-[View](/no/documents/product-information/bekemv-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** T/0000363352
-
-28/08/2026
+##### Bekemv : EPAR - Product Information
+
+[English Opens in a new window](/en/documents/product-information/bekemv-epar-product-information_en.pdf) (en) (PDF - 523.23 KB)
+
+**First published:** 15/05/2023 **Last updated:** 26/11/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/bekemv-epar-product-information_bg.pdf) (bg) (PDF - 732.57 KB) **First published:** 15/05/2023 **Last updated:** 26/11/2026
+- [español Opens in a new window](/es/documents/product-information/bekemv-epar-product-information_es.pdf) (es) (PDF - 627.05 KB) **First published:** 15/05/2023 **Last updated:** 26/11/2026
+- [čeština Opens in a new window](/cs/documents/product-information/bekemv-epar-product-information_cs.pdf) (cs) (PDF - 636.41 KB) **First published:** 15/05/2023 **Last updated:** 26/11/2026
+- [dansk Opens in a new window](/da/documents/product-information/bekemv-epar-product-information_da.pdf) (da) (PDF - 737.87 KB) **First published:** 15/05/2023 **Last updated:** 26/11/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/bekemv-epar-product-information_de.pdf) (de) (PDF - 779.22 KB) **First published:** 15/05/2023 **Last updated:** 26/11/2026
+- [eesti Opens in a new window](/et/documents/product-information/bekemv-epar-product-information_et.pdf) (et) (PDF - 610.62 KB) **First published:** 15/05/2023 **Last updated:** 26/11/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/bekemv-epar-product-information_el.pdf) (el) (PDF - 796.63 KB) **First published:** 15/05/2023 **Last updated:** 26/11/2026
+- [français Opens in a new window](/fr/documents/product-information/bekemv-epar-product-information_fr.pdf) (fr) (PDF - 712.89 KB) **First published:** 15/05/2023 **Last updated:** 26/11/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/bekemv-epar-product-information_hr.pdf) (hr) (PDF - 632.16 KB) **First published:** 15/05/2023 **Last updated:** 26/11/2026
+- [italiano Opens in a new window](/it/documents/product-information/bekemv-epar-product-information_it.pdf) (it) (PDF - 610.47 KB) **First published:** 15/05/2023 **Last updated:** 26/11/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/bekemv-epar-product-information_lv.pdf) (lv) (PDF - 707.72 KB) **First published:** 15/05/2023 **Last updated:** 26/11/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/bekemv-epar-product-information_lt.pdf) (lt) (PDF - 701.91 KB) **First published:** 15/05/2023 **Last updated:** 26/11/2026
+- [magyar Opens in a new window](/hu/documents/product-information/bekemv-epar-product-information_hu.pdf) (hu) (PDF - 648.27 KB) **First published:** 15/05/2023 **Last updated:** 26/11/2026
+- [Malti Opens in a new window](/mt/documents/product-information/bekemv-epar-product-information_mt.pdf) (mt) (PDF - 830.31 KB) **First published:** 15/05/2023 **Last updated:** 26/11/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/bekemv-epar-product-information_nl.pdf) (nl) (PDF - 658.42 KB) **First published:** 15/05/2023 **Last updated:** 26/11/2026
+- [polski Opens in a new window](/pl/documents/product-information/bekemv-epar-product-information_pl.pdf) (pl) (PDF - 709.3 KB) **First published:** 15/05/2023 **Last updated:** 26/11/2026
+- [português Opens in a new window](/pt/documents/product-information/bekemv-epar-product-information_pt.pdf) (pt) (PDF - 691.88 KB) **First published:** 15/05/2023 **Last updated:** 26/11/2026
+- [română Opens in a new window](/ro/documents/product-information/bekemv-epar-product-information_ro.pdf) (ro) (PDF - 654.96 KB) **First published:** 15/05/2023 **Last updated:** 26/11/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/bekemv-epar-product-information_sk.pdf) (sk) (PDF - 714.64 KB) **First published:** 15/05/2023 **Last updated:** 26/11/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/bekemv-epar-product-information_sl.pdf) (sl) (PDF - 626.58 KB) **First published:** 15/05/2023 **Last updated:** 26/11/2026
+- [suomi Opens in a new window](/fi/documents/product-information/bekemv-epar-product-information_fi.pdf) (fi) (PDF - 714.67 KB) **First published:** 15/05/2023 **Last updated:** 26/11/2026
+- [svenska Opens in a new window](/sv/documents/product-information/bekemv-epar-product-information_sv.pdf) (sv) (PDF - 643.27 KB) **First published:** 15/05/2023 **Last updated:** 26/11/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/bekemv-epar-product-information_is.pdf) (is) (PDF - 572.1 KB) **First published:** 15/05/2023 **Last updated:** 26/11/2026
+- [norsk Opens in a new window](/no/documents/product-information/bekemv-epar-product-information_no.pdf) (no) (PDF - 661.46 KB) **First published:** 15/05/2023 **Last updated:** 26/11/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000387412
+
+26/11/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
+This medicine's product information is available in all **official EU languages**.  
 Select 'available languages' to access the language you need.
 
 Product information documents contain:
@@ -432,159 +207,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Bekemv : EPAR - All authorised presentations
+##### Bekemv : EPAR - All authorised presentations
 
-English (EN) (39.76 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/en/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-312)
-
-български (BG) (50.39 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_en.pdf) (en) (PDF - 39.76 KB)
 
 **First published:** 15/05/2023
 
-[View](/bg/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (43.45 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/es/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (47.72 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/cs/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (42.2 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/da/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (46.51 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/de/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (37.13 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/et/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (46.62 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/el/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (43.9 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/fr/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (41.22 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/hr/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (43.5 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/it/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (42.43 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/lv/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (41.85 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/lt/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (45.6 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/hu/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (46.79 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/mt/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (43.37 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/nl/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (48.15 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/pl/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (44.82 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/pt/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (45.72 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/ro/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (43.65 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/sk/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (43.91 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/sl/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (42.12 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/fi/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (44.14 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/sv/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (45.09 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/is/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (45.66 KB - PDF)
-
-**First published:** 15/05/2023
-
-[View](/no/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 50.39 KB) **First published:** 15/05/2023
+- [español Opens in a new window](/es/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_es.pdf) (es) (PDF - 43.45 KB) **First published:** 15/05/2023
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 47.72 KB) **First published:** 15/05/2023
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_da.pdf) (da) (PDF - 42.2 KB) **First published:** 15/05/2023
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_de.pdf) (de) (PDF - 46.51 KB) **First published:** 15/05/2023
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_et.pdf) (et) (PDF - 37.13 KB) **First published:** 15/05/2023
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_el.pdf) (el) (PDF - 46.62 KB) **First published:** 15/05/2023
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 43.9 KB) **First published:** 15/05/2023
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 41.22 KB) **First published:** 15/05/2023
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_it.pdf) (it) (PDF - 43.5 KB) **First published:** 15/05/2023
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 42.43 KB) **First published:** 15/05/2023
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 41.85 KB) **First published:** 15/05/2023
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 45.6 KB) **First published:** 15/05/2023
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 46.79 KB) **First published:** 15/05/2023
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 43.37 KB) **First published:** 15/05/2023
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 48.15 KB) **First published:** 15/05/2023
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 44.82 KB) **First published:** 15/05/2023
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 45.72 KB) **First published:** 15/05/2023
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 43.65 KB) **First published:** 15/05/2023
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 43.91 KB) **First published:** 15/05/2023
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 42.12 KB) **First published:** 15/05/2023
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 44.14 KB) **First published:** 15/05/2023
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_is.pdf) (is) (PDF - 45.09 KB) **First published:** 15/05/2023
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/bekemv-epar-all-authorised-presentations_no.pdf) (no) (PDF - 45.66 KB) **First published:** 15/05/2023
+
+Available translations: (24)
 
 ## Product details
 
@@ -612,15 +268,17 @@ Bekemv is indicated in adults and children for the treatment of paroxysmal noctu
 - **EMA product number**
     - EMEA/H/C/005652
 - **Biosimilar**
-    - This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323) .
+    - This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323).
 - **Marketing authorisation holder**
-    - Amgen Europe B.V. Minervum 7061  NL-4817 ZK Breda  The Netherlands
+    - Amgen Europe B.V. Minervum 7061  
+    NL-4817 ZK Breda  
+    The Netherlands
 - **Opinion adopted**
     - 23/02/2023
 - **Marketing authorisation issued**
     - 19/04/2023
 - **Revision**
-    - 7
+    - 8
 
 ## Assessment history
 
@@ -630,43 +288,39 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Bekemv : EPAR - Procedural steps taken and scientific information after authorisation
+##### Bekemv : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (160.04 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/bekemv-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 169.87 KB)
 
-**First published:** 02/05/2025 **Last updated:** 15/09/2026
+**First published:** 02/05/2025 **Last updated:** 26/11/2026
 
-[View](/en/documents/procedural-steps-after/bekemv-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Bekemv : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Bekemv : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (136.4 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/bekemv-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 136.4 KB)
 
 **First published:** 06/07/2023 **Last updated:** 02/05/2025
 
-[View](/en/documents/procedural-steps-after/bekemv-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Bekemv : EPAR - Public Assessment Report
+##### Bekemv : EPAR - Public Assessment Report
 
-Adopted Reference Number: EMA/114622/2023
+Adopted
 
-English (EN) (3.28 MB - PDF)
+**Reference number:**EMA/114622/2023
+
+[English Opens in a new window](/en/documents/assessment-report/bekemv-epar-public-assessment-report_en.pdf) (en) (PDF - 3.28 MB)
 
 **First published:** 15/05/2023
 
-[View](/en/documents/assessment-report/bekemv-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Bekemv
 
-CHMP summary of positive opinion for Bekemv
+Adopted
 
-Adopted Reference Number: EMA/CHMP/72305/2023
+**Reference number:**EMA/CHMP/72305/2023
 
-English (EN) (142.5 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-bekemv_en.pdf) (en) (PDF - 142.5 KB)
 
 **First published:** 24/02/2023
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-bekemv_en.pdf)
 
 ## News on Bekemv
 
@@ -676,6 +330,6 @@ English (EN) (142.5 KB - PDF)
 
 **This page was last updated on**
 
-15/09/2026
+26/11/2026
 
 ## Share this page

@@ -1,108 +1,32 @@
 ---
-document_datetime: 2026-05-29 16:16:00
+document_datetime: 2026-12-07 11:10:39
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/ranluspec.html
 document_name: ranluspec.html
 version: success
-processing_time: 0.110653
-conversion_datetime: 2026-06-07 11:52:02.143049
+processing_time: 0.1391958
+conversion_datetime: 2026-12-08 00:02:11.543229
 docling_version:
-  docling-serve: 1.21.0
-  docling-jobkit: 1.20.1
-  docling: 2.97.0
-  docling-core: 2.78.0
-  docling-ibm-models: 3.13.2
-  docling-parse: 6.2.0
+  docling-serve: 1.41.0
+  docling-jobkit: 3.10.0
+  docling: 2.156.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.5.1-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
-# Search
-
-- [Medicines](/en/medicines)
-    - [Find medicine](/en/medicines)
-    - [Therapeutic areas: latest updates](/en/medicines/therapeutic-areas-latest-updates)
-    - [Download medicine data](/en/medicines/download-medicine-data)
-    - [What we publish on medicines and when](/en/medicines/what-we-publish-medicines-when)
-    - [Medicines under evaluation](/en/medicines/medicines-human-use-under-evaluation)
-    - [National registers](/en/medicines/national-registers-authorised-medicines)
-- [Human regulatory](/en/human-regulatory-overview)
-    - [Overview](/en/human-regulatory-overview)
-    - [Research and development](/en/human-regulatory-overview/research-development)
-    - [Marketing authorisation](/en/human-regulatory-overview/marketing-authorisation)
-    - [Post-authorisation](/en/human-regulatory-overview/post-authorisation)
-    - [Medical devices](/en/human-regulatory-overview/medical-devices)
-    - [Herbal products](/en/human-regulatory-overview/herbal-medicinal-products)
-- [Veterinary regulatory](/en/veterinary-regulatory-overview)
-    - [Overview](/en/veterinary-regulatory-overview)
-    - [Research and development](/en/veterinary-regulatory-overview/research-development-veterinary-medicines)
-    - [Marketing authorisation](/en/veterinary-regulatory-overview/marketing-authorisation-veterinary-medicines)
-    - [Post-authorisation](/en/veterinary-regulatory-overview/post-authorisation-veterinary-medicines)
-- [Committees](/en/committees)
-    - [Overview](/en/committees)
-    - [How the committees work](/en/committees/how-committees-work)
-    - [CHMP](/en/committees/committee-medicinal-products-human-use-chmp)
-    - [CVMP](/en/committees/committee-veterinary-medicinal-products-cvmp)
-    - [PRAC](/en/committees/pharmacovigilance-risk-assessment-committee-prac)
-    - [COMP](/en/committees/committee-orphan-medicinal-products-comp)
-    - [HMPC](/en/committees/committee-herbal-medicinal-products-hmpc)
-    - [CAT](/en/committees/committee-advanced-therapies-cat)
-    - [PDCO](/en/committees/paediatric-committee-pdco)
-    - [Working parties and other groups](/en/committees/working-parties-other-groups)
-- [News &amp; events](/en/news-events)
-    - [Overview](/en/news-events)
-    - [News](/en/news)
-    - [Events](/en/events/upcoming-events)
-    - [What's new](/en/news-events/whats-new)
-    - [Committee highlights](/en/news-events/committee-highlights)
-    - [Publications](/en/news-and-events/publications)
-    - [Press and social media](/en/news-events/press-social-media)
-    - [Podcast: Inside EMA](/en/news-events/podcast-inside-ema)
-    - [EMA Campaigns](/en/news-events/ema-campaigns)
-    - [Open consultations](/en/news-events/open-consultations)
-    - [RSS feeds](/en/news-events/rss-feeds)
-- [Partners &amp; networks](/en/partners-networks)
-    - [Overview](/en/partners-networks)
-    - [EU partners](/en/partners-networks/eu-partners)
-    - [International activities](/en/partners-networks/international-activities)
-    - [Patients and consumers](/en/partners-networks/patients-consumers)
-    - [Healthcare professionals](/en/partners-networks/healthcare-professionals)
-    - [Academia](/en/partners-networks/academia)
-    - [Pharmaceutical industry](/en/partners-networks/pharmaceutical-industry)
-    - [Networks](/en/partners-networks/networks)
-    - [Health technology assessment bodies](/en/partners-networks/health-technology-assessment-bodies)
-    - [One Health approach](/en/partners-networks/one-health-approach)
-    - [Animal health practitioners](/en/partners-networks/animal-health-practitioners)
-    - [One substance - one assessment](/en/partners-networks/one-substance-one-assessment-osoa-eu-collaboration-chemicals-related-data)
-- [About us](/en/about-us)
-    - [Overview](/en/about-us)
-    - [What we do](/en/about-us/what-we-do)
-    - [Who we are](/en/about-us/who-we-are)
-    - [How we work](/en/about-us/how-we-work)
-    - [Fees](/en/about-us/fees-payable-european-medicines-agency)
-    - [Support to SMEs](/en/about-us/support-smes)
-    - [Annual reports and work programmes](/en/about-us/annual-reports-work-programmes)
-    - [History of EMA](/en/about-us/history-ema)
-    - [Careers](/en/about-us/careers)
-    - [Procurement](/en/about-us/procurement-grants)
-    - [About this website](/en/about-us/about-website)
-    - [Data protection and privacy](/en/about-us/data-protection-privacy-ema)
-    - [Contacts](/en/about-us/contacts-european-medicines-agency)
-
-1. [Home](/en/homepage)
-2. [Medicines](https://www.ema.europa.eu/en/medicines)
-3. Ranluspec
-
 # Ranluspec
 
 [RSS](/en/individual-human-medicine.xml/271568)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 ranibizumab
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -124,7 +48,7 @@ Ranluspec is a medicine used to treat adults with certain sight problems caused 
 - proliferative diabetic retinopathy (growth of abnormal tiny blood vessels in the eye, associated with diabetes);
 - other sight problems associated with choroidal neovascularisation.
 
-Ranluspec contains the active substance ranibizumab and is a biological medicine. It is a 'biosimilar medicine'; this means that Ranluspec is highly similar to another biological medicine (the 'reference medicine') that is already authorised in the EU. The reference medicine for Ranluspec is Lucentis. For more information on biosimilar medicines, see [here](https://www.ema.europa.eu/en/human-regulatory/overview/biosimilar-medicines) .
+Ranluspec contains the active substance ranibizumab and is a biological medicine. It is a 'biosimilar medicine'; this means that Ranluspec is highly similar to another biological medicine (the 'reference medicine') that is already authorised in the EU. The reference medicine for Ranluspec is Lucentis.
 
 Expand section
 
@@ -182,317 +106,94 @@ As for all medicines, data on the use of Ranluspec are continuously monitored. S
 
 Ranluspec received a marketing authorisation valid throughout the EU on 10 February 2026.
 
-Ranluspec : EPAR - Medicine overview
+##### Ranluspec : EPAR - Medicine overview
 
-Reference Number: EMA/42094/2026
+**Reference number:**EMA/42094/2026
 
-English (EN) (135.52 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/en/documents/overview/ranluspec-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-824)
-
-български (BG) (161.88 KB - PDF)
+[English Opens in a new window](/en/documents/overview/ranluspec-epar-medicine-overview_en.pdf) (en) (PDF - 135.52 KB)
 
 **First published:** 24/02/2026
 
-[View](/bg/documents/overview/ranluspec-epar-medicine-overview_bg.pdf)
+Available translations: (22)
 
-español (ES) (135.65 KB - PDF)
+- [български Opens in a new window](/bg/documents/overview/ranluspec-epar-medicine-overview_bg.pdf) (bg) (PDF - 161.88 KB) **First published:** 24/02/2026
+- [español Opens in a new window](/es/documents/overview/ranluspec-epar-medicine-overview_es.pdf) (es) (PDF - 135.65 KB) **First published:** 24/02/2026
+- [čeština Opens in a new window](/cs/documents/overview/ranluspec-epar-medicine-overview_cs.pdf) (cs) (PDF - 158.65 KB) **First published:** 24/02/2026
+- [dansk Opens in a new window](/da/documents/overview/ranluspec-epar-medicine-overview_da.pdf) (da) (PDF - 135.33 KB) **First published:** 24/02/2026
+- [Deutsch Opens in a new window](/de/documents/overview/ranluspec-epar-medicine-overview_de.pdf) (de) (PDF - 140.47 KB) **First published:** 24/02/2026
+- [eesti Opens in a new window](/et/documents/overview/ranluspec-epar-medicine-overview_et.pdf) (et) (PDF - 133.12 KB) **First published:** 24/02/2026
+- [ελληνικά Opens in a new window](/el/documents/overview/ranluspec-epar-medicine-overview_el.pdf) (el) (PDF - 163.58 KB) **First published:** 24/02/2026
+- [français Opens in a new window](/fr/documents/overview/ranluspec-epar-medicine-overview_fr.pdf) (fr) (PDF - 137.83 KB) **First published:** 24/02/2026
+- [hrvatski Opens in a new window](/hr/documents/overview/ranluspec-epar-medicine-overview_hr.pdf) (hr) (PDF - 156.5 KB) **First published:** 24/02/2026
+- [italiano Opens in a new window](/it/documents/overview/ranluspec-epar-medicine-overview_it.pdf) (it) (PDF - 134.49 KB) **First published:** 24/02/2026
+- [latviešu Opens in a new window](/lv/documents/overview/ranluspec-epar-medicine-overview_lv.pdf) (lv) (PDF - 165.62 KB) **First published:** 24/02/2026
+- [lietuvių Opens in a new window](/lt/documents/overview/ranluspec-epar-medicine-overview_lt.pdf) (lt) (PDF - 157.36 KB) **First published:** 24/02/2026
+- [magyar Opens in a new window](/hu/documents/overview/ranluspec-epar-medicine-overview_hu.pdf) (hu) (PDF - 158.17 KB) **First published:** 24/02/2026
+- [Malti Opens in a new window](/mt/documents/overview/ranluspec-epar-medicine-overview_mt.pdf) (mt) (PDF - 160 KB) **First published:** 24/02/2026
+- [Nederlands Opens in a new window](/nl/documents/overview/ranluspec-epar-medicine-overview_nl.pdf) (nl) (PDF - 137.12 KB) **First published:** 24/02/2026
+- [polski Opens in a new window](/pl/documents/overview/ranluspec-epar-medicine-overview_pl.pdf) (pl) (PDF - 165.49 KB) **First published:** 24/02/2026
+- [português Opens in a new window](/pt/documents/overview/ranluspec-epar-medicine-overview_pt.pdf) (pt) (PDF - 136.24 KB) **First published:** 24/02/2026
+- [română Opens in a new window](/ro/documents/overview/ranluspec-epar-medicine-overview_ro.pdf) (ro) (PDF - 154.01 KB) **First published:** 24/02/2026
+- [slovenčina Opens in a new window](/sk/documents/overview/ranluspec-epar-medicine-overview_sk.pdf) (sk) (PDF - 158.83 KB) **First published:** 24/02/2026
+- [slovenščina Opens in a new window](/sl/documents/overview/ranluspec-epar-medicine-overview_sl.pdf) (sl) (PDF - 155.37 KB) **First published:** 24/02/2026
+- [suomi Opens in a new window](/fi/documents/overview/ranluspec-epar-medicine-overview_fi.pdf) (fi) (PDF - 133.58 KB) **First published:** 24/02/2026
+- [svenska Opens in a new window](/sv/documents/overview/ranluspec-epar-medicine-overview_sv.pdf) (sv) (PDF - 133.85 KB) **First published:** 24/02/2026
 
-**First published:** 24/02/2026
+Available translations: (22)
 
-[View](/es/documents/overview/ranluspec-epar-medicine-overview_es.pdf)
+##### Ranluspec : EPAR - Risk management plan
 
-čeština (CS) (158.65 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/cs/documents/overview/ranluspec-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (135.33 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/da/documents/overview/ranluspec-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (140.47 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/de/documents/overview/ranluspec-epar-medicine-overview_de.pdf)
-
-eesti (ET) (133.12 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/et/documents/overview/ranluspec-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (163.58 KB - PDF)
+[English Opens in a new window](/en/documents/rmp/ranluspec-epar-risk-management-plan_en.pdf) (en) (PDF - 1.11 MB)
 
 **First published:** 24/02/2026
-
-[View](/el/documents/overview/ranluspec-epar-medicine-overview_el.pdf)
-
-français (FR) (137.83 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/fr/documents/overview/ranluspec-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (156.5 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/hr/documents/overview/ranluspec-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (134.49 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/it/documents/overview/ranluspec-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (165.62 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/lv/documents/overview/ranluspec-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (157.36 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/lt/documents/overview/ranluspec-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (158.17 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/hu/documents/overview/ranluspec-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (160 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/mt/documents/overview/ranluspec-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (137.12 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/nl/documents/overview/ranluspec-epar-medicine-overview_nl.pdf)
-
-polski (PL) (165.49 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/pl/documents/overview/ranluspec-epar-medicine-overview_pl.pdf)
-
-português (PT) (136.24 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/pt/documents/overview/ranluspec-epar-medicine-overview_pt.pdf)
-
-română (RO) (154.01 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/ro/documents/overview/ranluspec-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (158.83 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/sk/documents/overview/ranluspec-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (155.37 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/sl/documents/overview/ranluspec-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (133.58 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/fi/documents/overview/ranluspec-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (133.85 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/sv/documents/overview/ranluspec-epar-medicine-overview_sv.pdf)
-
-Ranluspec : EPAR - Risk management plan
-
-English (EN) (1.11 MB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/en/documents/rmp/ranluspec-epar-risk-management-plan_en.pdf)
 
 ## Product information
 
-Ranluspec : EPAR - Product information
-
-English (EN) (1.49 MB - PDF)
-
-**First published:** 24/02/2026 **Last updated:** 29/05/2026
-
-[View](/en/documents/product-information/ranluspec-epar-product-information_en.pdf)
-
-[Other languages (23)](#file-language-dropdown-170)
-
-български (BG) (1.55 MB - PDF)
-
-**First published:** 24/02/2026 **Last updated:** 29/05/2026
-
-[View](/bg/documents/product-information/ranluspec-epar-product-information_bg.pdf)
-
-español (ES) (1.38 MB - PDF)
-
-**First published:** 24/02/2026 **Last updated:** 29/05/2026
-
-[View](/es/documents/product-information/ranluspec-epar-product-information_es.pdf)
-
-čeština (CS) (1.31 MB - PDF)
-
-**First published:** 24/02/2026 **Last updated:** 29/05/2026
-
-[View](/cs/documents/product-information/ranluspec-epar-product-information_cs.pdf)
-
-dansk (DA) (1.44 MB - PDF)
-
-**First published:** 24/02/2026 **Last updated:** 29/05/2026
-
-[View](/da/documents/product-information/ranluspec-epar-product-information_da.pdf)
-
-Deutsch (DE) (1.28 MB - PDF)
-
-**First published:** 24/02/2026 **Last updated:** 29/05/2026
-
-[View](/de/documents/product-information/ranluspec-epar-product-information_de.pdf)
-
-eesti (ET) (1.31 MB - PDF)
-
-**First published:** 24/02/2026 **Last updated:** 29/05/2026
-
-[View](/et/documents/product-information/ranluspec-epar-product-information_et.pdf)
-
-ελληνικά (EL) (1.61 MB - PDF)
-
-**First published:** 24/02/2026 **Last updated:** 29/05/2026
-
-[View](/el/documents/product-information/ranluspec-epar-product-information_el.pdf)
-
-français (FR) (1.57 MB - PDF)
-
-**First published:** 24/02/2026 **Last updated:** 29/05/2026
-
-[View](/fr/documents/product-information/ranluspec-epar-product-information_fr.pdf)
-
-hrvatski (HR) (1.47 MB - PDF)
-
-**First published:** 24/02/2026 **Last updated:** 29/05/2026
-
-[View](/hr/documents/product-information/ranluspec-epar-product-information_hr.pdf)
-
-italiano (IT) (1.33 MB - PDF)
-
-**First published:** 24/02/2026 **Last updated:** 29/05/2026
-
-[View](/it/documents/product-information/ranluspec-epar-product-information_it.pdf)
-
-lietuvių (LT) (1.53 MB - PDF)
-
-**First published:** 24/02/2026 **Last updated:** 29/05/2026
-
-[View](/lt/documents/product-information/ranluspec-epar-product-information_lt.pdf)
-
-magyar (HU) (1.74 MB - PDF)
-
-**First published:** 24/02/2026 **Last updated:** 29/05/2026
-
-[View](/hu/documents/product-information/ranluspec-epar-product-information_hu.pdf)
-
-Malti (MT) (1.55 MB - PDF)
-
-**First published:** 24/02/2026 **Last updated:** 29/05/2026
-
-[View](/mt/documents/product-information/ranluspec-epar-product-information_mt.pdf)
-
-Nederlands (NL) (1.36 MB - PDF)
-
-**First published:** 24/02/2026 **Last updated:** 29/05/2026
-
-[View](/nl/documents/product-information/ranluspec-epar-product-information_nl.pdf)
-
-polski (PL) (1.5 MB - PDF)
-
-**First published:** 24/02/2026 **Last updated:** 29/05/2026
-
-[View](/pl/documents/product-information/ranluspec-epar-product-information_pl.pdf)
-
-português (PT) (1.48 MB - PDF)
-
-**First published:** 24/02/2026 **Last updated:** 29/05/2026
-
-[View](/pt/documents/product-information/ranluspec-epar-product-information_pt.pdf)
-
-română (RO) (1.39 MB - PDF)
-
-**First published:** 24/02/2026 **Last updated:** 29/05/2026
-
-[View](/ro/documents/product-information/ranluspec-epar-product-information_ro.pdf)
-
-slovenčina (SK) (1.33 MB - PDF)
-
-**First published:** 24/02/2026 **Last updated:** 29/05/2026
-
-[View](/sk/documents/product-information/ranluspec-epar-product-information_sk.pdf)
-
-slovenščina (SL) (1.37 MB - PDF)
-
-**First published:** 24/02/2026 **Last updated:** 29/05/2026
-
-[View](/sl/documents/product-information/ranluspec-epar-product-information_sl.pdf)
-
-suomi (FI) (1.32 MB - PDF)
-
-**First published:** 24/02/2026 **Last updated:** 29/05/2026
-
-[View](/fi/documents/product-information/ranluspec-epar-product-information_fi.pdf)
-
-svenska (SV) (1.26 MB - PDF)
-
-**First published:** 24/02/2026 **Last updated:** 29/05/2026
-
-[View](/sv/documents/product-information/ranluspec-epar-product-information_sv.pdf)
-
-Íslenska (IS) (1.28 MB - PDF)
-
-**First published:** 24/02/2026 **Last updated:** 29/05/2026
-
-[View](/is/documents/product-information/ranluspec-epar-product-information_is.pdf)
-
-norsk (NO) (1.25 MB - PDF)
-
-**First published:** 24/02/2026 **Last updated:** 29/05/2026
-
-[View](/no/documents/product-information/ranluspec-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000342644
-
-29/05/2026
+##### Ranluspec : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/ranluspec-epar-product-information_en.pdf) (en) (PDF - 1.41 MB)
+
+**First published:** 24/02/2026 **Last updated:** 04/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/ranluspec-epar-product-information_bg.pdf) (bg) (PDF - 1.52 MB) **First published:** 24/02/2026 **Last updated:** 04/12/2026
+- [español Opens in a new window](/es/documents/product-information/ranluspec-epar-product-information_es.pdf) (es) (PDF - 1.3 MB) **First published:** 24/02/2026 **Last updated:** 04/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/ranluspec-epar-product-information_cs.pdf) (cs) (PDF - 1.32 MB) **First published:** 24/02/2026 **Last updated:** 04/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/ranluspec-epar-product-information_da.pdf) (da) (PDF - 1.39 MB) **First published:** 24/02/2026 **Last updated:** 04/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/ranluspec-epar-product-information_de.pdf) (de) (PDF - 1.2 MB) **First published:** 24/02/2026 **Last updated:** 04/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/ranluspec-epar-product-information_et.pdf) (et) (PDF - 1.25 MB) **First published:** 24/02/2026 **Last updated:** 04/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/ranluspec-epar-product-information_el.pdf) (el) (PDF - 1.51 MB) **First published:** 24/02/2026 **Last updated:** 04/12/2026
+- [français Opens in a new window](/fr/documents/product-information/ranluspec-epar-product-information_fr.pdf) (fr) (PDF - 1.49 MB) **First published:** 24/02/2026 **Last updated:** 04/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/ranluspec-epar-product-information_hr.pdf) (hr) (PDF - 1.41 MB) **First published:** 24/02/2026 **Last updated:** 04/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/ranluspec-epar-product-information_it.pdf) (it) (PDF - 1.27 MB) **First published:** 24/02/2026 **Last updated:** 04/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/ranluspec-epar-product-information_lv.pdf) (lv) (PDF - 1.52 MB) **First published:** 24/02/2026 **Last updated:** 04/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/ranluspec-epar-product-information_lt.pdf) (lt) (PDF - 1.49 MB) **First published:** 24/02/2026 **Last updated:** 04/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/ranluspec-epar-product-information_hu.pdf) (hu) (PDF - 1.7 MB) **First published:** 24/02/2026 **Last updated:** 04/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/ranluspec-epar-product-information_mt.pdf) (mt) (PDF - 1.45 MB) **First published:** 24/02/2026 **Last updated:** 04/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/ranluspec-epar-product-information_nl.pdf) (nl) (PDF - 1.28 MB) **First published:** 24/02/2026 **Last updated:** 04/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/ranluspec-epar-product-information_pl.pdf) (pl) (PDF - 1.45 MB) **First published:** 24/02/2026 **Last updated:** 04/12/2026
+- [português Opens in a new window](/pt/documents/product-information/ranluspec-epar-product-information_pt.pdf) (pt) (PDF - 1.4 MB) **First published:** 24/02/2026 **Last updated:** 04/12/2026
+- [română Opens in a new window](/ro/documents/product-information/ranluspec-epar-product-information_ro.pdf) (ro) (PDF - 1.3 MB) **First published:** 24/02/2026 **Last updated:** 04/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/ranluspec-epar-product-information_sk.pdf) (sk) (PDF - 1.3 MB) **First published:** 24/02/2026 **Last updated:** 04/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/ranluspec-epar-product-information_sl.pdf) (sl) (PDF - 1.32 MB) **First published:** 24/02/2026 **Last updated:** 04/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/ranluspec-epar-product-information_fi.pdf) (fi) (PDF - 1.24 MB) **First published:** 24/02/2026 **Last updated:** 04/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/ranluspec-epar-product-information_sv.pdf) (sv) (PDF - 1.19 MB) **First published:** 24/02/2026 **Last updated:** 04/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/ranluspec-epar-product-information_is.pdf) (is) (PDF - 1.22 MB) **First published:** 24/02/2026 **Last updated:** 04/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/ranluspec-epar-product-information_no.pdf) (no) (PDF - 1.19 MB) **First published:** 24/02/2026 **Last updated:** 04/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000377876
+
+03/12/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** . Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available languages' to access the language you need.
 
 Product information documents contain:
 
@@ -502,186 +203,58 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Ranluspec : EPAR - All authorised presentations
+##### Ranluspec : EPAR - All authorised presentations
 
-English (EN) (42.74 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/en/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-60)
-
-български (BG) (61.44 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_en.pdf) (en) (PDF - 42.74 KB)
 
 **First published:** 24/02/2026
 
-[View](/bg/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (45.04 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/es/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (59.93 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/cs/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (46.8 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/da/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (46.23 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/de/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (43.29 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/et/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (59.86 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/el/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (44.48 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/fr/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (143.12 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/hr/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (44.3 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/it/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (61.81 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/lv/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (63.21 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/lt/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (63.14 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/hu/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (63.25 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/mt/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (44.28 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/nl/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (65.35 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/pl/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (45.42 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/pt/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (62.05 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/ro/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (60.65 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/sk/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (52.4 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/sl/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (43.8 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/fi/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (44.09 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/sv/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (44.9 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/is/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (46.07 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/no/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 61.44 KB) **First published:** 24/02/2026
+- [español Opens in a new window](/es/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_es.pdf) (es) (PDF - 45.04 KB) **First published:** 24/02/2026
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 59.93 KB) **First published:** 24/02/2026
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_da.pdf) (da) (PDF - 46.8 KB) **First published:** 24/02/2026
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_de.pdf) (de) (PDF - 46.23 KB) **First published:** 24/02/2026
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_et.pdf) (et) (PDF - 43.29 KB) **First published:** 24/02/2026
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_el.pdf) (el) (PDF - 59.86 KB) **First published:** 24/02/2026
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 44.48 KB) **First published:** 24/02/2026
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 143.12 KB) **First published:** 24/02/2026
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_it.pdf) (it) (PDF - 44.3 KB) **First published:** 24/02/2026
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 61.81 KB) **First published:** 24/02/2026
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 63.21 KB) **First published:** 24/02/2026
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 63.14 KB) **First published:** 24/02/2026
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 63.25 KB) **First published:** 24/02/2026
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 44.28 KB) **First published:** 24/02/2026
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 65.35 KB) **First published:** 24/02/2026
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 45.42 KB) **First published:** 24/02/2026
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 62.05 KB) **First published:** 24/02/2026
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 60.65 KB) **First published:** 24/02/2026
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 52.4 KB) **First published:** 24/02/2026
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 43.8 KB) **First published:** 24/02/2026
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 44.09 KB) **First published:** 24/02/2026
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_is.pdf) (is) (PDF - 44.9 KB) **First published:** 24/02/2026
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/ranluspec-epar-all-authorised-presentations_no.pdf) (no) (PDF - 46.07 KB) **First published:** 24/02/2026
+
+Available translations: (24)
 
 ## Product details
 
-Name of medicine
-
-Ranluspec
-
-Active substance
-
-ranibizumab
-
-International non-proprietary name (INN) or common name
-
-ranibizumab
-
-Therapeutic area (MeSH)
-
-- Wet Macular Degeneration
-- Macular Edema
-- Diabetic Retinopathy
-- Diabetes Complications
-- Retinal Vein Occlusion
-- Choroidal Neovascularization
-
-Anatomical therapeutic chemical (ATC) code
-
-S01LA04
+- **Name of medicine**
+    - Ranluspec
+- **Active substance**
+    - ranibizumab
+- **International non-proprietary name (INN) or common name**
+    - ranibizumab
+- **Therapeutic area (MeSH)**
+    -   - Wet Macular Degeneration
+        - Macular Edema
+        - Diabetic Retinopathy
+        - Diabetes Complications
+        - Retinal Vein Occlusion
+        - Choroidal Neovascularization
+- **Anatomical therapeutic chemical (ATC) code**
+    - S01LA04
 
 ### Pharmacotherapeutic group
 
@@ -703,35 +276,22 @@ The treatment of visual impairment due to choroidal neovascularisation (CNV)
 
 ## Authorisation details
 
-EMA product number
-
-EMEA/H/C/006502
-
-Additional monitoring
-
-This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821) .
-
-Biosimilar
-
-This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323) .
-
-Marketing authorisation holder
-
-Lupin Europe GmbH
-
-Hanauer Landstraße 139-143
-
-Opinion adopted
-
-11/12/2025
-
-Marketing authorisation issued
-
-10/02/2026
-
-Revision
-
-2
+- **EMA product number**
+    - EMEA/H/C/006502
+- **Additional monitoring**
+    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
+- **Biosimilar**
+    - This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323).
+- **Marketing authorisation holder**
+    - Lupin Europe GmbH Hanauer Landstraße 139-143  
+    60314 Frankfurt am Main  
+    Germany
+- **Opinion adopted**
+    - 11/12/2025
+- **Marketing authorisation issued**
+    - 10/02/2026
+- **Revision**
+    - 3
 
 ## Assessment history
 
@@ -741,35 +301,33 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Ranluspec : EPAR - Procedural steps taken and scientific information after authorisation
+##### Ranluspec : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (147.85 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/ranluspec-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 151.36 KB)
 
-**First published:** 24/04/2026 **Last updated:** 29/05/2026
-
-[View](/en/documents/procedural-steps-after/ranluspec-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+**First published:** 24/04/2026 **Last updated:** 04/12/2026
 
 ### Initial marketing authorisation documents
 
-Ranluspec : EPAR - Public assessment report
+##### Ranluspec : EPAR - Public assessment report
 
-Adopted Reference Number: EMADOC-1829012207-37824
+Adopted
 
-English (EN) (5.16 MB - PDF)
+**Reference number:**EMADOC-1829012207-37824
+
+[English Opens in a new window](/en/documents/assessment-report/ranluspec-epar-public-assessment-report_en.pdf) (en) (PDF - 5.16 MB)
 
 **First published:** 24/02/2026
 
-[View](/en/documents/assessment-report/ranluspec-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Ranluspec
 
-CHMP summary of positive opinion for Ranluspec
+Adopted
 
-Adopted Reference Number: EMADOC-1829012207-37184
+**Reference number:**EMADOC-1829012207-37184
 
-English (EN) (156.72 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-ranluspec_en.pdf) (en) (PDF - 156.72 KB)
 
 **First published:** 12/12/2025
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-ranluspec_en.pdf)
 
 ## News on Ranluspec
 
@@ -779,6 +337,6 @@ English (EN) (156.72 KB - PDF)
 
 **This page was last updated on**
 
-29/05/2026
+04/12/2026
 
 ## Share this page

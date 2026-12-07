@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-08-21 16:05:00
+document_datetime: 2026-12-07 11:09:13
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/imaavy.html
 document_name: imaavy.html
 version: success
-processing_time: 0.1360703
-conversion_datetime: 2026-08-26 10:55:23.407719
+processing_time: 0.1309016
+conversion_datetime: 2026-12-07 23:54:45.831764
 docling_version:
-  docling-serve: 1.31.0
-  docling-jobkit: 3.4.0
-  docling: 2.122.0
-  docling-core: 2.92.0
-  docling-ibm-models: 3.14.0
-  docling-parse: 7.16.0
+  docling-serve: 1.41.0
+  docling-jobkit: 3.10.0
+  docling: 2.156.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.6.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Imaavy
 
 [RSS](/en/individual-human-medicine.xml/267287)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 nipocalimab
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -107,323 +107,93 @@ As for all medicines, data on the use of Imaavy are continuously monitored. Susp
 
 Imaavy received a marketing authorisation valid throughout the EU on 28 November 2025.
 
-Imaavy : EPAR - Medicine overview
+##### Imaavy : EPAR - Medicine overview
 
-Reference Number: EMA/322549/2025
+**Reference number:**EMA/322549/2025
 
-English (EN) (122.17 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/en/documents/overview/imaavy-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-138)
-
-български (BG) (138.45 KB - PDF)
+[English Opens in a new window](/en/documents/overview/imaavy-epar-medicine-overview_en.pdf) (en) (PDF - 122.17 KB)
 
 **First published:** 12/12/2025
 
-[View](/bg/documents/overview/imaavy-epar-medicine-overview_bg.pdf)
+Available translations: (22)
 
-español (ES) (111 KB - PDF)
+- [български Opens in a new window](/bg/documents/overview/imaavy-epar-medicine-overview_bg.pdf) (bg) (PDF - 138.45 KB) **First published:** 12/12/2025
+- [español Opens in a new window](/es/documents/overview/imaavy-epar-medicine-overview_es.pdf) (es) (PDF - 111 KB) **First published:** 12/12/2025
+- [čeština Opens in a new window](/cs/documents/overview/imaavy-epar-medicine-overview_cs.pdf) (cs) (PDF - 135.84 KB) **First published:** 12/12/2025
+- [dansk Opens in a new window](/da/documents/overview/imaavy-epar-medicine-overview_da.pdf) (da) (PDF - 111.63 KB) **First published:** 12/12/2025
+- [Deutsch Opens in a new window](/de/documents/overview/imaavy-epar-medicine-overview_de.pdf) (de) (PDF - 114.93 KB) **First published:** 12/12/2025
+- [eesti Opens in a new window](/et/documents/overview/imaavy-epar-medicine-overview_et.pdf) (et) (PDF - 109.27 KB) **First published:** 12/12/2025
+- [ελληνικά Opens in a new window](/el/documents/overview/imaavy-epar-medicine-overview_el.pdf) (el) (PDF - 136.46 KB) **First published:** 12/12/2025
+- [français Opens in a new window](/fr/documents/overview/imaavy-epar-medicine-overview_fr.pdf) (fr) (PDF - 113.22 KB) **First published:** 12/12/2025
+- [hrvatski Opens in a new window](/hr/documents/overview/imaavy-epar-medicine-overview_hr.pdf) (hr) (PDF - 136.25 KB) **First published:** 12/12/2025
+- [italiano Opens in a new window](/it/documents/overview/imaavy-epar-medicine-overview_it.pdf) (it) (PDF - 110.46 KB) **First published:** 12/12/2025
+- [latviešu Opens in a new window](/lv/documents/overview/imaavy-epar-medicine-overview_lv.pdf) (lv) (PDF - 140.39 KB) **First published:** 12/12/2025
+- [lietuvių Opens in a new window](/lt/documents/overview/imaavy-epar-medicine-overview_lt.pdf) (lt) (PDF - 135.71 KB) **First published:** 12/12/2025
+- [magyar Opens in a new window](/hu/documents/overview/imaavy-epar-medicine-overview_hu.pdf) (hu) (PDF - 133.4 KB) **First published:** 12/12/2025
+- [Malti Opens in a new window](/mt/documents/overview/imaavy-epar-medicine-overview_mt.pdf) (mt) (PDF - 136.79 KB) **First published:** 12/12/2025
+- [Nederlands Opens in a new window](/nl/documents/overview/imaavy-epar-medicine-overview_nl.pdf) (nl) (PDF - 114.68 KB) **First published:** 12/12/2025
+- [polski Opens in a new window](/pl/documents/overview/imaavy-epar-medicine-overview_pl.pdf) (pl) (PDF - 139.21 KB) **First published:** 12/12/2025
+- [português Opens in a new window](/pt/documents/overview/imaavy-epar-medicine-overview_pt.pdf) (pt) (PDF - 112.06 KB) **First published:** 12/12/2025
+- [română Opens in a new window](/ro/documents/overview/imaavy-epar-medicine-overview_ro.pdf) (ro) (PDF - 130.72 KB) **First published:** 12/12/2025
+- [slovenčina Opens in a new window](/sk/documents/overview/imaavy-epar-medicine-overview_sk.pdf) (sk) (PDF - 133.53 KB) **First published:** 12/12/2025
+- [slovenščina Opens in a new window](/sl/documents/overview/imaavy-epar-medicine-overview_sl.pdf) (sl) (PDF - 132.43 KB) **First published:** 12/12/2025
+- [suomi Opens in a new window](/fi/documents/overview/imaavy-epar-medicine-overview_fi.pdf) (fi) (PDF - 109.62 KB) **First published:** 12/12/2025
+- [svenska Opens in a new window](/sv/documents/overview/imaavy-epar-medicine-overview_sv.pdf) (sv) (PDF - 109.77 KB) **First published:** 12/12/2025
 
-**First published:** 12/12/2025
+Available translations: (22)
 
-[View](/es/documents/overview/imaavy-epar-medicine-overview_es.pdf)
+##### Imaavy : EPAR - Risk management plan
 
-čeština (CS) (135.84 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/cs/documents/overview/imaavy-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (111.63 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/da/documents/overview/imaavy-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (114.93 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/de/documents/overview/imaavy-epar-medicine-overview_de.pdf)
-
-eesti (ET) (109.27 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/et/documents/overview/imaavy-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (136.46 KB - PDF)
+[English Opens in a new window](/en/documents/rmp/imaavy-epar-risk-management-plan_en.pdf) (en) (PDF - 384.55 KB)
 
 **First published:** 12/12/2025
-
-[View](/el/documents/overview/imaavy-epar-medicine-overview_el.pdf)
-
-français (FR) (113.22 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/fr/documents/overview/imaavy-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (136.25 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/hr/documents/overview/imaavy-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (110.46 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/it/documents/overview/imaavy-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (140.39 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/lv/documents/overview/imaavy-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (135.71 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/lt/documents/overview/imaavy-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (133.4 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/hu/documents/overview/imaavy-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (136.79 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/mt/documents/overview/imaavy-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (114.68 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/nl/documents/overview/imaavy-epar-medicine-overview_nl.pdf)
-
-polski (PL) (139.21 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/pl/documents/overview/imaavy-epar-medicine-overview_pl.pdf)
-
-português (PT) (112.06 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/pt/documents/overview/imaavy-epar-medicine-overview_pt.pdf)
-
-română (RO) (130.72 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/ro/documents/overview/imaavy-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (133.53 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/sk/documents/overview/imaavy-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (132.43 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/sl/documents/overview/imaavy-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (109.62 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/fi/documents/overview/imaavy-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (109.77 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/sv/documents/overview/imaavy-epar-medicine-overview_sv.pdf)
-
-Imaavy : EPAR - Risk management plan
-
-English (EN) (384.55 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/en/documents/rmp/imaavy-epar-risk-management-plan_en.pdf)
 
 ## Product information
 
-Imaavy : EPAR - Product information
-
-English (EN) (596.8 KB - PDF)
-
-**First published:** 12/12/2025 **Last updated:** 21/08/2026
-
-[View](/en/documents/product-information/imaavy-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-480)
-
-български (BG) (295.7 KB - PDF)
-
-**First published:** 12/12/2025 **Last updated:** 21/08/2026
-
-[View](/bg/documents/product-information/imaavy-epar-product-information_bg.pdf)
-
-español (ES) (568.14 KB - PDF)
-
-**First published:** 12/12/2025 **Last updated:** 21/08/2026
-
-[View](/es/documents/product-information/imaavy-epar-product-information_es.pdf)
-
-čeština (CS) (716.37 KB - PDF)
-
-**First published:** 12/12/2025 **Last updated:** 21/08/2026
-
-[View](/cs/documents/product-information/imaavy-epar-product-information_cs.pdf)
-
-dansk (DA) (566.29 KB - PDF)
-
-**First published:** 12/12/2025 **Last updated:** 21/08/2026
-
-[View](/da/documents/product-information/imaavy-epar-product-information_da.pdf)
-
-Deutsch (DE) (591.62 KB - PDF)
-
-**First published:** 12/12/2025 **Last updated:** 21/08/2026
-
-[View](/de/documents/product-information/imaavy-epar-product-information_de.pdf)
-
-eesti (ET) (306.6 KB - PDF)
-
-**First published:** 12/12/2025 **Last updated:** 21/08/2026
-
-[View](/et/documents/product-information/imaavy-epar-product-information_et.pdf)
-
-ελληνικά (EL) (774.44 KB - PDF)
-
-**First published:** 12/12/2025 **Last updated:** 21/08/2026
-
-[View](/el/documents/product-information/imaavy-epar-product-information_el.pdf)
-
-français (FR) (418.41 KB - PDF)
-
-**First published:** 12/12/2025 **Last updated:** 21/08/2026
-
-[View](/fr/documents/product-information/imaavy-epar-product-information_fr.pdf)
-
-hrvatski (HR) (517.64 KB - PDF)
-
-**First published:** 12/12/2025 **Last updated:** 21/08/2026
-
-[View](/hr/documents/product-information/imaavy-epar-product-information_hr.pdf)
-
-italiano (IT) (668.54 KB - PDF)
-
-**First published:** 12/12/2025 **Last updated:** 21/08/2026
-
-[View](/it/documents/product-information/imaavy-epar-product-information_it.pdf)
-
-latviešu (LV) (623.94 KB - PDF)
-
-**First published:** 12/12/2025 **Last updated:** 21/08/2026
-
-[View](/lv/documents/product-information/imaavy-epar-product-information_lv.pdf)
-
-lietuvių (LT) (506.54 KB - PDF)
-
-**First published:** 12/12/2025 **Last updated:** 21/08/2026
-
-[View](/lt/documents/product-information/imaavy-epar-product-information_lt.pdf)
-
-magyar (HU) (416.37 KB - PDF)
-
-**First published:** 12/12/2025 **Last updated:** 21/08/2026
-
-[View](/hu/documents/product-information/imaavy-epar-product-information_hu.pdf)
-
-Malti (MT) (827.66 KB - PDF)
-
-**First published:** 12/12/2025 **Last updated:** 21/08/2026
-
-[View](/mt/documents/product-information/imaavy-epar-product-information_mt.pdf)
-
-Nederlands (NL) (579.72 KB - PDF)
-
-**First published:** 12/12/2025 **Last updated:** 21/08/2026
-
-[View](/nl/documents/product-information/imaavy-epar-product-information_nl.pdf)
-
-polski (PL) (341.41 KB - PDF)
-
-**First published:** 12/12/2025 **Last updated:** 21/08/2026
-
-[View](/pl/documents/product-information/imaavy-epar-product-information_pl.pdf)
-
-português (PT) (586.19 KB - PDF)
-
-**First published:** 12/12/2025 **Last updated:** 21/08/2026
-
-[View](/pt/documents/product-information/imaavy-epar-product-information_pt.pdf)
-
-română (RO) (515.16 KB - PDF)
-
-**First published:** 12/12/2025 **Last updated:** 21/08/2026
-
-[View](/ro/documents/product-information/imaavy-epar-product-information_ro.pdf)
-
-slovenčina (SK) (523.76 KB - PDF)
-
-**First published:** 12/12/2025 **Last updated:** 21/08/2026
-
-[View](/sk/documents/product-information/imaavy-epar-product-information_sk.pdf)
-
-slovenščina (SL) (728 KB - PDF)
-
-**First published:** 12/12/2025 **Last updated:** 21/08/2026
-
-[View](/sl/documents/product-information/imaavy-epar-product-information_sl.pdf)
-
-suomi (FI) (662.11 KB - PDF)
-
-**First published:** 12/12/2025 **Last updated:** 21/08/2026
-
-[View](/fi/documents/product-information/imaavy-epar-product-information_fi.pdf)
-
-svenska (SV) (562.88 KB - PDF)
-
-**First published:** 12/12/2025 **Last updated:** 21/08/2026
-
-[View](/sv/documents/product-information/imaavy-epar-product-information_sv.pdf)
-
-Íslenska (IS) (400.79 KB - PDF)
-
-**First published:** 12/12/2025 **Last updated:** 21/08/2026
-
-[View](/is/documents/product-information/imaavy-epar-product-information_is.pdf)
-
-norsk (NO) (328.22 KB - PDF)
-
-**First published:** 12/12/2025 **Last updated:** 21/08/2026
-
-[View](/no/documents/product-information/imaavy-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000339040
-
-23/07/2026
+##### Imaavy : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/imaavy-epar-product-information_en.pdf) (en) (PDF - 533.27 KB)
+
+**First published:** 12/12/2025 **Last updated:** 25/11/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/imaavy-epar-product-information_bg.pdf) (bg) (PDF - 296.07 KB) **First published:** 12/12/2025 **Last updated:** 25/11/2026
+- [español Opens in a new window](/es/documents/product-information/imaavy-epar-product-information_es.pdf) (es) (PDF - 568.35 KB) **First published:** 12/12/2025 **Last updated:** 25/11/2026
+- [čeština Opens in a new window](/cs/documents/product-information/imaavy-epar-product-information_cs.pdf) (cs) (PDF - 716.67 KB) **First published:** 12/12/2025 **Last updated:** 25/11/2026
+- [dansk Opens in a new window](/da/documents/product-information/imaavy-epar-product-information_da.pdf) (da) (PDF - 566.55 KB) **First published:** 12/12/2025 **Last updated:** 25/11/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/imaavy-epar-product-information_de.pdf) (de) (PDF - 591.85 KB) **First published:** 12/12/2025 **Last updated:** 25/11/2026
+- [eesti Opens in a new window](/et/documents/product-information/imaavy-epar-product-information_et.pdf) (et) (PDF - 306.84 KB) **First published:** 12/12/2025 **Last updated:** 25/11/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/imaavy-epar-product-information_el.pdf) (el) (PDF - 775.23 KB) **First published:** 12/12/2025 **Last updated:** 25/11/2026
+- [français Opens in a new window](/fr/documents/product-information/imaavy-epar-product-information_fr.pdf) (fr) (PDF - 418.6 KB) **First published:** 12/12/2025 **Last updated:** 25/11/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/imaavy-epar-product-information_hr.pdf) (hr) (PDF - 517.88 KB) **First published:** 12/12/2025 **Last updated:** 25/11/2026
+- [italiano Opens in a new window](/it/documents/product-information/imaavy-epar-product-information_it.pdf) (it) (PDF - 668.64 KB) **First published:** 12/12/2025 **Last updated:** 25/11/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/imaavy-epar-product-information_lv.pdf) (lv) (PDF - 624.19 KB) **First published:** 12/12/2025 **Last updated:** 25/11/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/imaavy-epar-product-information_lt.pdf) (lt) (PDF - 506.73 KB) **First published:** 12/12/2025 **Last updated:** 25/11/2026
+- [magyar Opens in a new window](/hu/documents/product-information/imaavy-epar-product-information_hu.pdf) (hu) (PDF - 416.51 KB) **First published:** 12/12/2025 **Last updated:** 25/11/2026
+- [Malti Opens in a new window](/mt/documents/product-information/imaavy-epar-product-information_mt.pdf) (mt) (PDF - 827.95 KB) **First published:** 12/12/2025 **Last updated:** 25/11/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/imaavy-epar-product-information_nl.pdf) (nl) (PDF - 580.09 KB) **First published:** 12/12/2025 **Last updated:** 25/11/2026
+- [polski Opens in a new window](/pl/documents/product-information/imaavy-epar-product-information_pl.pdf) (pl) (PDF - 341.54 KB) **First published:** 12/12/2025 **Last updated:** 25/11/2026
+- [português Opens in a new window](/pt/documents/product-information/imaavy-epar-product-information_pt.pdf) (pt) (PDF - 586.37 KB) **First published:** 12/12/2025 **Last updated:** 25/11/2026
+- [română Opens in a new window](/ro/documents/product-information/imaavy-epar-product-information_ro.pdf) (ro) (PDF - 515.66 KB) **First published:** 12/12/2025 **Last updated:** 25/11/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/imaavy-epar-product-information_sk.pdf) (sk) (PDF - 524.01 KB) **First published:** 12/12/2025 **Last updated:** 25/11/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/imaavy-epar-product-information_sl.pdf) (sl) (PDF - 725.38 KB) **First published:** 12/12/2025 **Last updated:** 25/11/2026
+- [suomi Opens in a new window](/fi/documents/product-information/imaavy-epar-product-information_fi.pdf) (fi) (PDF - 662.18 KB) **First published:** 12/12/2025 **Last updated:** 25/11/2026
+- [svenska Opens in a new window](/sv/documents/product-information/imaavy-epar-product-information_sv.pdf) (sv) (PDF - 558.46 KB) **First published:** 12/12/2025 **Last updated:** 25/11/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/imaavy-epar-product-information_is.pdf) (is) (PDF - 400.9 KB) **First published:** 12/12/2025 **Last updated:** 25/11/2026
+- [norsk Opens in a new window](/no/documents/product-information/imaavy-epar-product-information_no.pdf) (no) (PDF - 328.49 KB) **First published:** 12/12/2025 **Last updated:** 25/11/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000377215
+
+11/11/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
+This medicine's product information is available in all **official EU languages**.  
 Select 'available languages' to access the language you need.
 
 Product information documents contain:
@@ -434,159 +204,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Imaavy : EPAR - All authorised presentations
+##### Imaavy : EPAR - All authorised presentations
 
-English (EN) (22.46 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/en/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-538)
-
-български (BG) (34.24 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_en.pdf) (en) (PDF - 22.46 KB)
 
 **First published:** 12/12/2025
 
-[View](/bg/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (28.98 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/es/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (30.67 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/cs/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (31.06 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/da/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (32.07 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/de/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (27.86 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/et/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (30.73 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/el/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (43.41 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/fr/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (23.11 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/hr/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (29.73 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/it/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (30.59 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/lv/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (29.9 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/lt/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (29.49 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/hu/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (31.04 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/mt/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (29.76 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/nl/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (31.6 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/pl/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (30.47 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/pt/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (29.58 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/ro/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (24.28 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/sk/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (29.94 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/sl/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (28.37 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/fi/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (22.76 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/sv/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (29.9 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/is/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (30.32 KB - PDF)
-
-**First published:** 12/12/2025
-
-[View](/no/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 34.24 KB) **First published:** 12/12/2025
+- [español Opens in a new window](/es/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_es.pdf) (es) (PDF - 28.98 KB) **First published:** 12/12/2025
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 30.67 KB) **First published:** 12/12/2025
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_da.pdf) (da) (PDF - 31.06 KB) **First published:** 12/12/2025
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_de.pdf) (de) (PDF - 32.07 KB) **First published:** 12/12/2025
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_et.pdf) (et) (PDF - 27.86 KB) **First published:** 12/12/2025
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_el.pdf) (el) (PDF - 30.73 KB) **First published:** 12/12/2025
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 43.41 KB) **First published:** 12/12/2025
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 23.11 KB) **First published:** 12/12/2025
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_it.pdf) (it) (PDF - 29.73 KB) **First published:** 12/12/2025
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 30.59 KB) **First published:** 12/12/2025
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 29.9 KB) **First published:** 12/12/2025
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 29.49 KB) **First published:** 12/12/2025
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 31.04 KB) **First published:** 12/12/2025
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 29.76 KB) **First published:** 12/12/2025
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 31.6 KB) **First published:** 12/12/2025
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 30.47 KB) **First published:** 12/12/2025
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 29.58 KB) **First published:** 12/12/2025
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 24.28 KB) **First published:** 12/12/2025
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 29.94 KB) **First published:** 12/12/2025
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 28.37 KB) **First published:** 12/12/2025
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 22.76 KB) **First published:** 12/12/2025
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_is.pdf) (is) (PDF - 29.9 KB) **First published:** 12/12/2025
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/imaavy-epar-all-authorised-presentations_no.pdf) (no) (PDF - 30.32 KB) **First published:** 12/12/2025
+
+Available translations: (24)
 
 ## Product details
 
@@ -614,15 +265,17 @@ Imaavy is indicated as an add-on to standard therapy for the treatment of genera
 - **EMA product number**
     - EMEA/H/C/006379
 - **Additional monitoring**
-    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821) .
+    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
 - **Marketing authorisation holder**
-    - Janssen Cilag International NV Turnhoutseweg 30  B 2340 Beerse  Belgium
+    - Janssen Cilag International NV Turnhoutseweg 30  
+    B 2340 Beerse  
+    Belgium
 - **Opinion adopted**
     - 03/11/2025
 - **Marketing authorisation issued**
     - 28/11/2025
 - **Revision**
-    - 1
+    - 2
 
 ## Assessment history
 
@@ -632,35 +285,33 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Imaavy : EPAR - Procedural steps taken and scientific information after authorisation
+##### Imaavy : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (146.26 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/imaavy-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 133.4 KB)
 
-**First published:** 21/08/2026
-
-[View](/en/documents/procedural-steps-after/imaavy-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+**First published:** 21/08/2026 **Last updated:** 25/11/2026
 
 ### Initial marketing authorisation documents
 
-Imaavy : EPAR - Public assessment report
+##### Imaavy : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/CHMP/290491/2025
+Adopted
 
-English (EN) (8.1 MB - PDF)
+**Reference number:**EMA/CHMP/290491/2025
+
+[English Opens in a new window](/en/documents/assessment-report/imaavy-epar-public-assessment-report_en.pdf) (en) (PDF - 8.1 MB)
 
 **First published:** 12/12/2025
 
-[View](/en/documents/assessment-report/imaavy-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Imaavy
 
-CHMP summary of positive opinion for Imaavy
+Adopted
 
-Adopted Reference Number: EMA/CHMP/292567/2025
+**Reference number:**EMA/CHMP/292567/2025
 
-English (EN) (118.71 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-imaavy_en.pdf) (en) (PDF - 118.71 KB)
 
 **First published:** 19/09/2025
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-imaavy_en.pdf)
 
 ## News on Imaavy
 
@@ -670,6 +321,6 @@ English (EN) (118.71 KB - PDF)
 
 **This page was last updated on**
 
-21/08/2026
+25/11/2026
 
 ## Share this page

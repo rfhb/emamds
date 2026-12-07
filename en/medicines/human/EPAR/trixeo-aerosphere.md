@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-11-09 16:00:00
+document_datetime: 2026-12-07 11:05:23
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/trixeo-aerosphere.html
 document_name: trixeo-aerosphere.html
 version: success
-processing_time: 0.2875052
-conversion_datetime: 2026-11-10 20:52:00.788314
+processing_time: 0.1574123
+conversion_datetime: 2026-12-08 00:06:13.914019
 docling_version:
-  docling-serve: 1.38.2
-  docling-jobkit: 3.9.1
-  docling: 2.150.0
-  docling-core: 2.106.0
-  docling-ibm-models: 4.0.4
-  docling-parse: 7.25.0
+  docling-serve: 1.41.0
+  docling-jobkit: 3.10.0
+  docling: 2.156.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Trixeo Aerosphere
 
@@ -50,7 +50,7 @@ Trixeo Aerosphere is a medicine used to treat patients with chronic obstructive 
 
 COPD is a long-term disease in which the airways and air sacs in the lungs become damaged or blocked, leading to difficulty breathing. Trixeo Aerosphere is used for maintenance (regular) treatment in adults with moderate to severe COPD whose disease is not controlled well enough with a combination of inhaled medicines consisting of a long-acting beta-2 agonist plus either a corticosteroid or a long-acting muscarinic antagonist.
 
-Trixeo Aerosphere is also used in patients aged 12 years and older to treat asthma that is not controlled well enough by inhaled medicines combining corticosteroids and a long-acting beta-2 agonist.
+Trixeo Aerosphere is also used in patients aged 12 years and older to treat asthma that is not controlled well enough by inhaled medicines combining corticosteroids and a long-acting beta-2 agonist
 
 Trixeo Aerosphere contains the active substances formoterol, glycopyrronium bromide and budesonide.
 
@@ -120,317 +120,87 @@ As for all medicines, data on the use of Trixeo Aerosphere are continuously moni
 
 Trixeo Aerosphere received a marketing authorisation valid throughout the EU on 09 December 2020.
 
-Trixeo Aerosphere : EPAR - Medicine overview
+##### Trixeo Aerosphere : EPAR - Medicine overview
 
-Reference Number: EMADOC-1829012207-74190
+**Reference number:**EMADOC-1829012207-74190
 
-English (EN) (128.93 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 09/11/2026
-
-[View](/en/documents/overview/trixeo-aerosphere-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-86)
-
-български (BG) (148.99 KB - PDF)
+[English Opens in a new window](/en/documents/overview/trixeo-aerosphere-epar-medicine-overview_en.pdf) (en) (PDF - 128.93 KB)
 
 **First published:** 05/01/2021 **Last updated:** 09/11/2026
 
-[View](/bg/documents/overview/trixeo-aerosphere-epar-medicine-overview_bg.pdf)
-
-español (ES) (118.09 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 09/11/2026
-
-[View](/es/documents/overview/trixeo-aerosphere-epar-medicine-overview_es.pdf)
-
-čeština (CS) (143.31 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 09/11/2026
-
-[View](/cs/documents/overview/trixeo-aerosphere-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (119.77 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 09/11/2026
-
-[View](/da/documents/overview/trixeo-aerosphere-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (123.89 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 09/11/2026
-
-[View](/de/documents/overview/trixeo-aerosphere-epar-medicine-overview_de.pdf)
-
-eesti (ET) (128.83 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 09/11/2026
-
-[View](/et/documents/overview/trixeo-aerosphere-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (145 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 09/11/2026
-
-[View](/el/documents/overview/trixeo-aerosphere-epar-medicine-overview_el.pdf)
-
-français (FR) (122.04 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 09/11/2026
-
-[View](/fr/documents/overview/trixeo-aerosphere-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (141.85 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 09/11/2026
-
-[View](/hr/documents/overview/trixeo-aerosphere-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (117.66 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 09/11/2026
-
-[View](/it/documents/overview/trixeo-aerosphere-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (157.94 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 09/11/2026
-
-[View](/lv/documents/overview/trixeo-aerosphere-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (143.79 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 09/11/2026
-
-[View](/lt/documents/overview/trixeo-aerosphere-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (144.07 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 09/11/2026
-
-[View](/hu/documents/overview/trixeo-aerosphere-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (144.07 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 09/11/2026
-
-[View](/mt/documents/overview/trixeo-aerosphere-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (120.46 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 09/11/2026
-
-[View](/nl/documents/overview/trixeo-aerosphere-epar-medicine-overview_nl.pdf)
-
-polski (PL) (146.25 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 09/11/2026
-
-[View](/pl/documents/overview/trixeo-aerosphere-epar-medicine-overview_pl.pdf)
-
-português (PT) (120.63 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 09/11/2026
-
-[View](/pt/documents/overview/trixeo-aerosphere-epar-medicine-overview_pt.pdf)
-
-română (RO) (137.99 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 09/11/2026
-
-[View](/ro/documents/overview/trixeo-aerosphere-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (144.32 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 09/11/2026
-
-[View](/sk/documents/overview/trixeo-aerosphere-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (141.77 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 09/11/2026
-
-[View](/sl/documents/overview/trixeo-aerosphere-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (116.68 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 09/11/2026
-
-[View](/fi/documents/overview/trixeo-aerosphere-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (117.47 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 09/11/2026
-
-[View](/sv/documents/overview/trixeo-aerosphere-epar-medicine-overview_sv.pdf)
-
-Trixeo Aerosphere : EPAR - Risk management plan
-
-English (EN) (396.45 KB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/trixeo-aerosphere-epar-medicine-overview_bg.pdf) (bg) (PDF - 148.99 KB) **First published:** 05/01/2021 **Last updated:** 09/11/2026
+- [español Opens in a new window](/es/documents/overview/trixeo-aerosphere-epar-medicine-overview_es.pdf) (es) (PDF - 118.09 KB) **First published:** 05/01/2021 **Last updated:** 09/11/2026
+- [čeština Opens in a new window](/cs/documents/overview/trixeo-aerosphere-epar-medicine-overview_cs.pdf) (cs) (PDF - 143.31 KB) **First published:** 05/01/2021 **Last updated:** 09/11/2026
+- [dansk Opens in a new window](/da/documents/overview/trixeo-aerosphere-epar-medicine-overview_da.pdf) (da) (PDF - 119.77 KB) **First published:** 05/01/2021 **Last updated:** 09/11/2026
+- [Deutsch Opens in a new window](/de/documents/overview/trixeo-aerosphere-epar-medicine-overview_de.pdf) (de) (PDF - 123.89 KB) **First published:** 05/01/2021 **Last updated:** 09/11/2026
+- [eesti Opens in a new window](/et/documents/overview/trixeo-aerosphere-epar-medicine-overview_et.pdf) (et) (PDF - 128.83 KB) **First published:** 05/01/2021 **Last updated:** 09/11/2026
+- [ελληνικά Opens in a new window](/el/documents/overview/trixeo-aerosphere-epar-medicine-overview_el.pdf) (el) (PDF - 145 KB) **First published:** 05/01/2021 **Last updated:** 09/11/2026
+- [français Opens in a new window](/fr/documents/overview/trixeo-aerosphere-epar-medicine-overview_fr.pdf) (fr) (PDF - 122.04 KB) **First published:** 05/01/2021 **Last updated:** 09/11/2026
+- [hrvatski Opens in a new window](/hr/documents/overview/trixeo-aerosphere-epar-medicine-overview_hr.pdf) (hr) (PDF - 141.85 KB) **First published:** 05/01/2021 **Last updated:** 09/11/2026
+- [italiano Opens in a new window](/it/documents/overview/trixeo-aerosphere-epar-medicine-overview_it.pdf) (it) (PDF - 117.66 KB) **First published:** 05/01/2021 **Last updated:** 09/11/2026
+- [latviešu Opens in a new window](/lv/documents/overview/trixeo-aerosphere-epar-medicine-overview_lv.pdf) (lv) (PDF - 157.94 KB) **First published:** 05/01/2021 **Last updated:** 09/11/2026
+- [lietuvių Opens in a new window](/lt/documents/overview/trixeo-aerosphere-epar-medicine-overview_lt.pdf) (lt) (PDF - 143.79 KB) **First published:** 05/01/2021 **Last updated:** 09/11/2026
+- [magyar Opens in a new window](/hu/documents/overview/trixeo-aerosphere-epar-medicine-overview_hu.pdf) (hu) (PDF - 144.07 KB) **First published:** 05/01/2021 **Last updated:** 09/11/2026
+- [Malti Opens in a new window](/mt/documents/overview/trixeo-aerosphere-epar-medicine-overview_mt.pdf) (mt) (PDF - 144.07 KB) **First published:** 05/01/2021 **Last updated:** 09/11/2026
+- [Nederlands Opens in a new window](/nl/documents/overview/trixeo-aerosphere-epar-medicine-overview_nl.pdf) (nl) (PDF - 120.46 KB) **First published:** 05/01/2021 **Last updated:** 09/11/2026
+- [polski Opens in a new window](/pl/documents/overview/trixeo-aerosphere-epar-medicine-overview_pl.pdf) (pl) (PDF - 146.25 KB) **First published:** 05/01/2021 **Last updated:** 09/11/2026
+- [português Opens in a new window](/pt/documents/overview/trixeo-aerosphere-epar-medicine-overview_pt.pdf) (pt) (PDF - 120.63 KB) **First published:** 05/01/2021 **Last updated:** 09/11/2026
+- [română Opens in a new window](/ro/documents/overview/trixeo-aerosphere-epar-medicine-overview_ro.pdf) (ro) (PDF - 137.99 KB) **First published:** 05/01/2021 **Last updated:** 09/11/2026
+- [slovenčina Opens in a new window](/sk/documents/overview/trixeo-aerosphere-epar-medicine-overview_sk.pdf) (sk) (PDF - 144.32 KB) **First published:** 05/01/2021 **Last updated:** 09/11/2026
+- [slovenščina Opens in a new window](/sl/documents/overview/trixeo-aerosphere-epar-medicine-overview_sl.pdf) (sl) (PDF - 141.77 KB) **First published:** 05/01/2021 **Last updated:** 09/11/2026
+- [suomi Opens in a new window](/fi/documents/overview/trixeo-aerosphere-epar-medicine-overview_fi.pdf) (fi) (PDF - 116.68 KB) **First published:** 05/01/2021 **Last updated:** 09/11/2026
+- [svenska Opens in a new window](/sv/documents/overview/trixeo-aerosphere-epar-medicine-overview_sv.pdf) (sv) (PDF - 117.47 KB) **First published:** 05/01/2021 **Last updated:** 09/11/2026
+
+Available translations: (22)
+
+##### Trixeo Aerosphere : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/trixeo-aerosphere-epar-risk-management-plan_en.pdf) (en) (PDF - 396.45 KB)
 
 **First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/en/documents/rmp/trixeo-aerosphere-epar-risk-management-plan_en.pdf)
 
 ## Product information
 
-Trixeo Aerosphere : EPAR - Product information
-
-English (EN) (2.14 MB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/en/documents/product-information/trixeo-aerosphere-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-62)
-
-български (BG) (819.52 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/bg/documents/product-information/trixeo-aerosphere-epar-product-information_bg.pdf)
-
-español (ES) (733.41 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/es/documents/product-information/trixeo-aerosphere-epar-product-information_es.pdf)
-
-čeština (CS) (746.77 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/cs/documents/product-information/trixeo-aerosphere-epar-product-information_cs.pdf)
-
-dansk (DA) (719.88 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/da/documents/product-information/trixeo-aerosphere-epar-product-information_da.pdf)
-
-Deutsch (DE) (769.13 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/de/documents/product-information/trixeo-aerosphere-epar-product-information_de.pdf)
-
-eesti (ET) (685.27 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/et/documents/product-information/trixeo-aerosphere-epar-product-information_et.pdf)
-
-ελληνικά (EL) (794.78 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/el/documents/product-information/trixeo-aerosphere-epar-product-information_el.pdf)
-
-français (FR) (764.54 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/fr/documents/product-information/trixeo-aerosphere-epar-product-information_fr.pdf)
-
-hrvatski (HR) (2.36 MB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/hr/documents/product-information/trixeo-aerosphere-epar-product-information_hr.pdf)
-
-italiano (IT) (759.74 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/it/documents/product-information/trixeo-aerosphere-epar-product-information_it.pdf)
-
-latviešu (LV) (808.84 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/lv/documents/product-information/trixeo-aerosphere-epar-product-information_lv.pdf)
-
-lietuvių (LT) (984.51 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/lt/documents/product-information/trixeo-aerosphere-epar-product-information_lt.pdf)
-
-magyar (HU) (784.91 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/hu/documents/product-information/trixeo-aerosphere-epar-product-information_hu.pdf)
-
-Malti (MT) (833.52 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/mt/documents/product-information/trixeo-aerosphere-epar-product-information_mt.pdf)
-
-Nederlands (NL) (850.04 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/nl/documents/product-information/trixeo-aerosphere-epar-product-information_nl.pdf)
-
-polski (PL) (2.53 MB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/pl/documents/product-information/trixeo-aerosphere-epar-product-information_pl.pdf)
-
-português (PT) (1.39 MB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/pt/documents/product-information/trixeo-aerosphere-epar-product-information_pt.pdf)
-
-română (RO) (874.76 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/ro/documents/product-information/trixeo-aerosphere-epar-product-information_ro.pdf)
-
-slovenčina (SK) (732.71 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/sk/documents/product-information/trixeo-aerosphere-epar-product-information_sk.pdf)
-
-slovenščina (SL) (767.36 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/sl/documents/product-information/trixeo-aerosphere-epar-product-information_sl.pdf)
-
-suomi (FI) (677.33 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/fi/documents/product-information/trixeo-aerosphere-epar-product-information_fi.pdf)
-
-svenska (SV) (695.11 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/sv/documents/product-information/trixeo-aerosphere-epar-product-information_sv.pdf)
-
-Íslenska (IS) (725.87 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/is/documents/product-information/trixeo-aerosphere-epar-product-information_is.pdf)
-
-norsk (NO) (620.57 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/no/documents/product-information/trixeo-aerosphere-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:**X/0000287664
-
-18/09/2025
+##### Trixeo Aerosphere : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/trixeo-aerosphere-epar-product-information_en.pdf) (en) (PDF - 2.15 MB)
+
+**First published:** 05/01/2021 **Last updated:** 26/11/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/trixeo-aerosphere-epar-product-information_bg.pdf) (bg) (PDF - 819.63 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [español Opens in a new window](/es/documents/product-information/trixeo-aerosphere-epar-product-information_es.pdf) (es) (PDF - 734.94 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [čeština Opens in a new window](/cs/documents/product-information/trixeo-aerosphere-epar-product-information_cs.pdf) (cs) (PDF - 746.89 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [dansk Opens in a new window](/da/documents/product-information/trixeo-aerosphere-epar-product-information_da.pdf) (da) (PDF - 719.88 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/trixeo-aerosphere-epar-product-information_de.pdf) (de) (PDF - 769.15 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [eesti Opens in a new window](/et/documents/product-information/trixeo-aerosphere-epar-product-information_et.pdf) (et) (PDF - 685.25 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/trixeo-aerosphere-epar-product-information_el.pdf) (el) (PDF - 794.87 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [français Opens in a new window](/fr/documents/product-information/trixeo-aerosphere-epar-product-information_fr.pdf) (fr) (PDF - 764.94 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/trixeo-aerosphere-epar-product-information_hr.pdf) (hr) (PDF - 2.36 MB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [italiano Opens in a new window](/it/documents/product-information/trixeo-aerosphere-epar-product-information_it.pdf) (it) (PDF - 736.15 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/trixeo-aerosphere-epar-product-information_lv.pdf) (lv) (PDF - 809.01 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/trixeo-aerosphere-epar-product-information_lt.pdf) (lt) (PDF - 984.61 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [magyar Opens in a new window](/hu/documents/product-information/trixeo-aerosphere-epar-product-information_hu.pdf) (hu) (PDF - 785.63 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [Malti Opens in a new window](/mt/documents/product-information/trixeo-aerosphere-epar-product-information_mt.pdf) (mt) (PDF - 810.57 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/trixeo-aerosphere-epar-product-information_nl.pdf) (nl) (PDF - 849.66 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [polski Opens in a new window](/pl/documents/product-information/trixeo-aerosphere-epar-product-information_pl.pdf) (pl) (PDF - 2.51 MB) **First published:** 05/01/2021 **Last updated:** 26/11/2026
+- [português Opens in a new window](/pt/documents/product-information/trixeo-aerosphere-epar-product-information_pt.pdf) (pt) (PDF - 1.39 MB) **First published:** 05/01/2021 **Last updated:** 26/11/2026
+- [română Opens in a new window](/ro/documents/product-information/trixeo-aerosphere-epar-product-information_ro.pdf) (ro) (PDF - 851.84 KB) **First published:** 05/01/2021 **Last updated:** 26/11/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/trixeo-aerosphere-epar-product-information_sk.pdf) (sk) (PDF - 732.76 KB) **First published:** 05/01/2021 **Last updated:** 26/11/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/trixeo-aerosphere-epar-product-information_sl.pdf) (sl) (PDF - 767.46 KB) **First published:** 05/01/2021 **Last updated:** 26/11/2026
+- [suomi Opens in a new window](/fi/documents/product-information/trixeo-aerosphere-epar-product-information_fi.pdf) (fi) (PDF - 654.35 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [svenska Opens in a new window](/sv/documents/product-information/trixeo-aerosphere-epar-product-information_sv.pdf) (sv) (PDF - 695.19 KB) **First published:** 05/01/2021 **Last updated:** 26/11/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/trixeo-aerosphere-epar-product-information_is.pdf) (is) (PDF - 725.92 KB) **First published:** 05/01/2021 **Last updated:** 26/11/2026
+- [norsk Opens in a new window](/no/documents/product-information/trixeo-aerosphere-epar-product-information_no.pdf) (no) (PDF - 597.54 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000373595
+
+26/11/2026
 
 icon globe
 
@@ -447,170 +217,51 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Trixeo Aerosphere : EPAR - All authorised presentations
+##### Trixeo Aerosphere : EPAR - All authorised presentations
 
-English (EN) (38.55 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/en/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-691)
-
-български (BG) (46.26 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_en.pdf) (en) (PDF - 38.55 KB)
 
 **First published:** 05/01/2021 **Last updated:** 23/10/2026
 
-[View](/bg/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (38.36 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/es/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (43.71 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/cs/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (12.21 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/da/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (41.04 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/de/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (37.03 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/et/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (42.03 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/el/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (40.36 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/fr/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (40.06 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/hr/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (38.77 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/it/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (41.91 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/lv/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (41.19 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/lt/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (41.88 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/hu/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (42.79 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/mt/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (35.88 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/nl/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (41.77 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/pl/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (39.62 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/pt/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (39.86 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/ro/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (41.92 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/sk/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (39.41 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/sl/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (11.7 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/fi/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (12 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/sv/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (11.72 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/is/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (11.79 KB - PDF)
-
-**First published:** 05/01/2021 **Last updated:** 23/10/2026
-
-[View](/no/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 46.26 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [español Opens in a new window](/es/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_es.pdf) (es) (PDF - 38.36 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 43.71 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_da.pdf) (da) (PDF - 12.21 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_de.pdf) (de) (PDF - 41.04 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_et.pdf) (et) (PDF - 37.03 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_el.pdf) (el) (PDF - 42.03 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 40.36 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 40.06 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_it.pdf) (it) (PDF - 38.77 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 41.91 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 41.19 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 41.88 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 42.79 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 35.88 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 41.77 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 39.62 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 39.86 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 41.92 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 39.41 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 11.7 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 12 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_is.pdf) (is) (PDF - 11.72 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/trixeo-aerosphere-epar-all-authorised-presentations_no.pdf) (no) (PDF - 11.79 KB) **First published:** 05/01/2021 **Last updated:** 23/10/2026
+
+Available translations: (24)
 
 ## Product details
 
 - **Name of medicine**
     - Trixeo Aerosphere
 - **Active substance**
-        - formoterol fumarate dihydrate
+    -   - formoterol fumarate dihydrate
         - glycopyrronium bromide
         - budesonide
 - **International non-proprietary name (INN) or common name**
-        - formoterol
+    -   - formoterol
         - glycopyrronium bromide
         - budesonide
 - **Therapeutic area (MeSH)**
@@ -634,13 +285,13 @@ Trixeo Aerosphere is indicated as a maintenance treatment in adult patients with
     - EMEA/H/C/004983
 - **Marketing authorisation holder**
     - AstraZeneca AB 151 85 Sodertalje  
-Sweden
+    Sweden
 - **Opinion adopted**
     - 15/10/2020
 - **Marketing authorisation issued**
     - 09/12/2020
 - **Revision**
-    - 8
+    - 9
 
 ## Assessment history
 
@@ -650,63 +301,59 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Trixeo Aerosphere : EPAR - Procedural steps taken and scientific information after authorisation
+##### Trixeo Aerosphere : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (163.32 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/trixeo-aerosphere-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 180.06 KB)
 
-**First published:** 19/08/2025 **Last updated:** 23/10/2026
+**First published:** 19/08/2025 **Last updated:** 26/11/2026
 
-[View](/en/documents/procedural-steps-after/trixeo-aerosphere-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Trixeo Aerosphere : EPAR - Procedural steps taken and scientific information after authorisation (archived)
 
-Trixeo Aerosphere : EPAR - Procedural steps taken and scientific information after authorisation (archived)
-
-English (EN) (171.01 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/trixeo-aerosphere-epar-procedural-steps-taken-scientific-information-after-authorisation-archived_en.pdf) (en) (PDF - 171.01 KB)
 
 **First published:** 20/07/2021 **Last updated:** 18/09/2025
 
-[View](/en/documents/procedural-steps-after/trixeo-aerosphere-epar-procedural-steps-taken-scientific-information-after-authorisation-archived_en.pdf)
+##### Trixeo Aerosphere-X-0000287664 : EPAR - Assessment report - Variation
 
-Trixeo Aerosphere-X-0000287664 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-3328530
+**Reference number:**EMADOC-1700519818-3328530
 
-English (EN) (3.65 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/trixeo-aerosphere-x-0000287664-epar-assessment-report-variation_en.pdf) (en) (PDF - 3.65 MB)
 
 **First published:** 23/10/2026
 
-[View](/en/documents/variation-report/trixeo-aerosphere-x-0000287664-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Trixeo Aerosphere (X-0000287664)
 
-CHMP post-authorisation summary of positive opinion for Trixeo Aerosphere (X-0000287664)
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-3341902
+**Reference number:**EMADOC-1700519818-3341902
 
-English (EN) (112 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-trixeo-aerosphere-x-0000287664_en.pdf) (en) (PDF - 112 KB)
 
 **First published:** 24/07/2026
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-trixeo-aerosphere-x-0000287664_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Trixeo Aerosphere : EPAR - Public assessment report
+##### Trixeo Aerosphere : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/582495/2020
+Adopted
 
-English (EN) (4.33 MB - PDF)
+**Reference number:**EMA/582495/2020
+
+[English Opens in a new window](/en/documents/assessment-report/trixeo-aerosphere-epar-public-assessment-report_en.pdf) (en) (PDF - 4.33 MB)
 
 **First published:** 05/01/2021
 
-[View](/en/documents/assessment-report/trixeo-aerosphere-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Trixeo Aerosphere
 
-CHMP summary of positive opinion for Trixeo Aerosphere
+Adopted
 
-Adopted Reference Number: EMA/CHMP/64785/2020
+**Reference number:**EMA/CHMP/64785/2020
 
-English (EN) (144.96 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-trixeo-aerosphere_en.pdf) (en) (PDF - 144.96 KB)
 
 **First published:** 16/10/2020
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-trixeo-aerosphere_en.pdf)
 
 ## News on Trixeo Aerosphere
 
@@ -728,6 +375,6 @@ English (EN) (144.96 KB - PDF)
 
 **This page was last updated on**
 
-09/11/2026
+26/11/2026
 
 ## Share this page

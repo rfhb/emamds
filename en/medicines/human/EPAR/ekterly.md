@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-11-24 15:12:00
+document_datetime: 2026-12-07 11:07:38
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/ekterly.html
 document_name: ekterly.html
 version: success
-processing_time: 0.138225
-conversion_datetime: 2026-11-27 15:28:22.249599
+processing_time: 0.1392706
+conversion_datetime: 2026-12-07 23:52:40.448292
 docling_version:
-  docling-serve: 1.40.0
+  docling-serve: 1.41.0
   docling-jobkit: 3.10.0
-  docling: 2.154.0
-  docling-core: 2.108.0
+  docling: 2.156.0
+  docling-core: 2.110.0
   docling-ibm-models: 4.0.5
   docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.3-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Ekterly
 
@@ -265,8 +265,8 @@ Ekterly is indicated for symptomatic treatment of acute attacks of hereditary an
     - This medicine was designated an orphan medicine. This means that it was developed for use against a rare, life-threatening or chronically debilitating condition or, for economic reasons, it would be unlikely to have been developed without incentives. For more information, see [Orphan designation](/node/69983).
 - **Marketing authorisation holder**
     - Chiesi Farmaceutici S.p.A. Via Palermo 26/A  
-43122 Parma  
-Italy
+    43122 Parma  
+    Italy
 - **Opinion adopted**
     - 24/07/2025
 - **Marketing authorisation issued**

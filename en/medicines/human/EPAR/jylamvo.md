@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-11-24 16:45:00
+document_datetime: 2026-12-07 11:03:10
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/jylamvo.html
 document_name: jylamvo.html
 version: success
-processing_time: 0.1972037
-conversion_datetime: 2026-11-27 15:28:37.752505
+processing_time: 0.2225397
+conversion_datetime: 2026-12-07 23:55:49.313692
 docling_version:
-  docling-serve: 1.40.0
+  docling-serve: 1.41.0
   docling-jobkit: 3.10.0
-  docling: 2.154.0
-  docling-core: 2.108.0
+  docling: 2.156.0
+  docling-core: 2.110.0
   docling-ibm-models: 4.0.5
   docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.3-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Jylamvo
 
@@ -246,7 +246,7 @@ Available translations: (24)
 - **International non-proprietary name (INN) or common name**
     - methotrexate
 - **Therapeutic area (MeSH)**
-        - Arthritis, Psoriatic
+    -   - Arthritis, Psoriatic
         - Precursor Cell Lymphoblastic Leukemia-Lymphoma
         - Psoriasis
         - Arthritis, Rheumatoid
@@ -276,8 +276,8 @@ Antineoplastic agents
     - EMEA/H/C/003756
 - **Marketing authorisation holder**
     - Oresund Pharma ApS Orient Plads 1  
-2150 Nordhavn  
-Denmark
+    2150 Nordhavn  
+    Denmark
 - **Opinion adopted**
     - 26/01/2017
 - **Marketing authorisation issued**

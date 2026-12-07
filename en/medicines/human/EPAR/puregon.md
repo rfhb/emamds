@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-11-24 16:10:00
+document_datetime: 2026-12-07 10:48:02
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/puregon.html
 document_name: puregon.html
 version: success
-processing_time: 0.1411797
-conversion_datetime: 2026-11-27 15:30:47.428834
+processing_time: 0.150381
+conversion_datetime: 2026-12-08 00:01:39.209732
 docling_version:
-  docling-serve: 1.40.0
+  docling-serve: 1.41.0
   docling-jobkit: 3.10.0
-  docling: 2.154.0
-  docling-core: 2.108.0
+  docling: 2.156.0
+  docling-core: 2.110.0
   docling-ibm-models: 4.0.5
   docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.3-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Puregon
 
@@ -230,7 +230,7 @@ Available translations: (24)
 - **International non-proprietary name (INN) or common name**
     - follitropin beta
 - **Therapeutic area (MeSH)**
-        - Infertility
+    -   - Infertility
         - Hypogonadism
 - **Anatomical therapeutic chemical (ATC) code**
     - G03GA06
@@ -258,8 +258,8 @@ Puregon is indicated for the treatment of female infertility in the following cl
     - EMEA/H/C/000086
 - **Marketing authorisation holder**
     - Organon N.V. Kloosterstraat 6  
-5349 AB Oss  
-The Netherlands
+    5349 AB Oss  
+    The Netherlands
 - **Opinion adopted**
     - 20/12/1995
 - **Marketing authorisation issued**

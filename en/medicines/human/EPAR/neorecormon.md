@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-07-03 10:07:00
+document_datetime: 2026-12-07 11:05:46
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/neorecormon.html
 document_name: neorecormon.html
 version: success
-processing_time: 0.3821859
-conversion_datetime: 2026-07-04 13:05:01.861405
+processing_time: 0.1546648
+conversion_datetime: 2026-12-07 23:58:11.349799
 docling_version:
-  docling-serve: 1.26.0
-  docling-jobkit: 2.0.0
-  docling: 2.109.0
-  docling-core: 2.86.0
-  docling-ibm-models: 3.13.3
-  docling-parse: 7.5.0
+  docling-serve: 1.41.0
+  docling-jobkit: 3.10.0
+  docling: 2.156.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.5.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # NeoRecormon
 
 [RSS](/en/individual-human-medicine.xml/66820)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 epoetin beta
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -96,321 +96,93 @@ As for all medicines, data on the use of NeoRecormon are continuously monitored.
 
 NeoRecormon received a marketing authorisation valid throughout the EU on 17 July 1997.
 
-NeoRecormon : EPAR - Medicine overview
-
-English (EN) (131.96 KB - PDF)
-
-**First published:** 09/08/2007 **Last updated:** 03/07/2026
-
-[View](/en/documents/overview/neorecormon-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-723)
-
-български (BG) (158.38 KB - PDF)
-
-**First published:** 09/08/2007 **Last updated:** 03/07/2026
-
-[View](/bg/documents/overview/neorecormon-epar-medicine-overview_bg.pdf)
-
-español (ES) (134.82 KB - PDF)
-
-**First published:** 09/08/2007 **Last updated:** 03/07/2026
-
-[View](/es/documents/overview/neorecormon-epar-medicine-overview_es.pdf)
-
-čeština (CS) (155.71 KB - PDF)
-
-**First published:** 09/08/2007 **Last updated:** 03/07/2026
-
-[View](/cs/documents/overview/neorecormon-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (133.3 KB - PDF)
-
-**First published:** 09/08/2007 **Last updated:** 03/07/2026
-
-[View](/da/documents/overview/neorecormon-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (136.84 KB - PDF)
-
-**First published:** 09/08/2007 **Last updated:** 03/07/2026
-
-[View](/de/documents/overview/neorecormon-epar-medicine-overview_de.pdf)
-
-eesti (ET) (130.72 KB - PDF)
-
-**First published:** 09/08/2007 **Last updated:** 03/07/2026
-
-[View](/et/documents/overview/neorecormon-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (156.16 KB - PDF)
-
-**First published:** 09/08/2007 **Last updated:** 03/07/2026
-
-[View](/el/documents/overview/neorecormon-epar-medicine-overview_el.pdf)
-
-français (FR) (135.89 KB - PDF)
-
-**First published:** 09/08/2007 **Last updated:** 03/07/2026
-
-[View](/fr/documents/overview/neorecormon-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (155.2 KB - PDF)
-
-**First published:** 09/08/2007 **Last updated:** 03/07/2026
-
-[View](/hr/documents/overview/neorecormon-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (133.89 KB - PDF)
-
-**First published:** 09/08/2007 **Last updated:** 03/07/2026
-
-[View](/it/documents/overview/neorecormon-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (162.36 KB - PDF)
-
-**First published:** 09/08/2007 **Last updated:** 03/07/2026
-
-[View](/lv/documents/overview/neorecormon-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (156.74 KB - PDF)
-
-**First published:** 09/08/2007 **Last updated:** 03/07/2026
-
-[View](/lt/documents/overview/neorecormon-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (155.88 KB - PDF)
-
-**First published:** 09/08/2007 **Last updated:** 03/07/2026
-
-[View](/hu/documents/overview/neorecormon-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (159.67 KB - PDF)
-
-**First published:** 09/08/2007 **Last updated:** 03/07/2026
-
-[View](/mt/documents/overview/neorecormon-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (134.59 KB - PDF)
-
-**First published:** 09/08/2007 **Last updated:** 03/07/2026
-
-[View](/nl/documents/overview/neorecormon-epar-medicine-overview_nl.pdf)
-
-polski (PL) (157.17 KB - PDF)
-
-**First published:** 09/08/2007 **Last updated:** 03/07/2026
-
-[View](/pl/documents/overview/neorecormon-epar-medicine-overview_pl.pdf)
-
-português (PT) (135.42 KB - PDF)
-
-**First published:** 09/08/2007 **Last updated:** 03/07/2026
-
-[View](/pt/documents/overview/neorecormon-epar-medicine-overview_pt.pdf)
-
-română (RO) (153.16 KB - PDF)
-
-**First published:** 09/08/2007 **Last updated:** 03/07/2026
-
-[View](/ro/documents/overview/neorecormon-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (155.24 KB - PDF)
-
-**First published:** 09/08/2007 **Last updated:** 03/07/2026
-
-[View](/sk/documents/overview/neorecormon-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (152.74 KB - PDF)
-
-**First published:** 09/08/2007 **Last updated:** 03/07/2026
-
-[View](/sl/documents/overview/neorecormon-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (131.96 KB - PDF)
-
-**First published:** 09/08/2007 **Last updated:** 03/07/2026
-
-[View](/fi/documents/overview/neorecormon-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (132.96 KB - PDF)
-
-**First published:** 09/08/2007 **Last updated:** 03/07/2026
-
-[View](/sv/documents/overview/neorecormon-epar-medicine-overview_sv.pdf)
-
-NeoRecormon : EPAR - Risk management plan
-
-English (EN) (1014.72 KB - PDF)
+##### NeoRecormon : EPAR - Medicine overview
+
+**Reference number:**EMEA/H/C/000116
+
+[English Opens in a new window](/en/documents/overview/neorecormon-epar-medicine-overview_en.pdf) (en) (PDF - 134.69 KB)
+
+**First published:** 09/07/2007 **Last updated:** 12/06/2026
+
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/neorecormon-epar-medicine-overview_bg.pdf) (bg) (PDF - 158.38 KB) **First published:** 09/07/2007 **Last updated:** 12/06/2026
+- [español Opens in a new window](/es/documents/overview/neorecormon-epar-medicine-overview_es.pdf) (es) (PDF - 134.82 KB) **First published:** 09/07/2007 **Last updated:** 12/06/2026
+- [čeština Opens in a new window](/cs/documents/overview/neorecormon-epar-medicine-overview_cs.pdf) (cs) (PDF - 155.71 KB) **First published:** 09/07/2007 **Last updated:** 12/06/2026
+- [dansk Opens in a new window](/da/documents/overview/neorecormon-epar-medicine-overview_da.pdf) (da) (PDF - 133.3 KB) **First published:** 09/07/2007 **Last updated:** 12/06/2026
+- [Deutsch Opens in a new window](/de/documents/overview/neorecormon-epar-medicine-overview_de.pdf) (de) (PDF - 136.84 KB) **First published:** 09/07/2007 **Last updated:** 12/06/2026
+- [eesti Opens in a new window](/et/documents/overview/neorecormon-epar-medicine-overview_et.pdf) (et) (PDF - 130.72 KB) **First published:** 09/07/2007 **Last updated:** 12/06/2026
+- [ελληνικά Opens in a new window](/el/documents/overview/neorecormon-epar-medicine-overview_el.pdf) (el) (PDF - 156.16 KB) **First published:** 09/07/2007 **Last updated:** 12/06/2026
+- [français Opens in a new window](/fr/documents/overview/neorecormon-epar-medicine-overview_fr.pdf) (fr) (PDF - 135.89 KB) **First published:** 09/07/2007 **Last updated:** 12/06/2026
+- [hrvatski Opens in a new window](/hr/documents/overview/neorecormon-epar-medicine-overview_hr.pdf) (hr) (PDF - 155.2 KB) **First published:** 09/07/2007 **Last updated:** 12/06/2026
+- [italiano Opens in a new window](/it/documents/overview/neorecormon-epar-medicine-overview_it.pdf) (it) (PDF - 133.89 KB) **First published:** 09/07/2007 **Last updated:** 12/06/2026
+- [latviešu Opens in a new window](/lv/documents/overview/neorecormon-epar-medicine-overview_lv.pdf) (lv) (PDF - 162.36 KB) **First published:** 09/07/2007 **Last updated:** 12/06/2026
+- [lietuvių Opens in a new window](/lt/documents/overview/neorecormon-epar-medicine-overview_lt.pdf) (lt) (PDF - 156.74 KB) **First published:** 09/07/2007 **Last updated:** 12/06/2026
+- [magyar Opens in a new window](/hu/documents/overview/neorecormon-epar-medicine-overview_hu.pdf) (hu) (PDF - 155.88 KB) **First published:** 09/07/2007 **Last updated:** 12/06/2026
+- [Malti Opens in a new window](/mt/documents/overview/neorecormon-epar-medicine-overview_mt.pdf) (mt) (PDF - 159.67 KB) **First published:** 09/07/2007 **Last updated:** 12/06/2026
+- [Nederlands Opens in a new window](/nl/documents/overview/neorecormon-epar-medicine-overview_nl.pdf) (nl) (PDF - 134.59 KB) **First published:** 09/07/2007 **Last updated:** 12/06/2026
+- [polski Opens in a new window](/pl/documents/overview/neorecormon-epar-medicine-overview_pl.pdf) (pl) (PDF - 157.17 KB) **First published:** 09/07/2007 **Last updated:** 12/06/2026
+- [português Opens in a new window](/pt/documents/overview/neorecormon-epar-medicine-overview_pt.pdf) (pt) (PDF - 135.42 KB) **First published:** 09/07/2007 **Last updated:** 12/06/2026
+- [română Opens in a new window](/ro/documents/overview/neorecormon-epar-medicine-overview_ro.pdf) (ro) (PDF - 153.16 KB) **First published:** 09/07/2007 **Last updated:** 12/06/2026
+- [slovenčina Opens in a new window](/sk/documents/overview/neorecormon-epar-medicine-overview_sk.pdf) (sk) (PDF - 155.24 KB) **First published:** 09/07/2007 **Last updated:** 12/06/2026
+- [slovenščina Opens in a new window](/sl/documents/overview/neorecormon-epar-medicine-overview_sl.pdf) (sl) (PDF - 152.74 KB) **First published:** 09/07/2007 **Last updated:** 12/06/2026
+- [suomi Opens in a new window](/fi/documents/overview/neorecormon-epar-medicine-overview_fi.pdf) (fi) (PDF - 131.96 KB) **First published:** 09/07/2007 **Last updated:** 12/06/2026
+- [svenska Opens in a new window](/sv/documents/overview/neorecormon-epar-medicine-overview_sv.pdf) (sv) (PDF - 132.96 KB) **First published:** 09/07/2007 **Last updated:** 12/06/2026
+
+Available translations: (22)
+
+##### NeoRecormon : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp-summary/neorecormon-epar-risk-management-plan_en.pdf) (en) (PDF - 1014.72 KB)
 
 **First published:** 22/07/2024
 
-[View](/en/documents/rmp-summary/neorecormon-epar-risk-management-plan_en.pdf)
-
 ## Product information
 
-NeoRecormon : EPAR - Product Information
-
-English (EN) (986.57 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 02/05/2025
-
-[View](/en/documents/product-information/neorecormon-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-59)
-
-български (BG) (1.05 MB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 02/05/2025
-
-[View](/bg/documents/product-information/neorecormon-epar-product-information_bg.pdf)
-
-español (ES) (1.01 MB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 02/05/2025
-
-[View](/es/documents/product-information/neorecormon-epar-product-information_es.pdf)
-
-čeština (CS) (1.07 MB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 02/05/2025
-
-[View](/cs/documents/product-information/neorecormon-epar-product-information_cs.pdf)
-
-dansk (DA) (1.31 MB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 02/05/2025
-
-[View](/da/documents/product-information/neorecormon-epar-product-information_da.pdf)
-
-Deutsch (DE) (1.03 MB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 02/05/2025
-
-[View](/de/documents/product-information/neorecormon-epar-product-information_de.pdf)
-
-eesti (ET) (870.27 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 02/05/2025
-
-[View](/et/documents/product-information/neorecormon-epar-product-information_et.pdf)
-
-ελληνικά (EL) (1.5 MB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 02/05/2025
-
-[View](/el/documents/product-information/neorecormon-epar-product-information_el.pdf)
-
-français (FR) (1.01 MB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 02/05/2025
-
-[View](/fr/documents/product-information/neorecormon-epar-product-information_fr.pdf)
-
-hrvatski (HR) (968.91 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 02/05/2025
-
-[View](/hr/documents/product-information/neorecormon-epar-product-information_hr.pdf)
-
-italiano (IT) (1.02 MB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 02/05/2025
-
-[View](/it/documents/product-information/neorecormon-epar-product-information_it.pdf)
-
-latviešu (LV) (959.53 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 02/05/2025
-
-[View](/lv/documents/product-information/neorecormon-epar-product-information_lv.pdf)
-
-lietuvių (LT) (1003.43 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 02/05/2025
-
-[View](/lt/documents/product-information/neorecormon-epar-product-information_lt.pdf)
-
-magyar (HU) (1009.42 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 02/05/2025
-
-[View](/hu/documents/product-information/neorecormon-epar-product-information_hu.pdf)
-
-Malti (MT) (1.03 MB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 02/05/2025
-
-[View](/mt/documents/product-information/neorecormon-epar-product-information_mt.pdf)
-
-Nederlands (NL) (1021.42 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 02/05/2025
-
-[View](/nl/documents/product-information/neorecormon-epar-product-information_nl.pdf)
-
-polski (PL) (1005.63 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 02/05/2025
-
-[View](/pl/documents/product-information/neorecormon-epar-product-information_pl.pdf)
-
-português (PT) (1.06 MB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 02/05/2025
-
-[View](/pt/documents/product-information/neorecormon-epar-product-information_pt.pdf)
-
-română (RO) (1.13 MB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 02/05/2025
-
-[View](/ro/documents/product-information/neorecormon-epar-product-information_ro.pdf)
-
-slovenčina (SK) (1 MB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 02/05/2025
-
-[View](/sk/documents/product-information/neorecormon-epar-product-information_sk.pdf)
-
-slovenščina (SL) (898.8 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 02/05/2025
-
-[View](/sl/documents/product-information/neorecormon-epar-product-information_sl.pdf)
-
-suomi (FI) (1.03 MB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 02/05/2025
-
-[View](/fi/documents/product-information/neorecormon-epar-product-information_fi.pdf)
-
-svenska (SV) (1008.23 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 02/05/2025
-
-[View](/sv/documents/product-information/neorecormon-epar-product-information_sv.pdf)
-
-Íslenska (IS) (838.28 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 02/05/2025
-
-[View](/is/documents/product-information/neorecormon-epar-product-information_is.pdf)
-
-norsk (NO) (843.81 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 02/05/2025
-
-[View](/no/documents/product-information/neorecormon-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000262770
-
-01/05/2025
+##### NeoRecormon : EPAR - Product Information
+
+[English Opens in a new window](/en/documents/product-information/neorecormon-epar-product-information_en.pdf) (en) (PDF - 1019.43 KB)
+
+**First published:** 04/11/2008 **Last updated:** 01/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/neorecormon-epar-product-information_bg.pdf) (bg) (PDF - 1.08 MB) **First published:** 04/11/2008 **Last updated:** 01/12/2026
+- [español Opens in a new window](/es/documents/product-information/neorecormon-epar-product-information_es.pdf) (es) (PDF - 962.89 KB) **First published:** 04/11/2008 **Last updated:** 01/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/neorecormon-epar-product-information_cs.pdf) (cs) (PDF - 1.05 MB) **First published:** 04/11/2008 **Last updated:** 01/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/neorecormon-epar-product-information_da.pdf) (da) (PDF - 1018.6 KB) **First published:** 04/11/2008 **Last updated:** 01/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/neorecormon-epar-product-information_de.pdf) (de) (PDF - 1.31 MB) **First published:** 04/11/2008 **Last updated:** 01/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/neorecormon-epar-product-information_et.pdf) (et) (PDF - 858.81 KB) **First published:** 04/11/2008 **Last updated:** 01/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/neorecormon-epar-product-information_el.pdf) (el) (PDF - 1.09 MB) **First published:** 04/11/2008 **Last updated:** 01/12/2026
+- [français Opens in a new window](/fr/documents/product-information/neorecormon-epar-product-information_fr.pdf) (fr) (PDF - 1 MB) **First published:** 04/11/2008 **Last updated:** 01/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/neorecormon-epar-product-information_hr.pdf) (hr) (PDF - 960.42 KB) **First published:** 04/11/2008 **Last updated:** 01/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/neorecormon-epar-product-information_it.pdf) (it) (PDF - 936.98 KB) **First published:** 04/11/2008 **Last updated:** 01/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/neorecormon-epar-product-information_lv.pdf) (lv) (PDF - 939.49 KB) **First published:** 04/11/2008 **Last updated:** 01/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/neorecormon-epar-product-information_lt.pdf) (lt) (PDF - 990.8 KB) **First published:** 04/11/2008 **Last updated:** 01/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/neorecormon-epar-product-information_hu.pdf) (hu) (PDF - 988.24 KB) **First published:** 04/11/2008 **Last updated:** 01/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/neorecormon-epar-product-information_mt.pdf) (mt) (PDF - 1.01 MB) **First published:** 04/11/2008 **Last updated:** 01/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/neorecormon-epar-product-information_nl.pdf) (nl) (PDF - 1015.32 KB) **First published:** 04/11/2008 **Last updated:** 01/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/neorecormon-epar-product-information_pl.pdf) (pl) (PDF - 1004.64 KB) **First published:** 04/11/2008 **Last updated:** 01/12/2026
+- [português Opens in a new window](/pt/documents/product-information/neorecormon-epar-product-information_pt.pdf) (pt) (PDF - 1.04 MB) **First published:** 04/11/2008 **Last updated:** 01/12/2026
+- [română Opens in a new window](/ro/documents/product-information/neorecormon-epar-product-information_ro.pdf) (ro) (PDF - 1.14 MB) **First published:** 04/11/2008 **Last updated:** 01/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/neorecormon-epar-product-information_sk.pdf) (sk) (PDF - 1012.72 KB) **First published:** 04/11/2008 **Last updated:** 01/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/neorecormon-epar-product-information_sl.pdf) (sl) (PDF - 901.48 KB) **First published:** 04/11/2008 **Last updated:** 01/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/neorecormon-epar-product-information_fi.pdf) (fi) (PDF - 1.01 MB) **First published:** 04/11/2008 **Last updated:** 01/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/neorecormon-epar-product-information_sv.pdf) (sv) (PDF - 1000.48 KB) **First published:** 04/11/2008 **Last updated:** 01/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/neorecormon-epar-product-information_is.pdf) (is) (PDF - 824.47 KB) **First published:** 04/11/2008 **Last updated:** 01/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/neorecormon-epar-product-information_no.pdf) (no) (PDF - 823.78 KB) **First published:** 04/11/2008 **Last updated:** 01/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000387615
+
+01/12/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .
+This medicine's product information is available in all **official EU languages**.  
 Select 'available languages' to access the language you need.
 
 Product information documents contain:
@@ -421,159 +193,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-NeoRecormon : EPAR - All Authorised presentations
-
-English (EN) (32.11 KB - PDF)
-
-**First published:** 09/10/2007 **Last updated:** 21/12/2020
-
-[View](/en/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-520)
-
-български (BG) (61.09 KB - PDF)
-
-**First published:** 09/10/2007 **Last updated:** 21/12/2020
-
-[View](/bg/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (27.97 KB - PDF)
-
-**First published:** 09/10/2007 **Last updated:** 21/12/2020
-
-[View](/es/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (61.28 KB - PDF)
-
-**First published:** 09/10/2007 **Last updated:** 21/12/2020
-
-[View](/cs/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (23.72 KB - PDF)
-
-**First published:** 09/10/2007 **Last updated:** 21/12/2020
-
-[View](/da/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (30.39 KB - PDF)
-
-**First published:** 09/10/2007 **Last updated:** 21/12/2020
-
-[View](/de/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (27.43 KB - PDF)
-
-**First published:** 09/10/2007 **Last updated:** 21/12/2020
-
-[View](/et/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (53.05 KB - PDF)
-
-**First published:** 09/10/2007 **Last updated:** 21/12/2020
-
-[View](/el/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (26.18 KB - PDF)
-
-**First published:** 09/10/2007 **Last updated:** 21/12/2020
-
-[View](/fr/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (36.9 KB - PDF)
-
-**First published:** 09/10/2007 **Last updated:** 21/12/2020
-
-[View](/hr/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (30.77 KB - PDF)
-
-**First published:** 09/10/2007 **Last updated:** 21/12/2020
-
-[View](/it/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (50.49 KB - PDF)
-
-**First published:** 09/10/2007 **Last updated:** 21/12/2020
-
-[View](/lv/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (48.25 KB - PDF)
-
-**First published:** 09/10/2007 **Last updated:** 21/12/2020
-
-[View](/lt/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (49.16 KB - PDF)
-
-**First published:** 09/10/2007 **Last updated:** 21/12/2020
-
-[View](/hu/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (49.1 KB - PDF)
-
-**First published:** 09/10/2007 **Last updated:** 21/12/2020
-
-[View](/mt/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (23.76 KB - PDF)
-
-**First published:** 09/10/2007 **Last updated:** 21/12/2020
-
-[View](/nl/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (50.88 KB - PDF)
-
-**First published:** 09/10/2007 **Last updated:** 21/12/2020
-
-[View](/pl/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (99.3 KB - PDF)
-
-**First published:** 09/10/2007 **Last updated:** 21/12/2020
-
-[View](/pt/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (48.21 KB - PDF)
-
-**First published:** 09/10/2007 **Last updated:** 21/12/2020
-
-[View](/ro/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (49.64 KB - PDF)
-
-**First published:** 09/10/2007 **Last updated:** 21/12/2020
-
-[View](/sk/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (42.33 KB - PDF)
-
-**First published:** 09/10/2007 **Last updated:** 21/12/2020
-
-[View](/sl/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (26.87 KB - PDF)
-
-**First published:** 09/10/2007 **Last updated:** 21/12/2020
-
-[View](/fi/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (28.14 KB - PDF)
-
-**First published:** 09/10/2007 **Last updated:** 21/12/2020
-
-[View](/sv/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (28.68 KB - PDF)
-
-**First published:** 09/10/2007 **Last updated:** 21/12/2020
-
-[View](/is/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (28.7 KB - PDF)
-
-**First published:** 09/10/2007 **Last updated:** 21/12/2020
-
-[View](/no/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_no.pdf)
+##### NeoRecormon : EPAR - All Authorised presentations
+
+[English Opens in a new window](/en/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_en.pdf) (en) (PDF - 55.42 KB)
+
+**First published:** 09/10/2007 **Last updated:** 01/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 95.58 KB) **First published:** 09/10/2007 **Last updated:** 01/12/2026
+- [español Opens in a new window](/es/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_es.pdf) (es) (PDF - 33.29 KB) **First published:** 09/10/2007 **Last updated:** 01/12/2026
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 47.9 KB) **First published:** 09/10/2007 **Last updated:** 01/12/2026
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_da.pdf) (da) (PDF - 22.94 KB) **First published:** 09/10/2007 **Last updated:** 01/12/2026
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_de.pdf) (de) (PDF - 34.43 KB) **First published:** 09/10/2007 **Last updated:** 01/12/2026
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_et.pdf) (et) (PDF - 67.66 KB) **First published:** 09/10/2007 **Last updated:** 01/12/2026
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_el.pdf) (el) (PDF - 52.98 KB) **First published:** 09/10/2007 **Last updated:** 01/12/2026
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 76.06 KB) **First published:** 09/10/2007 **Last updated:** 01/12/2026
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 34.54 KB) **First published:** 09/10/2007 **Last updated:** 01/12/2026
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_it.pdf) (it) (PDF - 95.61 KB) **First published:** 09/10/2007 **Last updated:** 01/12/2026
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 49.58 KB) **First published:** 09/10/2007 **Last updated:** 01/12/2026
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 46.14 KB) **First published:** 09/10/2007 **Last updated:** 01/12/2026
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 48.54 KB) **First published:** 09/10/2007 **Last updated:** 01/12/2026
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 48.97 KB) **First published:** 09/10/2007 **Last updated:** 01/12/2026
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 24.15 KB) **First published:** 09/10/2007 **Last updated:** 01/12/2026
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 47.1 KB) **First published:** 09/10/2007 **Last updated:** 01/12/2026
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 27.94 KB) **First published:** 09/10/2007 **Last updated:** 01/12/2026
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 44.15 KB) **First published:** 09/10/2007 **Last updated:** 01/12/2026
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 47.89 KB) **First published:** 09/10/2007 **Last updated:** 01/12/2026
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 41.71 KB) **First published:** 09/10/2007 **Last updated:** 01/12/2026
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 26.39 KB) **First published:** 09/10/2007 **Last updated:** 01/12/2026
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 23.72 KB) **First published:** 09/10/2007 **Last updated:** 01/12/2026
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_is.pdf) (is) (PDF - 28.55 KB) **First published:** 09/10/2007 **Last updated:** 01/12/2026
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/neorecormon-epar-all-authorised-presentations_no.pdf) (no) (PDF - 28.01 KB) **First published:** 09/10/2007 **Last updated:** 01/12/2026
+
+Available translations: (24)
 
 ## Product details
 
@@ -584,7 +237,7 @@ norsk (NO) (28.7 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - epoetin beta
 - **Therapeutic area (MeSH)**
-        - Kidney Failure, Chronic
+    -   - Kidney Failure, Chronic
         - Anemia
         - Cancer
         - Blood Transfusion, Autologous
@@ -606,13 +259,15 @@ Antianemic preparations
 - **EMA product number**
     - EMEA/H/C/000116
 - **Marketing authorisation holder**
-    - Roche Registration GmbH Emil-Barell-Strasse 1  79639 Grenzach-Wyhlen  Germany
+    - Roche Registration GmbH Emil-Barell-Strasse 1  
+    79639 Grenzach-Wyhlen  
+    Germany
 - **Opinion adopted**
     - 16/10/1996
 - **Marketing authorisation issued**
     - 16/07/1997
 - **Revision**
-    - 35
+    - 36
 
 ## Assessment history
 
@@ -622,57 +277,45 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-NeoRecormon : EPAR - Procedural steps taken and scientific information after authorisation
+##### NeoRecormon : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (146.36 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/neorecormon-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 154.44 KB)
 
-**First published:** 02/05/2025
+**First published:** 02/05/2025 **Last updated:** 01/12/2026
 
-[View](/en/documents/procedural-steps-after/neorecormon-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### NeoRecormon : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-NeoRecormon : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (293.22 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/neorecormon-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 293.22 KB)
 
 **First published:** 04/11/2008 **Last updated:** 02/05/2025
 
-[View](/en/documents/procedural-steps-after/neorecormon-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### NeoRecormon : EPAR - Steps taken after authorisation when a cutoff date has been used
 
-NeoRecormon : EPAR - Steps taken after authorisation when a cutoff date has been used
-
-English (EN) (104.3 KB - PDF)
+[English Opens in a new window](/en/documents/steps-after-cutoff/neorecormon-epar-steps-taken-after-authorisation-when-cutoff-date-has-been-used_en.pdf) (en) (PDF - 104.3 KB)
 
 **First published:** 21/10/2005 **Last updated:** 21/10/2005
 
-[View](/en/documents/steps-after-cutoff/neorecormon-epar-steps-taken-after-authorisation-when-cutoff-date-has-been-used_en.pdf)
-
-NeoRecormon-H-C-116-II-0037 : EPAR - Scientific Discussion - Variation
+##### NeoRecormon-H-C-116-II-0037 : EPAR - Scientific Discussion - Variation
 
 Adopted
 
-English (EN) (140.16 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-discussion-variation/neorecormon-h-c-116-ii-0037-epar-scientific-discussion-variation_en.pdf) (en) (PDF - 140.16 KB)
 
 **First published:** 21/10/2005 **Last updated:** 21/10/2005
-
-[View](/en/documents/scientific-discussion-variation/neorecormon-h-c-116-ii-0037-epar-scientific-discussion-variation_en.pdf)
 
 ### Initial marketing authorisation documents
 
-NeoRecormon : EPAR - Procedural steps taken before authorisation
+##### NeoRecormon : EPAR - Procedural steps taken before authorisation
 
-English (EN) (82.32 KB - PDF)
-
-**First published:** 21/10/2005 **Last updated:** 21/10/2005
-
-[View](/en/documents/procedural-steps/neorecormon-epar-procedural-steps-taken-authorisation_en.pdf)
-
-NeoRecormon : EPAR - Scientific Discussion
-
-English (EN) (196.93 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps/neorecormon-epar-procedural-steps-taken-authorisation_en.pdf) (en) (PDF - 82.32 KB)
 
 **First published:** 21/10/2005 **Last updated:** 21/10/2005
 
-[View](/en/documents/scientific-discussion/neorecormon-epar-scientific-discussion_en.pdf)
+##### NeoRecormon : EPAR - Scientific Discussion
+
+[English Opens in a new window](/en/documents/scientific-discussion/neorecormon-epar-scientific-discussion_en.pdf) (en) (PDF - 196.93 KB)
+
+**First published:** 21/10/2005 **Last updated:** 21/10/2005
 
 ## News on NeoRecormon
 
@@ -686,6 +329,6 @@ English (EN) (196.93 KB - PDF)
 
 **This page was last updated on**
 
-03/07/2026
+01/12/2026
 
 ## Share this page

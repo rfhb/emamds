@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-11-24 14:02:00
+document_datetime: 2026-12-07 11:12:10
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/strimvelis.html
 document_name: strimvelis.html
 version: success
-processing_time: 0.1481177
-conversion_datetime: 2026-11-27 15:31:03.861003
+processing_time: 0.1485994
+conversion_datetime: 2026-12-08 00:05:25.63349
 docling_version:
-  docling-serve: 1.40.0
+  docling-serve: 1.41.0
   docling-jobkit: 3.10.0
-  docling: 2.154.0
-  docling-core: 2.108.0
+  docling: 2.156.0
+  docling-core: 2.110.0
   docling-ibm-models: 4.0.5
   docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.3-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Strimvelis
 
@@ -273,8 +273,8 @@ Strimvelis is indicated for the treatment of patients with severe combined immun
     - This medicine was designated an orphan medicine. This means that it was developed for use against a rare, life-threatening or chronically debilitating condition or, for economic reasons, it would be unlikely to have been developed without incentives. For more information, see [Orphan designation](/node/69983).
 - **Marketing authorisation holder**
     - Fondazione Telethon ETS Via Varese 16/B  
-00185 Rome  
-Italy
+    00185 Rome  
+    Italy
 - **Opinion adopted**
     - 31/03/2016
 - **Marketing authorisation issued**

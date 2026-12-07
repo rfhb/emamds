@@ -1,32 +1,32 @@
 ---
-document_datetime: 2025-12-29 12:09:25
+document_datetime: 2026-12-07 11:05:40
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/invega.html
 document_name: invega.html
 version: success
-processing_time: 0.1208115
-conversion_datetime: 2025-12-30 09:37:14.750625
+processing_time: 0.1705092
+conversion_datetime: 2026-12-07 23:55:01.399187
 docling_version:
-  docling-serve: 1.9.0
-  docling-jobkit: 1.8.0
-  docling: 2.66.0
-  docling-core: 2.57.0
-  docling-ibm-models: 3.10.3
-  docling-parse: 4.7.2
+  docling-serve: 1.41.0
+  docling-jobkit: 3.10.0
+  docling: 2.156.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Invega
 
 [RSS](/en/individual-human-medicine.xml/66306)
 
-##### Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
-paliperidone Medicine Human Authorised
+paliperidone
 
-On Monday, 12 January 2026, between 07:00 and 10:00 CET (Amsterdam time), this website will be unavailable due to scheduled maintenance.
+MedicineHumanAuthorised
 
 Page contents
 
@@ -39,7 +39,6 @@ Page contents
 - [Assessment history](#assessment-history)
 - [News on Invega](#news-on)
 - [More information on Invega](#related-medicines)
-- [Topics](#topics)
 
 - Application under evaluation
 - CHMP opinion
@@ -55,7 +54,7 @@ Expand section
 
 Collapse section
 
-## What is Invega and what is it used for?
+### What is Invega and what is it used for?
 
 Invega is an antipsychotic medicine used in adults and adolescents from 15 years of age to treat schizophrenia, a mental illness with symptoms such as disorganised thinking and speech, hallucinations (hearing or seeing things that are not there), suspiciousness and delusions (false beliefs).
 
@@ -63,17 +62,17 @@ Invega is also used to treat adults with schizoaffective disorder. This is a con
 
 Invega contains the active substance paliperidone.
 
-## How is Invega used?
+### How is Invega used?
 
 Invega can only be obtained with a prescription. It is available as prolonged-release tablets (3, 6, 9 and 12 mg). 'Prolonged release' means that paliperidone is released slowly from the tablet over a few hours.
 
 The recommended starting dose of Invega in adults is 6 mg once a day, taken in the morning; the starting dose in adolescents is 3 mg daily. Patients can take Invega either with food or between meals, but should not switch between taking it with food on one day and between meals on another. After assessing the symptoms, the doctor may adjust the dose to between 3 and 12 mg once a day in adults with schizophrenia and to between 6 and 12 mg once a day in patients with schizoaffective disorder. In adolescents with schizophrenia the maximum daily dose depends on the patient's body weight and should not be more than 6 mg in those who weigh less than 51 kg. For more information on the use of Invega, including the adjustment of doses in those with kidney disease and the elderly, see the summary of product characteristics (also part of the EPAR).
 
-## How does Invega work?
+### How does Invega work?
 
 The active substance in Invega, paliperidone, is known as an 'atypical' antipsychotic because it is different from the older antipsychotic medicines that have been available since the 1950s. Paliperidone is an active breakdown product (metabolite) of risperidone, another atypical antipsychotic medicine that has been used in the treatment of schizophrenia since the 1990s. In the brain, paliperidone attaches to several different receptors (targets) on nerve cells. This disrupts signals sent between brain cells by 'neurotransmitters', substances that nerve cells use to communicate with neighbouring cells. Paliperidone acts mainly by blocking the receptors for the neurotransmitters dopamine and 5?hydroxytryptamine (also called serotonin), which are involved in schizophrenia. By blocking these receptors, paliperidone helps to normalise the activity of the brain and reduce symptoms.
 
-## What benefits of Invega have been shown in studies?
+### What benefits of Invega have been shown in studies?
 
 **Schizophrenia**
 
@@ -91,619 +90,112 @@ In one study, patients who were given Invega had a fall in their symptom score f
 
 In a third study of 334 previously treated patients, symptoms of depression came back in 15% (25 out of 164) of patients given paliperidone compared with 34% (57 out of 170) of patients given placebo.
 
-## What are the risks associated with Invega?
+### What are the risks associated with Invega?
 
 The most frequent side effects with Invega in adults are headache, insomnia (difficulty sleeping), sleepiness, parkinsonism (effects similar to Parkinson's disease such as shaking, muscle stiffness and slow movement), dystonia (involuntary muscle contractions), tremor (shaking), dizziness, akathisia (restlessness), agitation, anxiety, depression, increased weight, nausea, vomiting, constipation, dyspepsia (heartburn), diarrhoea, dry mouth, tiredness, toothache, muscle and bone pain, back pain, asthenia (weakness), tachycardia (increased heart rate), high blood pressure, prolonged QT interval (an alteration of the electrical activity of the heart), upper respiratory tract infection (nose and throat infections) and cough. Side effects in adolescents are similar to those in adults, although some side effects may occur more frequently. For the full list of all side effects reported with Invega, see the package leaflet.
 
 Invega must not be taken by people who are hypersensitive (allergic) to paliperidone or any of the other ingredients, or to risperidone.
 
-## Why is Invega approved?
+### Why is Invega approved?
 
 The European Medicines Agency decided that Invega's benefits are greater than its risks and recommended that it be given marketing authorisation.
 
-## What measures are being taken to ensure the safe and effective use of Invega?
+### What measures are being taken to ensure the safe and effective use of Invega?
 
 Recommendations and precautions to be followed by healthcare professionals and patients for the safe and effective use of Invega have been included in the summary of product characteristics and the package leaflet.
 
-## Other information about Invega
+### Other information about Invega
 
 The European Commission granted a marketing authorisation valid throughout the European Union for Invega on 25 June 2007.
 
 For more information about treatment with Invega, read the package leaflet (also part of the EPAR) or contact your doctor or pharmacist.
 
-Invega : EPAR - Summary for the public
-
-English (EN) (80.9 KB - PDF)
-
-**First published:** 04/03/2009
-
-**Last updated:** 19/09/2017
-
-[View](/en/documents/overview/invega-epar-summary-public_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-456)
-
-български (BG) (107.17 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-19/09/2017
-
-[View](/bg/documents/overview/invega-epar-summary-public_bg.pdf)
-
-español (ES) (79.7 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-19/09/2017
-
-[View](/es/documents/overview/invega-epar-summary-public_es.pdf)
-
-čeština (CS) (106.41 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-19/09/2017
-
-[View](/cs/documents/overview/invega-epar-summary-public_cs.pdf)
-
-dansk (DA) (78.45 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-19/09/2017
-
-[View](/da/documents/overview/invega-epar-summary-public_da.pdf)
-
-Deutsch (DE) (81.07 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-19/09/2017
-
-[View](/de/documents/overview/invega-epar-summary-public_de.pdf)
-
-eesti keel (ET) (78.96 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-19/09/2017
-
-[View](/et/documents/overview/invega-epar-summary-public_et.pdf)
-
-ελληνικά (EL) (109.69 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-19/09/2017
-
-[View](/el/documents/overview/invega-epar-summary-public_el.pdf)
-
-français (FR) (80.89 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-19/09/2017
-
-[View](/fr/documents/overview/invega-epar-summary-public_fr.pdf)
-
-hrvatski (HR) (101.99 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-19/09/2017
-
-[View](/hr/documents/overview/invega-epar-summary-public_hr.pdf)
-
-italiano (IT) (78.96 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-19/09/2017
-
-[View](/it/documents/overview/invega-epar-summary-public_it.pdf)
-
-latviešu valoda (LV) (104.12 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-19/09/2017
-
-[View](/lv/documents/overview/invega-epar-summary-public_lv.pdf)
-
-lietuvių kalba (LT) (104.6 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-19/09/2017
-
-[View](/lt/documents/overview/invega-epar-summary-public_lt.pdf)
-
-magyar (HU) (101.01 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-19/09/2017
-
-[View](/hu/documents/overview/invega-epar-summary-public_hu.pdf)
-
-Malti (MT) (108.51 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-19/09/2017
-
-[View](/mt/documents/overview/invega-epar-summary-public_mt.pdf)
-
-Nederlands (NL) (78.94 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-19/09/2017
-
-[View](/nl/documents/overview/invega-epar-summary-public_nl.pdf)
-
-polski (PL) (106.7 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-19/09/2017
-
-[View](/pl/documents/overview/invega-epar-summary-public_pl.pdf)
-
-português (PT) (79.82 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-19/09/2017
-
-[View](/pt/documents/overview/invega-epar-summary-public_pt.pdf)
-
-română (RO) (103.35 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-19/09/2017
-
-[View](/ro/documents/overview/invega-epar-summary-public_ro.pdf)
-
-slovenčina (SK) (105.97 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-19/09/2017
-
-[View](/sk/documents/overview/invega-epar-summary-public_sk.pdf)
-
-slovenščina (SL) (100.05 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-19/09/2017
-
-[View](/sl/documents/overview/invega-epar-summary-public_sl.pdf)
-
-Suomi (FI) (88.44 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-19/09/2017
-
-[View](/fi/documents/overview/invega-epar-summary-public_fi.pdf)
-
-svenska (SV) (78.97 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-19/09/2017
-
-[View](/sv/documents/overview/invega-epar-summary-public_sv.pdf)
-
-Invega : EPAR - Risk-management-plan summary
-
-English (EN) (88.97 KB - PDF)
+##### Invega : EPAR - Summary for the public
+
+[English Opens in a new window](/en/documents/overview/invega-epar-summary-public_en.pdf) (en) (PDF - 80.9 KB)
+
+**First published:** 04/03/2009 **Last updated:** 19/09/2017
+
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/invega-epar-summary-public_bg.pdf) (bg) (PDF - 107.17 KB) **First published:** 04/03/2009 **Last updated:** 19/09/2017
+- [español Opens in a new window](/es/documents/overview/invega-epar-summary-public_es.pdf) (es) (PDF - 79.7 KB) **First published:** 04/03/2009 **Last updated:** 19/09/2017
+- [čeština Opens in a new window](/cs/documents/overview/invega-epar-summary-public_cs.pdf) (cs) (PDF - 106.41 KB) **First published:** 04/03/2009 **Last updated:** 19/09/2017
+- [dansk Opens in a new window](/da/documents/overview/invega-epar-summary-public_da.pdf) (da) (PDF - 78.45 KB) **First published:** 04/03/2009 **Last updated:** 19/09/2017
+- [Deutsch Opens in a new window](/de/documents/overview/invega-epar-summary-public_de.pdf) (de) (PDF - 81.07 KB) **First published:** 04/03/2009 **Last updated:** 19/09/2017
+- [eesti Opens in a new window](/et/documents/overview/invega-epar-summary-public_et.pdf) (et) (PDF - 78.96 KB) **First published:** 04/03/2009 **Last updated:** 19/09/2017
+- [ελληνικά Opens in a new window](/el/documents/overview/invega-epar-summary-public_el.pdf) (el) (PDF - 109.69 KB) **First published:** 04/03/2009 **Last updated:** 19/09/2017
+- [français Opens in a new window](/fr/documents/overview/invega-epar-summary-public_fr.pdf) (fr) (PDF - 80.89 KB) **First published:** 04/03/2009 **Last updated:** 19/09/2017
+- [hrvatski Opens in a new window](/hr/documents/overview/invega-epar-summary-public_hr.pdf) (hr) (PDF - 101.99 KB) **First published:** 04/03/2009 **Last updated:** 19/09/2017
+- [italiano Opens in a new window](/it/documents/overview/invega-epar-summary-public_it.pdf) (it) (PDF - 78.96 KB) **First published:** 04/03/2009 **Last updated:** 19/09/2017
+- [latviešu Opens in a new window](/lv/documents/overview/invega-epar-summary-public_lv.pdf) (lv) (PDF - 104.12 KB) **First published:** 04/03/2009 **Last updated:** 19/09/2017
+- [lietuvių Opens in a new window](/lt/documents/overview/invega-epar-summary-public_lt.pdf) (lt) (PDF - 104.6 KB) **First published:** 04/03/2009 **Last updated:** 19/09/2017
+- [magyar Opens in a new window](/hu/documents/overview/invega-epar-summary-public_hu.pdf) (hu) (PDF - 101.01 KB) **First published:** 04/03/2009 **Last updated:** 19/09/2017
+- [Malti Opens in a new window](/mt/documents/overview/invega-epar-summary-public_mt.pdf) (mt) (PDF - 108.51 KB) **First published:** 04/03/2009 **Last updated:** 19/09/2017
+- [Nederlands Opens in a new window](/nl/documents/overview/invega-epar-summary-public_nl.pdf) (nl) (PDF - 78.94 KB) **First published:** 04/03/2009 **Last updated:** 19/09/2017
+- [polski Opens in a new window](/pl/documents/overview/invega-epar-summary-public_pl.pdf) (pl) (PDF - 106.7 KB) **First published:** 04/03/2009 **Last updated:** 19/09/2017
+- [português Opens in a new window](/pt/documents/overview/invega-epar-summary-public_pt.pdf) (pt) (PDF - 79.82 KB) **First published:** 04/03/2009 **Last updated:** 19/09/2017
+- [română Opens in a new window](/ro/documents/overview/invega-epar-summary-public_ro.pdf) (ro) (PDF - 103.35 KB) **First published:** 04/03/2009 **Last updated:** 19/09/2017
+- [slovenčina Opens in a new window](/sk/documents/overview/invega-epar-summary-public_sk.pdf) (sk) (PDF - 105.97 KB) **First published:** 04/03/2009 **Last updated:** 19/09/2017
+- [slovenščina Opens in a new window](/sl/documents/overview/invega-epar-summary-public_sl.pdf) (sl) (PDF - 100.05 KB) **First published:** 04/03/2009 **Last updated:** 19/09/2017
+- [suomi Opens in a new window](/fi/documents/overview/invega-epar-summary-public_fi.pdf) (fi) (PDF - 88.44 KB) **First published:** 04/03/2009 **Last updated:** 19/09/2017
+- [svenska Opens in a new window](/sv/documents/overview/invega-epar-summary-public_sv.pdf) (sv) (PDF - 78.97 KB) **First published:** 04/03/2009 **Last updated:** 19/09/2017
+
+Available translations: (22)
+
+##### Invega : EPAR - Risk-management-plan summary
+
+[English Opens in a new window](/en/documents/rmp-summary/invega-epar-risk-management-plan-summary_en.pdf) (en) (PDF - 88.97 KB)
 
 **First published:** 13/08/2020
 
-[View](/en/documents/rmp-summary/invega-epar-risk-management-plan-summary_en.pdf)
-
 ## Product information
 
-Invega : EPAR - Product information
-
-English (EN) (290.81 KB - PDF)
-
-**First published:** 04/03/2009
-
-**Last updated:** 12/07/2024
-
-[View](/en/documents/product-information/invega-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-515)
-
-български (BG) (343.6 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/bg/documents/product-information/invega-epar-product-information_bg.pdf)
-
-español (ES) (304.73 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/es/documents/product-information/invega-epar-product-information_es.pdf)
-
-čeština (CS) (305.29 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/cs/documents/product-information/invega-epar-product-information_cs.pdf)
-
-dansk (DA) (296.92 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/da/documents/product-information/invega-epar-product-information_da.pdf)
-
-Deutsch (DE) (326.81 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/de/documents/product-information/invega-epar-product-information_de.pdf)
-
-eesti keel (ET) (292.85 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/et/documents/product-information/invega-epar-product-information_et.pdf)
-
-ελληνικά (EL) (327.9 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/el/documents/product-information/invega-epar-product-information_el.pdf)
-
-français (FR) (318.05 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/fr/documents/product-information/invega-epar-product-information_fr.pdf)
-
-hrvatski (HR) (288.98 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/hr/documents/product-information/invega-epar-product-information_hr.pdf)
-
-íslenska (IS) (299.82 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/is/documents/product-information/invega-epar-product-information_is.pdf)
-
-italiano (IT) (312.7 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/it/documents/product-information/invega-epar-product-information_it.pdf)
-
-latviešu valoda (LV) (291.21 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/lv/documents/product-information/invega-epar-product-information_lv.pdf)
-
-lietuvių kalba (LT) (312.14 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/lt/documents/product-information/invega-epar-product-information_lt.pdf)
-
-magyar (HU) (311.97 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/hu/documents/product-information/invega-epar-product-information_hu.pdf)
-
-Malti (MT) (348.83 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/mt/documents/product-information/invega-epar-product-information_mt.pdf)
-
-Nederlands (NL) (318.52 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/nl/documents/product-information/invega-epar-product-information_nl.pdf)
-
-norsk (NO) (284.17 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/no/documents/product-information/invega-epar-product-information_no.pdf)
-
-polski (PL) (306.63 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/pl/documents/product-information/invega-epar-product-information_pl.pdf)
-
-português (PT) (302.83 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/pt/documents/product-information/invega-epar-product-information_pt.pdf)
-
-română (RO) (317.01 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/ro/documents/product-information/invega-epar-product-information_ro.pdf)
-
-slovenčina (SK) (321.14 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/sk/documents/product-information/invega-epar-product-information_sk.pdf)
-
-slovenščina (SL) (287.57 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/sl/documents/product-information/invega-epar-product-information_sl.pdf)
-
-Suomi (FI) (297.8 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/fi/documents/product-information/invega-epar-product-information_fi.pdf)
-
-svenska (SV) (276.79 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/sv/documents/product-information/invega-epar-product-information_sv.pdf)
-
-**Latest procedure affecting product information:** IA/0073 09/07/2024
+##### Invega : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/invega-epar-product-information_en.pdf) (en) (PDF - 290.95 KB)
+
+**First published:** 04/03/2009 **Last updated:** 03/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/invega-epar-product-information_bg.pdf) (bg) (PDF - 343.77 KB) **First published:** 04/03/2009 **Last updated:** 03/12/2026
+- [español Opens in a new window](/es/documents/product-information/invega-epar-product-information_es.pdf) (es) (PDF - 305.12 KB) **First published:** 04/03/2009 **Last updated:** 03/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/invega-epar-product-information_cs.pdf) (cs) (PDF - 305.64 KB) **First published:** 04/03/2009 **Last updated:** 03/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/invega-epar-product-information_da.pdf) (da) (PDF - 296.11 KB) **First published:** 04/03/2009 **Last updated:** 03/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/invega-epar-product-information_de.pdf) (de) (PDF - 326.57 KB) **First published:** 04/03/2009 **Last updated:** 03/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/invega-epar-product-information_et.pdf) (et) (PDF - 292.23 KB) **First published:** 04/03/2009 **Last updated:** 03/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/invega-epar-product-information_el.pdf) (el) (PDF - 327.72 KB) **First published:** 04/03/2009 **Last updated:** 03/12/2026
+- [français Opens in a new window](/fr/documents/product-information/invega-epar-product-information_fr.pdf) (fr) (PDF - 318.11 KB) **First published:** 04/03/2009 **Last updated:** 03/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/invega-epar-product-information_hr.pdf) (hr) (PDF - 288.65 KB) **First published:** 04/03/2009 **Last updated:** 03/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/invega-epar-product-information_it.pdf) (it) (PDF - 313.36 KB) **First published:** 04/03/2009 **Last updated:** 03/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/invega-epar-product-information_lv.pdf) (lv) (PDF - 290.02 KB) **First published:** 04/03/2009 **Last updated:** 03/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/invega-epar-product-information_lt.pdf) (lt) (PDF - 310.94 KB) **First published:** 04/03/2009 **Last updated:** 03/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/invega-epar-product-information_hu.pdf) (hu) (PDF - 312.2 KB) **First published:** 04/03/2009 **Last updated:** 03/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/invega-epar-product-information_mt.pdf) (mt) (PDF - 348.9 KB) **First published:** 04/03/2009 **Last updated:** 03/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/invega-epar-product-information_nl.pdf) (nl) (PDF - 315.72 KB) **First published:** 04/03/2009 **Last updated:** 03/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/invega-epar-product-information_pl.pdf) (pl) (PDF - 307.29 KB) **First published:** 04/03/2009 **Last updated:** 03/12/2026
+- [português Opens in a new window](/pt/documents/product-information/invega-epar-product-information_pt.pdf) (pt) (PDF - 302.7 KB) **First published:** 04/03/2009 **Last updated:** 03/12/2026
+- [română Opens in a new window](/ro/documents/product-information/invega-epar-product-information_ro.pdf) (ro) (PDF - 322.75 KB) **First published:** 04/03/2009 **Last updated:** 03/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/invega-epar-product-information_sk.pdf) (sk) (PDF - 323.43 KB) **First published:** 04/03/2009 **Last updated:** 03/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/invega-epar-product-information_sl.pdf) (sl) (PDF - 286.88 KB) **First published:** 04/03/2009 **Last updated:** 03/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/invega-epar-product-information_fi.pdf) (fi) (PDF - 297.06 KB) **First published:** 04/03/2009 **Last updated:** 03/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/invega-epar-product-information_sv.pdf) (sv) (PDF - 278.16 KB) **First published:** 04/03/2009 **Last updated:** 03/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/invega-epar-product-information_is.pdf) (is) (PDF - 299.47 KB) **First published:** 04/03/2009 **Last updated:** 03/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/invega-epar-product-information_no.pdf) (no) (PDF - 283.68 KB) **First published:** 04/03/2009 **Last updated:** 03/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**N/0000388581
+
+02/12/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** . Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available languages' to access the language you need.
 
 Product information documents contain:
 
@@ -713,314 +205,54 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Invega : EPAR - All Authorised presentations
-
-English (EN) (56.96 KB - PDF)
-
-**First published:** 04/03/2009
-
-**Last updated:** 12/07/2024
-
-[View](/en/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-134)
-
-български (BG) (33.39 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/bg/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (31.57 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/es/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (38.78 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/cs/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (50.74 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/da/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (72.91 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/de/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_de.pdf)
-
-eesti keel (ET) (30.66 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/et/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (41.18 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/el/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (55.07 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/fr/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (28.9 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/hr/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_hr.pdf)
-
-íslenska (IS) (55.77 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/is/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_is.pdf)
-
-italiano (IT) (36.12 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/it/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_it.pdf)
-
-latviešu valoda (LV) (55.14 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/lv/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių kalba (LT) (30.95 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/lt/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (56.2 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/hu/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (66.18 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/mt/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (58.47 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/nl/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_nl.pdf)
-
-norsk (NO) (56.25 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/no/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_no.pdf)
-
-polski (PL) (64.83 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/pl/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (38.65 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/pt/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (54.13 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/ro/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (54.66 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/sk/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (51.79 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/sl/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_sl.pdf)
-
-Suomi (FI) (49.59 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/fi/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (54.92 KB - PDF)
-
-**First published:**
-
-04/03/2009
-
-**Last updated:**
-
-12/07/2024
-
-[View](/sv/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_sv.pdf)
+##### Invega : EPAR - All Authorised presentations
+
+[English Opens in a new window](/en/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_en.pdf) (en) (PDF - 56.96 KB)
+
+**First published:** 04/03/2009 **Last updated:** 12/07/2024
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 33.39 KB) **First published:** 04/03/2009 **Last updated:** 12/07/2024
+- [español Opens in a new window](/es/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_es.pdf) (es) (PDF - 31.57 KB) **First published:** 04/03/2009 **Last updated:** 12/07/2024
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 38.78 KB) **First published:** 04/03/2009 **Last updated:** 12/07/2024
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_da.pdf) (da) (PDF - 50.74 KB) **First published:** 04/03/2009 **Last updated:** 12/07/2024
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_de.pdf) (de) (PDF - 72.91 KB) **First published:** 04/03/2009 **Last updated:** 12/07/2024
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_et.pdf) (et) (PDF - 30.66 KB) **First published:** 04/03/2009 **Last updated:** 12/07/2024
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_el.pdf) (el) (PDF - 41.18 KB) **First published:** 04/03/2009 **Last updated:** 12/07/2024
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 55.07 KB) **First published:** 04/03/2009 **Last updated:** 12/07/2024
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 28.9 KB) **First published:** 04/03/2009 **Last updated:** 12/07/2024
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_it.pdf) (it) (PDF - 36.12 KB) **First published:** 04/03/2009 **Last updated:** 12/07/2024
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 55.14 KB) **First published:** 04/03/2009 **Last updated:** 12/07/2024
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 30.95 KB) **First published:** 04/03/2009 **Last updated:** 12/07/2024
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 56.2 KB) **First published:** 04/03/2009 **Last updated:** 12/07/2024
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 66.18 KB) **First published:** 04/03/2009 **Last updated:** 12/07/2024
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 58.47 KB) **First published:** 04/03/2009 **Last updated:** 12/07/2024
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 64.83 KB) **First published:** 04/03/2009 **Last updated:** 12/07/2024
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 38.65 KB) **First published:** 04/03/2009 **Last updated:** 12/07/2024
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 54.13 KB) **First published:** 04/03/2009 **Last updated:** 12/07/2024
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 54.66 KB) **First published:** 04/03/2009 **Last updated:** 12/07/2024
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 51.79 KB) **First published:** 04/03/2009 **Last updated:** 12/07/2024
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 49.59 KB) **First published:** 04/03/2009 **Last updated:** 12/07/2024
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 54.92 KB) **First published:** 04/03/2009 **Last updated:** 12/07/2024
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_is.pdf) (is) (PDF - 55.77 KB) **First published:** 04/03/2009 **Last updated:** 12/07/2024
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/invega-epar-all-authorised-presentations_no.pdf) (no) (PDF - 56.25 KB) **First published:** 04/03/2009 **Last updated:** 12/07/2024
+
+Available translations: (24)
 
 ## Product details
 
-Name of medicine Invega Active substance paliperidone International non-proprietary name (INN) or common name paliperidone Therapeutic area (MeSH)
-
-- Schizophrenia
-- Psychotic Disorders
-
-Anatomical therapeutic chemical (ATC) code N05AX13
+- **Name of medicine**
+    - Invega
+- **Active substance**
+    - paliperidone
+- **International non-proprietary name (INN) or common name**
+    - paliperidone
+- **Therapeutic area (MeSH)**
+    -   - Schizophrenia
+        - Psychotic Disorders
+- **Anatomical therapeutic chemical (ATC) code**
+    - N05AX13
 
 ### Pharmacotherapeutic group
 
@@ -1034,13 +266,16 @@ Invega is indicated for the treatment of schizoaffective disorder in adults.
 
 ## Authorisation details
 
-EMA product number EMEA/H/C/000746 Marketing authorisation holder
-
-Janssen-Cilag International NV
-
-Turnhoutseweg, 30
-
-Marketing authorisation issued 24/06/2007 Revision 19
+- **EMA product number**
+    - EMEA/H/C/000746
+- **Marketing authorisation holder**
+    - Janssen-Cilag International NV Turnhoutseweg, 30  
+    B-2340 Beerse  
+    Belgium
+- **Marketing authorisation issued**
+    - 24/06/2007
+- **Revision**
+    - 20
 
 ## Assessment history
 
@@ -1048,169 +283,133 @@ Expand section
 
 Collapse section
 
-## Changes since initial authorisation of medicine
+### Changes since initial authorisation of medicine
 
-Invega : EPAR - Procedural steps taken and scientific information after authorisation
+##### Invega : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (205.51 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/invega-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 142.27 KB)
 
-**First published:** 21/12/2009
+**First published:** 03/12/2026
 
-**Last updated:** 12/07/2024
+##### Invega : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-[View](/en/documents/procedural-steps-after/invega-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+[English Opens in a new window](/en/documents/procedural-steps-after/invega-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 205.51 KB)
 
-Invega-H-C-746-II-0043 : EPAR - Assessment Report - Variation
+**First published:** 21/12/2009 **Last updated:** 03/12/2026
 
-Adopted
-
-Reference Number: EMA/CHMP/213560/2015
-
-English (EN) (3.98 MB - PDF)
-
-**First published:** 16/07/2015
-
-**Last updated:** 16/07/2015
-
-[View](/en/documents/variation-report/invega-h-c-746-ii-0043-epar-assessment-report-variation_en.pdf)
-
-CHMP post-authorisation summary of positive opinion for Invega
+##### Invega-H-C-746-II-0043 : EPAR - Assessment Report - Variation
 
 Adopted
 
-Reference Number: EMA/CHMP/245423/2015
+**Reference number:**EMA/CHMP/213560/2015
 
-English (EN) (66.96 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/invega-h-c-746-ii-0043-epar-assessment-report-variation_en.pdf) (en) (PDF - 3.98 MB)
 
-**First published:** 24/04/2015
+**First published:** 16/07/2015 **Last updated:** 16/07/2015
 
-**Last updated:** 24/04/2015
-
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-invega_en.pdf-0)
-
-Invega : EPAR - Paediatric investigation plan compliance statement
-
-Reference Number: EMA/339030/2014
-
-English (EN) (68.88 KB - PDF)
-
-**First published:** 12/06/2014
-
-**Last updated:** 12/06/2014
-
-[View](/en/documents/pip-compliance/invega-epar-paediatric-investigation-plan-compliance-statement_en.pdf)
-
-Invega-H-C-746-II-0037 : EPAR - Assessment Report - Variation
+##### CHMP post-authorisation summary of positive opinion for Invega
 
 Adopted
 
-Reference Number: EMA/339041/2014
+**Reference number:**EMA/CHMP/245423/2015
 
-English (EN) (4 MB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-invega_en.pdf-0) (en) (PDF - 66.96 KB)
 
-**First published:** 12/06/2014
+**First published:** 24/04/2015 **Last updated:** 24/04/2015
 
-**Last updated:** 12/06/2014
+##### Invega : EPAR - Paediatric investigation plan compliance statement
 
-[View](/en/documents/variation-report/invega-h-c-746-ii-0037-epar-assessment-report-variation_en.pdf)
+**Reference number:**EMA/339030/2014
 
-CHMP post-authorisation summary of positive opinion for Invega
+[English Opens in a new window](/en/documents/pip-compliance/invega-epar-paediatric-investigation-plan-compliance-statement_en.pdf) (en) (PDF - 68.88 KB)
 
-Adopted
+**First published:** 12/06/2014 **Last updated:** 12/06/2014
 
-Reference Number: EMA/243851/2014
-
-English (EN) (67.26 KB - PDF)
-
-**First published:** 25/04/2014
-
-**Last updated:** 25/04/2014
-
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-invega_en.pdf-1)
-
-Invega-H-C-746-A45-0010 : EPAR - Assessment Report
+##### Invega-H-C-746-II-0037 : EPAR - Assessment Report - Variation
 
 Adopted
 
-Reference Number: EMA/579559/2012
+**Reference number:**EMA/339041/2014
 
-English (EN) (290.56 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/invega-h-c-746-ii-0037-epar-assessment-report-variation_en.pdf) (en) (PDF - 4 MB)
 
-**First published:** 19/09/2012
+**First published:** 12/06/2014 **Last updated:** 12/06/2014
 
-**Last updated:** 19/09/2012
-
-[View](/en/documents/variation-report/invega-h-c-746-a45-0010-epar-assessment-report_en.pdf)
-
-Invega-H-C-746-II-0023: EPAR - Assessment Report - Variation
+##### CHMP post-authorisation summary of positive opinion for Invega
 
 Adopted
 
-Reference Number: EMA/179857/2011
+**Reference number:**EMA/243851/2014
 
-English (EN) (2.52 MB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-invega_en.pdf-1) (en) (PDF - 67.26 KB)
 
-**First published:** 27/05/2011
+**First published:** 25/04/2014 **Last updated:** 25/04/2014
 
-**Last updated:** 27/05/2011
-
-[View](/en/documents/variation-report/invega-h-c-746-ii-0023-epar-assessment-report-variation_en.pdf)
-
-CHMP post-authorisation summary of positive opinion for Invega
+##### Invega-H-C-746-A45-0010 : EPAR - Assessment Report
 
 Adopted
 
-Reference Number: EMA/CHMP/444944/2010
+**Reference number:**EMA/579559/2012
 
-English (EN) (56.65 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/invega-h-c-746-a45-0010-epar-assessment-report_en.pdf) (en) (PDF - 290.56 KB)
 
-**First published:** 01/10/2010
+**First published:** 19/09/2012 **Last updated:** 19/09/2012
 
-**Last updated:** 01/10/2010
+##### Invega-H-C-746-II-0023: EPAR - Assessment Report - Variation
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-invega_en.pdf)
+Adopted
 
-## Initial marketing authorisation documents
+**Reference number:**EMA/179857/2011
 
-Invega : EPAR - Scientific Discussion
+[English Opens in a new window](/en/documents/variation-report/invega-h-c-746-ii-0023-epar-assessment-report-variation_en.pdf) (en) (PDF - 2.52 MB)
 
-English (EN) (1.13 MB - PDF)
+**First published:** 27/05/2011 **Last updated:** 27/05/2011
 
-**First published:** 16/07/2007
+##### CHMP post-authorisation summary of positive opinion for Invega
 
-**Last updated:** 16/07/2007
+Adopted
 
-[View](/en/documents/scientific-discussion/invega-epar-scientific-discussion_en.pdf)
+**Reference number:**EMA/CHMP/444944/2010
 
-Invega : EPAR - Procedural steps taken before authorisation
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-invega_en.pdf) (en) (PDF - 56.65 KB)
 
-English (EN) (21.71 KB - PDF)
+**First published:** 01/10/2010 **Last updated:** 01/10/2010
 
-**First published:** 10/07/2007
+### Initial marketing authorisation documents
 
-**Last updated:** 10/07/2007
+##### Invega : EPAR - Scientific Discussion
 
-[View](/en/documents/procedural-steps/invega-epar-procedural-steps-taken-authorisation_en.pdf)
+[English Opens in a new window](/en/documents/scientific-discussion/invega-epar-scientific-discussion_en.pdf) (en) (PDF - 1.13 MB)
 
-#### News on Invega
+**First published:** 16/07/2007 **Last updated:** 16/07/2007
 
-[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 20-23 April 2015](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-20-23-april-2015) 24/04/2015
+##### Invega : EPAR - Procedural steps taken before authorisation
 
-[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 22-25 April 2014](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-22-25-april-2014) 25/04/2014
+[English Opens in a new window](/en/documents/procedural-steps/invega-epar-procedural-steps-taken-authorisation_en.pdf) (en) (PDF - 21.71 KB)
 
-[Janssen-Cilag International N.V. withdraws its application for an extension of indication for Invega (paliperidone)](/en/news/janssen-cilag-international-nv-withdraws-its-application-extension-indication-invega-paliperidone) 17/12/2008
+**First published:** 10/07/2007 **Last updated:** 10/07/2007
 
-#### More information on Invega
+## News on Invega
+
+[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 20-23 April 2015](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-20-23-april-2015)
+
+24/04/2015
+
+[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 22-25 April 2014](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-22-25-april-2014)
+
+25/04/2014
+
+[Janssen-Cilag International N.V. withdraws its application for an extension of indication for Invega (paliperidone)](/en/news/janssen-cilag-international-nv-withdraws-its-application-extension-indication-invega-paliperidone)
+
+17/12/2008
+
+## More information on Invega
 
 - [Invega - withdrawal of application for variation to marketing authorisation](/en/medicines/human/variation/invega)
 - [EMEA-000014-PIP01-07-M06 - paediatric investigation plan](/en/medicines/human/paediatric-investigation-plans/emea-000014-pip01-07-m06)
 
-#### Topics
+**This page was last updated on**
 
-- [Medicines](https://www.ema.europa.eu/en/search?f%5B0%5D=ema_search_topics%3A61)
-
-**This page was last updated on** 12/07/2024
+03/12/2026
 
 ## Share this page
-
-[Back to top](#main-content)

@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-08-25 14:31:00
+document_datetime: 2026-12-07 11:08:46
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/rezurock.html
 document_name: rezurock.html
 version: success
-processing_time: 0.143639
-conversion_datetime: 2026-09-02 22:30:52.985792
+processing_time: 0.1454505
+conversion_datetime: 2026-12-08 00:03:16.417192
 docling_version:
-  docling-serve: 1.32.0
-  docling-jobkit: 3.5.0
-  docling: 2.124.0
-  docling-core: 2.93.0
-  docling-ibm-models: 4.0.1
-  docling-parse: 7.16.0
+  docling-serve: 1.41.0
+  docling-jobkit: 3.10.0
+  docling: 2.156.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.6.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Rezurock
 
 [RSS](/en/individual-human-medicine.xml/268861)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 belumosudil
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -105,323 +105,93 @@ As for all medicines, data on the use of Rezurock are continuously monitored. Su
 
 Rezurock received a conditional marketing authorisation valid throughout the EU on 24 March 2026.
 
-Rezurock : EPAR - Medicine overview
+##### Rezurock : EPAR - Medicine overview
 
-Reference Number: EMA/72244/2026
+**Reference number:**EMA/72244/2026
 
-English (EN) (157.79 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/en/documents/overview/rezurock-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-974)
-
-български (BG) (157.53 KB - PDF)
+[English Opens in a new window](/en/documents/overview/rezurock-epar-medicine-overview_en.pdf) (en) (PDF - 157.79 KB)
 
 **First published:** 07/04/2026
 
-[View](/bg/documents/overview/rezurock-epar-medicine-overview_bg.pdf)
+Available translations: (22)
 
-español (ES) (140.99 KB - PDF)
+- [български Opens in a new window](/bg/documents/overview/rezurock-epar-medicine-overview_bg.pdf) (bg) (PDF - 157.53 KB) **First published:** 07/04/2026
+- [español Opens in a new window](/es/documents/overview/rezurock-epar-medicine-overview_es.pdf) (es) (PDF - 140.99 KB) **First published:** 07/04/2026
+- [čeština Opens in a new window](/cs/documents/overview/rezurock-epar-medicine-overview_cs.pdf) (cs) (PDF - 158.42 KB) **First published:** 07/04/2026
+- [dansk Opens in a new window](/da/documents/overview/rezurock-epar-medicine-overview_da.pdf) (da) (PDF - 139.57 KB) **First published:** 07/04/2026
+- [Deutsch Opens in a new window](/de/documents/overview/rezurock-epar-medicine-overview_de.pdf) (de) (PDF - 141.99 KB) **First published:** 07/04/2026
+- [eesti Opens in a new window](/et/documents/overview/rezurock-epar-medicine-overview_et.pdf) (et) (PDF - 121.06 KB) **First published:** 07/04/2026
+- [ελληνικά Opens in a new window](/el/documents/overview/rezurock-epar-medicine-overview_el.pdf) (el) (PDF - 157.86 KB) **First published:** 07/04/2026
+- [français Opens in a new window](/fr/documents/overview/rezurock-epar-medicine-overview_fr.pdf) (fr) (PDF - 141.18 KB) **First published:** 07/04/2026
+- [hrvatski Opens in a new window](/hr/documents/overview/rezurock-epar-medicine-overview_hr.pdf) (hr) (PDF - 157.3 KB) **First published:** 07/04/2026
+- [italiano Opens in a new window](/it/documents/overview/rezurock-epar-medicine-overview_it.pdf) (it) (PDF - 140.18 KB) **First published:** 07/04/2026
+- [latviešu Opens in a new window](/lv/documents/overview/rezurock-epar-medicine-overview_lv.pdf) (lv) (PDF - 164.03 KB) **First published:** 07/04/2026
+- [lietuvių Opens in a new window](/lt/documents/overview/rezurock-epar-medicine-overview_lt.pdf) (lt) (PDF - 155.84 KB) **First published:** 07/04/2026
+- [magyar Opens in a new window](/hu/documents/overview/rezurock-epar-medicine-overview_hu.pdf) (hu) (PDF - 156.79 KB) **First published:** 07/04/2026
+- [Malti Opens in a new window](/mt/documents/overview/rezurock-epar-medicine-overview_mt.pdf) (mt) (PDF - 144.68 KB) **First published:** 07/04/2026
+- [Nederlands Opens in a new window](/nl/documents/overview/rezurock-epar-medicine-overview_nl.pdf) (nl) (PDF - 139.65 KB) **First published:** 07/04/2026
+- [polski Opens in a new window](/pl/documents/overview/rezurock-epar-medicine-overview_pl.pdf) (pl) (PDF - 159.7 KB) **First published:** 07/04/2026
+- [português Opens in a new window](/pt/documents/overview/rezurock-epar-medicine-overview_pt.pdf) (pt) (PDF - 139.35 KB) **First published:** 07/04/2026
+- [română Opens in a new window](/ro/documents/overview/rezurock-epar-medicine-overview_ro.pdf) (ro) (PDF - 153.37 KB) **First published:** 07/04/2026
+- [slovenčina Opens in a new window](/sk/documents/overview/rezurock-epar-medicine-overview_sk.pdf) (sk) (PDF - 156.13 KB) **First published:** 07/04/2026
+- [slovenščina Opens in a new window](/sl/documents/overview/rezurock-epar-medicine-overview_sl.pdf) (sl) (PDF - 154.66 KB) **First published:** 07/04/2026
+- [suomi Opens in a new window](/fi/documents/overview/rezurock-epar-medicine-overview_fi.pdf) (fi) (PDF - 136.41 KB) **First published:** 07/04/2026
+- [svenska Opens in a new window](/sv/documents/overview/rezurock-epar-medicine-overview_sv.pdf) (sv) (PDF - 137.96 KB) **First published:** 07/04/2026
 
-**First published:** 07/04/2026
+Available translations: (22)
 
-[View](/es/documents/overview/rezurock-epar-medicine-overview_es.pdf)
+##### Rezurock : EPAR - Risk management plan
 
-čeština (CS) (158.42 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/cs/documents/overview/rezurock-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (139.57 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/da/documents/overview/rezurock-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (141.99 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/de/documents/overview/rezurock-epar-medicine-overview_de.pdf)
-
-eesti (ET) (121.06 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/et/documents/overview/rezurock-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (157.86 KB - PDF)
+[English Opens in a new window](/en/documents/rmp/rezurock-epar-risk-management-plan_en.pdf) (en) (PDF - 735.11 KB)
 
 **First published:** 07/04/2026
-
-[View](/el/documents/overview/rezurock-epar-medicine-overview_el.pdf)
-
-français (FR) (141.18 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/fr/documents/overview/rezurock-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (157.3 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/hr/documents/overview/rezurock-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (140.18 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/it/documents/overview/rezurock-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (164.03 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/lv/documents/overview/rezurock-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (155.84 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/lt/documents/overview/rezurock-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (156.79 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/hu/documents/overview/rezurock-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (144.68 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/mt/documents/overview/rezurock-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (139.65 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/nl/documents/overview/rezurock-epar-medicine-overview_nl.pdf)
-
-polski (PL) (159.7 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/pl/documents/overview/rezurock-epar-medicine-overview_pl.pdf)
-
-português (PT) (139.35 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/pt/documents/overview/rezurock-epar-medicine-overview_pt.pdf)
-
-română (RO) (153.37 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/ro/documents/overview/rezurock-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (156.13 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/sk/documents/overview/rezurock-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (154.66 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/sl/documents/overview/rezurock-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (136.41 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/fi/documents/overview/rezurock-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (137.96 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/sv/documents/overview/rezurock-epar-medicine-overview_sv.pdf)
-
-Rezurock : EPAR - Risk management plan
-
-English (EN) (735.11 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/en/documents/rmp/rezurock-epar-risk-management-plan_en.pdf)
 
 ## Product information
 
-Rezurock : EPAR - Product information
-
-English (EN) (393.49 KB - PDF)
-
-**First published:** 07/04/2026 **Last updated:** 25/08/2026
-
-[View](/en/documents/product-information/rezurock-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-666)
-
-български (BG) (481.12 KB - PDF)
-
-**First published:** 07/04/2026 **Last updated:** 25/08/2026
-
-[View](/bg/documents/product-information/rezurock-epar-product-information_bg.pdf)
-
-español (ES) (244.04 KB - PDF)
-
-**First published:** 07/04/2026 **Last updated:** 25/08/2026
-
-[View](/es/documents/product-information/rezurock-epar-product-information_es.pdf)
-
-čeština (CS) (343.94 KB - PDF)
-
-**First published:** 07/04/2026 **Last updated:** 25/08/2026
-
-[View](/cs/documents/product-information/rezurock-epar-product-information_cs.pdf)
-
-dansk (DA) (414.46 KB - PDF)
-
-**First published:** 07/04/2026 **Last updated:** 25/08/2026
-
-[View](/da/documents/product-information/rezurock-epar-product-information_da.pdf)
-
-Deutsch (DE) (432.25 KB - PDF)
-
-**First published:** 07/04/2026 **Last updated:** 25/08/2026
-
-[View](/de/documents/product-information/rezurock-epar-product-information_de.pdf)
-
-eesti (ET) (229.7 KB - PDF)
-
-**First published:** 07/04/2026 **Last updated:** 25/08/2026
-
-[View](/et/documents/product-information/rezurock-epar-product-information_et.pdf)
-
-ελληνικά (EL) (441.46 KB - PDF)
-
-**First published:** 07/04/2026 **Last updated:** 25/08/2026
-
-[View](/el/documents/product-information/rezurock-epar-product-information_el.pdf)
-
-français (FR) (458.31 KB - PDF)
-
-**First published:** 07/04/2026 **Last updated:** 25/08/2026
-
-[View](/fr/documents/product-information/rezurock-epar-product-information_fr.pdf)
-
-hrvatski (HR) (407.7 KB - PDF)
-
-**First published:** 07/04/2026 **Last updated:** 25/08/2026
-
-[View](/hr/documents/product-information/rezurock-epar-product-information_hr.pdf)
-
-italiano (IT) (411.18 KB - PDF)
-
-**First published:** 07/04/2026 **Last updated:** 25/08/2026
-
-[View](/it/documents/product-information/rezurock-epar-product-information_it.pdf)
-
-latviešu (LV) (300.66 KB - PDF)
-
-**First published:** 07/04/2026 **Last updated:** 25/08/2026
-
-[View](/lv/documents/product-information/rezurock-epar-product-information_lv.pdf)
-
-lietuvių (LT) (314.56 KB - PDF)
-
-**First published:** 07/04/2026 **Last updated:** 25/08/2026
-
-[View](/lt/documents/product-information/rezurock-epar-product-information_lt.pdf)
-
-magyar (HU) (323.99 KB - PDF)
-
-**First published:** 07/04/2026 **Last updated:** 25/08/2026
-
-[View](/hu/documents/product-information/rezurock-epar-product-information_hu.pdf)
-
-Malti (MT) (560.78 KB - PDF)
-
-**First published:** 07/04/2026 **Last updated:** 25/08/2026
-
-[View](/mt/documents/product-information/rezurock-epar-product-information_mt.pdf)
-
-Nederlands (NL) (401.93 KB - PDF)
-
-**First published:** 07/04/2026 **Last updated:** 25/08/2026
-
-[View](/nl/documents/product-information/rezurock-epar-product-information_nl.pdf)
-
-polski (PL) (461.82 KB - PDF)
-
-**First published:** 07/04/2026 **Last updated:** 25/08/2026
-
-[View](/pl/documents/product-information/rezurock-epar-product-information_pl.pdf)
-
-português (PT) (371.65 KB - PDF)
-
-**First published:** 07/04/2026 **Last updated:** 25/08/2026
-
-[View](/pt/documents/product-information/rezurock-epar-product-information_pt.pdf)
-
-română (RO) (408.62 KB - PDF)
-
-**First published:** 07/04/2026 **Last updated:** 25/08/2026
-
-[View](/ro/documents/product-information/rezurock-epar-product-information_ro.pdf)
-
-slovenčina (SK) (383.31 KB - PDF)
-
-**First published:** 07/04/2026 **Last updated:** 25/08/2026
-
-[View](/sk/documents/product-information/rezurock-epar-product-information_sk.pdf)
-
-slovenščina (SL) (384.25 KB - PDF)
-
-**First published:** 07/04/2026 **Last updated:** 25/08/2026
-
-[View](/sl/documents/product-information/rezurock-epar-product-information_sl.pdf)
-
-suomi (FI) (387.96 KB - PDF)
-
-**First published:** 07/04/2026 **Last updated:** 25/08/2026
-
-[View](/fi/documents/product-information/rezurock-epar-product-information_fi.pdf)
-
-svenska (SV) (397.67 KB - PDF)
-
-**First published:** 07/04/2026 **Last updated:** 25/08/2026
-
-[View](/sv/documents/product-information/rezurock-epar-product-information_sv.pdf)
-
-Íslenska (IS) (368.86 KB - PDF)
-
-**First published:** 07/04/2026 **Last updated:** 25/08/2026
-
-[View](/is/documents/product-information/rezurock-epar-product-information_is.pdf)
-
-norsk (NO) (408.3 KB - PDF)
-
-**First published:** 07/04/2026 **Last updated:** 25/08/2026
-
-[View](/no/documents/product-information/rezurock-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000351057
-
-24/08/2026
+##### Rezurock : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/rezurock-epar-product-information_en.pdf) (en) (PDF - 330.73 KB)
+
+**First published:** 07/04/2026 **Last updated:** 30/11/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/rezurock-epar-product-information_bg.pdf) (bg) (PDF - 545.38 KB) **First published:** 07/04/2026 **Last updated:** 30/11/2026
+- [español Opens in a new window](/es/documents/product-information/rezurock-epar-product-information_es.pdf) (es) (PDF - 455.9 KB) **First published:** 07/04/2026 **Last updated:** 30/11/2026
+- [čeština Opens in a new window](/cs/documents/product-information/rezurock-epar-product-information_cs.pdf) (cs) (PDF - 553.84 KB) **First published:** 07/04/2026 **Last updated:** 30/11/2026
+- [dansk Opens in a new window](/da/documents/product-information/rezurock-epar-product-information_da.pdf) (da) (PDF - 470.99 KB) **First published:** 07/04/2026 **Last updated:** 30/11/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/rezurock-epar-product-information_de.pdf) (de) (PDF - 423.94 KB) **First published:** 07/04/2026 **Last updated:** 30/11/2026
+- [eesti Opens in a new window](/et/documents/product-information/rezurock-epar-product-information_et.pdf) (et) (PDF - 337.45 KB) **First published:** 07/04/2026 **Last updated:** 30/11/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/rezurock-epar-product-information_el.pdf) (el) (PDF - 485.74 KB) **First published:** 07/04/2026 **Last updated:** 30/11/2026
+- [français Opens in a new window](/fr/documents/product-information/rezurock-epar-product-information_fr.pdf) (fr) (PDF - 539.52 KB) **First published:** 07/04/2026 **Last updated:** 30/11/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/rezurock-epar-product-information_hr.pdf) (hr) (PDF - 454.59 KB) **First published:** 07/04/2026 **Last updated:** 30/11/2026
+- [italiano Opens in a new window](/it/documents/product-information/rezurock-epar-product-information_it.pdf) (it) (PDF - 393.93 KB) **First published:** 07/04/2026 **Last updated:** 30/11/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/rezurock-epar-product-information_lv.pdf) (lv) (PDF - 402.8 KB) **First published:** 07/04/2026 **Last updated:** 30/11/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/rezurock-epar-product-information_lt.pdf) (lt) (PDF - 417.65 KB) **First published:** 07/04/2026 **Last updated:** 30/11/2026
+- [magyar Opens in a new window](/hu/documents/product-information/rezurock-epar-product-information_hu.pdf) (hu) (PDF - 340.09 KB) **First published:** 07/04/2026 **Last updated:** 30/11/2026
+- [Malti Opens in a new window](/mt/documents/product-information/rezurock-epar-product-information_mt.pdf) (mt) (PDF - 596.17 KB) **First published:** 07/04/2026 **Last updated:** 30/11/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/rezurock-epar-product-information_nl.pdf) (nl) (PDF - 455.69 KB) **First published:** 07/04/2026 **Last updated:** 30/11/2026
+- [polski Opens in a new window](/pl/documents/product-information/rezurock-epar-product-information_pl.pdf) (pl) (PDF - 517.53 KB) **First published:** 07/04/2026 **Last updated:** 30/11/2026
+- [português Opens in a new window](/pt/documents/product-information/rezurock-epar-product-information_pt.pdf) (pt) (PDF - 486.23 KB) **First published:** 07/04/2026 **Last updated:** 30/11/2026
+- [română Opens in a new window](/ro/documents/product-information/rezurock-epar-product-information_ro.pdf) (ro) (PDF - 442.09 KB) **First published:** 07/04/2026 **Last updated:** 30/11/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/rezurock-epar-product-information_sk.pdf) (sk) (PDF - 502.53 KB) **First published:** 07/04/2026 **Last updated:** 30/11/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/rezurock-epar-product-information_sl.pdf) (sl) (PDF - 439.39 KB) **First published:** 07/04/2026 **Last updated:** 30/11/2026
+- [suomi Opens in a new window](/fi/documents/product-information/rezurock-epar-product-information_fi.pdf) (fi) (PDF - 505.46 KB) **First published:** 07/04/2026 **Last updated:** 30/11/2026
+- [svenska Opens in a new window](/sv/documents/product-information/rezurock-epar-product-information_sv.pdf) (sv) (PDF - 503.28 KB) **First published:** 07/04/2026 **Last updated:** 30/11/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/rezurock-epar-product-information_is.pdf) (is) (PDF - 513.8 KB) **First published:** 07/04/2026 **Last updated:** 30/11/2026
+- [norsk Opens in a new window](/no/documents/product-information/rezurock-epar-product-information_no.pdf) (no) (PDF - 429.22 KB) **First published:** 07/04/2026 **Last updated:** 30/11/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000371586
+
+19/11/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
+This medicine's product information is available in all **official EU languages**.  
 Select 'available languages' to access the language you need.
 
 Product information documents contain:
@@ -432,159 +202,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Rezurock : EPAR - All authorised presentations
+##### Rezurock : EPAR - All authorised presentations
 
-English (EN) (49.46 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/en/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-151)
-
-български (BG) (56.77 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_en.pdf) (en) (PDF - 49.46 KB)
 
 **First published:** 07/04/2026
 
-[View](/bg/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (48.07 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/es/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (41.7 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/cs/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (39.41 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/da/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (40.8 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/de/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (18.49 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/et/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (62.07 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/el/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (40.46 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/fr/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (99.97 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/hr/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (40.46 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/it/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (40.04 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/lv/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (40.16 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/lt/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (49.82 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/hu/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (73.25 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/mt/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (40.57 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/nl/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (50.93 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/pl/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (57.8 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/pt/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (48.05 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/ro/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (46.34 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/sk/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (42.97 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/sl/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (46.12 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/fi/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (40.12 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/sv/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (53.45 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/is/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (41.03 KB - PDF)
-
-**First published:** 07/04/2026
-
-[View](/no/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 56.77 KB) **First published:** 07/04/2026
+- [español Opens in a new window](/es/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_es.pdf) (es) (PDF - 48.07 KB) **First published:** 07/04/2026
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 41.7 KB) **First published:** 07/04/2026
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_da.pdf) (da) (PDF - 39.41 KB) **First published:** 07/04/2026
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_de.pdf) (de) (PDF - 40.8 KB) **First published:** 07/04/2026
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_et.pdf) (et) (PDF - 18.49 KB) **First published:** 07/04/2026
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_el.pdf) (el) (PDF - 62.07 KB) **First published:** 07/04/2026
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 40.46 KB) **First published:** 07/04/2026
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 99.97 KB) **First published:** 07/04/2026
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_it.pdf) (it) (PDF - 40.46 KB) **First published:** 07/04/2026
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 40.04 KB) **First published:** 07/04/2026
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 40.16 KB) **First published:** 07/04/2026
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 49.82 KB) **First published:** 07/04/2026
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 73.25 KB) **First published:** 07/04/2026
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 40.57 KB) **First published:** 07/04/2026
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 50.93 KB) **First published:** 07/04/2026
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 57.8 KB) **First published:** 07/04/2026
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 48.05 KB) **First published:** 07/04/2026
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 46.34 KB) **First published:** 07/04/2026
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 42.97 KB) **First published:** 07/04/2026
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 46.12 KB) **First published:** 07/04/2026
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 40.12 KB) **First published:** 07/04/2026
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_is.pdf) (is) (PDF - 53.45 KB) **First published:** 07/04/2026
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/rezurock-epar-all-authorised-presentations_no.pdf) (no) (PDF - 41.03 KB) **First published:** 07/04/2026
+
+Available translations: (24)
 
 ## Product details
 
@@ -612,19 +263,21 @@ Rezurock is indicated for the treatment of adults and paediatric patients (12 ye
 - **EMA product number**
     - EMEA/H/C/006421
 - **Additional monitoring**
-    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821) .
+    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
 - **Conditional approval**
-    - This medicine received a conditional marketing authorisation. This was granted in the interest of public health because the medicine addresses an unmet medical need and the benefit of immediate availability outweighs the risk from less comprehensive data than normally required. For more information, see [Conditional marketing authorisation](/node/68774) .
+    - This medicine received a conditional marketing authorisation. This was granted in the interest of public health because the medicine addresses an unmet medical need and the benefit of immediate availability outweighs the risk from less comprehensive data than normally required. For more information, see [Conditional marketing authorisation](/node/68774).
 - **Orphan**
-    - This medicine was designated an orphan medicine. This means that it was developed for use against a rare, life-threatening or chronically debilitating condition or, for economic reasons, it would be unlikely to have been developed without incentives. For more information, see [Orphan designation](/node/69983) .
+    - This medicine was designated an orphan medicine. This means that it was developed for use against a rare, life-threatening or chronically debilitating condition or, for economic reasons, it would be unlikely to have been developed without incentives. For more information, see [Orphan designation](/node/69983).
 - **Marketing authorisation holder**
-    - Sanofi Winthrop Industrie 82 Avenue Raspail  94250 Gentilly  FRANCE
+    - Sanofi Winthrop Industrie 82 Avenue Raspail  
+    94250 Gentilly  
+    FRANCE
 - **Opinion adopted**
     - 29/01/2026
 - **Marketing authorisation issued**
     - 24/03/2026
 - **Revision**
-    - 1
+    - 2
 
 ## Assessment history
 
@@ -634,35 +287,43 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Rezurock : EPAR - Procedural steps taken and scientific information after authorisation
+##### Rezurock : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (140.31 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/rezurock-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 154.65 KB)
 
-**First published:** 25/08/2026
-
-[View](/en/documents/procedural-steps-after/rezurock-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+**First published:** 25/08/2026 **Last updated:** 30/11/2026
 
 ### Initial marketing authorisation documents
 
-Rezurock : EPAR - Public assessment report
+##### Rezurock : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/CHMP/3277/2026
+Adopted
 
-English (EN) (7.78 MB - PDF)
+**Reference number:**EMA/CHMP/3277/2026
+
+[English Opens in a new window](/en/documents/assessment-report/rezurock-epar-public-assessment-report_en.pdf) (en) (PDF - 7.78 MB)
 
 **First published:** 17/04/2026
 
-[View](/en/documents/assessment-report/rezurock-epar-public-assessment-report_en.pdf)
+##### Rezurock : Orphan maintenance assessment report (initial authorisation)
 
-Rezurock : Orphan maintenance assessment report (initial authorisation)
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-2884809
+**Reference number:**EMADOC-1700519818-2884809
 
-English (EN) (382.62 KB - PDF)
+[English Opens in a new window](/en/documents/orphan-maintenance-report/rezurock-orphan-maintenance-assessment-report-initial-authorisation_en.pdf) (en) (PDF - 382.62 KB)
 
 **First published:** 07/04/2026
 
-[View](/en/documents/orphan-maintenance-report/rezurock-orphan-maintenance-assessment-report-initial-authorisation_en.pdf)
+##### CHMP summary of positive opinion for Rezurock
+
+Adopted
+
+**Reference number:**EMA/CHMP/4447/2026
+
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-rezurock_en.pdf) (en) (PDF - 157.88 KB)
+
+**First published:** 30/01/2026
 
 ## News on Rezurock
 
@@ -684,25 +345,23 @@ English (EN) (382.62 KB - PDF)
 
 ## More information on Rezurock
 
-Questions and answers on the approval of the marketing authorisation for Rezurock (belumosudil)
+##### Questions and answers on the approval of the marketing authorisation for Rezurock (belumosudil)
 
-Reference Number: EMEA/H/C/006421
+**Reference number:**EMEA/H/C/006421
 
-English (EN) (122.36 KB - PDF)
+[English Opens in a new window](/en/documents/medicine-qa/questions-answers-approval-marketing-authorisation-rezurock-belumosudil_en.pdf) (en) (PDF - 122.36 KB)
 
 **First published:** 30/01/2026
 
-[View](/en/documents/medicine-qa/questions-answers-approval-marketing-authorisation-rezurock-belumosudil_en.pdf)
+##### Questions and answers on the refusal of the marketing authorisation for Rezurock (belumosudil)
 
-Questions and answers on the refusal of the marketing authorisation for Rezurock (belumosudil)
+Adopted
 
-Adopted Reference Number: EMA/335553/2025
+**Reference number:**EMA/335553/2025
 
-English (EN) (109.64 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/questions-answers-refusal-marketing-authorisation-rezurock-belumosudil_en.pdf) (en) (PDF - 109.64 KB)
 
 **First published:** 17/10/2025 **Last updated:** 14/11/2025
-
-[View](/en/documents/smop-initial/questions-answers-refusal-marketing-authorisation-rezurock-belumosudil_en.pdf)
 
 ## More information on Rezurock
 
@@ -710,6 +369,6 @@ English (EN) (109.64 KB - PDF)
 
 **This page was last updated on**
 
-25/08/2026
+30/11/2026
 
 ## Share this page

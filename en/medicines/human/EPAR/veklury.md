@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-01-06 11:22:00
+document_datetime: 2026-12-07 10:46:31
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/veklury.html
 document_name: veklury.html
 version: success
-processing_time: 0.1356938
-conversion_datetime: 2026-01-10 11:40:37.543863
+processing_time: 0.3683153
+conversion_datetime: 2026-12-08 00:06:45.037318
 docling_version:
-  docling-serve: 1.9.0
-  docling-jobkit: 1.8.1
-  docling: 2.67.0
-  docling-core: 2.58.0
-  docling-ibm-models: 3.10.3
-  docling-parse: 4.7.2
+  docling-serve: 1.41.0
+  docling-jobkit: 3.10.0
+  docling: 2.156.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Veklury
 
 [RSS](/en/individual-human-medicine.xml/67344)
 
-##### Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
-remdesivir Medicine Human Authorised
+remdesivir
 
-On Monday, 12 January 2026, between 07:00 and 10:00 CET (Amsterdam time), this website will be unavailable due to scheduled maintenance.
+MedicineHumanAuthorised
 
 Page contents
 
@@ -40,7 +40,6 @@ Page contents
 - [News on Veklury](#news-on)
 - [External links](#external-links-912)
 - [More information on Veklury](#related-medicines)
-- [Topics](#topics)
 
 - Rolling review
 - Application under evaluation
@@ -60,7 +59,7 @@ Expand section
 
 Collapse section
 
-## How is Veklury used?
+### How is Veklury used?
 
 Veklury can only be obtained with a prescription and its use is limited to healthcare facilities in which patients can be monitored closely.
 
@@ -68,11 +67,11 @@ Veklury is given as an infusion (drip) into a vein once a day. In patients with 
 
 For more information about using Veklury, see the package leaflet or contact your doctor or pharmacist.
 
-## How does Veklury work?
+### How does Veklury work?
 
 The active substance in Veklury, remdesivir, is an inhibitor of viral RNA polymerase. It interferes with the production of viral RNA (genetic material), preventing SARS-CoV-2, the virus that causes COVID-19, from multiplying inside cells. This can help the body to overcome the virus infection and may help patients get better faster.
 
-## What benefits of Veklury have been shown in studies?
+### What benefits of Veklury have been shown in studies?
 
 A main study involving 1,063 hospitalised patients with COVID-19 (120 with mild to moderate disease and 943 with severe disease) showed that Veklury can speed up the recovery time in some patients, allowing them to spend less time in hospital or on treatment.
 
@@ -84,19 +83,19 @@ A second study evaluated the effect of Veklury in 584 non-hospitalised patients 
 
 A third study involving 58 children from birth to less than 18 years of age who were hospitalised with COVID-19, showed that Veklury behaves in a similar way in children and adults. Although the level of Veklury and its breakdown products in children were moderately increased compared to those seen in adults, treatment with Veklury was well tolerated and did not result in any new safety concerns in children. The study did not compare Veklury with other medicines or placebo.
 
-## What are the risks associated with Veklury?
+### What are the risks associated with Veklury?
 
 For the full list of side effects and restrictions of Veklury, see the package leaflet.
 
 The most common side effect with Veklury in healthy volunteers (which may affect more than 1 in 10 people) is raised blood levels of liver enzymes (a sign of liver problems). The most common side effects in patients with COVID-19 is nausea (feeling sick), which may affect up to 1 in 10 people.
 
-## Why is Veklury authorised in the EU?
+### Why is Veklury authorised in the EU?
 
 Veklury showed a clinically meaningful effect on time to recovery in adult and adolescent COVID-19 patients with pneumonia requiring supplemental oxygen, while being well tolerated with mild side effects. Veklury was also effective in preventing hospitalisation in adult and adolescent patients who did not need supplemental oxygen and who were at high risk of developing severe COVID-19. Veklury was shown to be absorbed, modified and removed from the body in a similar way in children, as it is in adults; side effects observed in children were also shown to be comparable to those seen in adults. It was therefore considered that Veklury has the same effect in children as it does in adults. The European Medicines Agency therefore decided that Veklury's benefits are greater than its risks and that it can be authorised for use in the EU.
 
 Veklury was originally given 'conditional approval' because there was more evidence to come about the medicine. As the company supplied the additional information, which confirmed the medicine's activity against different variants of SARS-CoV-2, the authorisation was switched from conditional to standard approval.
 
-## What measures are being taken to ensure the safe and effective use of Veklury?
+### What measures are being taken to ensure the safe and effective use of Veklury?
 
 Recommendations and precautions to be followed by healthcare professionals and patients for the safe and effective use of Veklury have been included in the summary of product characteristics and the package leaflet.
 
@@ -104,607 +103,98 @@ A risk management plan for Veklury is also in place, which details important inf
 
 As for all medicines, data on the use of Veklury are continuously monitored. Side effects reported with Veklury are carefully evaluated and any necessary action taken to protect patients.
 
-## Other information about Veklury
+### Other information about Veklury
 
 Veklury received a conditional marketing authorisation valid throughout the EU on 3 July 2020. This was switched to a standard marketing authorisation on 8 August 2022.
 
-Veklury : EPAR - Medicine overview
-
-Reference Number: EMA/154484/2025
-
-English (EN) (146.9 KB - PDF)
-
-**First published:** 06/07/2020
-
-**Last updated:** 26/06/2025
-
-[View](/en/documents/overview/veklury-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-46)
-
-български (BG) (162.88 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-26/06/2025
-
-[View](/bg/documents/overview/veklury-epar-medicine-overview_bg.pdf)
-
-español (ES) (138.55 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-26/06/2025
-
-[View](/es/documents/overview/veklury-epar-medicine-overview_es.pdf)
-
-čeština (CS) (162.57 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-26/06/2025
-
-[View](/cs/documents/overview/veklury-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (136.44 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-26/06/2025
-
-[View](/da/documents/overview/veklury-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (96.87 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-26/06/2025
-
-[View](/de/documents/overview/veklury-epar-medicine-overview_de.pdf)
-
-eesti keel (ET) (134.51 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-26/06/2025
-
-[View](/et/documents/overview/veklury-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (161.17 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-26/06/2025
-
-[View](/el/documents/overview/veklury-epar-medicine-overview_el.pdf)
-
-français (FR) (139.56 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-26/06/2025
-
-[View](/fr/documents/overview/veklury-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (161.59 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-26/06/2025
-
-[View](/hr/documents/overview/veklury-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (136.34 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-26/06/2025
-
-[View](/it/documents/overview/veklury-epar-medicine-overview_it.pdf)
-
-latviešu valoda (LV) (176.13 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-26/06/2025
-
-[View](/lv/documents/overview/veklury-epar-medicine-overview_lv.pdf)
-
-lietuvių kalba (LT) (161.54 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-26/06/2025
-
-[View](/lt/documents/overview/veklury-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (163.34 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-26/06/2025
-
-[View](/hu/documents/overview/veklury-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (165.38 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-26/06/2025
-
-[View](/mt/documents/overview/veklury-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (136.86 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-26/06/2025
-
-[View](/nl/documents/overview/veklury-epar-medicine-overview_nl.pdf)
-
-polski (PL) (165.86 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-26/06/2025
-
-[View](/pl/documents/overview/veklury-epar-medicine-overview_pl.pdf)
-
-português (PT) (138.46 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-26/06/2025
-
-[View](/pt/documents/overview/veklury-epar-medicine-overview_pt.pdf)
-
-română (RO) (160.82 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-26/06/2025
-
-[View](/ro/documents/overview/veklury-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (162.42 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-26/06/2025
-
-[View](/sk/documents/overview/veklury-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (159.93 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-26/06/2025
-
-[View](/sl/documents/overview/veklury-epar-medicine-overview_sl.pdf)
-
-Suomi (FI) (134.03 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-26/06/2025
-
-[View](/fi/documents/overview/veklury-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (135.83 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-26/06/2025
-
-[View](/sv/documents/overview/veklury-epar-medicine-overview_sv.pdf)
-
-Veklury : EPAR - Risk management plan
-
-English (EN) (1.08 MB - PDF)
-
-**First published:** 22/07/2020
-
-**Last updated:** 26/06/2025
-
-[View](/en/documents/rmp/veklury-epar-risk-management-plan_en.pdf)
+##### Veklury : EPAR - Medicine overview
+
+**Reference number:**EMA/154484/2025
+
+[English Opens in a new window](/en/documents/overview/veklury-epar-medicine-overview_en.pdf) (en) (PDF - 146.9 KB)
+
+**First published:** 06/07/2020 **Last updated:** 26/06/2025
+
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/veklury-epar-medicine-overview_bg.pdf) (bg) (PDF - 162.88 KB) **First published:** 06/07/2020 **Last updated:** 26/06/2025
+- [español Opens in a new window](/es/documents/overview/veklury-epar-medicine-overview_es.pdf) (es) (PDF - 138.55 KB) **First published:** 06/07/2020 **Last updated:** 26/06/2025
+- [čeština Opens in a new window](/cs/documents/overview/veklury-epar-medicine-overview_cs.pdf) (cs) (PDF - 162.57 KB) **First published:** 06/07/2020 **Last updated:** 26/06/2025
+- [dansk Opens in a new window](/da/documents/overview/veklury-epar-medicine-overview_da.pdf) (da) (PDF - 136.44 KB) **First published:** 06/07/2020 **Last updated:** 26/06/2025
+- [Deutsch Opens in a new window](/de/documents/overview/veklury-epar-medicine-overview_de.pdf) (de) (PDF - 96.87 KB) **First published:** 06/07/2020 **Last updated:** 26/06/2025
+- [eesti Opens in a new window](/et/documents/overview/veklury-epar-medicine-overview_et.pdf) (et) (PDF - 134.51 KB) **First published:** 06/07/2020 **Last updated:** 26/06/2025
+- [ελληνικά Opens in a new window](/el/documents/overview/veklury-epar-medicine-overview_el.pdf) (el) (PDF - 161.17 KB) **First published:** 06/07/2020 **Last updated:** 26/06/2025
+- [français Opens in a new window](/fr/documents/overview/veklury-epar-medicine-overview_fr.pdf) (fr) (PDF - 139.56 KB) **First published:** 06/07/2020 **Last updated:** 26/06/2025
+- [hrvatski Opens in a new window](/hr/documents/overview/veklury-epar-medicine-overview_hr.pdf) (hr) (PDF - 161.59 KB) **First published:** 06/07/2020 **Last updated:** 26/06/2025
+- [italiano Opens in a new window](/it/documents/overview/veklury-epar-medicine-overview_it.pdf) (it) (PDF - 136.34 KB) **First published:** 06/07/2020 **Last updated:** 26/06/2025
+- [latviešu Opens in a new window](/lv/documents/overview/veklury-epar-medicine-overview_lv.pdf) (lv) (PDF - 176.13 KB) **First published:** 06/07/2020 **Last updated:** 26/06/2025
+- [lietuvių Opens in a new window](/lt/documents/overview/veklury-epar-medicine-overview_lt.pdf) (lt) (PDF - 161.54 KB) **First published:** 06/07/2020 **Last updated:** 26/06/2025
+- [magyar Opens in a new window](/hu/documents/overview/veklury-epar-medicine-overview_hu.pdf) (hu) (PDF - 163.34 KB) **First published:** 06/07/2020 **Last updated:** 26/06/2025
+- [Malti Opens in a new window](/mt/documents/overview/veklury-epar-medicine-overview_mt.pdf) (mt) (PDF - 165.38 KB) **First published:** 06/07/2020 **Last updated:** 26/06/2025
+- [Nederlands Opens in a new window](/nl/documents/overview/veklury-epar-medicine-overview_nl.pdf) (nl) (PDF - 136.86 KB) **First published:** 06/07/2020 **Last updated:** 26/06/2025
+- [polski Opens in a new window](/pl/documents/overview/veklury-epar-medicine-overview_pl.pdf) (pl) (PDF - 165.86 KB) **First published:** 06/07/2020 **Last updated:** 26/06/2025
+- [português Opens in a new window](/pt/documents/overview/veklury-epar-medicine-overview_pt.pdf) (pt) (PDF - 138.46 KB) **First published:** 06/07/2020 **Last updated:** 26/06/2025
+- [română Opens in a new window](/ro/documents/overview/veklury-epar-medicine-overview_ro.pdf) (ro) (PDF - 160.82 KB) **First published:** 06/07/2020 **Last updated:** 26/06/2025
+- [slovenčina Opens in a new window](/sk/documents/overview/veklury-epar-medicine-overview_sk.pdf) (sk) (PDF - 162.42 KB) **First published:** 06/07/2020 **Last updated:** 26/06/2025
+- [slovenščina Opens in a new window](/sl/documents/overview/veklury-epar-medicine-overview_sl.pdf) (sl) (PDF - 159.93 KB) **First published:** 06/07/2020 **Last updated:** 26/06/2025
+- [suomi Opens in a new window](/fi/documents/overview/veklury-epar-medicine-overview_fi.pdf) (fi) (PDF - 134.03 KB) **First published:** 06/07/2020 **Last updated:** 26/06/2025
+- [svenska Opens in a new window](/sv/documents/overview/veklury-epar-medicine-overview_sv.pdf) (sv) (PDF - 135.83 KB) **First published:** 06/07/2020 **Last updated:** 26/06/2025
+
+Available translations: (22)
+
+##### Veklury : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/veklury-epar-risk-management-plan_en.pdf) (en) (PDF - 1.08 MB)
+
+**First published:** 22/07/2020 **Last updated:** 26/06/2025
 
 ## Product information
 
-Veklury : EPAR - Product information
-
-English (EN) (425.22 KB - PDF)
-
-**First published:** 18/07/2020
-
-**Last updated:** 06/01/2026
-
-[View](/en/documents/product-information/veklury-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-190)
-
-български (BG) (603.2 KB - PDF)
-
-**First published:**
-
-18/07/2020
-
-**Last updated:**
-
-06/01/2026
-
-[View](/bg/documents/product-information/veklury-epar-product-information_bg.pdf)
-
-español (ES) (630.24 KB - PDF)
-
-**First published:**
-
-18/07/2020
-
-**Last updated:**
-
-06/01/2026
-
-[View](/es/documents/product-information/veklury-epar-product-information_es.pdf)
-
-čeština (CS) (609.25 KB - PDF)
-
-**First published:**
-
-18/07/2020
-
-**Last updated:**
-
-06/01/2026
-
-[View](/cs/documents/product-information/veklury-epar-product-information_cs.pdf)
-
-dansk (DA) (602.58 KB - PDF)
-
-**First published:**
-
-18/07/2020
-
-**Last updated:**
-
-06/01/2026
-
-[View](/da/documents/product-information/veklury-epar-product-information_da.pdf)
-
-Deutsch (DE) (640.97 KB - PDF)
-
-**First published:**
-
-18/07/2020
-
-**Last updated:**
-
-06/01/2026
-
-[View](/de/documents/product-information/veklury-epar-product-information_de.pdf)
-
-eesti keel (ET) (565.21 KB - PDF)
-
-**First published:**
-
-18/07/2020
-
-**Last updated:**
-
-06/01/2026
-
-[View](/et/documents/product-information/veklury-epar-product-information_et.pdf)
-
-ελληνικά (EL) (702.01 KB - PDF)
-
-**First published:**
-
-18/07/2020
-
-**Last updated:**
-
-06/01/2026
-
-[View](/el/documents/product-information/veklury-epar-product-information_el.pdf)
-
-français (FR) (601.73 KB - PDF)
-
-**First published:**
-
-18/07/2020
-
-**Last updated:**
-
-06/01/2026
-
-[View](/fr/documents/product-information/veklury-epar-product-information_fr.pdf)
-
-hrvatski (HR) (618.69 KB - PDF)
-
-**First published:**
-
-18/07/2020
-
-**Last updated:**
-
-06/01/2026
-
-[View](/hr/documents/product-information/veklury-epar-product-information_hr.pdf)
-
-íslenska (IS) (576.03 KB - PDF)
-
-**First published:**
-
-18/07/2020
-
-**Last updated:**
-
-06/01/2026
-
-[View](/is/documents/product-information/veklury-epar-product-information_is.pdf)
-
-italiano (IT) (624.51 KB - PDF)
-
-**First published:**
-
-18/07/2020
-
-**Last updated:**
-
-06/01/2026
-
-[View](/it/documents/product-information/veklury-epar-product-information_it.pdf)
-
-latviešu valoda (LV) (642.03 KB - PDF)
-
-**First published:**
-
-18/07/2020
-
-**Last updated:**
-
-06/01/2026
-
-[View](/lv/documents/product-information/veklury-epar-product-information_lv.pdf)
-
-lietuvių kalba (LT) (649.11 KB - PDF)
-
-**First published:**
-
-18/07/2020
-
-**Last updated:**
-
-06/01/2026
-
-[View](/lt/documents/product-information/veklury-epar-product-information_lt.pdf)
-
-magyar (HU) (694.31 KB - PDF)
-
-**First published:**
-
-18/07/2020
-
-**Last updated:**
-
-06/01/2026
-
-[View](/hu/documents/product-information/veklury-epar-product-information_hu.pdf)
-
-Malti (MT) (698.25 KB - PDF)
-
-**First published:**
-
-18/07/2020
-
-**Last updated:**
-
-06/01/2026
-
-[View](/mt/documents/product-information/veklury-epar-product-information_mt.pdf)
-
-Nederlands (NL) (600.06 KB - PDF)
-
-**First published:**
-
-18/07/2020
-
-**Last updated:**
-
-06/01/2026
-
-[View](/nl/documents/product-information/veklury-epar-product-information_nl.pdf)
-
-norsk (NO) (597.12 KB - PDF)
-
-**First published:**
-
-18/07/2020
-
-**Last updated:**
-
-06/01/2026
-
-[View](/no/documents/product-information/veklury-epar-product-information_no.pdf)
-
-polski (PL) (642.02 KB - PDF)
-
-**First published:**
-
-18/07/2020
-
-**Last updated:**
-
-06/01/2026
-
-[View](/pl/documents/product-information/veklury-epar-product-information_pl.pdf)
-
-português (PT) (603.49 KB - PDF)
-
-**First published:**
-
-18/07/2020
-
-**Last updated:**
-
-06/01/2026
-
-[View](/pt/documents/product-information/veklury-epar-product-information_pt.pdf)
-
-română (RO) (662.7 KB - PDF)
-
-**First published:**
-
-18/07/2020
-
-**Last updated:**
-
-06/01/2026
-
-[View](/ro/documents/product-information/veklury-epar-product-information_ro.pdf)
-
-slovenčina (SK) (667.68 KB - PDF)
-
-**First published:**
-
-18/07/2020
-
-**Last updated:**
-
-06/01/2026
-
-[View](/sk/documents/product-information/veklury-epar-product-information_sk.pdf)
-
-slovenščina (SL) (659.22 KB - PDF)
-
-**First published:**
-
-18/07/2020
-
-**Last updated:**
-
-06/01/2026
-
-[View](/sl/documents/product-information/veklury-epar-product-information_sl.pdf)
-
-Suomi (FI) (612.34 KB - PDF)
-
-**First published:**
-
-18/07/2020
-
-**Last updated:**
-
-06/01/2026
-
-[View](/fi/documents/product-information/veklury-epar-product-information_fi.pdf)
-
-svenska (SV) (624.77 KB - PDF)
-
-**First published:**
-
-18/07/2020
-
-**Last updated:**
-
-06/01/2026
-
-[View](/sv/documents/product-information/veklury-epar-product-information_sv.pdf)
-
-**Latest procedure affecting product information:** VR/0000314055 22/12/2025
+##### Veklury : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/veklury-epar-product-information_en.pdf) (en) (PDF - 508.27 KB)
+
+**First published:** 18/07/2020 **Last updated:** 01/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/veklury-epar-product-information_bg.pdf) (bg) (PDF - 540.6 KB) **First published:** 18/07/2020 **Last updated:** 30/11/2026
+- [español Opens in a new window](/es/documents/product-information/veklury-epar-product-information_es.pdf) (es) (PDF - 542.69 KB) **First published:** 18/07/2020 **Last updated:** 06/01/2026
+- [čeština Opens in a new window](/cs/documents/product-information/veklury-epar-product-information_cs.pdf) (cs) (PDF - 550.69 KB) **First published:** 18/07/2020 **Last updated:** 06/01/2026
+- [dansk Opens in a new window](/da/documents/product-information/veklury-epar-product-information_da.pdf) (da) (PDF - 516.91 KB) **First published:** 18/07/2020 **Last updated:** 06/01/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/veklury-epar-product-information_de.pdf) (de) (PDF - 550.1 KB) **First published:** 18/07/2020 **Last updated:** 06/01/2026
+- [eesti Opens in a new window](/et/documents/product-information/veklury-epar-product-information_et.pdf) (et) (PDF - 555.97 KB) **First published:** 18/07/2020 **Last updated:** 06/01/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/veklury-epar-product-information_el.pdf) (el) (PDF - 592.56 KB) **First published:** 18/07/2020 **Last updated:** 06/01/2026
+- [français Opens in a new window](/fr/documents/product-information/veklury-epar-product-information_fr.pdf) (fr) (PDF - 639.48 KB) **First published:** 18/07/2020 **Last updated:** 06/01/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/veklury-epar-product-information_hr.pdf) (hr) (PDF - 645 KB) **First published:** 18/07/2020 **Last updated:** 30/11/2026
+- [italiano Opens in a new window](/it/documents/product-information/veklury-epar-product-information_it.pdf) (it) (PDF - 610.03 KB) **First published:** 18/07/2020 **Last updated:** 30/11/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/veklury-epar-product-information_lv.pdf) (lv) (PDF - 620.08 KB) **First published:** 18/07/2020 **Last updated:** 30/11/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/veklury-epar-product-information_lt.pdf) (lt) (PDF - 591.21 KB) **First published:** 18/07/2020 **Last updated:** 30/11/2026
+- [magyar Opens in a new window](/hu/documents/product-information/veklury-epar-product-information_hu.pdf) (hu) (PDF - 643.66 KB) **First published:** 18/07/2020 **Last updated:** 30/11/2026
+- [Malti Opens in a new window](/mt/documents/product-information/veklury-epar-product-information_mt.pdf) (mt) (PDF - 660.28 KB) **First published:** 18/07/2020 **Last updated:** 30/11/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/veklury-epar-product-information_nl.pdf) (nl) (PDF - 589.53 KB) **First published:** 18/07/2020 **Last updated:** 30/11/2026
+- [polski Opens in a new window](/pl/documents/product-information/veklury-epar-product-information_pl.pdf) (pl) (PDF - 623.22 KB) **First published:** 18/07/2020 **Last updated:** 30/11/2026
+- [português Opens in a new window](/pt/documents/product-information/veklury-epar-product-information_pt.pdf) (pt) (PDF - 617.83 KB) **First published:** 18/07/2020 **Last updated:** 30/11/2026
+- [română Opens in a new window](/ro/documents/product-information/veklury-epar-product-information_ro.pdf) (ro) (PDF - 626.48 KB) **First published:** 18/07/2020 **Last updated:** 30/11/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/veklury-epar-product-information_sk.pdf) (sk) (PDF - 702.43 KB) **First published:** 18/07/2020 **Last updated:** 30/11/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/veklury-epar-product-information_sl.pdf) (sl) (PDF - 620.35 KB) **First published:** 18/07/2020 **Last updated:** 30/11/2026
+- [suomi Opens in a new window](/fi/documents/product-information/veklury-epar-product-information_fi.pdf) (fi) (PDF - 593.29 KB) **First published:** 18/07/2020 **Last updated:** 06/01/2026
+- [svenska Opens in a new window](/sv/documents/product-information/veklury-epar-product-information_sv.pdf) (sv) (PDF - 620.92 KB) **First published:** 18/07/2020 **Last updated:** 30/11/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/veklury-epar-product-information_is.pdf) (is) (PDF - 579.96 KB) **First published:** 18/07/2020 **Last updated:** 30/11/2026
+- [norsk Opens in a new window](/no/documents/product-information/veklury-epar-product-information_no.pdf) (no) (PDF - 568.12 KB) **First published:** 18/07/2020 **Last updated:** 30/11/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000379366
+
+01/12/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** . Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available languages' to access the language you need.
 
 Product information documents contain:
 
@@ -714,309 +204,53 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Veklury : EPAR - All authorised presentations
-
-English (EN) (57.75 KB - PDF)
-
-**First published:** 06/07/2020
-
-**Last updated:** 08/07/2021
-
-[View](/en/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-90)
-
-български (BG) (61.38 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-08/07/2021
-
-[View](/bg/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (53.5 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-08/07/2021
-
-[View](/es/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (60.62 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-08/07/2021
-
-[View](/cs/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (43.08 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-08/07/2021
-
-[View](/da/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (55.86 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-08/07/2021
-
-[View](/de/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_de.pdf)
-
-eesti keel (ET) (52.93 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-08/07/2021
-
-[View](/et/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (47.81 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-08/07/2021
-
-[View](/el/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (53.41 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-08/07/2021
-
-[View](/fr/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (58.17 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-08/07/2021
-
-[View](/hr/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_hr.pdf)
-
-íslenska (IS) (52.8 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-08/07/2021
-
-[View](/is/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_is.pdf)
-
-italiano (IT) (53.31 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-08/07/2021
-
-[View](/it/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_it.pdf)
-
-latviešu valoda (LV) (69.68 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-08/07/2021
-
-[View](/lv/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių kalba (LT) (70.37 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-08/07/2021
-
-[View](/lt/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (62.78 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-08/07/2021
-
-[View](/hu/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (64.62 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-08/07/2021
-
-[View](/mt/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (54.42 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-08/07/2021
-
-[View](/nl/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_nl.pdf)
-
-norsk (NO) (54.76 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-08/07/2021
-
-[View](/no/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_no.pdf)
-
-polski (PL) (72.55 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-08/07/2021
-
-[View](/pl/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (54.58 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-08/07/2021
-
-[View](/pt/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (61.41 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-08/07/2021
-
-[View](/ro/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (62.4 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-08/07/2021
-
-[View](/sk/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (61.59 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-08/07/2021
-
-[View](/sl/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_sl.pdf)
-
-Suomi (FI) (52.86 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-08/07/2021
-
-[View](/fi/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (45.86 KB - PDF)
-
-**First published:**
-
-06/07/2020
-
-**Last updated:**
-
-08/07/2021
-
-[View](/sv/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_sv.pdf)
+##### Veklury : EPAR - All authorised presentations
+
+[English Opens in a new window](/en/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_en.pdf) (en) (PDF - 57.75 KB)
+
+**First published:** 06/07/2020 **Last updated:** 08/07/2021
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 61.38 KB) **First published:** 06/07/2020 **Last updated:** 08/07/2021
+- [español Opens in a new window](/es/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_es.pdf) (es) (PDF - 53.5 KB) **First published:** 06/07/2020 **Last updated:** 08/07/2021
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 60.62 KB) **First published:** 06/07/2020 **Last updated:** 08/07/2021
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_da.pdf) (da) (PDF - 43.08 KB) **First published:** 06/07/2020 **Last updated:** 08/07/2021
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_de.pdf) (de) (PDF - 55.86 KB) **First published:** 06/07/2020 **Last updated:** 08/07/2021
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_et.pdf) (et) (PDF - 52.93 KB) **First published:** 06/07/2020 **Last updated:** 08/07/2021
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_el.pdf) (el) (PDF - 47.81 KB) **First published:** 06/07/2020 **Last updated:** 08/07/2021
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 53.41 KB) **First published:** 06/07/2020 **Last updated:** 08/07/2021
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 58.17 KB) **First published:** 06/07/2020 **Last updated:** 08/07/2021
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_it.pdf) (it) (PDF - 53.31 KB) **First published:** 06/07/2020 **Last updated:** 08/07/2021
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 69.68 KB) **First published:** 06/07/2020 **Last updated:** 08/07/2021
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 70.37 KB) **First published:** 06/07/2020 **Last updated:** 08/07/2021
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 62.78 KB) **First published:** 06/07/2020 **Last updated:** 08/07/2021
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 64.62 KB) **First published:** 06/07/2020 **Last updated:** 08/07/2021
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 54.42 KB) **First published:** 06/07/2020 **Last updated:** 08/07/2021
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 72.55 KB) **First published:** 06/07/2020 **Last updated:** 08/07/2021
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 54.58 KB) **First published:** 06/07/2020 **Last updated:** 08/07/2021
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 61.41 KB) **First published:** 06/07/2020 **Last updated:** 08/07/2021
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 62.4 KB) **First published:** 06/07/2020 **Last updated:** 08/07/2021
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 61.59 KB) **First published:** 06/07/2020 **Last updated:** 08/07/2021
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 52.86 KB) **First published:** 06/07/2020 **Last updated:** 08/07/2021
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 45.86 KB) **First published:** 06/07/2020 **Last updated:** 08/07/2021
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_is.pdf) (is) (PDF - 52.8 KB) **First published:** 06/07/2020 **Last updated:** 08/07/2021
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/veklury-epar-all-authorised-presentations_no.pdf) (no) (PDF - 54.76 KB) **First published:** 06/07/2020 **Last updated:** 08/07/2021
+
+Available translations: (24)
 
 ## Product details
 
-Name of medicine Veklury Active substance remdesivir International non-proprietary name (INN) or common name remdesivir Therapeutic area (MeSH) COVID-19 virus infection Anatomical therapeutic chemical (ATC) code J05AB16
+- **Name of medicine**
+    - Veklury
+- **Active substance**
+    - remdesivir
+- **International non-proprietary name (INN) or common name**
+    - remdesivir
+- **Therapeutic area (MeSH)**
+    - COVID-19 virus infection
+- **Anatomical therapeutic chemical (ATC) code**
+    - J05AB16
 
 ### Pharmacotherapeutic group
 
@@ -1031,13 +265,20 @@ Veklury is indicated for the treatment of coronavirus disease 2019 (COVID 19) in
 
 ## Authorisation details
 
-EMA product number EMEA/H/C/005622 Marketing authorisation holder
-
-Gilead Sciences Ireland UC
-
-IDA Business &amp; Technology Park
-
-Opinion adopted 25/06/2020 Marketing authorisation issued 03/07/2020 Revision 31
+- **EMA product number**
+    - EMEA/H/C/005622
+- **Marketing authorisation holder**
+    - Gilead Sciences Ireland UC IDA Business &amp; Technology Park  
+    Carrigtohill  
+    County Cork  
+    T45 DP77  
+    Ireland
+- **Opinion adopted**
+    - 25/06/2020
+- **Marketing authorisation issued**
+    - 03/07/2020
+- **Revision**
+    - 32
 
 ## Assessment history
 
@@ -1045,214 +286,197 @@ Expand section
 
 Collapse section
 
-## Changes since initial authorisation of medicine
+### Changes since initial authorisation of medicine
 
-Veklury : EPAR - Procedural steps taken and scientific information after authorisation
+##### Veklury : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (159.58 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/veklury-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 142.47 KB)
 
-**First published:** 04/06/2025
+**First published:** 04/06/2025 **Last updated:** 01/12/2026
 
-**Last updated:** 06/01/2026
+##### Veklury : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-[View](/en/documents/procedural-steps-after/veklury-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+[English Opens in a new window](/en/documents/procedural-steps-after/veklury-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 329.66 KB)
 
-Veklury : EPAR - Procedural steps taken and scientific information after authorisation (archive)
+**First published:** 30/11/2020 **Last updated:** 26/06/2025
 
-English (EN) (329.66 KB - PDF)
-
-**First published:** 30/11/2020
-
-**Last updated:** 26/06/2025
-
-[View](/en/documents/procedural-steps-after/veklury-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
-
-Veklury-H-C-005622-II-0053-G : EPAR - Assessment report - Variation
+##### Veklury-H-C-005622-II-0053-G : EPAR - Assessment report - Variation
 
 Adopted
 
-Reference Number: EMA/150907/2025
+**Reference number:**EMA/150907/2025
 
-English (EN) (2.79 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/veklury-h-c-005622-ii-0053-g-epar-assessment-report-variation_en.pdf) (en) (PDF - 2.79 MB)
 
 **First published:** 26/06/2025
 
-[View](/en/documents/variation-report/veklury-h-c-005622-ii-0053-g-epar-assessment-report-variation_en.pdf)
-
-CHMP post-authorisation summary of positive opinion for Veklury (II-53-G)
+##### CHMP post-authorisation summary of positive opinion for Veklury (II-53-G)
 
 Adopted
 
-Reference Number: EMA/CHMP/118124/2025
+**Reference number:**EMA/CHMP/118124/2025
 
-English (EN) (137.67 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-veklury-ii-53-g_en.pdf) (en) (PDF - 137.67 KB)
 
-**First published:** 25/04/2025
+**First published:** 25/04/2025 **Last updated:** 28/04/2025
 
-**Last updated:** 28/04/2025
-
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-veklury-ii-53-g_en.pdf)
-
-Veklury-H-C-5622-II-0035-G : EPAR - Assessment report - Variation
+##### Veklury-H-C-5622-II-0035-G : EPAR - Assessment report - Variation
 
 Adopted
 
-Reference Number: EMA/789715/2022
+**Reference number:**EMA/789715/2022
 
-English (EN) (5.41 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/veklury-h-c-5622-ii-0035-g-epar-assessment-report-variation_en.pdf) (en) (PDF - 5.41 MB)
 
 **First published:** 03/10/2022
 
-[View](/en/documents/variation-report/veklury-h-c-5622-ii-0035-g-epar-assessment-report-variation_en.pdf)
-
-CHMP post-authorisation summary of positive opinion for Veklury (II-35-G)
+##### CHMP post-authorisation summary of positive opinion for Veklury (II-35-G)
 
 Adopted
 
-Reference Number: EMA/CHMP/722554/2022
+**Reference number:**EMA/CHMP/722554/2022
 
-English (EN) (129.8 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-veklury-ii-35-g_en.pdf) (en) (PDF - 129.8 KB)
 
 **First published:** 16/09/2022
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-veklury-ii-35-g_en.pdf)
-
-Veklury-H-C-PSUSA-00010840-202111: EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+##### Veklury-H-C-PSUSA-00010840-202111: EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
 Adopted
 
-Reference Number: EMA/666352/2022
+**Reference number:**EMA/666352/2022
 
-English (EN) (143.6 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/veklury-h-c-psusa-00010840-202111-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 143.6 KB)
 
 **First published:** 28/07/2022
 
-[View](/en/documents/scientific-conclusion/veklury-h-c-psusa-00010840-202111-epar-scientific-conclusions-and-grounds-variation-terms-marketing-authorisation_en.pdf)
-
-Veklury-H-C-5622-II-0016 : EPAR - Assessment report - Variation
+##### Veklury-H-C-5622-II-0016 : EPAR - Assessment report - Variation
 
 Adopted
 
-Reference Number: EMA/2138/2022
+**Reference number:**EMA/2138/2022
 
-English (EN) (5.7 MB - PDF)
+[English Opens in a new window](/en/documents/scientific-discussion-variation/veklury-h-c-5622-ii-0016-epar-assessment-report-variation_en.pdf) (en) (PDF - 5.7 MB)
 
 **First published:** 05/01/2022
 
-[View](/en/documents/scientific-discussion-variation/veklury-h-c-5622-ii-0016-epar-assessment-report-variation_en.pdf)
-
-CHMP post-authorisation summary of positive opinion for Veklury (II-16)
+##### CHMP post-authorisation summary of positive opinion for Veklury (II-16)
 
 Adopted
 
-Reference Number: EMA/CHMP/727702/2021
+**Reference number:**EMA/CHMP/727702/2021
 
-English (EN) (133.09 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-veklury-ii-16_en.pdf) (en) (PDF - 133.09 KB)
 
 **First published:** 17/12/2021
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-veklury-ii-16_en.pdf)
+##### Veklury-H-C-PSUSA-00010840-202011: EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Veklury-H-C-PSUSA-00010840-202011: EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/471470/2021
 
-Reference Number: EMA/471470/2021
-
-English (EN) (149.02 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/veklury-h-c-psusa-00010840-202011-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 149.02 KB)
 
 **First published:** 21/09/2021
 
-[View](/en/documents/scientific-conclusion/veklury-h-c-psusa-00010840-202011-epar-scientific-conclusions-and-grounds-variation-terms-marketing-authorisation_en.pdf)
-
-Veklury-H-C-5622-II-0012 : EPAR - Assessment report - Variation
+##### Veklury-H-C-5622-II-0012 : EPAR - Assessment report - Variation
 
 Adopted
 
-Reference Number: EMA/691378/2020
+**Reference number:**EMA/691378/2020
 
-English (EN) (3 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/veklury-h-c-5622-ii-0012-epar-assessment-report-variation_en.pdf) (en) (PDF - 3 MB)
 
 **First published:** 22/12/2020
 
-[View](/en/documents/variation-report/veklury-h-c-5622-ii-0012-epar-assessment-report-variation_en.pdf)
-
-CHMP post-authorisation summary of positive opinion for Veklury (II-12)
+##### CHMP post-authorisation summary of positive opinion for Veklury (II-12)
 
 Adopted
 
-Reference Number: EMA/669235/2020
+**Reference number:**EMA/669235/2020
 
-English (EN) (132.15 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-veklury-ii-12_en.pdf) (en) (PDF - 132.15 KB)
 
 **First published:** 11/12/2020
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-veklury-ii-12_en.pdf)
+### Initial marketing authorisation documents
 
-## Initial marketing authorisation documents
-
-Veklury : EPAR - Public assessment report
+##### Veklury : EPAR - Public assessment report
 
 Adopted
 
-Reference Number: EMA/357513/2020
+**Reference number:**EMA/357513/2020
 
-English (EN) (5.29 MB - PDF)
+[English Opens in a new window](/en/documents/assessment-report/veklury-epar-public-assessment-report_en.pdf) (en) (PDF - 5.29 MB)
 
 **First published:** 06/07/2020
 
-[View](/en/documents/assessment-report/veklury-epar-public-assessment-report_en.pdf)
-
-CHMP summary of positive opinion for Veklury
+##### CHMP summary of positive opinion for Veklury
 
 Adopted
 
-Reference Number: EMA/CHMP/311506/2020
+**Reference number:**EMA/CHMP/311506/2020
 
-English (EN) (130.94 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-veklury_en.pdf) (en) (PDF - 130.94 KB)
 
 **First published:** 25/06/2020
 
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-veklury_en.pdf)
+## News on Veklury
 
-#### News on Veklury
+[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 22-25 April 2025](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-22-25-april-2025)
 
-[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 22-25 April 2025](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-22-25-april-2025) 25/04/2025
+25/04/2025
 
-[ETF warns that monoclonal antibodies may not be effective against emerging strains of SARS-CoV-2](/en/news/etf-warns-monoclonal-antibodies-may-not-be-effective-against-emerging-strains-sars-cov-2) 09/12/2022
+[ETF warns that monoclonal antibodies may not be effective against emerging strains of SARS-CoV-2](/en/news/etf-warns-monoclonal-antibodies-may-not-be-effective-against-emerging-strains-sars-cov-2)
 
-[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 12-15 September 2022](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-12-15-september-2022) 16/09/2022
+09/12/2022
 
-[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 13-16 December 2021](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-13-16-december-2021) 17/12/2021
+[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 12-15 September 2022](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-12-15-september-2022)
 
-[EMA starts evaluating use of Veklury in COVID-19 patients not requiring supplemental oxygen](/en/news/ema-starts-evaluating-use-veklury-covid-19-patients-not-requiring-supplemental-oxygen) 23/02/2021
+16/09/2022
 
-[Meeting highlights from the Pharmacovigilance Risk Assessment Committee (PRAC) 8-11 February 2021](/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-8-11-february-2021) 12/02/2021
+[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 13-16 December 2021](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-13-16-december-2021)
 
-[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 7-10 December 2020](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2020) 11/12/2020
+17/12/2021
 
-[Update on remdesivir - EMA will evaluate new data from Solidarity trial](/en/news/update-remdesivir-ema-will-evaluate-new-data-solidarity-trial) 20/11/2020
+[EMA starts evaluating use of Veklury in COVID-19 patients not requiring supplemental oxygen](/en/news/ema-starts-evaluating-use-veklury-covid-19-patients-not-requiring-supplemental-oxygen)
 
-[Meeting highlights from the Pharmacovigilance Risk Assessment Committee (PRAC) 28 September - 1 October 2020](/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-28-september-1-october-2020) 02/10/2020
+23/02/2021
 
-[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 22-25 June 2020](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-22-25-june-2020) 26/06/2020
+[Meeting highlights from the Pharmacovigilance Risk Assessment Committee (PRAC) 8-11 February 2021](/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-8-11-february-2021)
 
-[First COVID-19 treatment recommended for EU authorisation](/en/news/first-covid-19-treatment-recommended-eu-authorisation) 25/06/2020
+12/02/2021
 
-#### External links
+[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 7-10 December 2020](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2020)
+
+11/12/2020
+
+[Update on remdesivir - EMA will evaluate new data from Solidarity trial](/en/news/update-remdesivir-ema-will-evaluate-new-data-solidarity-trial)
+
+20/11/2020
+
+[Meeting highlights from the Pharmacovigilance Risk Assessment Committee (PRAC) 28 September - 1 October 2020](/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-28-september-1-october-2020)
+
+02/10/2020
+
+[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 22-25 June 2020](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-22-25-june-2020)
+
+26/06/2020
+
+[First COVID-19 treatment recommended for EU authorisation](/en/news/first-covid-19-treatment-recommended-eu-authorisation)
+
+25/06/2020
+
+## External links
 
 - [Clinical data](https://clinicaldata.ema.europa.eu/web/cdp/home) (login required)
 
-#### More information on Veklury
+## More information on Veklury
 
 - [EMEA-002826-PIP01-20-M04 - paediatric investigation plan](/en/medicines/human/paediatric-investigation-plans/emea-002826-pip01-20-m04)
 - [COVID-19 International Drug Pregnancy Registry (COVID-PR) - post-authorisation study](https://catalogues.ema.europa.eu/study/49846)
 
-#### Topics
+**This page was last updated on**
 
-- [COVID-19](https://www.ema.europa.eu/en/search?f%5B0%5D=ema_search_topics%3A61132)
-- [Medicines](https://www.ema.europa.eu/en/search?f%5B0%5D=ema_search_topics%3A61)
-
-**This page was last updated on** 06/01/2026
+01/12/2026
 
 ## Share this page
-
-[Back to top](#main-content)

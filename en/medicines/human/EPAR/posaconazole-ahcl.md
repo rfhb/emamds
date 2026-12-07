@@ -1,32 +1,32 @@
 ---
-document_datetime: 2025-12-29 14:36:13
+document_datetime: 2026-12-07 11:53:42
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/posaconazole-ahcl.html
 document_name: posaconazole-ahcl.html
 version: success
-processing_time: 0.1159917
-conversion_datetime: 2025-12-30 12:23:36.252956
+processing_time: 0.1387025
+conversion_datetime: 2026-12-08 00:01:06.331851
 docling_version:
-  docling-serve: 1.9.0
-  docling-jobkit: 1.8.0
-  docling: 2.66.0
-  docling-core: 2.57.0
-  docling-ibm-models: 3.10.3
-  docling-parse: 4.7.2
+  docling-serve: 1.41.0
+  docling-jobkit: 3.10.0
+  docling: 2.156.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Posaconazole AHCL
 
 [RSS](/en/individual-human-medicine.xml/67226)
 
-##### Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
-posaconazole Medicine Human Authorised
+posaconazole
 
-On Monday, 12 January 2026, between 07:00 and 10:00 CET (Amsterdam time), this website will be unavailable due to scheduled maintenance.
+MedicineHumanAuthorised
 
 Page contents
 
@@ -38,8 +38,6 @@ Page contents
 - [Authorisation details](#authorisation-details)
 - [Assessment history](#assessment-history)
 - [News on Posaconazole AHCL](#news-on)
-- [More information on Posaconazole AHCL](#more-information-on-posaconazole-ahcl-1565)
-- [Topics](#topics)
 
 - Application under evaluation
 - CHMP opinion
@@ -64,7 +62,7 @@ Expand section
 
 Collapse section
 
-## How is Posaconazole AHCL used?
+### How is Posaconazole AHCL used?
 
 Posaconazole AHCL can only be obtained with a prescription and treatment should be started by a doctor who has experience in managing fungal infections or in treating patients at high risk of invasive fungal infections.
 
@@ -74,539 +72,122 @@ For the treatment of fungal infections, with the exception of thrush, Posaconazo
 
 For more information about using Posaconazole AHCL, see the package leaflet or contact your doctor or pharmacist.
 
-## How does Posaconazole AHCL work?
+### How does Posaconazole AHCL work?
 
 The active substance in Posaconazole AHCL, posaconazole, is an antifungal medicine that belongs to the triazole group. It works by preventing the formation of ergosterol, which is an important part of fungal cell walls. Without ergosterol, the fungus dies or is prevented from spreading. The list of fungi posaconazole is active against can be found in the summary of product characteristics.
 
-## How has Posaconazole AHCL been studied?
+### How has Posaconazole AHCL been studied?
 
 Studies on the benefits and risks of the active substance in the authorised uses have already been carried out with the reference medicine, Noxafil, and do not need to be repeated for Posaconazole AHCL.
 
 As for every medicine, the company provided studies on the quality of Posaconazole AHCL. The company also carried out a study that showed that it is 'bioequivalent' to the reference medicine. Two medicines are bioequivalent when they produce the same levels of the active substance in the body and are therefore expected to have the same effect.
 
-## What are the benefits and risks of Posaconazole AHCL?
+### What are the benefits and risks of Posaconazole AHCL?
 
 Because Posaconazole AHCL is a generic medicine and is bioequivalent to the reference medicine, its benefits and risks are taken as being the same as the reference medicine's.
 
-## Why is Posaconazole AHCL authorised in the EU?
+### Why is Posaconazole AHCL authorised in the EU?
 
 The European Medicines Agency concluded that, in accordance with EU requirements, Posaconazole AHCL has been shown to have comparable quality and to be bioequivalent to Noxafil. Therefore, the Agency's view was that, as for Noxafil, the benefit of Posaconazole AHCL outweighs the identified risk and it can be authorised for use in the EU.
 
-## What measures are being taken to ensure the safe and effective use of Posaconazole AHCL?
+### What measures are being taken to ensure the safe and effective use of Posaconazole AHCL?
 
 Recommendations and precautions to be followed by healthcare professionals and patients for the safe and effective use of Posaconazole AHCL have been included in the summary of product characteristics and the package leaflet.
 
 As for all medicines, data on the use of Posaconazole AHCL are continuously monitored. Side effects reported with Posaconazole AHCL are carefully evaluated and any necessary action taken to protect patients.
 
-## Other information about Posaconazole AHCL
+### Other information about Posaconazole AHCL
 
 Posaconazole AHCL received a marketing authorisation valid throughout the EU on 25 July 2019.
 
-Posaconazole AHCL : EPAR - Medicine overview
+##### Posaconazole AHCL : EPAR - Medicine overview
 
-Reference Number: EMA/323099/2019
+**Reference number:**EMA/323099/2019
 
-English (EN) (203.98 KB - PDF)
+[English Opens in a new window](/en/documents/overview/posaconazole-ahcl-epar-medicine-overview_en.pdf) (en) (PDF - 203.98 KB)
 
 **First published:** 28/08/2019
 
-[View](/en/documents/overview/posaconazole-ahcl-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-746)
-
-български (BG) (168.02 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/bg/documents/overview/posaconazole-ahcl-epar-medicine-overview_bg.pdf)
-
-español (ES) (146.75 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/es/documents/overview/posaconazole-ahcl-epar-medicine-overview_es.pdf)
-
-čeština (CS) (165.74 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/cs/documents/overview/posaconazole-ahcl-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (146.39 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/da/documents/overview/posaconazole-ahcl-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (150.34 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/de/documents/overview/posaconazole-ahcl-epar-medicine-overview_de.pdf)
-
-eesti keel (ET) (144.41 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/et/documents/overview/posaconazole-ahcl-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (177.01 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/el/documents/overview/posaconazole-ahcl-epar-medicine-overview_el.pdf)
-
-français (FR) (147.34 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/fr/documents/overview/posaconazole-ahcl-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (164.33 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/hr/documents/overview/posaconazole-ahcl-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (145.1 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/it/documents/overview/posaconazole-ahcl-epar-medicine-overview_it.pdf)
-
-latviešu valoda (LV) (173.98 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/lv/documents/overview/posaconazole-ahcl-epar-medicine-overview_lv.pdf)
-
-lietuvių kalba (LT) (166.96 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/lt/documents/overview/posaconazole-ahcl-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (167.44 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/hu/documents/overview/posaconazole-ahcl-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (173.73 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/mt/documents/overview/posaconazole-ahcl-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (146.69 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/nl/documents/overview/posaconazole-ahcl-epar-medicine-overview_nl.pdf)
-
-polski (PL) (168.82 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/pl/documents/overview/posaconazole-ahcl-epar-medicine-overview_pl.pdf)
-
-português (PT) (147.05 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/pt/documents/overview/posaconazole-ahcl-epar-medicine-overview_pt.pdf)
-
-română (RO) (164.25 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/ro/documents/overview/posaconazole-ahcl-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (166.32 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/sk/documents/overview/posaconazole-ahcl-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (163.83 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/sl/documents/overview/posaconazole-ahcl-epar-medicine-overview_sl.pdf)
-
-Suomi (FI) (145.55 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/fi/documents/overview/posaconazole-ahcl-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (145.43 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/sv/documents/overview/posaconazole-ahcl-epar-medicine-overview_sv.pdf)
-
-Posaconazole AHCL : EPAR - Risk-management-plan summary
-
-English (EN) (129.89 KB - PDF)
-
-**First published:** 19/08/2022
-
-[View](/en/documents/rmp-summary/posaconazole-ahcl-epar-risk-management-plan-summary_en.pdf)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/posaconazole-ahcl-epar-medicine-overview_bg.pdf) (bg) (PDF - 168.02 KB) **First published:** 28/08/2019
+- [español Opens in a new window](/es/documents/overview/posaconazole-ahcl-epar-medicine-overview_es.pdf) (es) (PDF - 146.75 KB) **First published:** 28/08/2019
+- [čeština Opens in a new window](/cs/documents/overview/posaconazole-ahcl-epar-medicine-overview_cs.pdf) (cs) (PDF - 165.74 KB) **First published:** 28/08/2019
+- [dansk Opens in a new window](/da/documents/overview/posaconazole-ahcl-epar-medicine-overview_da.pdf) (da) (PDF - 146.39 KB) **First published:** 28/08/2019
+- [Deutsch Opens in a new window](/de/documents/overview/posaconazole-ahcl-epar-medicine-overview_de.pdf) (de) (PDF - 150.34 KB) **First published:** 28/08/2019
+- [eesti Opens in a new window](/et/documents/overview/posaconazole-ahcl-epar-medicine-overview_et.pdf) (et) (PDF - 144.41 KB) **First published:** 28/08/2019
+- [ελληνικά Opens in a new window](/el/documents/overview/posaconazole-ahcl-epar-medicine-overview_el.pdf) (el) (PDF - 177.01 KB) **First published:** 28/08/2019
+- [français Opens in a new window](/fr/documents/overview/posaconazole-ahcl-epar-medicine-overview_fr.pdf) (fr) (PDF - 147.34 KB) **First published:** 28/08/2019
+- [hrvatski Opens in a new window](/hr/documents/overview/posaconazole-ahcl-epar-medicine-overview_hr.pdf) (hr) (PDF - 164.33 KB) **First published:** 28/08/2019
+- [italiano Opens in a new window](/it/documents/overview/posaconazole-ahcl-epar-medicine-overview_it.pdf) (it) (PDF - 145.1 KB) **First published:** 28/08/2019
+- [latviešu Opens in a new window](/lv/documents/overview/posaconazole-ahcl-epar-medicine-overview_lv.pdf) (lv) (PDF - 173.98 KB) **First published:** 28/08/2019
+- [lietuvių Opens in a new window](/lt/documents/overview/posaconazole-ahcl-epar-medicine-overview_lt.pdf) (lt) (PDF - 166.96 KB) **First published:** 28/08/2019
+- [magyar Opens in a new window](/hu/documents/overview/posaconazole-ahcl-epar-medicine-overview_hu.pdf) (hu) (PDF - 167.44 KB) **First published:** 28/08/2019
+- [Malti Opens in a new window](/mt/documents/overview/posaconazole-ahcl-epar-medicine-overview_mt.pdf) (mt) (PDF - 173.73 KB) **First published:** 28/08/2019
+- [Nederlands Opens in a new window](/nl/documents/overview/posaconazole-ahcl-epar-medicine-overview_nl.pdf) (nl) (PDF - 146.69 KB) **First published:** 28/08/2019
+- [polski Opens in a new window](/pl/documents/overview/posaconazole-ahcl-epar-medicine-overview_pl.pdf) (pl) (PDF - 168.82 KB) **First published:** 28/08/2019
+- [português Opens in a new window](/pt/documents/overview/posaconazole-ahcl-epar-medicine-overview_pt.pdf) (pt) (PDF - 147.05 KB) **First published:** 28/08/2019
+- [română Opens in a new window](/ro/documents/overview/posaconazole-ahcl-epar-medicine-overview_ro.pdf) (ro) (PDF - 164.25 KB) **First published:** 28/08/2019
+- [slovenčina Opens in a new window](/sk/documents/overview/posaconazole-ahcl-epar-medicine-overview_sk.pdf) (sk) (PDF - 166.32 KB) **First published:** 28/08/2019
+- [slovenščina Opens in a new window](/sl/documents/overview/posaconazole-ahcl-epar-medicine-overview_sl.pdf) (sl) (PDF - 163.83 KB) **First published:** 28/08/2019
+- [suomi Opens in a new window](/fi/documents/overview/posaconazole-ahcl-epar-medicine-overview_fi.pdf) (fi) (PDF - 145.55 KB) **First published:** 28/08/2019
+- [svenska Opens in a new window](/sv/documents/overview/posaconazole-ahcl-epar-medicine-overview_sv.pdf) (sv) (PDF - 145.43 KB) **First published:** 28/08/2019
+
+Available translations: (22)
+
+##### Posaconazole AHCL : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/posaconazole-ahcl-epar-risk-management-plan_en.pdf) (en) (PDF - 610.54 KB)
+
+**First published:** 19/08/2022 **Last updated:** 26/11/2026
 
 ## Product information
 
-Posaconazole AHCL : EPAR - Product information
-
-English (EN) (304.13 KB - PDF)
-
-**First published:** 28/08/2019
-
-**Last updated:** 21/01/2025
-
-[View](/en/documents/product-information/posaconazole-ahcl-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-274)
-
-български (BG) (605.77 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-**Last updated:**
-
-21/01/2025
-
-[View](/bg/documents/product-information/posaconazole-ahcl-epar-product-information_bg.pdf)
-
-español (ES) (510.99 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-**Last updated:**
-
-21/01/2025
-
-[View](/es/documents/product-information/posaconazole-ahcl-epar-product-information_es.pdf)
-
-čeština (CS) (474.67 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-**Last updated:**
-
-21/01/2025
-
-[View](/cs/documents/product-information/posaconazole-ahcl-epar-product-information_cs.pdf)
-
-dansk (DA) (587.39 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-**Last updated:**
-
-21/01/2025
-
-[View](/da/documents/product-information/posaconazole-ahcl-epar-product-information_da.pdf)
-
-Deutsch (DE) (429.58 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-**Last updated:**
-
-21/01/2025
-
-[View](/de/documents/product-information/posaconazole-ahcl-epar-product-information_de.pdf)
-
-eesti keel (ET) (439.08 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-**Last updated:**
-
-21/01/2025
-
-[View](/et/documents/product-information/posaconazole-ahcl-epar-product-information_et.pdf)
-
-ελληνικά (EL) (628.87 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-**Last updated:**
-
-21/01/2025
-
-[View](/el/documents/product-information/posaconazole-ahcl-epar-product-information_el.pdf)
-
-français (FR) (438.67 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-**Last updated:**
-
-21/01/2025
-
-[View](/fr/documents/product-information/posaconazole-ahcl-epar-product-information_fr.pdf)
-
-hrvatski (HR) (580.91 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-**Last updated:**
-
-21/01/2025
-
-[View](/hr/documents/product-information/posaconazole-ahcl-epar-product-information_hr.pdf)
-
-íslenska (IS) (501.56 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-**Last updated:**
-
-21/01/2025
-
-[View](/is/documents/product-information/posaconazole-ahcl-epar-product-information_is.pdf)
-
-italiano (IT) (521.66 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-**Last updated:**
-
-21/01/2025
-
-[View](/it/documents/product-information/posaconazole-ahcl-epar-product-information_it.pdf)
-
-latviešu valoda (LV) (586.46 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-**Last updated:**
-
-21/01/2025
-
-[View](/lv/documents/product-information/posaconazole-ahcl-epar-product-information_lv.pdf)
-
-lietuvių kalba (LT) (543.85 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-**Last updated:**
-
-21/01/2025
-
-[View](/lt/documents/product-information/posaconazole-ahcl-epar-product-information_lt.pdf)
-
-magyar (HU) (503.44 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-**Last updated:**
-
-21/01/2025
-
-[View](/hu/documents/product-information/posaconazole-ahcl-epar-product-information_hu.pdf)
-
-Malti (MT) (718.55 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-**Last updated:**
-
-21/01/2025
-
-[View](/mt/documents/product-information/posaconazole-ahcl-epar-product-information_mt.pdf)
-
-Nederlands (NL) (339.6 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-**Last updated:**
-
-21/01/2025
-
-[View](/nl/documents/product-information/posaconazole-ahcl-epar-product-information_nl.pdf)
-
-norsk (NO) (471.44 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-**Last updated:**
-
-21/01/2025
-
-[View](/no/documents/product-information/posaconazole-ahcl-epar-product-information_no.pdf)
-
-polski (PL) (624.46 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-**Last updated:**
-
-21/01/2025
-
-[View](/pl/documents/product-information/posaconazole-ahcl-epar-product-information_pl.pdf)
-
-português (PT) (483.69 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-**Last updated:**
-
-21/01/2025
-
-[View](/pt/documents/product-information/posaconazole-ahcl-epar-product-information_pt.pdf)
-
-română (RO) (551.91 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-**Last updated:**
-
-21/01/2025
-
-[View](/ro/documents/product-information/posaconazole-ahcl-epar-product-information_ro.pdf)
-
-slovenčina (SK) (609.56 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-**Last updated:**
-
-21/01/2025
-
-[View](/sk/documents/product-information/posaconazole-ahcl-epar-product-information_sk.pdf)
-
-slovenščina (SL) (574.17 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-**Last updated:**
-
-21/01/2025
-
-[View](/sl/documents/product-information/posaconazole-ahcl-epar-product-information_sl.pdf)
-
-Suomi (FI) (401.92 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-**Last updated:**
-
-21/01/2025
-
-[View](/fi/documents/product-information/posaconazole-ahcl-epar-product-information_fi.pdf)
-
-svenska (SV) (526.94 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-**Last updated:**
-
-21/01/2025
-
-[View](/sv/documents/product-information/posaconazole-ahcl-epar-product-information_sv.pdf)
-
-**Latest procedure affecting product information:** VR/0000244236 16/01/2025
+##### Posaconazole AHCL : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/posaconazole-ahcl-epar-product-information_en.pdf) (en) (PDF - 304.13 KB)
+
+**First published:** 28/08/2019 **Last updated:** 21/01/2025
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/posaconazole-ahcl-epar-product-information_bg.pdf) (bg) (PDF - 605.77 KB) **First published:** 28/08/2019 **Last updated:** 21/01/2025
+- [español Opens in a new window](/es/documents/product-information/posaconazole-ahcl-epar-product-information_es.pdf) (es) (PDF - 510.99 KB) **First published:** 28/08/2019 **Last updated:** 21/01/2025
+- [čeština Opens in a new window](/cs/documents/product-information/posaconazole-ahcl-epar-product-information_cs.pdf) (cs) (PDF - 474.67 KB) **First published:** 28/08/2019 **Last updated:** 21/01/2025
+- [dansk Opens in a new window](/da/documents/product-information/posaconazole-ahcl-epar-product-information_da.pdf) (da) (PDF - 587.39 KB) **First published:** 28/08/2019 **Last updated:** 21/01/2025
+- [Deutsch Opens in a new window](/de/documents/product-information/posaconazole-ahcl-epar-product-information_de.pdf) (de) (PDF - 429.58 KB) **First published:** 28/08/2019 **Last updated:** 21/01/2025
+- [eesti Opens in a new window](/et/documents/product-information/posaconazole-ahcl-epar-product-information_et.pdf) (et) (PDF - 439.08 KB) **First published:** 28/08/2019 **Last updated:** 21/01/2025
+- [ελληνικά Opens in a new window](/el/documents/product-information/posaconazole-ahcl-epar-product-information_el.pdf) (el) (PDF - 628.87 KB) **First published:** 28/08/2019 **Last updated:** 21/01/2025
+- [français Opens in a new window](/fr/documents/product-information/posaconazole-ahcl-epar-product-information_fr.pdf) (fr) (PDF - 438.67 KB) **First published:** 28/08/2019 **Last updated:** 21/01/2025
+- [hrvatski Opens in a new window](/hr/documents/product-information/posaconazole-ahcl-epar-product-information_hr.pdf) (hr) (PDF - 580.91 KB) **First published:** 28/08/2019 **Last updated:** 21/01/2025
+- [italiano Opens in a new window](/it/documents/product-information/posaconazole-ahcl-epar-product-information_it.pdf) (it) (PDF - 521.66 KB) **First published:** 28/08/2019 **Last updated:** 21/01/2025
+- [latviešu Opens in a new window](/lv/documents/product-information/posaconazole-ahcl-epar-product-information_lv.pdf) (lv) (PDF - 586.46 KB) **First published:** 28/08/2019 **Last updated:** 21/01/2025
+- [lietuvių Opens in a new window](/lt/documents/product-information/posaconazole-ahcl-epar-product-information_lt.pdf) (lt) (PDF - 543.85 KB) **First published:** 28/08/2019 **Last updated:** 21/01/2025
+- [magyar Opens in a new window](/hu/documents/product-information/posaconazole-ahcl-epar-product-information_hu.pdf) (hu) (PDF - 503.44 KB) **First published:** 28/08/2019 **Last updated:** 21/01/2025
+- [Malti Opens in a new window](/mt/documents/product-information/posaconazole-ahcl-epar-product-information_mt.pdf) (mt) (PDF - 718.55 KB) **First published:** 28/08/2019 **Last updated:** 21/01/2025
+- [Nederlands Opens in a new window](/nl/documents/product-information/posaconazole-ahcl-epar-product-information_nl.pdf) (nl) (PDF - 339.6 KB) **First published:** 28/08/2019 **Last updated:** 21/01/2025
+- [polski Opens in a new window](/pl/documents/product-information/posaconazole-ahcl-epar-product-information_pl.pdf) (pl) (PDF - 624.46 KB) **First published:** 28/08/2019 **Last updated:** 21/01/2025
+- [português Opens in a new window](/pt/documents/product-information/posaconazole-ahcl-epar-product-information_pt.pdf) (pt) (PDF - 483.69 KB) **First published:** 28/08/2019 **Last updated:** 21/01/2025
+- [română Opens in a new window](/ro/documents/product-information/posaconazole-ahcl-epar-product-information_ro.pdf) (ro) (PDF - 551.91 KB) **First published:** 28/08/2019 **Last updated:** 21/01/2025
+- [slovenčina Opens in a new window](/sk/documents/product-information/posaconazole-ahcl-epar-product-information_sk.pdf) (sk) (PDF - 609.56 KB) **First published:** 28/08/2019 **Last updated:** 21/01/2025
+- [slovenščina Opens in a new window](/sl/documents/product-information/posaconazole-ahcl-epar-product-information_sl.pdf) (sl) (PDF - 574.17 KB) **First published:** 28/08/2019 **Last updated:** 21/01/2025
+- [suomi Opens in a new window](/fi/documents/product-information/posaconazole-ahcl-epar-product-information_fi.pdf) (fi) (PDF - 401.92 KB) **First published:** 28/08/2019 **Last updated:** 21/01/2025
+- [svenska Opens in a new window](/sv/documents/product-information/posaconazole-ahcl-epar-product-information_sv.pdf) (sv) (PDF - 526.94 KB) **First published:** 28/08/2019 **Last updated:** 21/01/2025
+- [Íslenska Opens in a new window](/is/documents/product-information/posaconazole-ahcl-epar-product-information_is.pdf) (is) (PDF - 501.56 KB) **First published:** 28/08/2019 **Last updated:** 21/01/2025
+- [norsk Opens in a new window](/no/documents/product-information/posaconazole-ahcl-epar-product-information_no.pdf) (no) (PDF - 471.44 KB) **First published:** 28/08/2019 **Last updated:** 21/01/2025
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000244236
+
+16/01/2025
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** . Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available languages' to access the language you need.
 
 Product information documents contain:
 
@@ -616,211 +197,53 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Posaconazole AHCL : EPAR - All authorised presentations
+##### Posaconazole AHCL : EPAR - All authorised presentations
 
-English (EN) (14.96 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_en.pdf) (en) (PDF - 14.96 KB)
 
 **First published:** 28/08/2019
 
-[View](/en/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-890)
-
-български (BG) (36.52 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/bg/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (21.13 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/es/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (28.37 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/cs/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (14.79 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/da/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (16.83 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/de/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_de.pdf)
-
-eesti keel (ET) (14.82 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/et/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (34.79 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/el/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (16.89 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/fr/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (31.24 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/hr/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_hr.pdf)
-
-íslenska (IS) (14.84 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/is/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_is.pdf)
-
-italiano (IT) (32.16 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/it/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_it.pdf)
-
-latviešu valoda (LV) (33.53 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/lv/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių kalba (LT) (24.35 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/lt/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (34.34 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/hu/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (31.98 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/mt/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (16.82 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/nl/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_nl.pdf)
-
-norsk (NO) (16.83 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/no/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_no.pdf)
-
-polski (PL) (23.76 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/pl/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (16.81 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/pt/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (31.41 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/ro/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (30.16 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/sk/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (29.7 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/sl/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_sl.pdf)
-
-Suomi (FI) (14.8 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/fi/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (16.78 KB - PDF)
-
-**First published:**
-
-28/08/2019
-
-[View](/sv/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_sv.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 36.52 KB) **First published:** 28/08/2019
+- [español Opens in a new window](/es/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_es.pdf) (es) (PDF - 21.13 KB) **First published:** 28/08/2019
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 28.37 KB) **First published:** 28/08/2019
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_da.pdf) (da) (PDF - 14.79 KB) **First published:** 28/08/2019
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_de.pdf) (de) (PDF - 16.83 KB) **First published:** 28/08/2019
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_et.pdf) (et) (PDF - 14.82 KB) **First published:** 28/08/2019
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_el.pdf) (el) (PDF - 34.79 KB) **First published:** 28/08/2019
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 16.89 KB) **First published:** 28/08/2019
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 31.24 KB) **First published:** 28/08/2019
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_it.pdf) (it) (PDF - 32.16 KB) **First published:** 28/08/2019
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 33.53 KB) **First published:** 28/08/2019
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 24.35 KB) **First published:** 28/08/2019
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 34.34 KB) **First published:** 28/08/2019
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 31.98 KB) **First published:** 28/08/2019
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 16.82 KB) **First published:** 28/08/2019
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 23.76 KB) **First published:** 28/08/2019
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 16.81 KB) **First published:** 28/08/2019
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 31.41 KB) **First published:** 28/08/2019
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 30.16 KB) **First published:** 28/08/2019
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 29.7 KB) **First published:** 28/08/2019
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 14.8 KB) **First published:** 28/08/2019
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 16.78 KB) **First published:** 28/08/2019
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_is.pdf) (is) (PDF - 14.84 KB) **First published:** 28/08/2019
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/posaconazole-ahcl-epar-all-authorised-presentations_no.pdf) (no) (PDF - 16.83 KB) **First published:** 28/08/2019
+
+Available translations: (24)
 
 ## Product details
 
-Name of medicine Posaconazole AHCL Active substance posaconazole International non-proprietary name (INN) or common name posaconazole Therapeutic area (MeSH) Mycoses Anatomical therapeutic chemical (ATC) code J02AC04
+- **Name of medicine**
+    - Posaconazole AHCL
+- **Active substance**
+    - posaconazole
+- **International non-proprietary name (INN) or common name**
+    - posaconazole
+- **Therapeutic area (MeSH)**
+    - Mycoses
+- **Anatomical therapeutic chemical (ATC) code**
+    - J02AC04
 
 ### Pharmacotherapeutic group
 
@@ -845,19 +268,22 @@ Posaconazole AHCL oral suspension is also indicated for prophylaxis of invasive 
 
 ## Authorisation details
 
-EMA product number EMEA/H/C/005028
-
-Generic
-
-This is a generic medicine, which is developed to be the same as a medicine that has already been authorised, called the reference medicine. A generic medicine contains the same active substance(s) as the reference medicine, and is used at the same dose(s) to treat the same disease(s). For more information, see [Generic and hybrid medicines](/node/69107) .
-
-Marketing authorisation holder
-
-Accord Healthcare S.L.U.
-
-Edificio Este Planta 6a
-
-Opinion adopted 29/05/2019 Marketing authorisation issued 25/07/2019 Revision 10
+- **EMA product number**
+    - EMEA/H/C/005028
+- **Generic**
+    - This is a generic medicine, which is developed to be the same as a medicine that has already been authorised, called the reference medicine. A generic medicine contains the same active substance(s) as the reference medicine, and is used at the same dose(s) to treat the same disease(s). For more information, see [Generic and hybrid medicines](/node/69107).
+- **Marketing authorisation holder**
+    - Accord Healthcare S.L.U. Edificio Este Planta 6a  
+    World Trade Center  
+    Moll De Barcelona S/n  
+    08039 Barcelona  
+    SPAIN
+- **Opinion adopted**
+    - 29/05/2019
+- **Marketing authorisation issued**
+    - 25/07/2019
+- **Revision**
+    - 11
 
 ## Assessment history
 
@@ -865,343 +291,50 @@ Expand section
 
 Collapse section
 
-## Changes since initial authorisation of medicine
+### Changes since initial authorisation of medicine
 
-Posaconazole AHCL : EPAR - Procedural steps taken and scientific information after authorisation
+##### Posaconazole AHCL : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (141.48 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/posaconazole-ahcl-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 149.87 KB)
 
-**First published:** 21/01/2025
+**First published:** 21/01/2025 **Last updated:** 26/11/2026
 
-[View](/en/documents/procedural-steps-after/posaconazole-ahcl-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Posaconazole AHCL : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Posaconazole AHCL : EPAR - Procedural steps taken and scientific information after authorisation (archive)
+[English Opens in a new window](/en/documents/procedural-steps-after/posaconazole-ahcl-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 116.51 KB)
 
-English (EN) (116.51 KB - PDF)
+**First published:** 08/09/2021 **Last updated:** 12/11/2024
 
-**First published:** 08/09/2021
+### Initial marketing authorisation documents
 
-**Last updated:** 12/11/2024
-
-[View](/en/documents/procedural-steps-after/posaconazole-ahcl-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
-
-## Initial marketing authorisation documents
-
-Posaconazole AHCL : EPAR - Public assessment report
+##### Posaconazole AHCL : EPAR - Public assessment report
 
 Adopted
 
-Reference Number: EMA/354180/2019
+**Reference number:**EMA/354180/2019
 
-English (EN) (672.63 KB - PDF)
+[English Opens in a new window](/en/documents/assessment-report/posaconazole-ahcl-epar-public-assessment-report_en.pdf) (en) (PDF - 672.63 KB)
 
 **First published:** 28/08/2019
 
-[View](/en/documents/assessment-report/posaconazole-ahcl-epar-public-assessment-report_en.pdf)
-
-CHMP summary of positive opinion for Posaconazole AHCL
+##### CHMP summary of positive opinion for Posaconazole AHCL
 
 Adopted
 
-Reference Number: EMA/CHMP/275501/2019
+**Reference number:**EMA/CHMP/275501/2019
 
-English (EN) (124.9 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-posaconazole-ahcl_en.pdf) (en) (PDF - 124.9 KB)
 
 **First published:** 29/05/2019
 
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-posaconazole-ahcl_en.pdf)
+## News on Posaconazole AHCL
 
-#### News on Posaconazole AHCL
+[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 27-29 May 2019](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-27-29-may-2019)
 
-[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 27-29 May 2019](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-27-29-may-2019) 29/05/2019
+29/05/2019
 
-#### More information on Posaconazole AHCL
+**This page was last updated on**
 
-Questions and answers on generic medicines
-
-Reference Number: EMA/393905/2006 Rev. 2
-
-English (EN) (66.45 KB - PDF)
-
-**First published:** 09/07/2007
-
-**Last updated:** 07/12/2012
-
-[View](/en/documents/other/questions-and-answers-generic-medicines_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-573)
-
-български (BG) (93.16 KB - PDF)
-
-**First published:**
-
-09/07/2007
-
-**Last updated:**
-
-07/12/2012
-
-[View](/bg/documents/other/questions-and-answers-generic-medicines_bg.pdf)
-
-español (ES) (68.3 KB - PDF)
-
-**First published:**
-
-09/07/2007
-
-**Last updated:**
-
-07/12/2012
-
-[View](/es/documents/other/questions-and-answers-generic-medicines_es.pdf)
-
-čeština (CS) (87.71 KB - PDF)
-
-**First published:**
-
-09/07/2007
-
-**Last updated:**
-
-07/12/2012
-
-[View](/cs/documents/other/questions-and-answers-generic-medicines_cs.pdf)
-
-dansk (DA) (66.79 KB - PDF)
-
-**First published:**
-
-09/07/2007
-
-**Last updated:**
-
-07/12/2012
-
-[View](/da/documents/other/questions-and-answers-generic-medicines_da.pdf)
-
-Deutsch (DE) (67.55 KB - PDF)
-
-**First published:**
-
-09/07/2007
-
-**Last updated:**
-
-07/12/2012
-
-[View](/de/documents/other/questions-and-answers-generic-medicines_de.pdf)
-
-eesti keel (ET) (65.21 KB - PDF)
-
-**First published:**
-
-09/07/2007
-
-**Last updated:**
-
-07/12/2012
-
-[View](/et/documents/other/questions-and-answers-generic-medicines_et.pdf)
-
-ελληνικά (EL) (91.29 KB - PDF)
-
-**First published:**
-
-09/07/2007
-
-**Last updated:**
-
-07/12/2012
-
-[View](/el/documents/other/questions-and-answers-generic-medicines_el.pdf)
-
-français (FR) (68.35 KB - PDF)
-
-**First published:**
-
-09/07/2007
-
-**Last updated:**
-
-07/12/2012
-
-[View](/fr/documents/other/questions-and-answers-generic-medicines_fr.pdf)
-
-hrvatski (HR) (87.8 KB - PDF)
-
-**First published:**
-
-09/07/2007
-
-**Last updated:**
-
-07/12/2012
-
-[View](/hr/documents/other/questions-and-answers-generic-medicines_hr.pdf)
-
-italiano (IT) (67.62 KB - PDF)
-
-**First published:**
-
-09/07/2007
-
-**Last updated:**
-
-07/12/2012
-
-[View](/it/documents/other/questions-and-answers-generic-medicines_it.pdf)
-
-latviešu valoda (LV) (111.81 KB - PDF)
-
-**First published:**
-
-09/07/2007
-
-**Last updated:**
-
-07/12/2012
-
-[View](/lv/documents/other/questions-and-answers-generic-medicines_lv.pdf)
-
-lietuvių kalba (LT) (86.76 KB - PDF)
-
-**First published:**
-
-09/07/2007
-
-**Last updated:**
-
-07/12/2012
-
-[View](/lt/documents/other/questions-and-answers-generic-medicines_lt.pdf)
-
-magyar (HU) (85.76 KB - PDF)
-
-**First published:**
-
-09/07/2007
-
-**Last updated:**
-
-07/12/2012
-
-[View](/hu/documents/other/questions-and-answers-generic-medicines_hu.pdf)
-
-Malti (MT) (89.35 KB - PDF)
-
-**First published:**
-
-09/07/2007
-
-**Last updated:**
-
-07/12/2012
-
-[View](/mt/documents/other/questions-and-answers-generic-medicines_mt.pdf)
-
-Nederlands (NL) (66.81 KB - PDF)
-
-**First published:**
-
-09/07/2007
-
-**Last updated:**
-
-07/12/2012
-
-[View](/nl/documents/other/questions-and-answers-generic-medicines_nl.pdf)
-
-polski (PL) (88.51 KB - PDF)
-
-**First published:**
-
-09/07/2007
-
-**Last updated:**
-
-07/12/2012
-
-[View](/pl/documents/other/questions-and-answers-generic-medicines_pl.pdf)
-
-português (PT) (68.32 KB - PDF)
-
-**First published:**
-
-09/07/2007
-
-**Last updated:**
-
-07/12/2012
-
-[View](/pt/documents/other/questions-and-answers-generic-medicines_pt.pdf)
-
-română (RO) (86.9 KB - PDF)
-
-**First published:**
-
-09/07/2007
-
-**Last updated:**
-
-07/12/2012
-
-[View](/ro/documents/other/questions-and-answers-generic-medicines_ro.pdf)
-
-slovenčina (SK) (87.73 KB - PDF)
-
-**First published:**
-
-09/07/2007
-
-**Last updated:**
-
-07/12/2012
-
-[View](/sk/documents/other/questions-and-answers-generic-medicines_sk.pdf)
-
-slovenščina (SL) (84.8 KB - PDF)
-
-**First published:**
-
-09/07/2007
-
-**Last updated:**
-
-07/12/2012
-
-[View](/sl/documents/other/questions-and-answers-generic-medicines_sl.pdf)
-
-Suomi (FI) (66.21 KB - PDF)
-
-**First published:**
-
-09/07/2007
-
-**Last updated:**
-
-07/12/2012
-
-[View](/fi/documents/other/questions-and-answers-generic-medicines_fi.pdf)
-
-svenska (SV) (67.11 KB - PDF)
-
-**First published:**
-
-09/07/2007
-
-**Last updated:**
-
-07/12/2012
-
-[View](/sv/documents/other/questions-and-answers-generic-medicines_sv.pdf)
-
-#### Topics
-
-- [Generic and hybrid medicines](https://www.ema.europa.eu/en/search?f%5B0%5D=ema_search_topics%3A54)
-- [Medicines](https://www.ema.europa.eu/en/search?f%5B0%5D=ema_search_topics%3A61)
-
-**This page was last updated on** 21/01/2025
+26/11/2026
 
 ## Share this page
-
-[Back to top](#main-content)

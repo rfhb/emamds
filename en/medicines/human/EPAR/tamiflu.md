@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-11-24 16:50:00
+document_datetime: 2026-12-07 11:58:14
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/tamiflu.html
 document_name: tamiflu.html
 version: success
-processing_time: 0.4152395
-conversion_datetime: 2026-11-27 15:31:20.859174
+processing_time: 0.2086437
+conversion_datetime: 2026-12-08 00:05:57.783077
 docling_version:
-  docling-serve: 1.40.0
+  docling-serve: 1.41.0
   docling-jobkit: 3.10.0
-  docling: 2.154.0
-  docling-core: 2.108.0
+  docling: 2.156.0
+  docling-core: 2.110.0
   docling-ibm-models: 4.0.5
   docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.3-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Tamiflu
 
@@ -310,8 +310,8 @@ The use of antivirals for the treatment and prevention of influenza should be de
     - EMEA/H/C/000402
 - **Marketing authorisation holder**
     - Roche Registration GmbH Emil-Barell-Strasse 1  
-79639 Grenzach-Wyhlen  
-Germany
+    79639 Grenzach-Wyhlen  
+    Germany
 - **Opinion adopted**
     - 21/03/2002
 - **Marketing authorisation issued**

@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-10-02 17:00:00
+document_datetime: 2026-12-07 11:11:46
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/orgovyx.html
 document_name: orgovyx.html
 version: success
-processing_time: 0.1399468
-conversion_datetime: 2026-10-04 16:23:28.337007
+processing_time: 0.1482362
+conversion_datetime: 2026-12-07 23:59:13.468442
 docling_version:
-  docling-serve: 1.36.0
-  docling-jobkit: 3.8.1
-  docling: 2.133.0
-  docling-core: 2.99.0
-  docling-ibm-models: 4.0.3
-  docling-parse: 7.22.1
+  docling-serve: 1.41.0
+  docling-jobkit: 3.10.0
+  docling: 2.156.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.1-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Orgovyx
 
@@ -26,7 +26,7 @@ This medicine is authorised for use in the European Union
 
 relugolix
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -94,323 +94,93 @@ As for all medicines, data on the use of Orgovyx are continuously monitored. Sus
 
 Orgovyx received a marketing authorisation valid throughout the EU on 29 April 2022.
 
-Orgovyx : EPAR - Medicine Overview
+##### Orgovyx : EPAR - Medicine Overview
 
-Reference Number: EMA/145519/2022
+**Reference number:**EMA/145519/2022
 
-English (EN) (117.53 KB - PDF)
-
-**First published:** 10/05/2022
-
-[View](/en/documents/overview/orgovyx-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-868)
-
-български (BG) (144.12 KB - PDF)
+[English Opens in a new window](/en/documents/overview/orgovyx-epar-medicine-overview_en.pdf) (en) (PDF - 117.53 KB)
 
 **First published:** 10/05/2022
 
-[View](/bg/documents/overview/orgovyx-epar-medicine-overview_bg.pdf)
-
-español (ES) (119.63 KB - PDF)
-
-**First published:** 10/05/2022
-
-[View](/es/documents/overview/orgovyx-epar-medicine-overview_es.pdf)
-
-čeština (CS) (140.59 KB - PDF)
-
-**First published:** 10/05/2022
-
-[View](/cs/documents/overview/orgovyx-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (118.71 KB - PDF)
-
-**First published:** 10/05/2022
-
-[View](/da/documents/overview/orgovyx-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (121.76 KB - PDF)
-
-**First published:** 10/05/2022
-
-[View](/de/documents/overview/orgovyx-epar-medicine-overview_de.pdf)
-
-eesti (ET) (107.87 KB - PDF)
-
-**First published:** 10/05/2022
-
-[View](/et/documents/overview/orgovyx-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (140.87 KB - PDF)
-
-**First published:** 10/05/2022
-
-[View](/el/documents/overview/orgovyx-epar-medicine-overview_el.pdf)
-
-français (FR) (119.83 KB - PDF)
-
-**First published:** 10/05/2022
-
-[View](/fr/documents/overview/orgovyx-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (140.48 KB - PDF)
-
-**First published:** 10/05/2022
-
-[View](/hr/documents/overview/orgovyx-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (118.93 KB - PDF)
-
-**First published:** 10/05/2022
-
-[View](/it/documents/overview/orgovyx-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (149.04 KB - PDF)
-
-**First published:** 10/05/2022
-
-[View](/lv/documents/overview/orgovyx-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (140.98 KB - PDF)
-
-**First published:** 10/05/2022
-
-[View](/lt/documents/overview/orgovyx-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (138.22 KB - PDF)
-
-**First published:** 10/05/2022
-
-[View](/hu/documents/overview/orgovyx-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (142.13 KB - PDF)
-
-**First published:** 10/05/2022
-
-[View](/mt/documents/overview/orgovyx-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (118.95 KB - PDF)
-
-**First published:** 10/05/2022
-
-[View](/nl/documents/overview/orgovyx-epar-medicine-overview_nl.pdf)
-
-polski (PL) (144.76 KB - PDF)
-
-**First published:** 10/05/2022
-
-[View](/pl/documents/overview/orgovyx-epar-medicine-overview_pl.pdf)
-
-português (PT) (119.91 KB - PDF)
-
-**First published:** 10/05/2022
-
-[View](/pt/documents/overview/orgovyx-epar-medicine-overview_pt.pdf)
-
-română (RO) (139.62 KB - PDF)
-
-**First published:** 10/05/2022
-
-[View](/ro/documents/overview/orgovyx-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (140.74 KB - PDF)
-
-**First published:** 10/05/2022
-
-[View](/sk/documents/overview/orgovyx-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (139.56 KB - PDF)
-
-**First published:** 10/05/2022
-
-[View](/sl/documents/overview/orgovyx-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (117.81 KB - PDF)
-
-**First published:** 10/05/2022
-
-[View](/fi/documents/overview/orgovyx-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (117.61 KB - PDF)
-
-**First published:** 10/05/2022
-
-[View](/sv/documents/overview/orgovyx-epar-medicine-overview_sv.pdf)
-
-Orgovyx : EPAR - Risk management plan summary
-
-English (EN) (67.15 KB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/orgovyx-epar-medicine-overview_bg.pdf) (bg) (PDF - 144.12 KB) **First published:** 10/05/2022
+- [español Opens in a new window](/es/documents/overview/orgovyx-epar-medicine-overview_es.pdf) (es) (PDF - 119.63 KB) **First published:** 10/05/2022
+- [čeština Opens in a new window](/cs/documents/overview/orgovyx-epar-medicine-overview_cs.pdf) (cs) (PDF - 140.59 KB) **First published:** 10/05/2022
+- [dansk Opens in a new window](/da/documents/overview/orgovyx-epar-medicine-overview_da.pdf) (da) (PDF - 118.71 KB) **First published:** 10/05/2022
+- [Deutsch Opens in a new window](/de/documents/overview/orgovyx-epar-medicine-overview_de.pdf) (de) (PDF - 121.76 KB) **First published:** 10/05/2022
+- [eesti Opens in a new window](/et/documents/overview/orgovyx-epar-medicine-overview_et.pdf) (et) (PDF - 107.87 KB) **First published:** 10/05/2022
+- [ελληνικά Opens in a new window](/el/documents/overview/orgovyx-epar-medicine-overview_el.pdf) (el) (PDF - 140.87 KB) **First published:** 10/05/2022
+- [français Opens in a new window](/fr/documents/overview/orgovyx-epar-medicine-overview_fr.pdf) (fr) (PDF - 119.83 KB) **First published:** 10/05/2022
+- [hrvatski Opens in a new window](/hr/documents/overview/orgovyx-epar-medicine-overview_hr.pdf) (hr) (PDF - 140.48 KB) **First published:** 10/05/2022
+- [italiano Opens in a new window](/it/documents/overview/orgovyx-epar-medicine-overview_it.pdf) (it) (PDF - 118.93 KB) **First published:** 10/05/2022
+- [latviešu Opens in a new window](/lv/documents/overview/orgovyx-epar-medicine-overview_lv.pdf) (lv) (PDF - 149.04 KB) **First published:** 10/05/2022
+- [lietuvių Opens in a new window](/lt/documents/overview/orgovyx-epar-medicine-overview_lt.pdf) (lt) (PDF - 140.98 KB) **First published:** 10/05/2022
+- [magyar Opens in a new window](/hu/documents/overview/orgovyx-epar-medicine-overview_hu.pdf) (hu) (PDF - 138.22 KB) **First published:** 10/05/2022
+- [Malti Opens in a new window](/mt/documents/overview/orgovyx-epar-medicine-overview_mt.pdf) (mt) (PDF - 142.13 KB) **First published:** 10/05/2022
+- [Nederlands Opens in a new window](/nl/documents/overview/orgovyx-epar-medicine-overview_nl.pdf) (nl) (PDF - 118.95 KB) **First published:** 10/05/2022
+- [polski Opens in a new window](/pl/documents/overview/orgovyx-epar-medicine-overview_pl.pdf) (pl) (PDF - 144.76 KB) **First published:** 10/05/2022
+- [português Opens in a new window](/pt/documents/overview/orgovyx-epar-medicine-overview_pt.pdf) (pt) (PDF - 119.91 KB) **First published:** 10/05/2022
+- [română Opens in a new window](/ro/documents/overview/orgovyx-epar-medicine-overview_ro.pdf) (ro) (PDF - 139.62 KB) **First published:** 10/05/2022
+- [slovenčina Opens in a new window](/sk/documents/overview/orgovyx-epar-medicine-overview_sk.pdf) (sk) (PDF - 140.74 KB) **First published:** 10/05/2022
+- [slovenščina Opens in a new window](/sl/documents/overview/orgovyx-epar-medicine-overview_sl.pdf) (sl) (PDF - 139.56 KB) **First published:** 10/05/2022
+- [suomi Opens in a new window](/fi/documents/overview/orgovyx-epar-medicine-overview_fi.pdf) (fi) (PDF - 117.81 KB) **First published:** 10/05/2022
+- [svenska Opens in a new window](/sv/documents/overview/orgovyx-epar-medicine-overview_sv.pdf) (sv) (PDF - 117.61 KB) **First published:** 10/05/2022
+
+Available translations: (22)
+
+##### Orgovyx : EPAR - Risk management plan summary
+
+[English Opens in a new window](/en/documents/rmp-summary/orgovyx-epar-risk-management-plan-summary_en.pdf) (en) (PDF - 67.15 KB)
 
 **First published:** 10/05/2022 **Last updated:** 10/06/2022
 
-[View](/en/documents/rmp-summary/orgovyx-epar-risk-management-plan-summary_en.pdf)
-
 ## Product information
 
-Orgovyx : EPAR - Product Information
-
-English (EN) (456.73 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 02/10/2026
-
-[View](/en/documents/product-information/orgovyx-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-403)
-
-български (BG) (580.5 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 02/10/2026
-
-[View](/bg/documents/product-information/orgovyx-epar-product-information_bg.pdf)
-
-español (ES) (573.97 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 02/10/2026
-
-[View](/es/documents/product-information/orgovyx-epar-product-information_es.pdf)
-
-čeština (CS) (419.67 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 02/10/2026
-
-[View](/cs/documents/product-information/orgovyx-epar-product-information_cs.pdf)
-
-dansk (DA) (590.71 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 02/10/2026
-
-[View](/da/documents/product-information/orgovyx-epar-product-information_da.pdf)
-
-Deutsch (DE) (396.82 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 02/10/2026
-
-[View](/de/documents/product-information/orgovyx-epar-product-information_de.pdf)
-
-eesti (ET) (534.75 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 02/10/2026
-
-[View](/et/documents/product-information/orgovyx-epar-product-information_et.pdf)
-
-ελληνικά (EL) (603.42 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 02/10/2026
-
-[View](/el/documents/product-information/orgovyx-epar-product-information_el.pdf)
-
-français (FR) (552.83 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 02/10/2026
-
-[View](/fr/documents/product-information/orgovyx-epar-product-information_fr.pdf)
-
-hrvatski (HR) (510.21 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 02/10/2026
-
-[View](/hr/documents/product-information/orgovyx-epar-product-information_hr.pdf)
-
-italiano (IT) (528.75 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 02/10/2026
-
-[View](/it/documents/product-information/orgovyx-epar-product-information_it.pdf)
-
-latviešu (LV) (604.51 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 02/10/2026
-
-[View](/lv/documents/product-information/orgovyx-epar-product-information_lv.pdf)
-
-lietuvių (LT) (508.12 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 02/10/2026
-
-[View](/lt/documents/product-information/orgovyx-epar-product-information_lt.pdf)
-
-magyar (HU) (476.36 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 02/10/2026
-
-[View](/hu/documents/product-information/orgovyx-epar-product-information_hu.pdf)
-
-Malti (MT) (593.48 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 02/10/2026
-
-[View](/mt/documents/product-information/orgovyx-epar-product-information_mt.pdf)
-
-Nederlands (NL) (371.65 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 02/10/2026
-
-[View](/nl/documents/product-information/orgovyx-epar-product-information_nl.pdf)
-
-polski (PL) (472.05 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 02/10/2026
-
-[View](/pl/documents/product-information/orgovyx-epar-product-information_pl.pdf)
-
-português (PT) (458.91 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 02/10/2026
-
-[View](/pt/documents/product-information/orgovyx-epar-product-information_pt.pdf)
-
-română (RO) (528.82 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 02/10/2026
-
-[View](/ro/documents/product-information/orgovyx-epar-product-information_ro.pdf)
-
-slovenčina (SK) (493.85 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 02/10/2026
-
-[View](/sk/documents/product-information/orgovyx-epar-product-information_sk.pdf)
-
-slovenščina (SL) (452.23 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 02/10/2026
-
-[View](/sl/documents/product-information/orgovyx-epar-product-information_sl.pdf)
-
-suomi (FI) (477.6 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 02/10/2026
-
-[View](/fi/documents/product-information/orgovyx-epar-product-information_fi.pdf)
-
-svenska (SV) (527.99 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 02/10/2026
-
-[View](/sv/documents/product-information/orgovyx-epar-product-information_sv.pdf)
-
-Íslenska (IS) (543.3 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 02/10/2026
-
-[View](/is/documents/product-information/orgovyx-epar-product-information_is.pdf)
-
-norsk (NO) (541.88 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 02/10/2026
-
-[View](/no/documents/product-information/orgovyx-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000378376
-
-01/10/2026
+##### Orgovyx : EPAR - Product Information
+
+[English Opens in a new window](/en/documents/product-information/orgovyx-epar-product-information_en.pdf) (en) (PDF - 445.29 KB)
+
+**First published:** 10/05/2022 **Last updated:** 26/11/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/orgovyx-epar-product-information_bg.pdf) (bg) (PDF - 418.39 KB) **First published:** 10/05/2022 **Last updated:** 26/11/2026
+- [español Opens in a new window](/es/documents/product-information/orgovyx-epar-product-information_es.pdf) (es) (PDF - 519.65 KB) **First published:** 10/05/2022 **Last updated:** 26/11/2026
+- [čeština Opens in a new window](/cs/documents/product-information/orgovyx-epar-product-information_cs.pdf) (cs) (PDF - 384.27 KB) **First published:** 10/05/2022 **Last updated:** 26/11/2026
+- [dansk Opens in a new window](/da/documents/product-information/orgovyx-epar-product-information_da.pdf) (da) (PDF - 526.21 KB) **First published:** 10/05/2022 **Last updated:** 26/11/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/orgovyx-epar-product-information_de.pdf) (de) (PDF - 491.47 KB) **First published:** 10/05/2022 **Last updated:** 26/11/2026
+- [eesti Opens in a new window](/et/documents/product-information/orgovyx-epar-product-information_et.pdf) (et) (PDF - 403.85 KB) **First published:** 10/05/2022 **Last updated:** 26/11/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/orgovyx-epar-product-information_el.pdf) (el) (PDF - 486.76 KB) **First published:** 10/05/2022 **Last updated:** 26/11/2026
+- [français Opens in a new window](/fr/documents/product-information/orgovyx-epar-product-information_fr.pdf) (fr) (PDF - 496.63 KB) **First published:** 10/05/2022 **Last updated:** 26/11/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/orgovyx-epar-product-information_hr.pdf) (hr) (PDF - 377.17 KB) **First published:** 10/05/2022 **Last updated:** 26/11/2026
+- [italiano Opens in a new window](/it/documents/product-information/orgovyx-epar-product-information_it.pdf) (it) (PDF - 438.68 KB) **First published:** 10/05/2022 **Last updated:** 26/11/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/orgovyx-epar-product-information_lv.pdf) (lv) (PDF - 535.06 KB) **First published:** 10/05/2022 **Last updated:** 26/11/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/orgovyx-epar-product-information_lt.pdf) (lt) (PDF - 384.49 KB) **First published:** 10/05/2022 **Last updated:** 26/11/2026
+- [magyar Opens in a new window](/hu/documents/product-information/orgovyx-epar-product-information_hu.pdf) (hu) (PDF - 670.86 KB) **First published:** 10/05/2022 **Last updated:** 26/11/2026
+- [Malti Opens in a new window](/mt/documents/product-information/orgovyx-epar-product-information_mt.pdf) (mt) (PDF - 697.04 KB) **First published:** 10/05/2022 **Last updated:** 26/11/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/orgovyx-epar-product-information_nl.pdf) (nl) (PDF - 480.52 KB) **First published:** 10/05/2022 **Last updated:** 26/11/2026
+- [polski Opens in a new window](/pl/documents/product-information/orgovyx-epar-product-information_pl.pdf) (pl) (PDF - 410.42 KB) **First published:** 10/05/2022 **Last updated:** 26/11/2026
+- [português Opens in a new window](/pt/documents/product-information/orgovyx-epar-product-information_pt.pdf) (pt) (PDF - 392.38 KB) **First published:** 10/05/2022 **Last updated:** 26/11/2026
+- [română Opens in a new window](/ro/documents/product-information/orgovyx-epar-product-information_ro.pdf) (ro) (PDF - 515.4 KB) **First published:** 10/05/2022 **Last updated:** 26/11/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/orgovyx-epar-product-information_sk.pdf) (sk) (PDF - 411.73 KB) **First published:** 10/05/2022 **Last updated:** 26/11/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/orgovyx-epar-product-information_sl.pdf) (sl) (PDF - 389.69 KB) **First published:** 10/05/2022 **Last updated:** 26/11/2026
+- [suomi Opens in a new window](/fi/documents/product-information/orgovyx-epar-product-information_fi.pdf) (fi) (PDF - 399.07 KB) **First published:** 10/05/2022 **Last updated:** 26/11/2026
+- [svenska Opens in a new window](/sv/documents/product-information/orgovyx-epar-product-information_sv.pdf) (sv) (PDF - 472.18 KB) **First published:** 10/05/2022 **Last updated:** 26/11/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/orgovyx-epar-product-information_is.pdf) (is) (PDF - 442.73 KB) **First published:** 10/05/2022 **Last updated:** 26/11/2026
+- [norsk Opens in a new window](/no/documents/product-information/orgovyx-epar-product-information_no.pdf) (no) (PDF - 455.73 KB) **First published:** 10/05/2022 **Last updated:** 26/11/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**PSUR/0000344433
+
+13/11/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
+This medicine's product information is available in all **official EU languages**.  
 Select 'available languages' to access the language you need.
 
 Product information documents contain:
@@ -421,159 +191,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Orgovyx : EPAR - All authorised presentations
+##### Orgovyx : EPAR - All authorised presentations
 
-English (EN) (25.25 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 30/09/2025
-
-[View](/en/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-739)
-
-български (BG) (65.84 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_en.pdf) (en) (PDF - 25.25 KB)
 
 **First published:** 10/05/2022 **Last updated:** 30/09/2025
 
-[View](/bg/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (25.38 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 30/09/2025
-
-[View](/es/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (63.13 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 30/09/2025
-
-[View](/cs/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (25.13 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 30/09/2025
-
-[View](/da/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (45.02 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 30/09/2025
-
-[View](/de/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (41.54 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 30/09/2025
-
-[View](/et/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (66.87 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 30/09/2025
-
-[View](/el/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (42.48 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 30/09/2025
-
-[View](/fr/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (41.64 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 30/09/2025
-
-[View](/hr/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (25.48 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 30/09/2025
-
-[View](/it/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (64.32 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 30/09/2025
-
-[View](/lv/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (65.07 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 30/09/2025
-
-[View](/lt/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (63.6 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 30/09/2025
-
-[View](/hu/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (62.74 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 30/09/2025
-
-[View](/mt/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (25.51 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 30/09/2025
-
-[View](/nl/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (63.08 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 30/09/2025
-
-[View](/pl/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (41.42 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 30/09/2025
-
-[View](/pt/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (63.38 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 30/09/2025
-
-[View](/ro/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (63.49 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 30/09/2025
-
-[View](/sk/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (41.41 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 30/09/2025
-
-[View](/sl/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (25.3 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 30/09/2025
-
-[View](/fi/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (25 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 30/09/2025
-
-[View](/sv/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (24.77 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 30/09/2025
-
-[View](/is/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (25.21 KB - PDF)
-
-**First published:** 10/05/2022 **Last updated:** 30/09/2025
-
-[View](/no/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 65.84 KB) **First published:** 10/05/2022 **Last updated:** 30/09/2025
+- [español Opens in a new window](/es/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_es.pdf) (es) (PDF - 25.38 KB) **First published:** 10/05/2022 **Last updated:** 30/09/2025
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 63.13 KB) **First published:** 10/05/2022 **Last updated:** 30/09/2025
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_da.pdf) (da) (PDF - 25.13 KB) **First published:** 10/05/2022 **Last updated:** 30/09/2025
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_de.pdf) (de) (PDF - 45.02 KB) **First published:** 10/05/2022 **Last updated:** 30/09/2025
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_et.pdf) (et) (PDF - 41.54 KB) **First published:** 10/05/2022 **Last updated:** 30/09/2025
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_el.pdf) (el) (PDF - 66.87 KB) **First published:** 10/05/2022 **Last updated:** 30/09/2025
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 42.48 KB) **First published:** 10/05/2022 **Last updated:** 30/09/2025
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 41.64 KB) **First published:** 10/05/2022 **Last updated:** 30/09/2025
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_it.pdf) (it) (PDF - 25.48 KB) **First published:** 10/05/2022 **Last updated:** 30/09/2025
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 64.32 KB) **First published:** 10/05/2022 **Last updated:** 30/09/2025
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 65.07 KB) **First published:** 10/05/2022 **Last updated:** 30/09/2025
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 63.6 KB) **First published:** 10/05/2022 **Last updated:** 30/09/2025
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 62.74 KB) **First published:** 10/05/2022 **Last updated:** 30/09/2025
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 25.51 KB) **First published:** 10/05/2022 **Last updated:** 30/09/2025
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 63.08 KB) **First published:** 10/05/2022 **Last updated:** 30/09/2025
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 41.42 KB) **First published:** 10/05/2022 **Last updated:** 30/09/2025
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 63.38 KB) **First published:** 10/05/2022 **Last updated:** 30/09/2025
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 63.49 KB) **First published:** 10/05/2022 **Last updated:** 30/09/2025
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 41.41 KB) **First published:** 10/05/2022 **Last updated:** 30/09/2025
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 25.3 KB) **First published:** 10/05/2022 **Last updated:** 30/09/2025
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 25 KB) **First published:** 10/05/2022 **Last updated:** 30/09/2025
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_is.pdf) (is) (PDF - 24.77 KB) **First published:** 10/05/2022 **Last updated:** 30/09/2025
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/orgovyx-epar-all-authorised-presentations_no.pdf) (no) (PDF - 25.21 KB) **First published:** 10/05/2022 **Last updated:** 30/09/2025
+
+Available translations: (24)
 
 ## Product details
 
@@ -601,15 +252,19 @@ Orgovyx is indicated for the treatment of adult patients with advanced hormone-s
 - **EMA product number**
     - EMEA/H/C/005353
 - **Additional monitoring**
-    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821) .
+    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
 - **Marketing authorisation holder**
-    - Accord Healthcare S.L.U. Edificio Este Planta 6a  World Trade Center  Moll De Barcelona S/n  08039 Barcelona  SPAIN
+    - Accord Healthcare S.L.U. Edificio Este Planta 6a  
+    World Trade Center  
+    Moll De Barcelona S/n  
+    08039 Barcelona  
+    SPAIN
 - **Opinion adopted**
     - 24/02/2022
 - **Marketing authorisation issued**
     - 29/04/2022
 - **Revision**
-    - 14
+    - 15
 
 ## Assessment history
 
@@ -619,53 +274,55 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Orgovyx : EPAR - Procedural steps taken and scientific information after information
+##### Orgovyx : EPAR - Procedural steps taken and scientific information after information
 
-English (EN) (187.5 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/orgovyx-epar-procedural-steps-taken-scientific-information-after-information_en.pdf) (en) (PDF - 190.78 KB)
 
-**First published:** 24/06/2025 **Last updated:** 02/10/2026
+**First published:** 24/06/2025 **Last updated:** 26/11/2026
 
-[View](/en/documents/procedural-steps-after/orgovyx-epar-procedural-steps-taken-scientific-information-after-information_en.pdf)
+##### Orgovyx : EPAR - Procedural steps taken and scientific information after information (archive)
 
-Orgovyx : EPAR - Procedural steps taken and scientific information after information (archive)
-
-English (EN) (180.4 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/orgovyx-epar-procedural-steps-taken-scientific-information-after-information-archive_en.pdf) (en) (PDF - 180.4 KB)
 
 **First published:** 10/06/2022 **Last updated:** 30/09/2026
 
-[View](/en/documents/procedural-steps-after/orgovyx-epar-procedural-steps-taken-scientific-information-after-information-archive_en.pdf)
+##### Orgovyx-PSUSA-00010994-202601 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Orgovyx-H-C-PSUSA-00010994-202301 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation(s)
+**Reference number:**EMADOC-1700519818-3458410
 
-Reference Number: EMA/531133/2023
+[English Opens in a new window](/en/documents/scientific-conclusion/orgovyx-psusa-00010994-202601-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 149.57 KB)
 
-English (EN) (127.38 KB - PDF)
+**First published:** 26/11/2026
+
+##### Orgovyx-H-C-PSUSA-00010994-202301 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation(s)
+
+**Reference number:**EMA/531133/2023
+
+[English Opens in a new window](/en/documents/scientific-conclusion/orgovyx-h-c-psusa-00010994-202301-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisations_en.pdf) (en) (PDF - 127.38 KB)
 
 **First published:** 29/11/2023
 
-[View](/en/documents/scientific-conclusion/orgovyx-h-c-psusa-00010994-202301-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisations_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Orgovyx : EPAR - Public Assessment Report
+##### Orgovyx : EPAR - Public Assessment Report
 
-Adopted Reference Number: EMA/218094/2022
+Adopted
 
-English (EN) (3.45 MB - PDF)
+**Reference number:**EMA/218094/2022
+
+[English Opens in a new window](/en/documents/assessment-report/orgovyx-epar-public-assessment-report_en.pdf) (en) (PDF - 3.45 MB)
 
 **First published:** 10/05/2022
 
-[View](/en/documents/assessment-report/orgovyx-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Orgovyx
 
-CHMP summary of positive opinion for Orgovyx
+Adopted
 
-Adopted Reference Number: EMA/111169/2022
+**Reference number:**EMA/111169/2022
 
-English (EN) (133.81 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-orgovyx_en.pdf) (en) (PDF - 133.81 KB)
 
 **First published:** 25/02/2022
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-orgovyx_en.pdf)
 
 ## News on Orgovyx
 
@@ -679,6 +336,6 @@ English (EN) (133.81 KB - PDF)
 
 **This page was last updated on**
 
-02/10/2026
+26/11/2026
 
 ## Share this page

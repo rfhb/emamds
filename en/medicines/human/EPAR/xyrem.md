@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-11-24 15:45:00
+document_datetime: 2026-12-07 11:09:03
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/xyrem.html
 document_name: xyrem.html
 version: success
-processing_time: 0.1499191
-conversion_datetime: 2026-11-27 15:32:24.982943
+processing_time: 0.1588622
+conversion_datetime: 2026-12-08 00:08:04.766076
 docling_version:
-  docling-serve: 1.40.0
+  docling-serve: 1.41.0
   docling-jobkit: 3.10.0
-  docling: 2.154.0
-  docling-core: 2.108.0
+  docling: 2.156.0
+  docling-core: 2.110.0
   docling-ibm-models: 4.0.5
   docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.3-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Xyrem
 
@@ -193,7 +193,7 @@ Available translations: (24)
 - **International non-proprietary name (INN) or common name**
     - sodium oxybate
 - **Therapeutic area (MeSH)**
-        - Cataplexy
+    -   - Cataplexy
         - Narcolepsy
 - **Anatomical therapeutic chemical (ATC) code**
     - N07XX04
@@ -212,10 +212,10 @@ Treatment of narcolepsy with cataplexy in adult patients.
     - EMEA/H/C/000593
 - **Marketing authorisation holder**
     - UCB Pharma Ltd 208 Bath Road  
-Slough  
-Berkshire  
-SL1 3WE  
-United Kingdom
+    Slough  
+    Berkshire  
+    SL1 3WE  
+    United Kingdom
 - **Marketing authorisation issued**
     - 13/10/2005
 - **Withdrawal of marketing authorisation**

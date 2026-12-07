@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-10-20 14:54:00
+document_datetime: 2026-12-07 11:07:20
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/bimervax.html
 document_name: bimervax.html
 version: success
-processing_time: 0.1983739
-conversion_datetime: 2026-10-25 15:12:40.917355
+processing_time: 0.171162
+conversion_datetime: 2026-12-07 23:50:35.646514
 docling_version:
-  docling-serve: 1.38.1
-  docling-jobkit: 3.9.1
-  docling: 2.142.1
-  docling-core: 2.104.0
-  docling-ibm-models: 4.0.4
-  docling-parse: 7.23.0
+  docling-serve: 1.41.0
+  docling-jobkit: 3.10.0
+  docling: 2.156.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.1-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Bimervax
 
@@ -26,7 +26,7 @@ This medicine is authorised for use in the European Union
 
 COVID-19 Vaccine (recombinant, adjuvanted)
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -50,15 +50,14 @@ Page contents
 
 Bimervax is a vaccine for preventing coronavirus disease 2019 (COVID-19) in people aged 12 years and older.
 
-The active substance in Bimervax is a protein produced in the laboratory that consists of part of the SARS-CoV-2 (the virus that causes COVID-19). In the originally authorised Bimervax, this protein was designed to match the protein from the Alpha and Beta variants. As SARS-CoV-2 keeps evolving, Bimervax has been adapted to target more recent strains of the virus. This helps maintain protection against COVID-19.
+The active substance in Bimervax is a protein made in the laboratory that consists of part of the SARS-CoV-2 (the virus that causes COVID-19). As SARS-CoV-2 keeps evolving, Bimervax has been adapted to target more recent strains of the virus. This helps maintain protection against COVID-19.
 
-Three versions of Bimervax are currently authorised, with Bimervax LP.8.1 being the most recent:
+The following four versions of Bimervax are currently authorised, with Bimervax XFG.1.1 being the most recent:
 
-- Bimervax original which targets the Alpha and Beta variants of SARS-CoV-2;
-
+- Bimervax XFG.1.1 which targets the XFG.1.1 variant of SARS-CoV-2;
+- Bimervax LP.8.1 which targets the LP.8.1 variant of SARS-CoV-2;
 - Bimervax XBB.1.16 which targets the XBB.1.16 variant of SARS-CoV-2;
-
-- Bimervax LP.8.1 which targets the LP.8.1 variant of SARS-CoV-2.
+- Bimervax original which targets the Alpha and Beta variants of SARS-CoV-2.
 
 Bimervax does not contain the virus itself and cannot cause COVID-19.
 
@@ -68,11 +67,11 @@ Collapse section
 
 ### How is Bimervax used?
 
-Bimervax is given as a single injection, usually in the muscle of the upper arm.
+Adapted Bimervax vaccines are given as a single injection, regardless of a person's previous COVID-19 vaccination history, usually into the muscle of the upper arm.
 
-The originally authorised Bimervax is given as a booster at least 6 months after a previous mRNA COVID-19 vaccine or after a previous booster with Bimervax.
+For people who have previously received a COVID-19 vaccine, the injection should be given at least 6 months after the most recent dose.
 
-The adapted Bimervax XBB.1.16 and LP.8.1 vaccines can be given irrespective of previous vaccination history. In people who have been previously vaccinated against COVID-19, they should be given at least 6 months after the last dose of a COVID-19 vaccine.
+The originally authorised Bimervax was given only as a booster vaccine and had to be given at least 6 months after a previous mRNA COVID-19 vaccine dose or a previous Bimervax booster dose.
 
 The vaccine should be used according to official recommendations issued at national level by public health bodies.
 
@@ -84,23 +83,25 @@ Bimervax works by preparing the body to defend itself against COVID-19. The vacc
 
 When a person is given the vaccine, their immune system will identify the combined protein as foreign and produce natural defences - antibodies and T cells - against it. If, later on, the vaccinated person comes into contact with SARS-CoV-2, the immune system will recognise the spike protein on the virus and be prepared to attack it. The antibodies and immune cells can protect against COVID-19 by working together to kill the virus, prevent its entry into the body's cells and destroy infected cells.
 
-Adapted vaccines help maintain protection by including a protein that more closely matches circulating variants of the virus.
-
 ### What benefits of Bimervax have been shown in studies?
 
 The benefits of the originally authorised Bimervax were assessed in a study which compared the immune response induced by Bimervax with that induced by the authorised mRNA vaccine Comirnaty, which targets the original variant of SARS-CoV-2 (Wuhan).
 
-The study involved 765 adults who had previously completed primary vaccination with 2 doses of Comirnaty and who were subsequently given a booster dose of either Bimervax or Comirnaty. Although Bimervax triggered the production of lower levels of antibodies against the original variant of SARSCoV2 than Comirnaty, it led to higher levels of antibodies against the Beta and Omicron variants and comparable levels against the Delta variant.
+The study involved 765 adults who had previously completed primary vaccination with 2 doses of Comirnaty and who were subsequently given a booster dose of either Bimervax or Comirnaty. Although Bimervax triggered the production of lower levels of antibodies against the original variant of
 
-Supportive data were provided from a study that involved 36 adolescents aged 16 to 17 years old, with immune response data available for 11 of them. This study found that Bimervax given as a booster produced an adequate immune response in these adolescents, with antibody production comparable to that seen in adults who received Bimervax.
+SARS-CoV-2 than Comirnaty, it led to higher levels of antibodies against the Beta and Omicron variants and comparable levels against the Delta variant.
 
-Data were also provided from an ongoing study that involved 240 adolescents aged 12 to 17 years old, with immune response data available for 88 of them. Of these 88 adolescents, 61 were aged between 12 to 15 years. These data showed that when Bimervax was given as a booster, the immune response it produced in these adolescents was comparable to that seen in adolescents aged 16 and 17 years.
+Supportive data were provided from a study that involved 36 adolescents aged 16 to 17 years old, with immune response data available for 11 of them. This study found that Bimervax given as a booster triggered an adequate immune response in these adolescents, with antibody production comparable to that seen in adults who received Bimervax.
 
-Available data indicate that vaccines adapted to target circulating variants of the virus are expected to elicit a strong immune response against these variants.
+Data were also provided from a study that involved 240 adolescents aged 12 to 17 years old, with immune response data available for 88 of them. Of these 88 adolescents, 61 were aged between 12 to 15 years. These data showed that when Bimervax was given as a booster, the immune response it triggered in these adolescents was comparable to that seen in adolescents aged 16 and 17 years.
+
+Available data indicate that vaccines adapted to target circulating variants of the SARS-CoV-2 virus are expected to elicit a strong immune response against these variants.
+
+Studies carried out with Bimervax are described in more detail in the medicine's assessment reports.
 
 ### Can children be vaccinated with Bimervax?
 
-Bimervax is authorised in adolescents aged 12 years and older. It is not recommended in younger children. EMA has agreed with the company on a plan to assess the vaccine in younger children at a later stage.
+Bimervax is authorised in adolescents from 12 years of age. It is not recommended in younger children. EMA has agreed with the company on a plan to assess the vaccine in younger children at a later stage.
 
 ### Can immunocompromised people be vaccinated with Bimervax?
 
@@ -124,7 +125,7 @@ Allergic reactions (hypersensitivity) may occur in people receiving the vaccine.
 
 The immune response triggered by the vaccine in the main study was maintained across genders. There is no reason to suggest that the immune response induced by Bimervax will vary across ethnicities.
 
-### What are the risks associated with Bimervax?
+### What are the side effects and restrictions with Bimervax?
 
 For the full list of side effects and restrictions with Bimervax, see the package leaflet.
 
@@ -142,19 +143,15 @@ One case of pericarditis (inflammation of the membrane around the heart) was see
 
 Allergic reactions may occur with Bimervax. As for all vaccines, Bimervax should be given under close supervision with appropriate medical treatment available.
 
-The safety of Bimervax adapted vaccines are comparable to that of the originally authorised vaccine.
-
 ### Why is Bimervax authorised in the EU?
 
-Based on data comparing the immune response triggered by the originally authorised Bimervax given as a booster with that triggered by an authorised mRNA COVID-19 vaccine given as a booster, the European Medicines Agency concluded that the originally authorised Bimervax is expected to be at least as effective as the comparator at restoring protection against COVID-19 in people aged 16 years and older.
+The original Bimervax was authorised for people aged 16 years and older. This was based on data supporting that it was at least as effective as an authorised mRNA COVID-19 vaccine at inducing antibodies which are associated with protection against COVID-19. Its use was subsequently extended to adolescents aged 12 to 15 years, as the data supported comparable antibodies production in this age group and in adolescents aged 16 or 17 years.
 
-Data in younger adolescents showed that Bimervax is expected to have comparable effectiveness in adolescents aged 12 to 15 years and in adolescents aged 16 or 17 years.
+Bimervax was later adapted to target circulating variants of the virus. Available data indicate that the adapted vaccines Bimervax XBB.1.16, LP.8.1 and XFG.1.1 are expected to elicit a strong immune response against the variants they target and protect against COVID-19.
 
-Data also show that versions of Bimervax adapted to target XBB.1.16 or LP.8.1 cause the production of antibodies against SARS-CoV-2 that can protect against COVID-19.
+The safety profile of Bimervax is comparable to that of other COVID-19 vaccines. The most common side effects are usually mild to moderate and resolve within a few days after vaccination.
 
-The safety profile of Bimervax is comparable to that of other COVID-19 vaccines. The most common side effects are usually mild to moderate and clear within a few days after vaccination.
-
-The Agency therefore decided that the benefits of Bimervax, including its adapted vaccines, are greater than its risks and that they can be recommended for authorisation in the EU.
+The Agency therefore decided that the benefits of Bimervax are greater than its risks and that it can be authorised for use in the EU.
 
 ### What measures are being taken to ensure the safe and effective use of Bimervax?
 
@@ -162,9 +159,7 @@ Recommendations and precautions to be followed by healthcare professionals and p
 
 A risk management plan (RMP) for Bimervax is also in place and contains important information about the vaccine's safety, how to collect further information and how to minimise any potential risks.
 
-Safety measures for Bimervax and its adapted vaccines are implemented in line with the [EU safety monitoring plan for COVID-19 vaccines](https://www.ema.europa.eu/en/documents/other/pharmacovigilance-plan-eu-regulatory-network-covid-19-vaccines_en.pdf) to ensure that new safety information is rapidly collected and analysed. The company that markets Bimervax provides regular reports on the safety and efficacy of the vaccine.
-
-As for all medicines, data on the use of Bimervax and its adapted vaccines are continuously monitored. Suspected side effects reported with Bimervax are carefully evaluated and any necessary action taken to protect patients.
+As for all medicines, data on the use of Bimervax are continuously monitored. Suspected side effects reported with Bimervax are carefully evaluated and any necessary action taken to protect patients.
 
 ### Other information about Bimervax
 
@@ -174,6 +169,7 @@ Bimervax received a marketing authorisation valid throughout the EU on 30 March 
 
 | **Date**   | **Key developments**                                                                    |
 |------------|-----------------------------------------------------------------------------------------|
+| 23/07/2026 | Recommendation to authorise Bimervax vaccine targeting the XFG.1.1 variant              |
 | 18/09/2025 | Recommendation to authorise Bimervax vaccine targeting the LP.8.1 variant               |
 | 18/09/2025 | Recommendation to extend the use of Bimervax to children from 12 years of age           |
 | 05/02/2025 | Withdrawal of an application for Bimervax vaccine targeting the JN.1 variant            |
@@ -183,315 +179,85 @@ Bimervax received a marketing authorisation valid throughout the EU on 30 March 
 
 The 'Assessment history' section contains a complete list of developments since authorisation.
 
-Bimervax : EPAR - Medicine overview
-
-Reference Number: EMADOC-1700519818-2486748
-
-English (EN) (148.15 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 11/11/2025
-
-[View](/en/documents/overview/bimervax-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-625)
-
-български (BG) (186.97 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 11/11/2025
-
-[View](/bg/documents/overview/bimervax-epar-medicine-overview_bg.pdf)
-
-español (ES) (149.27 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 11/11/2025
-
-[View](/es/documents/overview/bimervax-epar-medicine-overview_es.pdf)
-
-čeština (CS) (184.8 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 11/11/2025
-
-[View](/cs/documents/overview/bimervax-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (146.95 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 11/11/2025
-
-[View](/da/documents/overview/bimervax-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (155.19 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 11/11/2025
-
-[View](/de/documents/overview/bimervax-epar-medicine-overview_de.pdf)
-
-eesti (ET) (144.29 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 11/11/2025
-
-[View](/et/documents/overview/bimervax-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (188.15 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 11/11/2025
-
-[View](/el/documents/overview/bimervax-epar-medicine-overview_el.pdf)
-
-français (FR) (151.63 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 11/11/2025
-
-[View](/fr/documents/overview/bimervax-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (175.45 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 11/11/2025
-
-[View](/hr/documents/overview/bimervax-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (148.34 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 11/11/2025
-
-[View](/it/documents/overview/bimervax-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (188.08 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 11/11/2025
-
-[View](/lv/documents/overview/bimervax-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (179.47 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 11/11/2025
-
-[View](/lt/documents/overview/bimervax-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (177.2 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 11/11/2025
-
-[View](/hu/documents/overview/bimervax-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (186.58 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 11/11/2025
-
-[View](/mt/documents/overview/bimervax-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (151.38 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 11/11/2025
-
-[View](/nl/documents/overview/bimervax-epar-medicine-overview_nl.pdf)
-
-polski (PL) (183.4 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 11/11/2025
-
-[View](/pl/documents/overview/bimervax-epar-medicine-overview_pl.pdf)
-
-português (PT) (149.33 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 11/11/2025
-
-[View](/pt/documents/overview/bimervax-epar-medicine-overview_pt.pdf)
-
-română (RO) (171.43 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 11/11/2025
-
-[View](/ro/documents/overview/bimervax-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (185.47 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 11/11/2025
-
-[View](/sk/documents/overview/bimervax-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (175.54 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 11/11/2025
-
-[View](/sl/documents/overview/bimervax-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (144.12 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 11/11/2025
-
-[View](/fi/documents/overview/bimervax-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (145.53 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 11/11/2025
-
-[View](/sv/documents/overview/bimervax-epar-medicine-overview_sv.pdf)
-
-Bimervax : EPAR - Risk-management-plan
-
-English (EN) (6.21 MB - PDF)
+##### Bimervax : EPAR - Medicine overview
+
+**Reference number:**EMADOC-1829012207-73807
+
+[English Opens in a new window](/en/documents/overview/bimervax-epar-medicine-overview_en.pdf) (en) (PDF - 157.13 KB)
+
+**First published:** 31/03/2023 **Last updated:** 26/11/2026
+
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/bimervax-epar-medicine-overview_bg.pdf) (bg) (PDF - 204.21 KB) **First published:** 31/03/2023 **Last updated:** 26/11/2026
+- [español Opens in a new window](/es/documents/overview/bimervax-epar-medicine-overview_es.pdf) (es) (PDF - 167.22 KB) **First published:** 31/03/2023 **Last updated:** 26/11/2026
+- [čeština Opens in a new window](/cs/documents/overview/bimervax-epar-medicine-overview_cs.pdf) (cs) (PDF - 201.36 KB) **First published:** 31/03/2023 **Last updated:** 26/11/2026
+- [dansk Opens in a new window](/da/documents/overview/bimervax-epar-medicine-overview_da.pdf) (da) (PDF - 164.8 KB) **First published:** 31/03/2023 **Last updated:** 26/11/2026
+- [Deutsch Opens in a new window](/de/documents/overview/bimervax-epar-medicine-overview_de.pdf) (de) (PDF - 172.35 KB) **First published:** 31/03/2023 **Last updated:** 26/11/2026
+- [eesti Opens in a new window](/et/documents/overview/bimervax-epar-medicine-overview_et.pdf) (et) (PDF - 153.29 KB) **First published:** 31/03/2023 **Last updated:** 26/11/2026
+- [ελληνικά Opens in a new window](/el/documents/overview/bimervax-epar-medicine-overview_el.pdf) (el) (PDF - 205.97 KB) **First published:** 31/03/2023 **Last updated:** 26/11/2026
+- [français Opens in a new window](/fr/documents/overview/bimervax-epar-medicine-overview_fr.pdf) (fr) (PDF - 160.04 KB) **First published:** 31/03/2023 **Last updated:** 26/11/2026
+- [hrvatski Opens in a new window](/hr/documents/overview/bimervax-epar-medicine-overview_hr.pdf) (hr) (PDF - 183.38 KB) **First published:** 31/03/2023 **Last updated:** 26/11/2026
+- [italiano Opens in a new window](/it/documents/overview/bimervax-epar-medicine-overview_it.pdf) (it) (PDF - 157 KB) **First published:** 31/03/2023 **Last updated:** 26/11/2026
+- [latviešu Opens in a new window](/lv/documents/overview/bimervax-epar-medicine-overview_lv.pdf) (lv) (PDF - 185.5 KB) **First published:** 31/03/2023 **Last updated:** 26/11/2026
+- [lietuvių Opens in a new window](/lt/documents/overview/bimervax-epar-medicine-overview_lt.pdf) (lt) (PDF - 190.52 KB) **First published:** 31/03/2023 **Last updated:** 26/11/2026
+- [magyar Opens in a new window](/hu/documents/overview/bimervax-epar-medicine-overview_hu.pdf) (hu) (PDF - 186.37 KB) **First published:** 31/03/2023 **Last updated:** 26/11/2026
+- [Malti Opens in a new window](/mt/documents/overview/bimervax-epar-medicine-overview_mt.pdf) (mt) (PDF - 194.56 KB) **First published:** 31/03/2023 **Last updated:** 26/11/2026
+- [Nederlands Opens in a new window](/nl/documents/overview/bimervax-epar-medicine-overview_nl.pdf) (nl) (PDF - 160.12 KB) **First published:** 31/03/2023 **Last updated:** 26/11/2026
+- [polski Opens in a new window](/pl/documents/overview/bimervax-epar-medicine-overview_pl.pdf) (pl) (PDF - 191.04 KB) **First published:** 31/03/2023 **Last updated:** 26/11/2026
+- [português Opens in a new window](/pt/documents/overview/bimervax-epar-medicine-overview_pt.pdf) (pt) (PDF - 158.07 KB) **First published:** 31/03/2023 **Last updated:** 26/11/2026
+- [română Opens in a new window](/ro/documents/overview/bimervax-epar-medicine-overview_ro.pdf) (ro) (PDF - 180.3 KB) **First published:** 31/03/2023 **Last updated:** 26/11/2026
+- [slovenčina Opens in a new window](/sk/documents/overview/bimervax-epar-medicine-overview_sk.pdf) (sk) (PDF - 194.96 KB) **First published:** 31/03/2023 **Last updated:** 26/11/2026
+- [slovenščina Opens in a new window](/sl/documents/overview/bimervax-epar-medicine-overview_sl.pdf) (sl) (PDF - 183.49 KB) **First published:** 31/03/2023 **Last updated:** 26/11/2026
+- [suomi Opens in a new window](/fi/documents/overview/bimervax-epar-medicine-overview_fi.pdf) (fi) (PDF - 153.68 KB) **First published:** 31/03/2023 **Last updated:** 26/11/2026
+- [svenska Opens in a new window](/sv/documents/overview/bimervax-epar-medicine-overview_sv.pdf) (sv) (PDF - 154.54 KB) **First published:** 31/03/2023 **Last updated:** 26/11/2026
+
+Available translations: (22)
+
+##### Bimervax : EPAR - Risk-management-plan
+
+[English Opens in a new window](/en/documents/rmp/bimervax-epar-risk-management-plan_en.pdf) (en) (PDF - 6.21 MB)
 
 **First published:** 31/03/2023 **Last updated:** 11/06/2025
 
-[View](/en/documents/rmp/bimervax-epar-risk-management-plan_en.pdf)
-
 ## Product information
 
-Bimervax : EPAR - Product information
+##### Bimervax : EPAR - Product information
 
-English (EN) (1.19 MB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 20/10/2026
-
-[View](/en/documents/product-information/bimervax-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-940)
-
-български (BG) (1.43 MB - PDF)
+[English Opens in a new window](/en/documents/product-information/bimervax-epar-product-information_en.pdf) (en) (PDF - 1.19 MB)
 
 **First published:** 31/03/2023 **Last updated:** 20/10/2026
 
-[View](/bg/documents/product-information/bimervax-epar-product-information_bg.pdf)
-
-español (ES) (1.06 MB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 20/10/2026
-
-[View](/es/documents/product-information/bimervax-epar-product-information_es.pdf)
-
-čeština (CS) (1.33 MB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 20/10/2026
-
-[View](/cs/documents/product-information/bimervax-epar-product-information_cs.pdf)
-
-dansk (DA) (1.16 MB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 20/10/2026
-
-[View](/da/documents/product-information/bimervax-epar-product-information_da.pdf)
-
-Deutsch (DE) (1.21 MB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 20/10/2026
-
-[View](/de/documents/product-information/bimervax-epar-product-information_de.pdf)
-
-eesti (ET) (1.13 MB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 20/10/2026
-
-[View](/et/documents/product-information/bimervax-epar-product-information_et.pdf)
-
-ελληνικά (EL) (1.4 MB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 20/10/2026
-
-[View](/el/documents/product-information/bimervax-epar-product-information_el.pdf)
-
-français (FR) (1.18 MB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 20/10/2026
-
-[View](/fr/documents/product-information/bimervax-epar-product-information_fr.pdf)
-
-hrvatski (HR) (1.28 MB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 20/10/2026
-
-[View](/hr/documents/product-information/bimervax-epar-product-information_hr.pdf)
-
-italiano (IT) (1.17 MB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 20/10/2026
-
-[View](/it/documents/product-information/bimervax-epar-product-information_it.pdf)
-
-latviešu (LV) (1.33 MB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 20/10/2026
-
-[View](/lv/documents/product-information/bimervax-epar-product-information_lv.pdf)
-
-lietuvių (LT) (1.36 MB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 20/10/2026
-
-[View](/lt/documents/product-information/bimervax-epar-product-information_lt.pdf)
-
-magyar (HU) (1.3 MB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 20/10/2026
-
-[View](/hu/documents/product-information/bimervax-epar-product-information_hu.pdf)
-
-Malti (MT) (1.43 MB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 20/10/2026
-
-[View](/mt/documents/product-information/bimervax-epar-product-information_mt.pdf)
-
-Nederlands (NL) (1.18 MB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 20/10/2026
-
-[View](/nl/documents/product-information/bimervax-epar-product-information_nl.pdf)
-
-polski (PL) (1.46 MB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 20/10/2026
-
-[View](/pl/documents/product-information/bimervax-epar-product-information_pl.pdf)
-
-português (PT) (1.26 MB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 20/10/2026
-
-[View](/pt/documents/product-information/bimervax-epar-product-information_pt.pdf)
-
-română (RO) (1.32 MB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 20/10/2026
-
-[View](/ro/documents/product-information/bimervax-epar-product-information_ro.pdf)
-
-slovenčina (SK) (1.33 MB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 20/10/2026
-
-[View](/sk/documents/product-information/bimervax-epar-product-information_sk.pdf)
-
-slovenščina (SL) (1.31 MB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 20/10/2026
-
-[View](/sl/documents/product-information/bimervax-epar-product-information_sl.pdf)
-
-suomi (FI) (1.16 MB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 20/10/2026
-
-[View](/fi/documents/product-information/bimervax-epar-product-information_fi.pdf)
-
-svenska (SV) (1.21 MB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 20/10/2026
-
-[View](/sv/documents/product-information/bimervax-epar-product-information_sv.pdf)
-
-Íslenska (IS) (1.15 MB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 20/10/2026
-
-[View](/is/documents/product-information/bimervax-epar-product-information_is.pdf)
-
-norsk (NO) (1.06 MB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 20/10/2026
-
-[View](/no/documents/product-information/bimervax-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000378046
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/bimervax-epar-product-information_bg.pdf) (bg) (PDF - 1.43 MB) **First published:** 31/03/2023 **Last updated:** 20/10/2026
+- [español Opens in a new window](/es/documents/product-information/bimervax-epar-product-information_es.pdf) (es) (PDF - 1.06 MB) **First published:** 31/03/2023 **Last updated:** 20/10/2026
+- [čeština Opens in a new window](/cs/documents/product-information/bimervax-epar-product-information_cs.pdf) (cs) (PDF - 1.33 MB) **First published:** 31/03/2023 **Last updated:** 20/10/2026
+- [dansk Opens in a new window](/da/documents/product-information/bimervax-epar-product-information_da.pdf) (da) (PDF - 1.16 MB) **First published:** 31/03/2023 **Last updated:** 20/10/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/bimervax-epar-product-information_de.pdf) (de) (PDF - 1.21 MB) **First published:** 31/03/2023 **Last updated:** 20/10/2026
+- [eesti Opens in a new window](/et/documents/product-information/bimervax-epar-product-information_et.pdf) (et) (PDF - 1.13 MB) **First published:** 31/03/2023 **Last updated:** 20/10/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/bimervax-epar-product-information_el.pdf) (el) (PDF - 1.4 MB) **First published:** 31/03/2023 **Last updated:** 20/10/2026
+- [français Opens in a new window](/fr/documents/product-information/bimervax-epar-product-information_fr.pdf) (fr) (PDF - 1.18 MB) **First published:** 31/03/2023 **Last updated:** 20/10/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/bimervax-epar-product-information_hr.pdf) (hr) (PDF - 1.28 MB) **First published:** 31/03/2023 **Last updated:** 20/10/2026
+- [italiano Opens in a new window](/it/documents/product-information/bimervax-epar-product-information_it.pdf) (it) (PDF - 1.17 MB) **First published:** 31/03/2023 **Last updated:** 20/10/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/bimervax-epar-product-information_lv.pdf) (lv) (PDF - 1.33 MB) **First published:** 31/03/2023 **Last updated:** 20/10/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/bimervax-epar-product-information_lt.pdf) (lt) (PDF - 1.36 MB) **First published:** 31/03/2023 **Last updated:** 20/10/2026
+- [magyar Opens in a new window](/hu/documents/product-information/bimervax-epar-product-information_hu.pdf) (hu) (PDF - 1.3 MB) **First published:** 31/03/2023 **Last updated:** 20/10/2026
+- [Malti Opens in a new window](/mt/documents/product-information/bimervax-epar-product-information_mt.pdf) (mt) (PDF - 1.43 MB) **First published:** 31/03/2023 **Last updated:** 20/10/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/bimervax-epar-product-information_nl.pdf) (nl) (PDF - 1.18 MB) **First published:** 31/03/2023 **Last updated:** 20/10/2026
+- [polski Opens in a new window](/pl/documents/product-information/bimervax-epar-product-information_pl.pdf) (pl) (PDF - 1.46 MB) **First published:** 31/03/2023 **Last updated:** 20/10/2026
+- [português Opens in a new window](/pt/documents/product-information/bimervax-epar-product-information_pt.pdf) (pt) (PDF - 1.26 MB) **First published:** 31/03/2023 **Last updated:** 20/10/2026
+- [română Opens in a new window](/ro/documents/product-information/bimervax-epar-product-information_ro.pdf) (ro) (PDF - 1.32 MB) **First published:** 31/03/2023 **Last updated:** 20/10/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/bimervax-epar-product-information_sk.pdf) (sk) (PDF - 1.33 MB) **First published:** 31/03/2023 **Last updated:** 20/10/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/bimervax-epar-product-information_sl.pdf) (sl) (PDF - 1.31 MB) **First published:** 31/03/2023 **Last updated:** 20/10/2026
+- [suomi Opens in a new window](/fi/documents/product-information/bimervax-epar-product-information_fi.pdf) (fi) (PDF - 1.16 MB) **First published:** 31/03/2023 **Last updated:** 20/10/2026
+- [svenska Opens in a new window](/sv/documents/product-information/bimervax-epar-product-information_sv.pdf) (sv) (PDF - 1.21 MB) **First published:** 31/03/2023 **Last updated:** 20/10/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/bimervax-epar-product-information_is.pdf) (is) (PDF - 1.15 MB) **First published:** 31/03/2023 **Last updated:** 20/10/2026
+- [norsk Opens in a new window](/no/documents/product-information/bimervax-epar-product-information_no.pdf) (no) (PDF - 1.06 MB) **First published:** 31/03/2023 **Last updated:** 20/10/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000378046
 
 20/10/2026
 
@@ -499,7 +265,7 @@ icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
+This medicine's product information is available in all **official EU languages**.  
 Select 'available languages' to access the language you need.
 
 Product information documents contain:
@@ -510,166 +276,47 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Bimervax : EPAR - All Authorised presentations
+##### Bimervax : EPAR - All Authorised presentations
 
-English (EN) (111.37 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 04/08/2026
-
-[View](/en/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-651)
-
-български (BG) (135.74 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_en.pdf) (en) (PDF - 111.37 KB)
 
 **First published:** 31/03/2023 **Last updated:** 04/08/2026
 
-[View](/bg/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (109.21 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 04/08/2026
-
-[View](/es/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (123.6 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 04/08/2026
-
-[View](/cs/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (115.08 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 04/08/2026
-
-[View](/da/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (94.46 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 04/08/2026
-
-[View](/de/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (106.94 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 04/08/2026
-
-[View](/et/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (133.35 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 04/08/2026
-
-[View](/el/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (132.86 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 04/08/2026
-
-[View](/fr/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (148.81 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 04/08/2026
-
-[View](/hr/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (107.97 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 04/08/2026
-
-[View](/it/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (202.7 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 04/08/2026
-
-[View](/lv/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (145.13 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 04/08/2026
-
-[View](/lt/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (133.99 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 04/08/2026
-
-[View](/hu/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (139.67 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 04/08/2026
-
-[View](/mt/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (121.59 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 04/08/2026
-
-[View](/nl/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (152.82 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 04/08/2026
-
-[View](/pl/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (123.82 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 04/08/2026
-
-[View](/pt/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (157.96 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 04/08/2026
-
-[View](/ro/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (169.79 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 04/08/2026
-
-[View](/sk/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (136.61 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 04/08/2026
-
-[View](/sl/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (109.86 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 04/08/2026
-
-[View](/fi/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (108.79 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 04/08/2026
-
-[View](/sv/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (110.83 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 04/08/2026
-
-[View](/is/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (110.64 KB - PDF)
-
-**First published:** 31/03/2023 **Last updated:** 04/08/2026
-
-[View](/no/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 135.74 KB) **First published:** 31/03/2023 **Last updated:** 04/08/2026
+- [español Opens in a new window](/es/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_es.pdf) (es) (PDF - 109.21 KB) **First published:** 31/03/2023 **Last updated:** 04/08/2026
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 123.6 KB) **First published:** 31/03/2023 **Last updated:** 04/08/2026
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_da.pdf) (da) (PDF - 115.08 KB) **First published:** 31/03/2023 **Last updated:** 04/08/2026
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_de.pdf) (de) (PDF - 94.46 KB) **First published:** 31/03/2023 **Last updated:** 04/08/2026
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_et.pdf) (et) (PDF - 106.94 KB) **First published:** 31/03/2023 **Last updated:** 04/08/2026
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_el.pdf) (el) (PDF - 133.35 KB) **First published:** 31/03/2023 **Last updated:** 04/08/2026
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 132.86 KB) **First published:** 31/03/2023 **Last updated:** 04/08/2026
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 148.81 KB) **First published:** 31/03/2023 **Last updated:** 04/08/2026
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_it.pdf) (it) (PDF - 107.97 KB) **First published:** 31/03/2023 **Last updated:** 04/08/2026
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 202.7 KB) **First published:** 31/03/2023 **Last updated:** 04/08/2026
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 145.13 KB) **First published:** 31/03/2023 **Last updated:** 04/08/2026
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 133.99 KB) **First published:** 31/03/2023 **Last updated:** 04/08/2026
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 139.67 KB) **First published:** 31/03/2023 **Last updated:** 04/08/2026
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 121.59 KB) **First published:** 31/03/2023 **Last updated:** 04/08/2026
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 152.82 KB) **First published:** 31/03/2023 **Last updated:** 04/08/2026
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 123.82 KB) **First published:** 31/03/2023 **Last updated:** 04/08/2026
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 157.96 KB) **First published:** 31/03/2023 **Last updated:** 04/08/2026
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 169.79 KB) **First published:** 31/03/2023 **Last updated:** 04/08/2026
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 136.61 KB) **First published:** 31/03/2023 **Last updated:** 04/08/2026
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 109.86 KB) **First published:** 31/03/2023 **Last updated:** 04/08/2026
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 108.79 KB) **First published:** 31/03/2023 **Last updated:** 04/08/2026
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_is.pdf) (is) (PDF - 110.83 KB) **First published:** 31/03/2023 **Last updated:** 04/08/2026
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/bimervax-epar-all-authorised-presentations_no.pdf) (no) (PDF - 110.64 KB) **First published:** 31/03/2023 **Last updated:** 04/08/2026
+
+Available translations: (24)
 
 ## Product details
 
 - **Name of medicine**
     - Bimervax
 - **Active substance**
-    - COVID-19 Vaccine (recombinant, adjuvanted)
+    - SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion dimer produced by recombinant DNA technology using a plasmid expression vector in a CHO cell line
 - **International non-proprietary name (INN) or common name**
     - COVID-19 Vaccine (recombinant, adjuvanted)
 - **Therapeutic area (MeSH)**
@@ -685,20 +332,24 @@ Vaccines
 
 Bimervax is indicated as a booster for active immunisation to prevent COVID-19 in individuals 12 years of age and older who have previously received a mRNA COVID-19 vaccine (see sections 4.2 and 5.1). The use of this vaccine should be in accordance with official recommendations.
 
-Bimervax XBB.1.16 is indicated for active immunisation to prevent COVID-19 caused by SARS-CoV-2 in individuals 12 years of age and older. The use of this vaccine should be in accordance with official recommendations.
+Bimervax XBB.1.16 is indicated for active immunisation to prevent COVID-19 caused by SARSCoV-2 in individuals 12 years of age and older. The use of this vaccine should be in accordance with official recommendations.
 
 Bimervax LP.8.1 is indicated for active immunisation to prevent COVID-19 caused by SARS CoV-2 in individuals 12 years of age and older. The use of this vaccine should be in accordance with official recommendations.
+
+Bimervax XFG.1.1 is indicated for active immunisation to prevent COVID-19 caused by SARS-CoV-2 in individuals 12 years of age and older. The use of this vaccine should be in accordance with official recommendations.
 
 ## Authorisation details
 
 - **EMA product number**
     - EMEA/H/C/006058
 - **Additional monitoring**
-    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821) .
+    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
 - **Marketing authorisation holder**
-    - Hipra Human Health S.L. Avinguda Selva 135  
-17170 Amer  
-Spain
+    - Hipra Human Health S.L. Avda. la Selva 135  
+    17170 Amer  
+    Spain
+- **Opinion adopted**
+    - 30/03/2023
 - **Marketing authorisation issued**
     - 30/03/2023
 - **Revision**
@@ -712,103 +363,95 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Bimervax : EPAR - Procedural steps taken and scientific information after authorisation
+##### Bimervax : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (180.93 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/bimervax-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 180.93 KB)
 
 **First published:** 26/05/2025 **Last updated:** 20/10/2026
 
-[View](/en/documents/procedural-steps-after/bimervax-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Bimervax : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Bimervax : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (196.98 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/bimervax-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 196.98 KB)
 
 **First published:** 29/06/2023 **Last updated:** 30/04/2025
 
-[View](/en/documents/procedural-steps-after/bimervax-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
-
-Bimervax-PAM-0000331983 : EPAR - Assessment report
-
-Adopted Reference Number: EMADOC-1700519818-3306580
-
-English (EN) (4.48 MB - PDF)
-
-**First published:** 16/07/2026
-
-[View](/en/documents/variation-report/bimervax-pam-0000331983-epar-assessment-report_en.pdf)
-
-Bimervax-VR-0000257408 : EPAR - Assessment report - Variation
-
-Adopted Reference Number: EMADOC-1700519818-2307180
-
-English (EN) (1.02 MB - PDF)
-
-**First published:** 21/10/2025
-
-[View](/en/documents/variation-report/bimervax-vr-0000257408-epar-assessment-report-variation_en.pdf)
-
-CHMP post-authorisation summary of positive opinion for Bimervax (EMAVR0000257408)
-
-Adopted Reference Number: EMADOC-1700519818-2450542 Rev. 1
-
-English (EN) (123.09 KB - PDF)
-
-**First published:** 19/09/2025 **Last updated:** 21/10/2025
-
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-bimervax-emavr0000257408_en.pdf)
-
-Bimervax-H-C-006058-X-0014-G : EPAR - Assessment report - Variation
-
-Adopted Reference Number: EMA/510906/2024
-
-English (EN) (2.43 MB - PDF)
-
-**First published:** 29/01/2025
-
-[View](/en/documents/variation-report/bimervax-h-c-006058-x-0014-g-epar-assessment-report-variation_en.pdf)
-
-### Initial marketing authorisation documents
-
-Bimervax : EPAR - Public assessment report
-
-Adopted Reference Number: EMA/175278/2023
-
-English (EN) (5.85 MB - PDF)
-
-**First published:** 15/06/2023
-
-[View](/en/documents/assessment-report/bimervax-epar-public-assessment-report_en.pdf)
-
-CHMP summary of positive opinion for Bimervax
-
-Adopted Reference Number: EMA/141306/2023
-
-English (EN) (128.27 KB - PDF)
-
-**First published:** 30/03/2023
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-bimervax_en.pdf)
-
-## Safety updates
-
-Bimervax: Periodic safety update report assessment 30 September 2024 - 29 March 2025
-
-English (EN) (37.06 MB - PDF)
-
-**First published:** 09/12/2025
-
-[View](/en/documents/covid-19-vaccine-safety-update/bimervax-periodic-safety-update-report-assessment-30-september-2024-29-march-2025_en.pdf)
-
-Bimervax: Periodic safety update report assessment 30 March 2023 to 29 September 2023
+##### Bimervax-PAM-0000331983 : EPAR - Assessment report
 
 Adopted
 
-English (EN) (3.95 MB - PDF)
+**Reference number:**EMADOC-1700519818-3306580
+
+[English Opens in a new window](/en/documents/variation-report/bimervax-pam-0000331983-epar-assessment-report_en.pdf) (en) (PDF - 4.48 MB)
+
+**First published:** 16/07/2026
+
+##### Bimervax-VR-0000257408 : EPAR - Assessment report - Variation
+
+Adopted
+
+**Reference number:**EMADOC-1700519818-2307180
+
+[English Opens in a new window](/en/documents/variation-report/bimervax-vr-0000257408-epar-assessment-report-variation_en.pdf) (en) (PDF - 1.02 MB)
+
+**First published:** 21/10/2025
+
+##### CHMP post-authorisation summary of positive opinion for Bimervax (EMAVR0000257408)
+
+Adopted
+
+**Reference number:**EMADOC-1700519818-2450542 Rev. 1
+
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-bimervax-emavr0000257408_en.pdf) (en) (PDF - 123.09 KB)
+
+**First published:** 19/09/2025 **Last updated:** 21/10/2025
+
+##### Bimervax-H-C-006058-X-0014-G : EPAR - Assessment report - Variation
+
+Adopted
+
+**Reference number:**EMA/510906/2024
+
+[English Opens in a new window](/en/documents/variation-report/bimervax-h-c-006058-x-0014-g-epar-assessment-report-variation_en.pdf) (en) (PDF - 2.43 MB)
+
+**First published:** 29/01/2025
+
+### Initial marketing authorisation documents
+
+##### Bimervax : EPAR - Public assessment report
+
+Adopted
+
+**Reference number:**EMA/175278/2023
+
+[English Opens in a new window](/en/documents/assessment-report/bimervax-epar-public-assessment-report_en.pdf) (en) (PDF - 5.85 MB)
+
+**First published:** 15/06/2023
+
+##### CHMP summary of positive opinion for Bimervax
+
+Adopted
+
+**Reference number:**EMA/141306/2023
+
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-bimervax_en.pdf) (en) (PDF - 128.27 KB)
+
+**First published:** 30/03/2023
+
+## Safety updates
+
+##### Bimervax: Periodic safety update report assessment 30 September 2024 - 29 March 2025
+
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/bimervax-periodic-safety-update-report-assessment-30-september-2024-29-march-2025_en.pdf) (en) (PDF - 37.06 MB)
+
+**First published:** 09/12/2025
+
+##### Bimervax: Periodic safety update report assessment 30 March 2023 to 29 September 2023
+
+Adopted
+
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/bimervax-periodic-safety-update-report-assessment-30-march-2023-29-september-2023_en.pdf) (en) (PDF - 3.95 MB)
 
 **First published:** 04/12/2024
-
-[View](/en/documents/covid-19-vaccine-safety-update/bimervax-periodic-safety-update-report-assessment-30-march-2023-29-september-2023_en.pdf)
 
 ## News on Bimervax
 
@@ -832,14 +475,14 @@ English (EN) (3.95 MB - PDF)
 
 - [EMEA-003191-PIP01-22-M01 - paediatric investigation plan](/en/medicines/human/paediatric-investigation-plans/emea-003191-pip01-22-m01)
 - [Bimervax - withdrawal of application for variation to marketing authorisation](/en/medicines/human/variation/bimervax)
-- [VAC4EU Postauthorisation Effectiveness Study of BIMERVAX® Vaccine in Europe - post-authorisation study](https://catalogues.ema.europa.eu/study/1000000337)
 - [VAC4EU Postauthorisation Safety Study of BIMERVAX® Vaccine in Europe - post-authorisation study](https://catalogues.ema.europa.eu/study/1000000321)
+- [VAC4EU Postauthorisation Effectiveness Study of BIMERVAX® Vaccine in Europe - post-authorisation study](https://catalogues.ema.europa.eu/study/1000000337)
 - [Vaccine Effectiveness, Burden and Impact Studies (VEBIS) - Healthcare worker cohort - post-authorisation study](https://catalogues.ema.europa.eu/study/1000000094)
 - [Vaccine Effectiveness, Burden and Impact Studies (VEBIS), Vaccine effectiveness against COVID-19 and seasonal influenza among patients presenting to primary care physicians in EU/EEA - post-authorisation study](https://catalogues.ema.europa.eu/study/1000000095)
 - [Vaccine Effectiveness, Burden and Impact Studies (VEBIS) - Vaccine effectiveness and the impact of COVID-19 vaccines through routinely collected exposure and outcome data using health registries - post-authorisation study](https://catalogues.ema.europa.eu/study/1000000101)
 
 **This page was last updated on**
 
-20/10/2026
+03/12/2026
 
 ## Share this page

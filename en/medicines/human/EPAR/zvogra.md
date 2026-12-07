@@ -1,30 +1,32 @@
 ---
-document_datetime: 2026-01-14 15:36:00
+document_datetime: 2026-12-07 11:13:07
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/zvogra.html
 document_name: zvogra.html
 version: success
-processing_time: 0.114402
-conversion_datetime: 2026-01-17 13:09:41.250294
+processing_time: 0.1322088
+conversion_datetime: 2026-12-08 00:08:36.581617
 docling_version:
-  docling-serve: 1.10.0
-  docling-jobkit: 1.8.1
-  docling: 2.68.0
-  docling-core: 2.59.0
-  docling-ibm-models: 3.10.3
-  docling-parse: 4.7.3
+  docling-serve: 1.41.0
+  docling-jobkit: 3.10.0
+  docling: 2.156.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Zvogra
 
 [RSS](/en/individual-human-medicine.xml/266967)
 
-##### Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
-denosumab Medicine Human Authorised
+denosumab
+
+MedicineHumanAuthorised
 
 Page contents
 
@@ -47,13 +49,13 @@ Zvogra is a medicine used to prevent bone complications in adults with advanced 
 
 Zvogra is also used to treat a type of bone cancer called giant cell tumour of bone in adults and adolescents whose bones have fully developed. It is used in patients who cannot be treated by surgery or in whom surgery is likely to cause complications.
 
-Zvogra contains the active substance denosumab and is a biological medicine. It is a 'biosimilar medicine'; this means that Zvogra is highly similar to another biological medicine (the 'reference medicine') that is already authorised in the EU. The reference medicine for Zvogra is Xgeva. For more information on biosimilar medicines, see [here](https://www.ema.europa.eu/en/human-regulatory/overview/biosimilar-medicines) .
+Zvogra contains the active substance denosumab and is a biological medicine. It is a 'biosimilar medicine'; this means that Zvogra is highly similar to another biological medicine (the 'reference medicine') that is already authorised in the EU. The reference medicine for Zvogra is Xgeva.
 
 Expand section
 
 Collapse section
 
-## How is Zvogra used?
+### How is Zvogra used?
 
 Zvogra can only be obtained with a prescription. It is available as a solution for injection to be given under the skin in the thigh, abdomen (belly) or upper arm.
 
@@ -63,11 +65,11 @@ Patients should take calcium and vitamin D supplements while being treated with 
 
 For more information about using Zvogra, see the package leaflet or contact your doctor or pharmacist.
 
-## How does Zvogra work?
+### How does Zvogra work?
 
 The active substance in Zvogra, denosumab, is a monoclonal antibody which has been designed to recognise and attach to a protein called RANKL. This protein activates osteoclasts, the cells in the body that are involved in breaking down bone tissue. By attaching to RANKL and blocking it, denosumab reduces the formation and activity of the osteoclasts. This reduces the loss of bone, making fractures and other serious bone complications less likely. RANKL is also involved in activating the osteoclast-like cells in giant cell tumours of bone. Treatment with denosumab therefore prevents them from growing and breaking down bone, allowing normal bone to replace the tumour.
 
-## What benefits of Zvogra have been shown in studies?
+### What benefits of Zvogra have been shown in studies?
 
 Laboratory studies comparing Zvogra with Xgeva have shown that the active substance in Zvogra is highly similar to that in Xgeva in terms of structure, purity and biological activity. Studies have also shown that giving Zvogra produces similar levels of the active substance in the body to those seen with Xgeva.
 
@@ -75,7 +77,7 @@ In addition, a study compared the effectiveness of the denosumab in Zvogra with 
 
 Because denosumab works in a similar way in osteoporosis and in the conditions Zvogra is intended to treat, a specific study on the effectiveness of Zvogra in these conditions is not needed.
 
-## What are the risks associated with Zvogra?
+### What are the risks associated with Zvogra?
 
 The safety of Zvogra has been evaluated and, on the basis of all the studies carried out, the side effects of the medicine are considered to be comparable to those of the reference medicine Xgeva.
 
@@ -87,13 +89,13 @@ Hypocalcaemia mostly occurs within the first 2 weeks of starting treatment and c
 
 Zvogra must not be used in patients with wounds from dental or mouth surgery that have not yet healed, or in people with severe, untreated hypocalcaemia.
 
-## Why is Zvogra authorised in the EU?
+### Why is Zvogra authorised in the EU?
 
 The European Medicines Agency decided that, in accordance with EU requirements for biosimilar medicines, Zvogra has a highly similar structure, purity and biological activity to Xgeva and is distributed in the body in the same way. In addition, a study has shown that Zvogra is as effective as another denosumab-containing medicine in women with osteoporosis. Denosumab works in a similar way in the treatment of osteoporosis and in Zvogra's intended uses.
 
 All these data were considered sufficient to conclude that Zvogra will have the same effects as Xgeva in its authorised uses. Therefore, the Agency's view was that, as for Xgeva, the benefits of Zvogra outweigh the identified risks and it can be authorised for use in the EU.
 
-## What measures are being taken to ensure the safe and effective use of Zvogra?
+### What measures are being taken to ensure the safe and effective use of Zvogra?
 
 The company that markets Zvogra will provide a card to inform patients about the risk of osteonecrosis of the jaw and to instruct them to contact their doctor if they have symptoms.
 
@@ -101,515 +103,98 @@ Recommendations and precautions to be followed by healthcare professionals and p
 
 As for all medicines, data on the use of Zvogra are continuously monitored. Suspected side effects reported with Zvogra are carefully evaluated and any necessary action taken to protect patients.
 
-## Other information about Zvogra
+### Other information about Zvogra
 
 Zvogra received a marketing authorisation valid throughout the EU on 17 November 2025.
 
-Zvogra : EPAR - Medicine overview
+##### Zvogra : EPAR - Medicine overview
 
-Reference Number: EMA/316739/2025
+**Reference number:**EMA/316739/2025
 
-English (EN) (122.61 KB - PDF)
+[English Opens in a new window](/en/documents/overview/zvogra-epar-medicine-overview_en.pdf) (en) (PDF - 122.61 KB)
 
 **First published:** 05/01/2026
 
-[View](/en/documents/overview/zvogra-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-384)
-
-български (BG) (148.07 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/bg/documents/overview/zvogra-epar-medicine-overview_bg.pdf)
-
-español (ES) (124.24 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/es/documents/overview/zvogra-epar-medicine-overview_es.pdf)
-
-čeština (CS) (145 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/cs/documents/overview/zvogra-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (122.96 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/da/documents/overview/zvogra-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (126.47 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/de/documents/overview/zvogra-epar-medicine-overview_de.pdf)
-
-eesti keel (ET) (120.87 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/et/documents/overview/zvogra-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (145.16 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/el/documents/overview/zvogra-epar-medicine-overview_el.pdf)
-
-français (FR) (124.7 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/fr/documents/overview/zvogra-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (145.28 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/hr/documents/overview/zvogra-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (122.02 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/it/documents/overview/zvogra-epar-medicine-overview_it.pdf)
-
-latviešu valoda (LV) (153.32 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/lv/documents/overview/zvogra-epar-medicine-overview_lv.pdf)
-
-lietuvių kalba (LT) (145.34 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/lt/documents/overview/zvogra-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (145.65 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/hu/documents/overview/zvogra-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (148.34 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/mt/documents/overview/zvogra-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (122.92 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/nl/documents/overview/zvogra-epar-medicine-overview_nl.pdf)
-
-polski (PL) (149.38 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/pl/documents/overview/zvogra-epar-medicine-overview_pl.pdf)
-
-português (PT) (124.31 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/pt/documents/overview/zvogra-epar-medicine-overview_pt.pdf)
-
-română (RO) (143.81 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/ro/documents/overview/zvogra-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (145.8 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/sk/documents/overview/zvogra-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (142.97 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/sl/documents/overview/zvogra-epar-medicine-overview_sl.pdf)
-
-Suomi (FI) (120.96 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/fi/documents/overview/zvogra-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (121.68 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/sv/documents/overview/zvogra-epar-medicine-overview_sv.pdf)
-
-Zvogra : EPAR - Risk management plan
-
-English (EN) (425.48 KB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/zvogra-epar-medicine-overview_bg.pdf) (bg) (PDF - 148.07 KB) **First published:** 05/01/2026
+- [español Opens in a new window](/es/documents/overview/zvogra-epar-medicine-overview_es.pdf) (es) (PDF - 124.24 KB) **First published:** 05/01/2026
+- [čeština Opens in a new window](/cs/documents/overview/zvogra-epar-medicine-overview_cs.pdf) (cs) (PDF - 145 KB) **First published:** 05/01/2026
+- [dansk Opens in a new window](/da/documents/overview/zvogra-epar-medicine-overview_da.pdf) (da) (PDF - 122.96 KB) **First published:** 05/01/2026
+- [Deutsch Opens in a new window](/de/documents/overview/zvogra-epar-medicine-overview_de.pdf) (de) (PDF - 126.47 KB) **First published:** 05/01/2026
+- [eesti Opens in a new window](/et/documents/overview/zvogra-epar-medicine-overview_et.pdf) (et) (PDF - 120.87 KB) **First published:** 05/01/2026
+- [ελληνικά Opens in a new window](/el/documents/overview/zvogra-epar-medicine-overview_el.pdf) (el) (PDF - 145.16 KB) **First published:** 05/01/2026
+- [français Opens in a new window](/fr/documents/overview/zvogra-epar-medicine-overview_fr.pdf) (fr) (PDF - 124.7 KB) **First published:** 05/01/2026
+- [hrvatski Opens in a new window](/hr/documents/overview/zvogra-epar-medicine-overview_hr.pdf) (hr) (PDF - 145.28 KB) **First published:** 05/01/2026
+- [italiano Opens in a new window](/it/documents/overview/zvogra-epar-medicine-overview_it.pdf) (it) (PDF - 122.02 KB) **First published:** 05/01/2026
+- [latviešu Opens in a new window](/lv/documents/overview/zvogra-epar-medicine-overview_lv.pdf) (lv) (PDF - 153.32 KB) **First published:** 05/01/2026
+- [lietuvių Opens in a new window](/lt/documents/overview/zvogra-epar-medicine-overview_lt.pdf) (lt) (PDF - 145.34 KB) **First published:** 05/01/2026
+- [magyar Opens in a new window](/hu/documents/overview/zvogra-epar-medicine-overview_hu.pdf) (hu) (PDF - 145.65 KB) **First published:** 05/01/2026
+- [Malti Opens in a new window](/mt/documents/overview/zvogra-epar-medicine-overview_mt.pdf) (mt) (PDF - 148.34 KB) **First published:** 05/01/2026
+- [Nederlands Opens in a new window](/nl/documents/overview/zvogra-epar-medicine-overview_nl.pdf) (nl) (PDF - 122.92 KB) **First published:** 05/01/2026
+- [polski Opens in a new window](/pl/documents/overview/zvogra-epar-medicine-overview_pl.pdf) (pl) (PDF - 149.38 KB) **First published:** 05/01/2026
+- [português Opens in a new window](/pt/documents/overview/zvogra-epar-medicine-overview_pt.pdf) (pt) (PDF - 124.31 KB) **First published:** 05/01/2026
+- [română Opens in a new window](/ro/documents/overview/zvogra-epar-medicine-overview_ro.pdf) (ro) (PDF - 143.81 KB) **First published:** 05/01/2026
+- [slovenčina Opens in a new window](/sk/documents/overview/zvogra-epar-medicine-overview_sk.pdf) (sk) (PDF - 145.8 KB) **First published:** 05/01/2026
+- [slovenščina Opens in a new window](/sl/documents/overview/zvogra-epar-medicine-overview_sl.pdf) (sl) (PDF - 142.97 KB) **First published:** 05/01/2026
+- [suomi Opens in a new window](/fi/documents/overview/zvogra-epar-medicine-overview_fi.pdf) (fi) (PDF - 120.96 KB) **First published:** 05/01/2026
+- [svenska Opens in a new window](/sv/documents/overview/zvogra-epar-medicine-overview_sv.pdf) (sv) (PDF - 121.68 KB) **First published:** 05/01/2026
+
+Available translations: (22)
+
+##### Zvogra : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/zvogra-epar-risk-management-plan_en.pdf) (en) (PDF - 425.48 KB)
 
 **First published:** 05/01/2026
-
-[View](/en/documents/rmp/zvogra-epar-risk-management-plan_en.pdf)
 
 ## Product information
 
-Zvogra : EPAR - Product information
-
-English (EN) (807.82 KB - PDF)
-
-**First published:** 05/01/2026
-
-**Last updated:** 14/01/2026
-
-[View](/en/documents/product-information/zvogra-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-800)
-
-български (BG) (795.92 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-**Last updated:**
-
-14/01/2026
-
-[View](/bg/documents/product-information/zvogra-epar-product-information_bg.pdf)
-
-español (ES) (809.5 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-**Last updated:**
-
-14/01/2026
-
-[View](/es/documents/product-information/zvogra-epar-product-information_es.pdf)
-
-čeština (CS) (770.82 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-**Last updated:**
-
-14/01/2026
-
-[View](/cs/documents/product-information/zvogra-epar-product-information_cs.pdf)
-
-dansk (DA) (734.83 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-**Last updated:**
-
-14/01/2026
-
-[View](/da/documents/product-information/zvogra-epar-product-information_da.pdf)
-
-Deutsch (DE) (789.29 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-**Last updated:**
-
-14/01/2026
-
-[View](/de/documents/product-information/zvogra-epar-product-information_de.pdf)
-
-eesti keel (ET) (736.71 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-**Last updated:**
-
-14/01/2026
-
-[View](/et/documents/product-information/zvogra-epar-product-information_et.pdf)
-
-ελληνικά (EL) (797.6 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-**Last updated:**
-
-14/01/2026
-
-[View](/el/documents/product-information/zvogra-epar-product-information_el.pdf)
-
-français (FR) (766.27 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-**Last updated:**
-
-14/01/2026
-
-[View](/fr/documents/product-information/zvogra-epar-product-information_fr.pdf)
-
-hrvatski (HR) (641.13 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-**Last updated:**
-
-14/01/2026
-
-[View](/hr/documents/product-information/zvogra-epar-product-information_hr.pdf)
-
-íslenska (IS) (732.12 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-**Last updated:**
-
-14/01/2026
-
-[View](/is/documents/product-information/zvogra-epar-product-information_is.pdf)
-
-italiano (IT) (756.96 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-**Last updated:**
-
-14/01/2026
-
-[View](/it/documents/product-information/zvogra-epar-product-information_it.pdf)
-
-latviešu valoda (LV) (820.48 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-**Last updated:**
-
-14/01/2026
-
-[View](/lv/documents/product-information/zvogra-epar-product-information_lv.pdf)
-
-lietuvių kalba (LT) (781.5 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-**Last updated:**
-
-14/01/2026
-
-[View](/lt/documents/product-information/zvogra-epar-product-information_lt.pdf)
-
-magyar (HU) (751.74 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-**Last updated:**
-
-14/01/2026
-
-[View](/hu/documents/product-information/zvogra-epar-product-information_hu.pdf)
-
-Malti (MT) (808.42 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-**Last updated:**
-
-14/01/2026
-
-[View](/mt/documents/product-information/zvogra-epar-product-information_mt.pdf)
-
-Nederlands (NL) (769.86 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-**Last updated:**
-
-14/01/2026
-
-[View](/nl/documents/product-information/zvogra-epar-product-information_nl.pdf)
-
-norsk (NO) (732.77 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-**Last updated:**
-
-14/01/2026
-
-[View](/no/documents/product-information/zvogra-epar-product-information_no.pdf)
-
-polski (PL) (770.42 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-**Last updated:**
-
-14/01/2026
-
-[View](/pl/documents/product-information/zvogra-epar-product-information_pl.pdf)
-
-português (PT) (772.53 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-**Last updated:**
-
-14/01/2026
-
-[View](/pt/documents/product-information/zvogra-epar-product-information_pt.pdf)
-
-română (RO) (755.54 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-**Last updated:**
-
-14/01/2026
-
-[View](/ro/documents/product-information/zvogra-epar-product-information_ro.pdf)
-
-slovenčina (SK) (796.81 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-**Last updated:**
-
-14/01/2026
-
-[View](/sk/documents/product-information/zvogra-epar-product-information_sk.pdf)
-
-slovenščina (SL) (747.2 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-**Last updated:**
-
-14/01/2026
-
-[View](/sl/documents/product-information/zvogra-epar-product-information_sl.pdf)
-
-Suomi (FI) (735.92 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-**Last updated:**
-
-14/01/2026
-
-[View](/fi/documents/product-information/zvogra-epar-product-information_fi.pdf)
-
-svenska (SV) (756.31 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-**Last updated:**
-
-14/01/2026
-
-[View](/sv/documents/product-information/zvogra-epar-product-information_sv.pdf)
-
-**Latest procedure affecting product information:** VR/0000318927 18/12/2025
+##### Zvogra : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/zvogra-epar-product-information_en.pdf) (en) (PDF - 809.1 KB)
+
+**First published:** 05/01/2026 **Last updated:** 30/11/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/zvogra-epar-product-information_bg.pdf) (bg) (PDF - 793.99 KB) **First published:** 05/01/2026 **Last updated:** 30/11/2026
+- [español Opens in a new window](/es/documents/product-information/zvogra-epar-product-information_es.pdf) (es) (PDF - 810.88 KB) **First published:** 05/01/2026 **Last updated:** 30/11/2026
+- [čeština Opens in a new window](/cs/documents/product-information/zvogra-epar-product-information_cs.pdf) (cs) (PDF - 773.17 KB) **First published:** 05/01/2026 **Last updated:** 30/11/2026
+- [dansk Opens in a new window](/da/documents/product-information/zvogra-epar-product-information_da.pdf) (da) (PDF - 735.99 KB) **First published:** 05/01/2026 **Last updated:** 30/11/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/zvogra-epar-product-information_de.pdf) (de) (PDF - 790.53 KB) **First published:** 05/01/2026 **Last updated:** 30/11/2026
+- [eesti Opens in a new window](/et/documents/product-information/zvogra-epar-product-information_et.pdf) (et) (PDF - 737.97 KB) **First published:** 05/01/2026 **Last updated:** 30/11/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/zvogra-epar-product-information_el.pdf) (el) (PDF - 807.53 KB) **First published:** 05/01/2026 **Last updated:** 30/11/2026
+- [français Opens in a new window](/fr/documents/product-information/zvogra-epar-product-information_fr.pdf) (fr) (PDF - 768.13 KB) **First published:** 05/01/2026 **Last updated:** 30/11/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/zvogra-epar-product-information_hr.pdf) (hr) (PDF - 641.99 KB) **First published:** 05/01/2026 **Last updated:** 30/11/2026
+- [italiano Opens in a new window](/it/documents/product-information/zvogra-epar-product-information_it.pdf) (it) (PDF - 752.15 KB) **First published:** 05/01/2026 **Last updated:** 30/11/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/zvogra-epar-product-information_lv.pdf) (lv) (PDF - 821.99 KB) **First published:** 05/01/2026 **Last updated:** 30/11/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/zvogra-epar-product-information_lt.pdf) (lt) (PDF - 782.85 KB) **First published:** 05/01/2026 **Last updated:** 30/11/2026
+- [magyar Opens in a new window](/hu/documents/product-information/zvogra-epar-product-information_hu.pdf) (hu) (PDF - 754.05 KB) **First published:** 05/01/2026 **Last updated:** 30/11/2026
+- [Malti Opens in a new window](/mt/documents/product-information/zvogra-epar-product-information_mt.pdf) (mt) (PDF - 810.26 KB) **First published:** 05/01/2026 **Last updated:** 30/11/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/zvogra-epar-product-information_nl.pdf) (nl) (PDF - 771.31 KB) **First published:** 05/01/2026 **Last updated:** 30/11/2026
+- [polski Opens in a new window](/pl/documents/product-information/zvogra-epar-product-information_pl.pdf) (pl) (PDF - 772.26 KB) **First published:** 05/01/2026 **Last updated:** 30/11/2026
+- [português Opens in a new window](/pt/documents/product-information/zvogra-epar-product-information_pt.pdf) (pt) (PDF - 772.11 KB) **First published:** 05/01/2026 **Last updated:** 30/11/2026
+- [română Opens in a new window](/ro/documents/product-information/zvogra-epar-product-information_ro.pdf) (ro) (PDF - 757.38 KB) **First published:** 05/01/2026 **Last updated:** 30/11/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/zvogra-epar-product-information_sk.pdf) (sk) (PDF - 798.17 KB) **First published:** 05/01/2026 **Last updated:** 30/11/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/zvogra-epar-product-information_sl.pdf) (sl) (PDF - 749.26 KB) **First published:** 05/01/2026 **Last updated:** 30/11/2026
+- [suomi Opens in a new window](/fi/documents/product-information/zvogra-epar-product-information_fi.pdf) (fi) (PDF - 733.18 KB) **First published:** 05/01/2026 **Last updated:** 30/11/2026
+- [svenska Opens in a new window](/sv/documents/product-information/zvogra-epar-product-information_sv.pdf) (sv) (PDF - 757.86 KB) **First published:** 05/01/2026 **Last updated:** 30/11/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/zvogra-epar-product-information_is.pdf) (is) (PDF - 733.6 KB) **First published:** 05/01/2026 **Last updated:** 30/11/2026
+- [norsk Opens in a new window](/no/documents/product-information/zvogra-epar-product-information_no.pdf) (no) (PDF - 734.11 KB) **First published:** 05/01/2026 **Last updated:** 30/11/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000382586
+
+30/11/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** . Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available languages' to access the language you need.
 
 Product information documents contain:
 
@@ -619,216 +204,54 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Zvogra : EPAR - All authorised presentations
+##### Zvogra : EPAR - All authorised presentations
 
-English (EN) (50.11 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_en.pdf) (en) (PDF - 50.11 KB)
 
 **First published:** 05/01/2026
 
-[View](/en/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-218)
-
-български (BG) (62.29 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/bg/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (49.45 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/es/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (55.4 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/cs/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (52.13 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/da/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (53.74 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/de/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_de.pdf)
-
-eesti keel (ET) (47.72 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/et/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (53.45 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/el/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (51.81 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/fr/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (52.84 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/hr/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_hr.pdf)
-
-íslenska (IS) (51.56 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/is/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_is.pdf)
-
-italiano (IT) (49.44 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/it/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_it.pdf)
-
-latviešu valoda (LV) (54.79 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/lv/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių kalba (LT) (51.72 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/lt/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (55.03 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/hu/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (54.43 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/mt/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (50.16 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/nl/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_nl.pdf)
-
-norsk (NO) (51.58 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/no/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_no.pdf)
-
-polski (PL) (54.41 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/pl/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (52.5 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/pt/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (53.04 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/ro/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (55.69 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/sk/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (50.18 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/sl/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_sl.pdf)
-
-Suomi (FI) (47.51 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/fi/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (50.71 KB - PDF)
-
-**First published:**
-
-05/01/2026
-
-[View](/sv/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_sv.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 62.29 KB) **First published:** 05/01/2026
+- [español Opens in a new window](/es/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_es.pdf) (es) (PDF - 49.45 KB) **First published:** 05/01/2026
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 55.4 KB) **First published:** 05/01/2026
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_da.pdf) (da) (PDF - 52.13 KB) **First published:** 05/01/2026
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_de.pdf) (de) (PDF - 53.74 KB) **First published:** 05/01/2026
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_et.pdf) (et) (PDF - 47.72 KB) **First published:** 05/01/2026
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_el.pdf) (el) (PDF - 53.45 KB) **First published:** 05/01/2026
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 51.81 KB) **First published:** 05/01/2026
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 52.84 KB) **First published:** 05/01/2026
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_it.pdf) (it) (PDF - 49.44 KB) **First published:** 05/01/2026
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 54.79 KB) **First published:** 05/01/2026
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 51.72 KB) **First published:** 05/01/2026
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 55.03 KB) **First published:** 05/01/2026
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 54.43 KB) **First published:** 05/01/2026
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 50.16 KB) **First published:** 05/01/2026
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 54.41 KB) **First published:** 05/01/2026
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 52.5 KB) **First published:** 05/01/2026
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 53.04 KB) **First published:** 05/01/2026
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 55.69 KB) **First published:** 05/01/2026
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 50.18 KB) **First published:** 05/01/2026
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 47.51 KB) **First published:** 05/01/2026
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 50.71 KB) **First published:** 05/01/2026
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_is.pdf) (is) (PDF - 51.56 KB) **First published:** 05/01/2026
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/zvogra-epar-all-authorised-presentations_no.pdf) (no) (PDF - 51.58 KB) **First published:** 05/01/2026
+
+Available translations: (24)
 
 ## Product details
 
-Name of medicine Zvogra Active substance denosumab International non-proprietary name (INN) or common name denosumab Therapeutic area (MeSH)
-
-- Giant Cell Tumor of Bone
-- Neoplasms, Bone Tissue
-
-Anatomical therapeutic chemical (ATC) code M05BX04
+- **Name of medicine**
+    - Zvogra
+- **Active substance**
+    - denosumab
+- **International non-proprietary name (INN) or common name**
+    - denosumab
+- **Therapeutic area (MeSH)**
+    -   - Giant Cell Tumor of Bone
+        - Neoplasms, Bone Tissue
+- **Anatomical therapeutic chemical (ATC) code**
+    - M05BX04
 
 ### Pharmacotherapeutic group
 
@@ -842,23 +265,23 @@ Treatment of adults and skeletally mature adolescents with giant cell tumour of 
 
 ## Authorisation details
 
-EMA product number EMEA/H/C/006552
-
-Additional monitoring
-
-This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821) .
-
-Biosimilar
-
-This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323) .
-
-Marketing authorisation holder
-
-Stada Arzneimittel AG
-
-Stada R&amp;D AG
-
-Opinion adopted 18/09/2025 Marketing authorisation issued 17/11/2025 Revision 1
+- **EMA product number**
+    - EMEA/H/C/006552
+- **Additional monitoring**
+    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
+- **Biosimilar**
+    - This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323).
+- **Marketing authorisation holder**
+    - Stada Arzneimittel AG Stada R&amp;D AG  
+    Stadastrasse 2-18  
+    D-61118 Bad Vilbel  
+    Germany
+- **Opinion adopted**
+    - 18/09/2025
+- **Marketing authorisation issued**
+    - 17/11/2025
+- **Revision**
+    - 2
 
 ## Assessment history
 
@@ -866,48 +289,44 @@ Expand section
 
 Collapse section
 
-## Changes since initial authorisation of medicine
+### Changes since initial authorisation of medicine
 
-Zvogra : EPAR - Procedural steps taken and scientific information after authorisation
+##### Zvogra : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (142.18 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/zvogra-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 153.79 KB)
 
-**First published:** 14/01/2026
+**First published:** 14/01/2026 **Last updated:** 30/11/2026
 
-[View](/en/documents/procedural-steps-after/zvogra-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+### Initial marketing authorisation documents
 
-## Initial marketing authorisation documents
-
-Zvogra : EPAR - Public assessment report
+##### Zvogra : EPAR - Public assessment report
 
 Adopted
 
-Reference Number: EMA/316739/2025
+**Reference number:**EMA/316739/2025
 
-English (EN) (4.01 MB - PDF)
+[English Opens in a new window](/en/documents/assessment-report/zvogra-epar-public-assessment-report_en.pdf) (en) (PDF - 4.01 MB)
 
 **First published:** 05/01/2026
 
-[View](/en/documents/assessment-report/zvogra-epar-public-assessment-report_en.pdf)
-
-CHMP summary of positive opinion for Zvogra
+##### CHMP summary of positive opinion for Zvogra
 
 Adopted
 
-Reference Number: EMA/274493/2025
+**Reference number:**EMA/274493/2025
 
-English (EN) (143.97 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-zvogra_en.pdf) (en) (PDF - 143.97 KB)
 
 **First published:** 19/09/2025
 
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-zvogra_en.pdf)
+## News on Zvogra
 
-#### News on Zvogra
+[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 15-18 September 2025](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-15-18-september-2025)
 
-[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 15-18 September 2025](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-15-18-september-2025) 19/09/2025
+19/09/2025
 
-**This page was last updated on** 14/01/2026
+**This page was last updated on**
+
+30/11/2026
 
 ## Share this page
-
-[Back to top](#main-content)

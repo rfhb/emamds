@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-10-06 16:42:00
+document_datetime: 2026-11-26 11:16:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/steqeyma.html
 document_name: steqeyma.html
 version: success
-processing_time: 0.1771634
-conversion_datetime: 2026-10-09 18:53:55.146229
+processing_time: 0.1468638
+conversion_datetime: 2026-12-08 00:05:09.514187
 docling_version:
-  docling-serve: 1.36.0
-  docling-jobkit: 3.8.1
-  docling: 2.137.0
-  docling-core: 2.101.1
-  docling-ibm-models: 4.0.3
-  docling-parse: 7.22.2
+  docling-serve: 1.41.0
+  docling-jobkit: 3.10.0
+  docling: 2.156.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.1-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Steqeyma
 
@@ -26,7 +26,7 @@ This medicine is authorised for use in the European Union
 
 ustekinumab
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -52,7 +52,7 @@ Steqeyma is a medicine used to treat:
 - moderately to severely active Crohn's disease (a disease-causing inflammation of the gut) in adults and children weighing at least 40 kg whose condition has not improved enough with other treatments for Crohn's disease or who cannot receive such treatments;
 - moderately to severely active ulcerative colitis (inflammation of the large intestine causing ulceration and bleeding) in adults whose condition has not improved enough with other treatments for ulcerative colitis or who cannot receive such treatments.
 
-Steqeyma contains the active substance ustekinumab and is a biological medicine. It is a 'biosimilar medicine'; this means that Steqeyma is highly similar to another biological medicine (the 'reference medicine') that is already authorised in the EU. The reference medicine for Steqeyma is Stelara. For more information on biosimilar medicines, see [here](https://www.ema.europa.eu/en/human-regulatory/overview/biosimilar-medicines) .
+Steqeyma contains the active substance ustekinumab and is a biological medicine. It is a 'biosimilar medicine'; this means that Steqeyma is highly similar to another biological medicine (the 'reference medicine') that is already authorised in the EU. The reference medicine for Steqeyma is Stelara.
 
 Expand section
 
@@ -110,323 +110,93 @@ As for all medicines, data on the use of Steqeyma are continuously monitored. Su
 
 Steqeyma received a marketing authorisation valid throughout the EU on 22 August 2024.
 
-Steqeyma : EPAR - Medicine overview
+##### Steqeyma : EPAR - Medicine overview
 
-Reference Number: EMA/353479/2024
+**Reference number:**EMA/353479/2024
 
-English (EN) (137.4 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 06/10/2026
-
-[View](/en/documents/overview/steqeyma-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-946)
-
-български (BG) (166.27 KB - PDF)
+[English Opens in a new window](/en/documents/overview/steqeyma-epar-medicine-overview_en.pdf) (en) (PDF - 137.4 KB)
 
 **First published:** 11/09/2024 **Last updated:** 06/10/2026
 
-[View](/bg/documents/overview/steqeyma-epar-medicine-overview_bg.pdf)
-
-español (ES) (137.31 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 06/10/2026
-
-[View](/es/documents/overview/steqeyma-epar-medicine-overview_es.pdf)
-
-čeština (CS) (163.02 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 06/10/2026
-
-[View](/cs/documents/overview/steqeyma-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (138.35 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 06/10/2026
-
-[View](/da/documents/overview/steqeyma-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (142.08 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 06/10/2026
-
-[View](/de/documents/overview/steqeyma-epar-medicine-overview_de.pdf)
-
-eesti (ET) (134.69 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 06/10/2026
-
-[View](/et/documents/overview/steqeyma-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (167.01 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 06/10/2026
-
-[View](/el/documents/overview/steqeyma-epar-medicine-overview_el.pdf)
-
-français (FR) (140 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 06/10/2026
-
-[View](/fr/documents/overview/steqeyma-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (162.1 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 06/10/2026
-
-[View](/hr/documents/overview/steqeyma-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (137.24 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 06/10/2026
-
-[View](/it/documents/overview/steqeyma-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (168.51 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 06/10/2026
-
-[View](/lv/documents/overview/steqeyma-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (160.42 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 06/10/2026
-
-[View](/lt/documents/overview/steqeyma-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (162.59 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 06/10/2026
-
-[View](/hu/documents/overview/steqeyma-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (163.47 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 06/10/2026
-
-[View](/mt/documents/overview/steqeyma-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (140.41 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 06/10/2026
-
-[View](/nl/documents/overview/steqeyma-epar-medicine-overview_nl.pdf)
-
-polski (PL) (168.26 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 06/10/2026
-
-[View](/pl/documents/overview/steqeyma-epar-medicine-overview_pl.pdf)
-
-português (PT) (138.37 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 06/10/2026
-
-[View](/pt/documents/overview/steqeyma-epar-medicine-overview_pt.pdf)
-
-română (RO) (157.84 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 06/10/2026
-
-[View](/ro/documents/overview/steqeyma-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (162.97 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 06/10/2026
-
-[View](/sk/documents/overview/steqeyma-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (158.72 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 06/10/2026
-
-[View](/sl/documents/overview/steqeyma-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (134.79 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 06/10/2026
-
-[View](/fi/documents/overview/steqeyma-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (137 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 06/10/2026
-
-[View](/sv/documents/overview/steqeyma-epar-medicine-overview_sv.pdf)
-
-Steqeyma : EPAR - Risk management plan
-
-English (EN) (2.07 MB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 18/09/2026
-
-[View](/en/documents/rmp/steqeyma-epar-risk-management-plan_en.pdf)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/steqeyma-epar-medicine-overview_bg.pdf) (bg) (PDF - 166.27 KB) **First published:** 11/09/2024 **Last updated:** 06/10/2026
+- [español Opens in a new window](/es/documents/overview/steqeyma-epar-medicine-overview_es.pdf) (es) (PDF - 137.31 KB) **First published:** 11/09/2024 **Last updated:** 06/10/2026
+- [čeština Opens in a new window](/cs/documents/overview/steqeyma-epar-medicine-overview_cs.pdf) (cs) (PDF - 163.02 KB) **First published:** 11/09/2024 **Last updated:** 06/10/2026
+- [dansk Opens in a new window](/da/documents/overview/steqeyma-epar-medicine-overview_da.pdf) (da) (PDF - 138.35 KB) **First published:** 11/09/2024 **Last updated:** 06/10/2026
+- [Deutsch Opens in a new window](/de/documents/overview/steqeyma-epar-medicine-overview_de.pdf) (de) (PDF - 142.08 KB) **First published:** 11/09/2024 **Last updated:** 06/10/2026
+- [eesti Opens in a new window](/et/documents/overview/steqeyma-epar-medicine-overview_et.pdf) (et) (PDF - 134.69 KB) **First published:** 11/09/2024 **Last updated:** 06/10/2026
+- [ελληνικά Opens in a new window](/el/documents/overview/steqeyma-epar-medicine-overview_el.pdf) (el) (PDF - 167.01 KB) **First published:** 11/09/2024 **Last updated:** 06/10/2026
+- [français Opens in a new window](/fr/documents/overview/steqeyma-epar-medicine-overview_fr.pdf) (fr) (PDF - 140 KB) **First published:** 11/09/2024 **Last updated:** 06/10/2026
+- [hrvatski Opens in a new window](/hr/documents/overview/steqeyma-epar-medicine-overview_hr.pdf) (hr) (PDF - 162.1 KB) **First published:** 11/09/2024 **Last updated:** 06/10/2026
+- [italiano Opens in a new window](/it/documents/overview/steqeyma-epar-medicine-overview_it.pdf) (it) (PDF - 137.24 KB) **First published:** 11/09/2024 **Last updated:** 06/10/2026
+- [latviešu Opens in a new window](/lv/documents/overview/steqeyma-epar-medicine-overview_lv.pdf) (lv) (PDF - 168.51 KB) **First published:** 11/09/2024 **Last updated:** 06/10/2026
+- [lietuvių Opens in a new window](/lt/documents/overview/steqeyma-epar-medicine-overview_lt.pdf) (lt) (PDF - 160.42 KB) **First published:** 11/09/2024 **Last updated:** 06/10/2026
+- [magyar Opens in a new window](/hu/documents/overview/steqeyma-epar-medicine-overview_hu.pdf) (hu) (PDF - 162.59 KB) **First published:** 11/09/2024 **Last updated:** 06/10/2026
+- [Malti Opens in a new window](/mt/documents/overview/steqeyma-epar-medicine-overview_mt.pdf) (mt) (PDF - 163.47 KB) **First published:** 11/09/2024 **Last updated:** 06/10/2026
+- [Nederlands Opens in a new window](/nl/documents/overview/steqeyma-epar-medicine-overview_nl.pdf) (nl) (PDF - 140.41 KB) **First published:** 11/09/2024 **Last updated:** 06/10/2026
+- [polski Opens in a new window](/pl/documents/overview/steqeyma-epar-medicine-overview_pl.pdf) (pl) (PDF - 168.26 KB) **First published:** 11/09/2024 **Last updated:** 06/10/2026
+- [português Opens in a new window](/pt/documents/overview/steqeyma-epar-medicine-overview_pt.pdf) (pt) (PDF - 138.37 KB) **First published:** 11/09/2024 **Last updated:** 06/10/2026
+- [română Opens in a new window](/ro/documents/overview/steqeyma-epar-medicine-overview_ro.pdf) (ro) (PDF - 157.84 KB) **First published:** 11/09/2024 **Last updated:** 06/10/2026
+- [slovenčina Opens in a new window](/sk/documents/overview/steqeyma-epar-medicine-overview_sk.pdf) (sk) (PDF - 162.97 KB) **First published:** 11/09/2024 **Last updated:** 06/10/2026
+- [slovenščina Opens in a new window](/sl/documents/overview/steqeyma-epar-medicine-overview_sl.pdf) (sl) (PDF - 158.72 KB) **First published:** 11/09/2024 **Last updated:** 06/10/2026
+- [suomi Opens in a new window](/fi/documents/overview/steqeyma-epar-medicine-overview_fi.pdf) (fi) (PDF - 134.79 KB) **First published:** 11/09/2024 **Last updated:** 06/10/2026
+- [svenska Opens in a new window](/sv/documents/overview/steqeyma-epar-medicine-overview_sv.pdf) (sv) (PDF - 137 KB) **First published:** 11/09/2024 **Last updated:** 06/10/2026
+
+Available translations: (22)
+
+##### Steqeyma : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/steqeyma-epar-risk-management-plan_en.pdf) (en) (PDF - 2.04 MB)
+
+**First published:** 11/09/2024 **Last updated:** 26/11/2026
 
 ## Product information
 
-Steqeyma : EPAR - Product information
-
-English (EN) (4.34 MB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 18/09/2026
-
-[View](/en/documents/product-information/steqeyma-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-789)
-
-български (BG) (4.45 MB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 18/09/2026
-
-[View](/bg/documents/product-information/steqeyma-epar-product-information_bg.pdf)
-
-español (ES) (4.21 MB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 18/09/2026
-
-[View](/es/documents/product-information/steqeyma-epar-product-information_es.pdf)
-
-čeština (CS) (4.53 MB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 18/09/2026
-
-[View](/cs/documents/product-information/steqeyma-epar-product-information_cs.pdf)
-
-dansk (DA) (4.2 MB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 18/09/2026
-
-[View](/da/documents/product-information/steqeyma-epar-product-information_da.pdf)
-
-Deutsch (DE) (4.26 MB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 18/09/2026
-
-[View](/de/documents/product-information/steqeyma-epar-product-information_de.pdf)
-
-eesti (ET) (4.1 MB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 18/09/2026
-
-[View](/et/documents/product-information/steqeyma-epar-product-information_et.pdf)
-
-ελληνικά (EL) (4.45 MB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 18/09/2026
-
-[View](/el/documents/product-information/steqeyma-epar-product-information_el.pdf)
-
-français (FR) (3.76 MB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 18/09/2026
-
-[View](/fr/documents/product-information/steqeyma-epar-product-information_fr.pdf)
-
-hrvatski (HR) (4.46 MB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 18/09/2026
-
-[View](/hr/documents/product-information/steqeyma-epar-product-information_hr.pdf)
-
-italiano (IT) (4.27 MB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 18/09/2026
-
-[View](/it/documents/product-information/steqeyma-epar-product-information_it.pdf)
-
-latviešu (LV) (4.23 MB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 18/09/2026
-
-[View](/lv/documents/product-information/steqeyma-epar-product-information_lv.pdf)
-
-lietuvių (LT) (4.3 MB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 18/09/2026
-
-[View](/lt/documents/product-information/steqeyma-epar-product-information_lt.pdf)
-
-magyar (HU) (4.43 MB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 18/09/2026
-
-[View](/hu/documents/product-information/steqeyma-epar-product-information_hu.pdf)
-
-Malti (MT) (4.48 MB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 18/09/2026
-
-[View](/mt/documents/product-information/steqeyma-epar-product-information_mt.pdf)
-
-Nederlands (NL) (4.34 MB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 18/09/2026
-
-[View](/nl/documents/product-information/steqeyma-epar-product-information_nl.pdf)
-
-polski (PL) (4.37 MB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 18/09/2026
-
-[View](/pl/documents/product-information/steqeyma-epar-product-information_pl.pdf)
-
-português (PT) (4.17 MB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 18/09/2026
-
-[View](/pt/documents/product-information/steqeyma-epar-product-information_pt.pdf)
-
-română (RO) (4.38 MB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 18/09/2026
-
-[View](/ro/documents/product-information/steqeyma-epar-product-information_ro.pdf)
-
-slovenčina (SK) (4.41 MB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 18/09/2026
-
-[View](/sk/documents/product-information/steqeyma-epar-product-information_sk.pdf)
-
-slovenščina (SL) (4.33 MB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 18/09/2026
-
-[View](/sl/documents/product-information/steqeyma-epar-product-information_sl.pdf)
-
-suomi (FI) (4.38 MB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 18/09/2026
-
-[View](/fi/documents/product-information/steqeyma-epar-product-information_fi.pdf)
-
-svenska (SV) (4.46 MB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 18/09/2026
-
-[View](/sv/documents/product-information/steqeyma-epar-product-information_sv.pdf)
-
-Íslenska (IS) (4.45 MB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 18/09/2026
-
-[View](/is/documents/product-information/steqeyma-epar-product-information_is.pdf)
-
-norsk (NO) (4.21 MB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 18/09/2026
-
-[View](/no/documents/product-information/steqeyma-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000362091
-
-14/09/2026
+##### Steqeyma : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/steqeyma-epar-product-information_en.pdf) (en) (PDF - 4.4 MB)
+
+**First published:** 11/09/2024 **Last updated:** 26/11/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/steqeyma-epar-product-information_bg.pdf) (bg) (PDF - 4.53 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
+- [español Opens in a new window](/es/documents/product-information/steqeyma-epar-product-information_es.pdf) (es) (PDF - 4.34 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
+- [čeština Opens in a new window](/cs/documents/product-information/steqeyma-epar-product-information_cs.pdf) (cs) (PDF - 4.61 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
+- [dansk Opens in a new window](/da/documents/product-information/steqeyma-epar-product-information_da.pdf) (da) (PDF - 4.24 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/steqeyma-epar-product-information_de.pdf) (de) (PDF - 4.3 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
+- [eesti Opens in a new window](/et/documents/product-information/steqeyma-epar-product-information_et.pdf) (et) (PDF - 4.22 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/steqeyma-epar-product-information_el.pdf) (el) (PDF - 4.54 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
+- [français Opens in a new window](/fr/documents/product-information/steqeyma-epar-product-information_fr.pdf) (fr) (PDF - 3.79 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/steqeyma-epar-product-information_hr.pdf) (hr) (PDF - 4.57 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
+- [italiano Opens in a new window](/it/documents/product-information/steqeyma-epar-product-information_it.pdf) (it) (PDF - 4.34 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/steqeyma-epar-product-information_lv.pdf) (lv) (PDF - 4.3 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/steqeyma-epar-product-information_lt.pdf) (lt) (PDF - 4.39 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
+- [magyar Opens in a new window](/hu/documents/product-information/steqeyma-epar-product-information_hu.pdf) (hu) (PDF - 4.6 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
+- [Malti Opens in a new window](/mt/documents/product-information/steqeyma-epar-product-information_mt.pdf) (mt) (PDF - 4.57 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/steqeyma-epar-product-information_nl.pdf) (nl) (PDF - 4.4 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
+- [polski Opens in a new window](/pl/documents/product-information/steqeyma-epar-product-information_pl.pdf) (pl) (PDF - 4.49 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
+- [português Opens in a new window](/pt/documents/product-information/steqeyma-epar-product-information_pt.pdf) (pt) (PDF - 4.2 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
+- [română Opens in a new window](/ro/documents/product-information/steqeyma-epar-product-information_ro.pdf) (ro) (PDF - 4.46 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/steqeyma-epar-product-information_sk.pdf) (sk) (PDF - 4.5 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/steqeyma-epar-product-information_sl.pdf) (sl) (PDF - 4.44 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
+- [suomi Opens in a new window](/fi/documents/product-information/steqeyma-epar-product-information_fi.pdf) (fi) (PDF - 4.41 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
+- [svenska Opens in a new window](/sv/documents/product-information/steqeyma-epar-product-information_sv.pdf) (sv) (PDF - 4.28 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/steqeyma-epar-product-information_is.pdf) (is) (PDF - 4.5 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
+- [norsk Opens in a new window](/no/documents/product-information/steqeyma-epar-product-information_no.pdf) (no) (PDF - 4.26 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000377027
+
+19/11/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
+This medicine's product information is available in all **official EU languages**.  
 Select 'available languages' to access the language you need.
 
 Product information documents contain:
@@ -437,159 +207,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Steqeyma : EPAR - All authorised presentations
+##### Steqeyma : EPAR - All authorised presentations
 
-English (EN) (62.4 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 23/01/2026
-
-[View](/en/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-884)
-
-български (BG) (56.15 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_en.pdf) (en) (PDF - 62.4 KB)
 
 **First published:** 11/09/2024 **Last updated:** 23/01/2026
 
-[View](/bg/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (31.93 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 23/01/2026
-
-[View](/es/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (121.54 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 23/01/2026
-
-[View](/cs/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (31.96 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 23/01/2026
-
-[View](/da/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (31.9 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 23/01/2026
-
-[View](/de/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (31.1 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 23/01/2026
-
-[View](/et/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (54.98 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 23/01/2026
-
-[View](/el/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (31.92 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 23/01/2026
-
-[View](/fr/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (49.51 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 23/01/2026
-
-[View](/hr/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (31.88 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 23/01/2026
-
-[View](/it/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (55.63 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 23/01/2026
-
-[View](/lv/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (49.05 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 23/01/2026
-
-[View](/lt/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (46.72 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 23/01/2026
-
-[View](/hu/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (59.57 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 23/01/2026
-
-[View](/mt/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (30.68 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 23/01/2026
-
-[View](/nl/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (52.84 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 23/01/2026
-
-[View](/pl/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (30.96 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 23/01/2026
-
-[View](/pt/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (52.44 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 23/01/2026
-
-[View](/ro/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (49.8 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 23/01/2026
-
-[View](/sk/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (38.54 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 23/01/2026
-
-[View](/sl/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (29.66 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 23/01/2026
-
-[View](/fi/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (30.22 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 23/01/2026
-
-[View](/sv/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (32.08 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 23/01/2026
-
-[View](/is/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (30.92 KB - PDF)
-
-**First published:** 11/09/2024 **Last updated:** 23/01/2026
-
-[View](/no/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 56.15 KB) **First published:** 11/09/2024 **Last updated:** 23/01/2026
+- [español Opens in a new window](/es/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_es.pdf) (es) (PDF - 31.93 KB) **First published:** 11/09/2024 **Last updated:** 23/01/2026
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 121.54 KB) **First published:** 11/09/2024 **Last updated:** 23/01/2026
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_da.pdf) (da) (PDF - 31.96 KB) **First published:** 11/09/2024 **Last updated:** 23/01/2026
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_de.pdf) (de) (PDF - 31.9 KB) **First published:** 11/09/2024 **Last updated:** 23/01/2026
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_et.pdf) (et) (PDF - 31.1 KB) **First published:** 11/09/2024 **Last updated:** 23/01/2026
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_el.pdf) (el) (PDF - 54.98 KB) **First published:** 11/09/2024 **Last updated:** 23/01/2026
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 31.92 KB) **First published:** 11/09/2024 **Last updated:** 23/01/2026
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 49.51 KB) **First published:** 11/09/2024 **Last updated:** 23/01/2026
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_it.pdf) (it) (PDF - 31.88 KB) **First published:** 11/09/2024 **Last updated:** 23/01/2026
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 55.63 KB) **First published:** 11/09/2024 **Last updated:** 23/01/2026
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 49.05 KB) **First published:** 11/09/2024 **Last updated:** 23/01/2026
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 46.72 KB) **First published:** 11/09/2024 **Last updated:** 23/01/2026
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 59.57 KB) **First published:** 11/09/2024 **Last updated:** 23/01/2026
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 30.68 KB) **First published:** 11/09/2024 **Last updated:** 23/01/2026
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 52.84 KB) **First published:** 11/09/2024 **Last updated:** 23/01/2026
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 30.96 KB) **First published:** 11/09/2024 **Last updated:** 23/01/2026
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 52.44 KB) **First published:** 11/09/2024 **Last updated:** 23/01/2026
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 49.8 KB) **First published:** 11/09/2024 **Last updated:** 23/01/2026
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 38.54 KB) **First published:** 11/09/2024 **Last updated:** 23/01/2026
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 29.66 KB) **First published:** 11/09/2024 **Last updated:** 23/01/2026
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 30.22 KB) **First published:** 11/09/2024 **Last updated:** 23/01/2026
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_is.pdf) (is) (PDF - 32.08 KB) **First published:** 11/09/2024 **Last updated:** 23/01/2026
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/steqeyma-epar-all-authorised-presentations_no.pdf) (no) (PDF - 30.92 KB) **First published:** 11/09/2024 **Last updated:** 23/01/2026
+
+Available translations: (24)
 
 ## Product details
 
@@ -600,7 +251,7 @@ norsk (NO) (30.92 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - ustekinumab
 - **Therapeutic area (MeSH)**
-        - Psoriasis
+    -   - Psoriasis
         - Arthritis, Psoriatic
         - Crohn Disease
 - **Anatomical therapeutic chemical (ATC) code**
@@ -625,27 +276,32 @@ Adult Crohn's Disease
 Steqeyma is indicated for the treatment of adult patients with moderately to severely active Crohn's disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist.
 
 Paediatric Crohn's Disease  
-Steqeyma is indicated for the treatment of moderately to severely active Crohn's disease in paediatric patients weighing at least 40 kg, who have had an inadequate response to, or were intolerant to either conventional or biologic therapy.
+Steqeyma is indicated for the treatment of moderately to severely active Crohn's disease in paediatric patients from the age of 2 years and older, who have had an inadequate response to, or were intolerant to either conventional or biologic therapy.
 
-Ulcerative colitis  
+Adult ulcerative colitis  
 Steqeyma is indicated for the treatment of adult patients with moderately to severely active ulcerative colitis who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a biologic.
+
+Paediatric ulcerative colitis  
+Steqeyma is indicated for the treatment of moderately to severely active ulcerative colitis in paediatric patients from the age of 2 years and older, who have had an inadequate response to, or were intolerant to either conventional therapy or a biologic.
 
 ## Authorisation details
 
 - **EMA product number**
     - EMEA/H/C/005918
 - **Additional monitoring**
-    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821) .
+    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
 - **Biosimilar**
-    - This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323) .
+    - This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323).
 - **Marketing authorisation holder**
-    - Celltrion Healthcare Hungary Kft. 1062 Budapest  Váci út 1-3. WestEnd Office Building B torony  Hungary
+    - Celltrion Healthcare Hungary Kft. 1062 Budapest  
+    Váci út 1-3. WestEnd Office Building B torony  
+    Hungary
 - **Opinion adopted**
     - 27/06/2024
 - **Marketing authorisation issued**
     - 22/08/2024
 - **Revision**
-    - 10
+    - 11
 
 ## Assessment history
 
@@ -655,43 +311,39 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Steqeyma : EPAR - Procedural steps taken and scientific information after authorisation
+##### Steqeyma : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (191.97 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/steqeyma-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 222.55 KB)
 
-**First published:** 12/06/2025 **Last updated:** 18/09/2026
+**First published:** 12/06/2025 **Last updated:** 26/11/2026
 
-[View](/en/documents/procedural-steps-after/steqeyma-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Steqeyma : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Steqeyma : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (153.48 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/steqeyma-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 153.48 KB)
 
 **First published:** 25/09/2024 **Last updated:** 12/06/2025
 
-[View](/en/documents/procedural-steps-after/steqeyma-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Steqeyma : EPAR - Public assessment report
+##### Steqeyma : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/328491/2024
+Adopted
 
-English (EN) (6.87 MB - PDF)
+**Reference number:**EMA/328491/2024
+
+[English Opens in a new window](/en/documents/assessment-report/steqeyma-epar-public-assessment-report_en.pdf) (en) (PDF - 6.87 MB)
 
 **First published:** 11/09/2024
 
-[View](/en/documents/assessment-report/steqeyma-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Steqeyma
 
-CHMP summary of positive opinion for Steqeyma
+Adopted
 
-Adopted Reference Number: EMA/275388/2024
+**Reference number:**EMA/275388/2024
 
-English (EN) (154.23 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-steqeyma_en.pdf) (en) (PDF - 154.23 KB)
 
 **First published:** 28/06/2024
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-steqeyma_en.pdf)
 
 ## News on Steqeyma
 
@@ -701,6 +353,6 @@ English (EN) (154.23 KB - PDF)
 
 **This page was last updated on**
 
-06/10/2026
+26/11/2026
 
 ## Share this page

@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-11-24 17:20:00
+document_datetime: 2026-12-07 10:47:52
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/libtayo.html
 document_name: libtayo.html
 version: success
-processing_time: 0.1607833
-conversion_datetime: 2026-11-27 15:29:09.523597
+processing_time: 0.1753569
+conversion_datetime: 2026-12-07 23:57:08.252008
 docling_version:
-  docling-serve: 1.40.0
+  docling-serve: 1.41.0
   docling-jobkit: 3.10.0
-  docling: 2.154.0
-  docling-core: 2.108.0
+  docling: 2.156.0
+  docling-core: 2.110.0
   docling-ibm-models: 4.0.5
   docling-parse: 7.28.0
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.3-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Libtayo
 
@@ -312,9 +312,9 @@ Cervical Cancer
     - EMEA/H/C/004844
 - **Marketing authorisation holder**
     - Regeneron Ireland Designated Activity Company (DAC) One Warrington Place  
-Dublin 2  
-D02 HH27  
-Ireland
+    Dublin 2  
+    D02 HH27  
+    Ireland
 - **Opinion adopted**
     - 26/04/2019
 - **Marketing authorisation issued**

@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-10-16 12:58:00
+document_datetime: 2026-12-08 12:58:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/remicade.html
 document_name: remicade.html
 version: success
-processing_time: 0.2808025
-conversion_datetime: 2026-10-19 23:51:01.720886
+processing_time: 0.2451632
+conversion_datetime: 2026-12-12 08:35:48.224207
 docling_version:
-  docling-serve: 1.37.0
-  docling-jobkit: 3.8.2
-  docling: 2.140.0
-  docling-core: 2.103.0
-  docling-ibm-models: 4.0.3
-  docling-parse: 7.22.3
+  docling-serve: 1.42.0
+  docling-jobkit: 3.10.1
+  docling: 2.158.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.1-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Remicade
 
@@ -26,7 +26,7 @@ This medicine is authorised for use in the European Union
 
 infliximab
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -123,321 +123,91 @@ As for all medicines, data on the use of Remicade are continuously monitored. Si
 
 Remicade received a marketing authorisation valid throughout the EU on 13 August 1999.
 
-Remicade : EPAR - Summary for the public
+##### Remicade : EPAR - Summary for the public
 
-English (EN) (85.08 KB - PDF)
-
-**First published:** 10/08/2009 **Last updated:** 12/12/2018
-
-[View](/en/documents/overview/remicade-epar-summary-public_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-543)
-
-български (BG) (115.45 KB - PDF)
+[English Opens in a new window](/en/documents/overview/remicade-epar-summary-public_en.pdf) (en) (PDF - 85.08 KB)
 
 **First published:** 10/08/2009 **Last updated:** 12/12/2018
 
-[View](/bg/documents/overview/remicade-epar-summary-public_bg.pdf)
-
-español (ES) (86.38 KB - PDF)
-
-**First published:** 10/08/2009 **Last updated:** 12/12/2018
-
-[View](/es/documents/overview/remicade-epar-summary-public_es.pdf)
-
-čeština (CS) (111.19 KB - PDF)
-
-**First published:** 10/08/2009 **Last updated:** 12/12/2018
-
-[View](/cs/documents/overview/remicade-epar-summary-public_cs.pdf)
-
-dansk (DA) (85.18 KB - PDF)
-
-**First published:** 10/08/2009 **Last updated:** 12/12/2018
-
-[View](/da/documents/overview/remicade-epar-summary-public_da.pdf)
-
-Deutsch (DE) (87.3 KB - PDF)
-
-**First published:** 10/08/2009 **Last updated:** 12/12/2018
-
-[View](/de/documents/overview/remicade-epar-summary-public_de.pdf)
-
-eesti (ET) (93.74 KB - PDF)
-
-**First published:** 10/08/2009 **Last updated:** 12/12/2018
-
-[View](/et/documents/overview/remicade-epar-summary-public_et.pdf)
-
-ελληνικά (EL) (122.89 KB - PDF)
-
-**First published:** 10/08/2009 **Last updated:** 12/12/2018
-
-[View](/el/documents/overview/remicade-epar-summary-public_el.pdf)
-
-français (FR) (87.05 KB - PDF)
-
-**First published:** 10/08/2009 **Last updated:** 12/12/2018
-
-[View](/fr/documents/overview/remicade-epar-summary-public_fr.pdf)
-
-hrvatski (HR) (107.66 KB - PDF)
-
-**First published:** 10/08/2009 **Last updated:** 12/12/2018
-
-[View](/hr/documents/overview/remicade-epar-summary-public_hr.pdf)
-
-italiano (IT) (84.48 KB - PDF)
-
-**First published:** 10/08/2009 **Last updated:** 12/12/2018
-
-[View](/it/documents/overview/remicade-epar-summary-public_it.pdf)
-
-latviešu (LV) (109.31 KB - PDF)
-
-**First published:** 10/08/2009 **Last updated:** 12/12/2018
-
-[View](/lv/documents/overview/remicade-epar-summary-public_lv.pdf)
-
-lietuvių (LT) (109.11 KB - PDF)
-
-**First published:** 10/08/2009 **Last updated:** 12/12/2018
-
-[View](/lt/documents/overview/remicade-epar-summary-public_lt.pdf)
-
-magyar (HU) (109 KB - PDF)
-
-**First published:** 10/08/2009 **Last updated:** 12/12/2018
-
-[View](/hu/documents/overview/remicade-epar-summary-public_hu.pdf)
-
-Malti (MT) (113.37 KB - PDF)
-
-**First published:** 10/08/2009 **Last updated:** 12/12/2018
-
-[View](/mt/documents/overview/remicade-epar-summary-public_mt.pdf)
-
-Nederlands (NL) (84.66 KB - PDF)
-
-**First published:** 10/08/2009 **Last updated:** 12/12/2018
-
-[View](/nl/documents/overview/remicade-epar-summary-public_nl.pdf)
-
-polski (PL) (113.33 KB - PDF)
-
-**First published:** 10/08/2009 **Last updated:** 12/12/2018
-
-[View](/pl/documents/overview/remicade-epar-summary-public_pl.pdf)
-
-português (PT) (85.18 KB - PDF)
-
-**First published:** 10/08/2009 **Last updated:** 12/12/2018
-
-[View](/pt/documents/overview/remicade-epar-summary-public_pt.pdf)
-
-română (RO) (108.32 KB - PDF)
-
-**First published:** 10/08/2009 **Last updated:** 12/12/2018
-
-[View](/ro/documents/overview/remicade-epar-summary-public_ro.pdf)
-
-slovenčina (SK) (110.8 KB - PDF)
-
-**First published:** 10/08/2009 **Last updated:** 12/12/2018
-
-[View](/sk/documents/overview/remicade-epar-summary-public_sk.pdf)
-
-slovenščina (SL) (104.91 KB - PDF)
-
-**First published:** 10/08/2009 **Last updated:** 12/12/2018
-
-[View](/sl/documents/overview/remicade-epar-summary-public_sl.pdf)
-
-suomi (FI) (83.67 KB - PDF)
-
-**First published:** 10/08/2009 **Last updated:** 12/12/2018
-
-[View](/fi/documents/overview/remicade-epar-summary-public_fi.pdf)
-
-svenska (SV) (84.13 KB - PDF)
-
-**First published:** 10/08/2009 **Last updated:** 12/12/2018
-
-[View](/sv/documents/overview/remicade-epar-summary-public_sv.pdf)
-
-Remicade : EPAR - Risk management plan
-
-English (EN) (1.05 MB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/remicade-epar-summary-public_bg.pdf) (bg) (PDF - 115.45 KB) **First published:** 10/08/2009 **Last updated:** 12/12/2018
+- [español Opens in a new window](/es/documents/overview/remicade-epar-summary-public_es.pdf) (es) (PDF - 86.38 KB) **First published:** 10/08/2009 **Last updated:** 12/12/2018
+- [čeština Opens in a new window](/cs/documents/overview/remicade-epar-summary-public_cs.pdf) (cs) (PDF - 111.19 KB) **First published:** 10/08/2009 **Last updated:** 12/12/2018
+- [dansk Opens in a new window](/da/documents/overview/remicade-epar-summary-public_da.pdf) (da) (PDF - 85.18 KB) **First published:** 10/08/2009 **Last updated:** 12/12/2018
+- [Deutsch Opens in a new window](/de/documents/overview/remicade-epar-summary-public_de.pdf) (de) (PDF - 87.3 KB) **First published:** 10/08/2009 **Last updated:** 12/12/2018
+- [eesti Opens in a new window](/et/documents/overview/remicade-epar-summary-public_et.pdf) (et) (PDF - 93.74 KB) **First published:** 10/08/2009 **Last updated:** 12/12/2018
+- [ελληνικά Opens in a new window](/el/documents/overview/remicade-epar-summary-public_el.pdf) (el) (PDF - 122.89 KB) **First published:** 10/08/2009 **Last updated:** 12/12/2018
+- [français Opens in a new window](/fr/documents/overview/remicade-epar-summary-public_fr.pdf) (fr) (PDF - 87.05 KB) **First published:** 10/08/2009 **Last updated:** 12/12/2018
+- [hrvatski Opens in a new window](/hr/documents/overview/remicade-epar-summary-public_hr.pdf) (hr) (PDF - 107.66 KB) **First published:** 10/08/2009 **Last updated:** 12/12/2018
+- [italiano Opens in a new window](/it/documents/overview/remicade-epar-summary-public_it.pdf) (it) (PDF - 84.48 KB) **First published:** 10/08/2009 **Last updated:** 12/12/2018
+- [latviešu Opens in a new window](/lv/documents/overview/remicade-epar-summary-public_lv.pdf) (lv) (PDF - 109.31 KB) **First published:** 10/08/2009 **Last updated:** 12/12/2018
+- [lietuvių Opens in a new window](/lt/documents/overview/remicade-epar-summary-public_lt.pdf) (lt) (PDF - 109.11 KB) **First published:** 10/08/2009 **Last updated:** 12/12/2018
+- [magyar Opens in a new window](/hu/documents/overview/remicade-epar-summary-public_hu.pdf) (hu) (PDF - 109 KB) **First published:** 10/08/2009 **Last updated:** 12/12/2018
+- [Malti Opens in a new window](/mt/documents/overview/remicade-epar-summary-public_mt.pdf) (mt) (PDF - 113.37 KB) **First published:** 10/08/2009 **Last updated:** 12/12/2018
+- [Nederlands Opens in a new window](/nl/documents/overview/remicade-epar-summary-public_nl.pdf) (nl) (PDF - 84.66 KB) **First published:** 10/08/2009 **Last updated:** 12/12/2018
+- [polski Opens in a new window](/pl/documents/overview/remicade-epar-summary-public_pl.pdf) (pl) (PDF - 113.33 KB) **First published:** 10/08/2009 **Last updated:** 12/12/2018
+- [português Opens in a new window](/pt/documents/overview/remicade-epar-summary-public_pt.pdf) (pt) (PDF - 85.18 KB) **First published:** 10/08/2009 **Last updated:** 12/12/2018
+- [română Opens in a new window](/ro/documents/overview/remicade-epar-summary-public_ro.pdf) (ro) (PDF - 108.32 KB) **First published:** 10/08/2009 **Last updated:** 12/12/2018
+- [slovenčina Opens in a new window](/sk/documents/overview/remicade-epar-summary-public_sk.pdf) (sk) (PDF - 110.8 KB) **First published:** 10/08/2009 **Last updated:** 12/12/2018
+- [slovenščina Opens in a new window](/sl/documents/overview/remicade-epar-summary-public_sl.pdf) (sl) (PDF - 104.91 KB) **First published:** 10/08/2009 **Last updated:** 12/12/2018
+- [suomi Opens in a new window](/fi/documents/overview/remicade-epar-summary-public_fi.pdf) (fi) (PDF - 83.67 KB) **First published:** 10/08/2009 **Last updated:** 12/12/2018
+- [svenska Opens in a new window](/sv/documents/overview/remicade-epar-summary-public_sv.pdf) (sv) (PDF - 84.13 KB) **First published:** 10/08/2009 **Last updated:** 12/12/2018
+
+Available translations: (22)
+
+##### Remicade : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/remicade-epar-risk-management-plan_en.pdf) (en) (PDF - 1.05 MB)
 
 **First published:** 12/12/2018 **Last updated:** 16/10/2026
 
-[View](/en/documents/rmp/remicade-epar-risk-management-plan_en.pdf)
-
 ## Product information
 
-Remicade : EPAR - Product Information
-
-English (EN) (359.71 KB - PDF)
-
-**First published:** 24/11/2009 **Last updated:** 15/12/2025
-
-[View](/en/documents/product-information/remicade-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-132)
-
-български (BG) (421.25 KB - PDF)
-
-**First published:** 24/11/2009 **Last updated:** 15/12/2025
-
-[View](/bg/documents/product-information/remicade-epar-product-information_bg.pdf)
-
-español (ES) (427.38 KB - PDF)
-
-**First published:** 24/11/2009 **Last updated:** 15/12/2025
-
-[View](/es/documents/product-information/remicade-epar-product-information_es.pdf)
-
-čeština (CS) (397.36 KB - PDF)
-
-**First published:** 24/11/2009 **Last updated:** 15/12/2025
-
-[View](/cs/documents/product-information/remicade-epar-product-information_cs.pdf)
-
-dansk (DA) (409.37 KB - PDF)
-
-**First published:** 24/11/2009 **Last updated:** 15/12/2025
-
-[View](/da/documents/product-information/remicade-epar-product-information_da.pdf)
-
-Deutsch (DE) (424.24 KB - PDF)
-
-**First published:** 24/11/2009 **Last updated:** 15/12/2025
-
-[View](/de/documents/product-information/remicade-epar-product-information_de.pdf)
-
-eesti (ET) (363.63 KB - PDF)
-
-**First published:** 24/11/2009 **Last updated:** 15/12/2025
-
-[View](/et/documents/product-information/remicade-epar-product-information_et.pdf)
-
-ελληνικά (EL) (414.6 KB - PDF)
-
-**First published:** 24/11/2009 **Last updated:** 15/12/2025
-
-[View](/el/documents/product-information/remicade-epar-product-information_el.pdf)
-
-français (FR) (397.83 KB - PDF)
-
-**First published:** 24/11/2009 **Last updated:** 15/12/2025
-
-[View](/fr/documents/product-information/remicade-epar-product-information_fr.pdf)
-
-hrvatski (HR) (380.68 KB - PDF)
-
-**First published:** 24/11/2009 **Last updated:** 15/12/2025
-
-[View](/hr/documents/product-information/remicade-epar-product-information_hr.pdf)
-
-italiano (IT) (395.99 KB - PDF)
-
-**First published:** 24/11/2009 **Last updated:** 15/12/2025
-
-[View](/it/documents/product-information/remicade-epar-product-information_it.pdf)
-
-latviešu (LV) (388.22 KB - PDF)
-
-**First published:** 24/11/2009 **Last updated:** 15/12/2025
-
-[View](/lv/documents/product-information/remicade-epar-product-information_lv.pdf)
-
-lietuvių (LT) (388.22 KB - PDF)
-
-**First published:** 24/11/2009 **Last updated:** 15/12/2025
-
-[View](/lt/documents/product-information/remicade-epar-product-information_lt.pdf)
-
-magyar (HU) (412.22 KB - PDF)
-
-**First published:** 24/11/2009 **Last updated:** 15/12/2025
-
-[View](/hu/documents/product-information/remicade-epar-product-information_hu.pdf)
-
-Malti (MT) (487.15 KB - PDF)
-
-**First published:** 24/11/2009 **Last updated:** 15/12/2025
-
-[View](/mt/documents/product-information/remicade-epar-product-information_mt.pdf)
-
-Nederlands (NL) (395.26 KB - PDF)
-
-**First published:** 24/11/2009 **Last updated:** 15/12/2025
-
-[View](/nl/documents/product-information/remicade-epar-product-information_nl.pdf)
-
-polski (PL) (415.04 KB - PDF)
-
-**First published:** 24/11/2009 **Last updated:** 15/12/2025
-
-[View](/pl/documents/product-information/remicade-epar-product-information_pl.pdf)
-
-português (PT) (394.1 KB - PDF)
-
-**First published:** 24/11/2009 **Last updated:** 15/12/2025
-
-[View](/pt/documents/product-information/remicade-epar-product-information_pt.pdf)
-
-română (RO) (402.8 KB - PDF)
-
-**First published:** 24/11/2009 **Last updated:** 15/12/2025
-
-[View](/ro/documents/product-information/remicade-epar-product-information_ro.pdf)
-
-slovenčina (SK) (415.07 KB - PDF)
-
-**First published:** 24/11/2009 **Last updated:** 15/12/2025
-
-[View](/sk/documents/product-information/remicade-epar-product-information_sk.pdf)
-
-slovenščina (SL) (392.73 KB - PDF)
-
-**First published:** 24/11/2009 **Last updated:** 15/12/2025
-
-[View](/sl/documents/product-information/remicade-epar-product-information_sl.pdf)
-
-suomi (FI) (392.07 KB - PDF)
-
-**First published:** 24/11/2009 **Last updated:** 15/12/2025
-
-[View](/fi/documents/product-information/remicade-epar-product-information_fi.pdf)
-
-svenska (SV) (382.88 KB - PDF)
-
-**First published:** 24/11/2009 **Last updated:** 15/12/2025
-
-[View](/sv/documents/product-information/remicade-epar-product-information_sv.pdf)
-
-Íslenska (IS) (392.81 KB - PDF)
-
-**First published:** 24/11/2009 **Last updated:** 15/12/2025
-
-[View](/is/documents/product-information/remicade-epar-product-information_is.pdf)
-
-norsk (NO) (382.59 KB - PDF)
-
-**First published:** 24/11/2009 **Last updated:** 15/12/2025
-
-[View](/no/documents/product-information/remicade-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** T/0000294601
-
-26/11/2025
+##### Remicade : EPAR - Product Information
+
+[English Opens in a new window](/en/documents/product-information/remicade-epar-product-information_en.pdf) (en) (PDF - 350.91 KB)
+
+**First published:** 24/11/2009 **Last updated:** 08/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/remicade-epar-product-information_bg.pdf) (bg) (PDF - 421.93 KB) **First published:** 24/11/2009 **Last updated:** 08/12/2026
+- [español Opens in a new window](/es/documents/product-information/remicade-epar-product-information_es.pdf) (es) (PDF - 418.89 KB) **First published:** 24/11/2009 **Last updated:** 08/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/remicade-epar-product-information_cs.pdf) (cs) (PDF - 388.48 KB) **First published:** 24/11/2009 **Last updated:** 08/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/remicade-epar-product-information_da.pdf) (da) (PDF - 400.27 KB) **First published:** 24/11/2009 **Last updated:** 08/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/remicade-epar-product-information_de.pdf) (de) (PDF - 412.92 KB) **First published:** 24/11/2009 **Last updated:** 08/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/remicade-epar-product-information_et.pdf) (et) (PDF - 355.5 KB) **First published:** 24/11/2009 **Last updated:** 08/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/remicade-epar-product-information_el.pdf) (el) (PDF - 404.58 KB) **First published:** 24/11/2009 **Last updated:** 08/12/2026
+- [français Opens in a new window](/fr/documents/product-information/remicade-epar-product-information_fr.pdf) (fr) (PDF - 388.32 KB) **First published:** 24/11/2009 **Last updated:** 08/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/remicade-epar-product-information_hr.pdf) (hr) (PDF - 371.81 KB) **First published:** 24/11/2009 **Last updated:** 08/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/remicade-epar-product-information_it.pdf) (it) (PDF - 383.48 KB) **First published:** 24/11/2009 **Last updated:** 08/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/remicade-epar-product-information_lv.pdf) (lv) (PDF - 379.54 KB) **First published:** 24/11/2009 **Last updated:** 08/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/remicade-epar-product-information_lt.pdf) (lt) (PDF - 378.63 KB) **First published:** 24/11/2009 **Last updated:** 08/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/remicade-epar-product-information_hu.pdf) (hu) (PDF - 403.37 KB) **First published:** 24/11/2009 **Last updated:** 08/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/remicade-epar-product-information_mt.pdf) (mt) (PDF - 478.12 KB) **First published:** 24/11/2009 **Last updated:** 08/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/remicade-epar-product-information_nl.pdf) (nl) (PDF - 385.53 KB) **First published:** 24/11/2009 **Last updated:** 08/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/remicade-epar-product-information_pl.pdf) (pl) (PDF - 404.21 KB) **First published:** 24/11/2009 **Last updated:** 08/12/2026
+- [português Opens in a new window](/pt/documents/product-information/remicade-epar-product-information_pt.pdf) (pt) (PDF - 384.26 KB) **First published:** 24/11/2009 **Last updated:** 08/12/2026
+- [română Opens in a new window](/ro/documents/product-information/remicade-epar-product-information_ro.pdf) (ro) (PDF - 393.35 KB) **First published:** 24/11/2009 **Last updated:** 08/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/remicade-epar-product-information_sk.pdf) (sk) (PDF - 405.75 KB) **First published:** 24/11/2009 **Last updated:** 08/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/remicade-epar-product-information_sl.pdf) (sl) (PDF - 384.99 KB) **First published:** 24/11/2009 **Last updated:** 08/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/remicade-epar-product-information_fi.pdf) (fi) (PDF - 383.22 KB) **First published:** 24/11/2009 **Last updated:** 08/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/remicade-epar-product-information_sv.pdf) (sv) (PDF - 373.8 KB) **First published:** 24/11/2009 **Last updated:** 08/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/remicade-epar-product-information_is.pdf) (is) (PDF - 384.33 KB) **First published:** 24/11/2009 **Last updated:** 08/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/remicade-epar-product-information_no.pdf) (no) (PDF - 373.92 KB) **First published:** 24/11/2009 **Last updated:** 08/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000366215
+
+22/10/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
+This medicine's product information is available in all **official EU languages**.  
 Select 'available languages' to access the language you need.
 
 Product information documents contain:
@@ -448,295 +218,72 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Remicade : EPAR - All Authorised presentations
+##### Remicade : EPAR - All Authorised presentations
 
-English (EN) (25.7 KB - PDF)
-
-**First published:** 10/02/2009 **Last updated:** 10/02/2009
-
-[View](/en/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-908)
-
-български (BG) (28.76 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_en.pdf) (en) (PDF - 25.7 KB)
 
 **First published:** 10/02/2009 **Last updated:** 10/02/2009
 
-[View](/bg/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (25.67 KB - PDF)
-
-**First published:** 10/02/2009 **Last updated:** 10/02/2009
-
-[View](/es/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (27.23 KB - PDF)
-
-**First published:** 10/02/2009 **Last updated:** 10/02/2009
-
-[View](/cs/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (27.17 KB - PDF)
-
-**First published:** 10/02/2009 **Last updated:** 10/02/2009
-
-[View](/da/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (28 KB - PDF)
-
-**First published:** 10/02/2009 **Last updated:** 10/02/2009
-
-[View](/de/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (25.98 KB - PDF)
-
-**First published:** 10/02/2009 **Last updated:** 10/02/2009
-
-[View](/et/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (28.48 KB - PDF)
-
-**First published:** 10/02/2009 **Last updated:** 10/02/2009
-
-[View](/el/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (25.6 KB - PDF)
-
-**First published:** 10/02/2009 **Last updated:** 10/02/2009
-
-[View](/fr/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (32.48 KB - PDF)
-
-**First published:** 10/02/2009 **Last updated:** 10/02/2009
-
-[View](/hr/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (25.54 KB - PDF)
-
-**First published:** 10/02/2009 **Last updated:** 10/02/2009
-
-[View](/it/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (26.85 KB - PDF)
-
-**First published:** 10/02/2009 **Last updated:** 10/02/2009
-
-[View](/lv/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (27.23 KB - PDF)
-
-**First published:** 10/02/2009 **Last updated:** 10/02/2009
-
-[View](/lt/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (26.21 KB - PDF)
-
-**First published:** 10/02/2009 **Last updated:** 10/02/2009
-
-[View](/hu/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (27.59 KB - PDF)
-
-**First published:** 10/02/2009 **Last updated:** 10/02/2009
-
-[View](/mt/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (26.17 KB - PDF)
-
-**First published:** 10/02/2009 **Last updated:** 10/02/2009
-
-[View](/nl/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (27.75 KB - PDF)
-
-**First published:** 10/02/2009 **Last updated:** 10/02/2009
-
-[View](/pl/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (26.22 KB - PDF)
-
-**First published:** 10/02/2009 **Last updated:** 10/02/2009
-
-[View](/pt/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (26.43 KB - PDF)
-
-**First published:** 10/02/2009 **Last updated:** 10/02/2009
-
-[View](/ro/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (27.75 KB - PDF)
-
-**First published:** 10/02/2009 **Last updated:** 10/02/2009
-
-[View](/sk/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (26.13 KB - PDF)
-
-**First published:** 10/02/2009 **Last updated:** 10/02/2009
-
-[View](/sl/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (25.52 KB - PDF)
-
-**First published:** 10/02/2009 **Last updated:** 10/02/2009
-
-[View](/fi/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (25.68 KB - PDF)
-
-**First published:** 10/02/2009 **Last updated:** 10/02/2009
-
-[View](/sv/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (27.29 KB - PDF)
-
-**First published:** 10/02/2009 **Last updated:** 10/02/2009
-
-[View](/is/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (27.63 KB - PDF)
-
-**First published:** 10/02/2009 **Last updated:** 10/02/2009
-
-[View](/no/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_no.pdf)
-
-Remicade : EPAR - Conditions imposed on member states for safe and effective use - Annex IV
-
-English (EN) (14.22 KB - PDF)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 28.76 KB) **First published:** 10/02/2009 **Last updated:** 10/02/2009
+- [español Opens in a new window](/es/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_es.pdf) (es) (PDF - 25.67 KB) **First published:** 10/02/2009 **Last updated:** 10/02/2009
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 27.23 KB) **First published:** 10/02/2009 **Last updated:** 10/02/2009
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_da.pdf) (da) (PDF - 27.17 KB) **First published:** 10/02/2009 **Last updated:** 10/02/2009
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_de.pdf) (de) (PDF - 28 KB) **First published:** 10/02/2009 **Last updated:** 10/02/2009
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_et.pdf) (et) (PDF - 25.98 KB) **First published:** 10/02/2009 **Last updated:** 10/02/2009
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_el.pdf) (el) (PDF - 28.48 KB) **First published:** 10/02/2009 **Last updated:** 10/02/2009
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 25.6 KB) **First published:** 10/02/2009 **Last updated:** 10/02/2009
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 32.48 KB) **First published:** 10/02/2009 **Last updated:** 10/02/2009
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_it.pdf) (it) (PDF - 25.54 KB) **First published:** 10/02/2009 **Last updated:** 10/02/2009
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 26.85 KB) **First published:** 10/02/2009 **Last updated:** 10/02/2009
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 27.23 KB) **First published:** 10/02/2009 **Last updated:** 10/02/2009
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 26.21 KB) **First published:** 10/02/2009 **Last updated:** 10/02/2009
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 27.59 KB) **First published:** 10/02/2009 **Last updated:** 10/02/2009
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 26.17 KB) **First published:** 10/02/2009 **Last updated:** 10/02/2009
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 27.75 KB) **First published:** 10/02/2009 **Last updated:** 10/02/2009
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 26.22 KB) **First published:** 10/02/2009 **Last updated:** 10/02/2009
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 26.43 KB) **First published:** 10/02/2009 **Last updated:** 10/02/2009
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 27.75 KB) **First published:** 10/02/2009 **Last updated:** 10/02/2009
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 26.13 KB) **First published:** 10/02/2009 **Last updated:** 10/02/2009
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 25.52 KB) **First published:** 10/02/2009 **Last updated:** 10/02/2009
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 25.68 KB) **First published:** 10/02/2009 **Last updated:** 10/02/2009
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_is.pdf) (is) (PDF - 27.29 KB) **First published:** 10/02/2009 **Last updated:** 10/02/2009
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/remicade-epar-all-authorised-presentations_no.pdf) (no) (PDF - 27.63 KB) **First published:** 10/02/2009 **Last updated:** 10/02/2009
+
+Available translations: (24)
+
+##### Remicade : EPAR - Conditions imposed on member states for safe and effective use - Annex IV
+
+[English Opens in a new window](/en/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-effective-use-annex-iv_en.pdf) (en) (PDF - 14.22 KB)
 
 **First published:** 02/10/2008 **Last updated:** 02/10/2008
 
-[View](/en/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-effective-use-annex-iv_en.pdf)
-
-[Other languages (21)](#file-language-dropdown-34)
-
-български (BG) (79.88 KB - PDF)
-
-**First published:** 02/10/2008 **Last updated:** 02/10/2008
-
-[View](/bg/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_bg.pdf)
-
-español (ES) (14.21 KB - PDF)
-
-**First published:** 02/10/2008 **Last updated:** 02/10/2008
-
-[View](/es/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_es.pdf)
-
-čeština (CS) (80.24 KB - PDF)
-
-**First published:** 02/10/2008 **Last updated:** 02/10/2008
-
-[View](/cs/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_cs.pdf)
-
-dansk (DA) (14.68 KB - PDF)
-
-**First published:** 02/10/2008 **Last updated:** 02/10/2008
-
-[View](/da/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_da.pdf)
-
-Deutsch (DE) (14.68 KB - PDF)
-
-**First published:** 02/10/2008 **Last updated:** 02/10/2008
-
-[View](/de/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_de.pdf)
-
-eesti (ET) (14.4 KB - PDF)
-
-**First published:** 02/10/2008 **Last updated:** 02/10/2008
-
-[View](/et/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_et.pdf)
-
-ελληνικά (EL) (76.56 KB - PDF)
-
-**First published:** 02/10/2008 **Last updated:** 02/10/2008
-
-[View](/el/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_el.pdf)
-
-français (FR) (14.99 KB - PDF)
-
-**First published:** 02/10/2008 **Last updated:** 02/10/2008
-
-[View](/fr/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_fr.pdf)
-
-italiano (IT) (17.28 KB - PDF)
-
-**First published:** 02/10/2008 **Last updated:** 02/10/2008
-
-[View](/it/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_it.pdf)
-
-latviešu (LV) (80.24 KB - PDF)
-
-**First published:** 02/10/2008 **Last updated:** 02/10/2008
-
-[View](/lv/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_lv.pdf)
-
-lietuvių (LT) (79.91 KB - PDF)
-
-**First published:** 02/10/2008 **Last updated:** 02/10/2008
-
-[View](/lt/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_lt.pdf)
-
-magyar (HU) (51.64 KB - PDF)
-
-**First published:** 02/10/2008 **Last updated:** 02/10/2008
-
-[View](/hu/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_hu.pdf)
-
-Malti (MT) (82.3 KB - PDF)
-
-**First published:** 02/10/2008 **Last updated:** 02/10/2008
-
-[View](/mt/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_mt.pdf)
-
-Nederlands (NL) (14.51 KB - PDF)
-
-**First published:** 02/10/2008 **Last updated:** 02/10/2008
-
-[View](/nl/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_nl.pdf)
-
-polski (PL) (82.25 KB - PDF)
-
-**First published:** 02/10/2008 **Last updated:** 02/10/2008
-
-[View](/pl/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_pl.pdf)
-
-português (PT) (14.38 KB - PDF)
-
-**First published:** 02/10/2008 **Last updated:** 02/10/2008
-
-[View](/pt/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_pt.pdf)
-
-română (RO) (78.53 KB - PDF)
-
-**First published:** 02/10/2008 **Last updated:** 02/10/2008
-
-[View](/ro/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_ro.pdf)
-
-slovenčina (SK) (78.77 KB - PDF)
-
-**First published:** 02/10/2008 **Last updated:** 02/10/2008
-
-[View](/sk/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_sk.pdf)
-
-slovenščina (SL) (79.04 KB - PDF)
-
-**First published:** 02/10/2008 **Last updated:** 02/10/2008
-
-[View](/sl/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_sl.pdf)
-
-suomi (FI) (14.32 KB - PDF)
-
-**First published:** 02/10/2008 **Last updated:** 02/10/2008
-
-[View](/fi/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_fi.pdf)
-
-svenska (SV) (14.61 KB - PDF)
-
-**First published:** 02/10/2008 **Last updated:** 02/10/2008
-
-[View](/sv/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_sv.pdf)
+Available translations: (21)
+
+- [български Opens in a new window](/bg/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_bg.pdf) (bg) (PDF - 79.88 KB) **First published:** 02/10/2008 **Last updated:** 02/10/2008
+- [español Opens in a new window](/es/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_es.pdf) (es) (PDF - 14.21 KB) **First published:** 02/10/2008 **Last updated:** 02/10/2008
+- [čeština Opens in a new window](/cs/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_cs.pdf) (cs) (PDF - 80.24 KB) **First published:** 02/10/2008 **Last updated:** 02/10/2008
+- [dansk Opens in a new window](/da/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_da.pdf) (da) (PDF - 14.68 KB) **First published:** 02/10/2008 **Last updated:** 02/10/2008
+- [Deutsch Opens in a new window](/de/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_de.pdf) (de) (PDF - 14.68 KB) **First published:** 02/10/2008 **Last updated:** 02/10/2008
+- [eesti Opens in a new window](/et/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_et.pdf) (et) (PDF - 14.4 KB) **First published:** 02/10/2008 **Last updated:** 02/10/2008
+- [ελληνικά Opens in a new window](/el/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_el.pdf) (el) (PDF - 76.56 KB) **First published:** 02/10/2008 **Last updated:** 02/10/2008
+- [français Opens in a new window](/fr/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_fr.pdf) (fr) (PDF - 14.99 KB) **First published:** 02/10/2008 **Last updated:** 02/10/2008
+- [italiano Opens in a new window](/it/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_it.pdf) (it) (PDF - 17.28 KB) **First published:** 02/10/2008 **Last updated:** 02/10/2008
+- [latviešu Opens in a new window](/lv/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_lv.pdf) (lv) (PDF - 80.24 KB) **First published:** 02/10/2008 **Last updated:** 02/10/2008
+- [lietuvių Opens in a new window](/lt/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_lt.pdf) (lt) (PDF - 79.91 KB) **First published:** 02/10/2008 **Last updated:** 02/10/2008
+- [magyar Opens in a new window](/hu/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_hu.pdf) (hu) (PDF - 51.64 KB) **First published:** 02/10/2008 **Last updated:** 02/10/2008
+- [Malti Opens in a new window](/mt/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_mt.pdf) (mt) (PDF - 82.3 KB) **First published:** 02/10/2008 **Last updated:** 02/10/2008
+- [Nederlands Opens in a new window](/nl/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_nl.pdf) (nl) (PDF - 14.51 KB) **First published:** 02/10/2008 **Last updated:** 02/10/2008
+- [polski Opens in a new window](/pl/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_pl.pdf) (pl) (PDF - 82.25 KB) **First published:** 02/10/2008 **Last updated:** 02/10/2008
+- [português Opens in a new window](/pt/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_pt.pdf) (pt) (PDF - 14.38 KB) **First published:** 02/10/2008 **Last updated:** 02/10/2008
+- [română Opens in a new window](/ro/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_ro.pdf) (ro) (PDF - 78.53 KB) **First published:** 02/10/2008 **Last updated:** 02/10/2008
+- [slovenčina Opens in a new window](/sk/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_sk.pdf) (sk) (PDF - 78.77 KB) **First published:** 02/10/2008 **Last updated:** 02/10/2008
+- [slovenščina Opens in a new window](/sl/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_sl.pdf) (sl) (PDF - 79.04 KB) **First published:** 02/10/2008 **Last updated:** 02/10/2008
+- [suomi Opens in a new window](/fi/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_fi.pdf) (fi) (PDF - 14.32 KB) **First published:** 02/10/2008 **Last updated:** 02/10/2008
+- [svenska Opens in a new window](/sv/documents/conditions-member-states/remicade-epar-conditions-imposed-member-states-safe-and-effective-use-annex-iv_sv.pdf) (sv) (PDF - 14.61 KB) **First published:** 02/10/2008 **Last updated:** 02/10/2008
+
+Available translations: (21)
 
 ## Product details
 
@@ -747,7 +294,7 @@ svenska (SV) (14.61 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - infliximab
 - **Therapeutic area (MeSH)**
-        - Spondylitis, Ankylosing
+    -   - Spondylitis, Ankylosing
         - Arthritis, Rheumatoid
         - Psoriasis
         - Crohn Disease
@@ -815,14 +362,14 @@ Remicade is indicated for treatment of moderate to severe plaque psoriasis in ad
     - EMEA/H/C/000240
 - **Marketing authorisation holder**
     - Janssen Cilag International NV Turnhoutseweg 30  
-B 2340 Beerse  
-Belgium
+    B 2340 Beerse  
+    Belgium
 - **Opinion adopted**
     - 19/05/1999
 - **Marketing authorisation issued**
     - 13/08/1999
 - **Revision**
-    - 70
+    - 71
 
 ## Assessment history
 
@@ -832,175 +379,145 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Remicade : EPAR - Procedural steps taken and scientific information after authorisation
+##### Remicade : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (170.73 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/remicade-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 178.13 KB)
 
-**First published:** 29/08/2024 **Last updated:** 16/10/2026
+**First published:** 29/08/2024 **Last updated:** 08/12/2026
 
-[View](/en/documents/procedural-steps-after/remicade-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Remicade : EPAR - Procedural steps taken and scientific information after authorisation (archived)
 
-Remicade : EPAR - Procedural steps taken and scientific information after authorisation (archived)
-
-English (EN) (559.79 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/remicade-epar-procedural-steps-taken-scientific-information-after-authorisation-archived_en.pdf) (en) (PDF - 559.79 KB)
 
 **First published:** 24/11/2009 **Last updated:** 28/08/2024
 
-[View](/en/documents/procedural-steps-after/remicade-epar-procedural-steps-taken-scientific-information-after-authorisation-archived_en.pdf)
+##### Remicade-H-C-240-PSUV-0180 : EPAR - Scientific conclusions and grounds recommending the variation to the terms of the marketing authorisation
 
-Remicade-H-C-240-PSUV-0180 : EPAR - Scientific conclusions and grounds recommending the variation to the terms of the marketing authorisation
+**Reference number:**EMA/418304/2014
 
-Reference Number: EMA/418304/2014
-
-English (EN) (76.03 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/remicade-h-c-240-psuv-0180-epar-scientific-conclusions-grounds-recommending-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 76.03 KB)
 
 **First published:** 22/07/2014 **Last updated:** 22/07/2014
 
-[View](/en/documents/scientific-conclusion/remicade-h-c-240-psuv-0180-epar-scientific-conclusions-grounds-recommending-variation-terms-marketing-authorisation_en.pdf)
+##### Remicade-H-C-240-II-0150 : EPAR - Assessment Report - Variation
 
-Remicade-H-C-240-II-0150 : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/126772/2012
+**Reference number:**EMA/126772/2012
 
-English (EN) (1.21 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/remicade-h-c-240-ii-0150-epar-assessment-report-variation_en.pdf) (en) (PDF - 1.21 MB)
 
 **First published:** 21/03/2012 **Last updated:** 21/03/2012
 
-[View](/en/documents/variation-report/remicade-h-c-240-ii-0150-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Remicade
 
-CHMP post-authorisation summary of positive opinion for Remicade
+Adopted
 
-Adopted Reference Number: EMA/CHMP/31386/2012
+**Reference number:**EMA/CHMP/31386/2012
 
-English (EN) (54.9 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-remicade_en.pdf) (en) (PDF - 54.9 KB)
 
 **First published:** 20/01/2012 **Last updated:** 20/01/2012
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-remicade_en.pdf)
-
-Remicade-H-C-240-II-0142 : EPAR - Assessment Report - Variation
+##### Remicade-H-C-240-II-0142 : EPAR - Assessment Report - Variation
 
 Adopted
 
-English (EN) (917.19 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/remicade-h-c-240-ii-0142-epar-assessment-report-variation_en.pdf) (en) (PDF - 917.19 KB)
 
 **First published:** 31/05/2011 **Last updated:** 31/05/2011
 
-[View](/en/documents/variation-report/remicade-h-c-240-ii-0142-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Remicade
 
-CHMP post-authorisation summary of positive opinion for Remicade
+Adopted
 
-Adopted Reference Number: EMA/CHMP/221507/2011
+**Reference number:**EMA/CHMP/221507/2011
 
-English (EN) (131.07 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-remicade_en.pdf-0) (en) (PDF - 131.07 KB)
 
 **First published:** 18/03/2011 **Last updated:** 18/03/2011
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-remicade_en.pdf-0)
+##### Remicade-H-240-II-0107 : EPAR - Assessment Report - Variation
 
-Remicade-H-240-II-0107 : EPAR - Assessment Report - Variation
-
-English (EN) (141.93 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/remicade-h-240-ii-0107-epar-assessment-report-variation_en.pdf) (en) (PDF - 141.93 KB)
 
 **First published:** 04/06/2008 **Last updated:** 04/06/2008
 
-[View](/en/documents/variation-report/remicade-h-240-ii-0107-epar-assessment-report-variation_en.pdf)
-
-Remicade-H-C-240-II-0100 : EPAR - Scientific Discussion - Variation
+##### Remicade-H-C-240-II-0100 : EPAR - Scientific Discussion - Variation
 
 Adopted
 
-English (EN) (266.55 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-discussion-variation/remicade-h-c-240-ii-0100-epar-scientific-discussion-variation_en.pdf) (en) (PDF - 266.55 KB)
 
 **First published:** 13/02/2008 **Last updated:** 13/02/2008
 
-[View](/en/documents/scientific-discussion-variation/remicade-h-c-240-ii-0100-epar-scientific-discussion-variation_en.pdf)
-
-Remicade-H-C-240-II-0095 : EPAR - Scientific Discussion - Variation
+##### Remicade-H-C-240-II-0095 : EPAR - Scientific Discussion - Variation
 
 Adopted
 
-English (EN) (130.85 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-discussion-variation/remicade-h-c-240-ii-0095-epar-scientific-discussion-variation_en.pdf) (en) (PDF - 130.85 KB)
 
 **First published:** 06/12/2007 **Last updated:** 06/12/2007
 
-[View](/en/documents/scientific-discussion-variation/remicade-h-c-240-ii-0095-epar-scientific-discussion-variation_en.pdf)
-
-Remicade-H-C-240-II-0075 : EPAR - Scientific Discussion - Variation
+##### Remicade-H-C-240-II-0075 : EPAR - Scientific Discussion - Variation
 
 Adopted
 
-English (EN) (160.27 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-discussion-variation/remicade-h-c-240-ii-0075-epar-scientific-discussion-variation_en.pdf) (en) (PDF - 160.27 KB)
 
 **First published:** 10/07/2007 **Last updated:** 10/07/2007
 
-[View](/en/documents/scientific-discussion-variation/remicade-h-c-240-ii-0075-epar-scientific-discussion-variation_en.pdf)
-
-Remicade-H-C-240-II-0065 : EPAR - Scientific Discussion - Variation
+##### Remicade-H-C-240-II-0065 : EPAR - Scientific Discussion - Variation
 
 Adopted
 
-English (EN) (186.33 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-discussion-variation/remicade-h-c-240-ii-0065-epar-scientific-discussion-variation_en.pdf) (en) (PDF - 186.33 KB)
 
 **First published:** 24/10/2006 **Last updated:** 24/10/2006
 
-[View](/en/documents/scientific-discussion-variation/remicade-h-c-240-ii-0065-epar-scientific-discussion-variation_en.pdf)
-
-Remicade-H-C-240-II-0061 : EPAR - Scientific Discussion - Variation
+##### Remicade-H-C-240-II-0061 : EPAR - Scientific Discussion - Variation
 
 Adopted
 
-English (EN) (238.12 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-discussion-variation/remicade-h-c-240-ii-0061-epar-scientific-discussion-variation_en.pdf) (en) (PDF - 238.12 KB)
 
 **First published:** 24/10/2006 **Last updated:** 24/10/2006
 
-[View](/en/documents/scientific-discussion-variation/remicade-h-c-240-ii-0061-epar-scientific-discussion-variation_en.pdf)
-
-Remicade-H-C-240-II-0069 : EPAR - Scientific Discussion - Variation
+##### Remicade-H-C-240-II-0069 : EPAR - Scientific Discussion - Variation
 
 Adopted
 
-English (EN) (142.46 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-discussion-variation/remicade-h-c-240-ii-0069-epar-scientific-discussion-variation_en.pdf) (en) (PDF - 142.46 KB)
 
 **First published:** 24/10/2006 **Last updated:** 24/10/2006
 
-[View](/en/documents/scientific-discussion-variation/remicade-h-c-240-ii-0069-epar-scientific-discussion-variation_en.pdf)
-
-Remicade-H-C-240-II-0073 : EPAR - Scientific Discussion - Variation
+##### Remicade-H-C-240-II-0073 : EPAR - Scientific Discussion - Variation
 
 Adopted
 
-English (EN) (149.91 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-discussion-variation/remicade-h-c-240-ii-0073-epar-scientific-discussion-variation_en.pdf) (en) (PDF - 149.91 KB)
 
 **First published:** 12/09/2006 **Last updated:** 12/09/2006
 
-[View](/en/documents/scientific-discussion-variation/remicade-h-c-240-ii-0073-epar-scientific-discussion-variation_en.pdf)
+##### Remicade : EPAR - Steps taken after authorisation when a cutoff date has been used
 
-Remicade : EPAR - Steps taken after authorisation when a cutoff date has been used
-
-English (EN) (110.33 KB - PDF)
+[English Opens in a new window](/en/documents/steps-after-cutoff/remicade-epar-steps-taken-after-authorisation-when-cutoff-date-has-been-used_en.pdf) (en) (PDF - 110.33 KB)
 
 **First published:** 07/12/2005 **Last updated:** 07/12/2005
-
-[View](/en/documents/steps-after-cutoff/remicade-epar-steps-taken-after-authorisation-when-cutoff-date-has-been-used_en.pdf)
 
 ### Initial marketing authorisation documents
 
-Remicade : EPAR - Scientific Discussion
+##### Remicade : EPAR - Scientific Discussion
 
-English (EN) (342.52 KB - PDF)
-
-**First published:** 07/12/2005 **Last updated:** 07/12/2005
-
-[View](/en/documents/scientific-discussion/remicade-epar-scientific-discussion_en.pdf)
-
-Remicade : EPAR - Procedural steps taken before authorisation
-
-English (EN) (86.6 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-discussion/remicade-epar-scientific-discussion_en.pdf) (en) (PDF - 342.52 KB)
 
 **First published:** 07/12/2005 **Last updated:** 07/12/2005
 
-[View](/en/documents/procedural-steps/remicade-epar-procedural-steps-taken-authorisation_en.pdf)
+##### Remicade : EPAR - Procedural steps taken before authorisation
+
+[English Opens in a new window](/en/documents/procedural-steps/remicade-epar-procedural-steps-taken-authorisation_en.pdf) (en) (PDF - 86.6 KB)
+
+**First published:** 07/12/2005 **Last updated:** 07/12/2005
 
 ## News on Remicade
 
@@ -1032,163 +549,39 @@ English (EN) (86.6 KB - PDF)
 
 The approved product information for this medicine is available below showing the changes since the previous procedure affecting the product information. The same document without tracked changes is above under 'Product information'.
 
-Remicade : EPAR - Product information - tracked changes
-
-English (EN) (176.67 KB - DOCX)
-
-**First published:** 04/06/2025 **Last updated:** 15/12/2025
-
-[View](/en/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_en.docx)
-
-[Other languages (24)](#file-language-dropdown-897)
-
-български (BG) (232.57 KB - DOCX)
-
-**First published:** 04/06/2025 **Last updated:** 15/12/2025
-
-[View](/bg/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_bg.docx)
-
-español (ES) (224.04 KB - DOCX)
-
-**First published:** 04/06/2025 **Last updated:** 15/12/2025
-
-[View](/es/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_es.docx)
-
-čeština (CS) (198.14 KB - DOCX)
-
-**First published:** 04/06/2025 **Last updated:** 15/12/2025
-
-[View](/cs/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_cs.docx)
-
-dansk (DA) (214.28 KB - DOCX)
-
-**First published:** 04/06/2025 **Last updated:** 15/12/2025
-
-[View](/da/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_da.docx)
-
-Deutsch (DE) (188.58 KB - DOCX)
-
-**First published:** 04/06/2025 **Last updated:** 15/12/2025
-
-[View](/de/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_de.docx)
-
-eesti (ET) (166.6 KB - DOCX)
-
-**First published:** 04/06/2025 **Last updated:** 15/12/2025
-
-[View](/et/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_et.docx)
-
-ελληνικά (EL) (218.36 KB - DOCX)
-
-**First published:** 04/06/2025 **Last updated:** 15/12/2025
-
-[View](/el/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_el.docx)
-
-français (FR) (191.75 KB - DOCX)
-
-**First published:** 04/06/2025 **Last updated:** 15/12/2025
-
-[View](/fr/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_fr.docx)
-
-hrvatski (HR) (182.94 KB - DOCX)
-
-**First published:** 04/06/2025 **Last updated:** 15/12/2025
-
-[View](/hr/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_hr.docx)
-
-italiano (IT) (206.98 KB - DOCX)
-
-**First published:** 04/06/2025 **Last updated:** 15/12/2025
-
-[View](/it/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_it.docx)
-
-latviešu (LV) (197.42 KB - DOCX)
-
-**First published:** 04/06/2025 **Last updated:** 15/12/2025
-
-[View](/lv/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_lv.docx)
-
-lietuvių (LT) (180.36 KB - DOCX)
-
-**First published:** 04/06/2025 **Last updated:** 15/12/2025
-
-[View](/lt/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_lt.docx)
-
-magyar (HU) (210.39 KB - DOCX)
-
-**First published:** 04/06/2025 **Last updated:** 15/12/2025
-
-[View](/hu/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_hu.docx)
-
-Malti (MT) (214.37 KB - DOCX)
-
-**First published:** 04/06/2025 **Last updated:** 15/12/2025
-
-[View](/mt/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_mt.docx)
-
-Nederlands (NL) (188.14 KB - DOCX)
-
-**First published:** 04/06/2025 **Last updated:** 15/12/2025
-
-[View](/nl/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_nl.docx)
-
-polski (PL) (223.44 KB - DOCX)
-
-**First published:** 04/06/2025 **Last updated:** 15/12/2025
-
-[View](/pl/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_pl.docx)
-
-português (PT) (200.33 KB - DOCX)
-
-**First published:** 04/06/2025 **Last updated:** 15/12/2025
-
-[View](/pt/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_pt.docx)
-
-română (RO) (210.15 KB - DOCX)
-
-**First published:** 04/06/2025 **Last updated:** 15/12/2025
-
-[View](/ro/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_ro.docx)
-
-slovenčina (SK) (216.92 KB - DOCX)
-
-**First published:** 04/06/2025 **Last updated:** 15/12/2025
-
-[View](/sk/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_sk.docx)
-
-slovenščina (SL) (190.57 KB - DOCX)
-
-**First published:** 04/06/2025 **Last updated:** 15/12/2025
-
-[View](/sl/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_sl.docx)
-
-suomi (FI) (204.79 KB - DOCX)
-
-**First published:** 04/06/2025 **Last updated:** 15/12/2025
-
-[View](/fi/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_fi.docx)
-
-svenska (SV) (194.69 KB - DOCX)
-
-**First published:** 04/06/2025 **Last updated:** 15/12/2025
-
-[View](/sv/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_sv.docx)
-
-Íslenska (IS) (207.76 KB - DOCX)
-
-**First published:** 04/06/2025 **Last updated:** 15/12/2025
-
-[View](/is/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_is.docx)
-
-norsk (NO) (197.22 KB - DOCX)
-
-**First published:** 04/06/2025 **Last updated:** 15/12/2025
-
-[View](/no/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_no.docx)
+##### Remicade : EPAR - Product information - tracked changes
+
+[English Opens in a new window](/en/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_en.docx) (en) (DOCX - 233.17 KB)
+
+**First published:** 04/06/2025 **Last updated:** 08/12/2026
+
+Available translations: (19)
+
+- [español Opens in a new window](/es/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_es.docx) (es) (DOCX - 233.17 KB) **First published:** 04/06/2025 **Last updated:** 08/12/2026
+- [eesti Opens in a new window](/et/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_et.docx) (et) (DOCX - 170.89 KB) **First published:** 04/06/2025 **Last updated:** 08/12/2026
+- [français Opens in a new window](/fr/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_fr.docx) (fr) (DOCX - 198.08 KB) **First published:** 04/06/2025 **Last updated:** 08/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_hr.docx) (hr) (DOCX - 190.97 KB) **First published:** 04/06/2025 **Last updated:** 08/12/2026
+- [italiano Opens in a new window](/it/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_it.docx) (it) (DOCX - 210.32 KB) **First published:** 04/06/2025 **Last updated:** 08/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_lv.docx) (lv) (DOCX - 203.03 KB) **First published:** 04/06/2025 **Last updated:** 08/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_lt.docx) (lt) (DOCX - 196.13 KB) **First published:** 04/06/2025 **Last updated:** 08/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_hu.docx) (hu) (DOCX - 219.1 KB) **First published:** 04/06/2025 **Last updated:** 08/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_mt.docx) (mt) (DOCX - 222.92 KB) **First published:** 04/06/2025 **Last updated:** 08/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_nl.docx) (nl) (DOCX - 196.76 KB) **First published:** 04/06/2025 **Last updated:** 08/12/2026
+- [polski Opens in a new window](/pl/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_pl.docx) (pl) (DOCX - 231.19 KB) **First published:** 04/06/2025 **Last updated:** 08/12/2026
+- [português Opens in a new window](/pt/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_pt.docx) (pt) (DOCX - 205.75 KB) **First published:** 04/06/2025 **Last updated:** 08/12/2026
+- [română Opens in a new window](/ro/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_ro.docx) (ro) (DOCX - 220.94 KB) **First published:** 04/06/2025 **Last updated:** 08/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_sk.docx) (sk) (DOCX - 223.54 KB) **First published:** 04/06/2025 **Last updated:** 08/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_sl.docx) (sl) (DOCX - 203.96 KB) **First published:** 04/06/2025 **Last updated:** 08/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_fi.docx) (fi) (DOCX - 215.75 KB) **First published:** 04/06/2025 **Last updated:** 08/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_sv.docx) (sv) (DOCX - 201.73 KB) **First published:** 04/06/2025 **Last updated:** 08/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_is.docx) (is) (DOCX - 216.71 KB) **First published:** 04/06/2025 **Last updated:** 08/12/2026
+- [norsk Opens in a new window](/no/documents/product-information-tracked-changes/remicade-epar-product-information-tracked-changes_no.docx) (no) (DOCX - 206.42 KB) **First published:** 04/06/2025 **Last updated:** 08/12/2026
+
+Available translations: (19)
 
 ## More information on Remicade
 
-- [Infliximab - paediatric investigation plan](/en/medicines/human/paediatric-investigation-plans/infliximab)
+- [EMEA-000549-PIP01-09-M01 - paediatric investigation plan](/en/medicines/human/paediatric-investigation-plans/emea-000549-pip01-09-m01)
 - [Remicade / Flixabi / Inflectra / Remsima / Zessly - direct healthcare professional communication (DHPC)](/en/medicines/dhpc/remicade-flixabi-inflectra-remsima-zessly)
 - [Demyelinating Risk with TNF Inhibitors versus Other Targeted DMARDs in Rheumatoid Arthritis: A French Nationwide Claims Study (DEMY-TNF) - post-authorisation study](https://catalogues.ema.europa.eu/study/1000001021)
 - [Shortening the time to confirm or to rebut Adverse events of interest related to innovative Therapies for immune-mediated inflammATory dIseases: cross-talking between different data sOURces. SATURATIOn study. - post-authorisation study](https://catalogues.ema.europa.eu/study/1000000207)
@@ -1199,6 +592,6 @@ norsk (NO) (197.22 KB - DOCX)
 
 **This page was last updated on**
 
-16/10/2026
+08/12/2026
 
 ## Share this page

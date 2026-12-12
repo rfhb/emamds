@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-10-19 16:44:00
+document_datetime: 2026-12-08 15:13:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/opuviz.html
 document_name: opuviz.html
 version: success
-processing_time: 0.2292756
-conversion_datetime: 2026-10-25 15:23:23.790477
+processing_time: 0.148015
+conversion_datetime: 2026-12-12 08:35:01.441919
 docling_version:
-  docling-serve: 1.38.1
-  docling-jobkit: 3.9.1
-  docling: 2.142.1
-  docling-core: 2.104.0
-  docling-ibm-models: 4.0.4
-  docling-parse: 7.23.0
+  docling-serve: 1.42.0
+  docling-jobkit: 3.10.1
+  docling: 2.158.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.1-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Opuviz
 
@@ -26,7 +26,7 @@ This medicine is authorised for use in the European Union
 
 aflibercept
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -38,8 +38,6 @@ Page contents
 - [Authorisation details](#authorisation-details)
 - [Assessment history](#assessment-history)
 - [News on Opuviz](#news-on)
-- [Product information - with tracked changes](#product-information-with-tracked-changes-78017)
-- [Related content](#related-content-70149)
 
 - Application under evaluation
 - CHMP opinion
@@ -110,323 +108,93 @@ As for all medicines, data on the use of Opuviz are continuously monitored. Susp
 
 Opuviz received a marketing authorisation valid throughout the EU on 13 November 2024.
 
-Opuviz: EPAR - Medicine overview
+##### Opuviz: EPAR - Medicine overview
 
-Reference Number: EMEA/H/C/006056
+**Reference number:**EMEA/H/C/006056
 
-English (EN) (147.72 KB - PDF)
-
-**First published:** 10/12/2024
-
-[View](/en/documents/overview/opuviz-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-276)
-
-български (BG) (172.77 KB - PDF)
+[English Opens in a new window](/en/documents/overview/opuviz-epar-medicine-overview_en.pdf) (en) (PDF - 147.72 KB)
 
 **First published:** 10/12/2024
 
-[View](/bg/documents/overview/opuviz-epar-medicine-overview_bg.pdf)
-
-español (ES) (148.08 KB - PDF)
-
-**First published:** 10/12/2024
-
-[View](/es/documents/overview/opuviz-epar-medicine-overview_es.pdf)
-
-čeština (CS) (170.43 KB - PDF)
-
-**First published:** 10/12/2024
-
-[View](/cs/documents/overview/opuviz-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (145.99 KB - PDF)
-
-**First published:** 10/12/2024
-
-[View](/da/documents/overview/opuviz-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (150.68 KB - PDF)
-
-**First published:** 10/12/2024
-
-[View](/de/documents/overview/opuviz-epar-medicine-overview_de.pdf)
-
-eesti (ET) (134.91 KB - PDF)
-
-**First published:** 10/12/2024
-
-[View](/et/documents/overview/opuviz-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (172.47 KB - PDF)
-
-**First published:** 10/12/2024
-
-[View](/el/documents/overview/opuviz-epar-medicine-overview_el.pdf)
-
-français (FR) (150.52 KB - PDF)
-
-**First published:** 10/12/2024
-
-[View](/fr/documents/overview/opuviz-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (169.3 KB - PDF)
-
-**First published:** 10/12/2024
-
-[View](/hr/documents/overview/opuviz-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (145.89 KB - PDF)
-
-**First published:** 10/12/2024
-
-[View](/it/documents/overview/opuviz-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (178 KB - PDF)
-
-**First published:** 10/12/2024
-
-[View](/lv/documents/overview/opuviz-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (169.93 KB - PDF)
-
-**First published:** 10/12/2024
-
-[View](/lt/documents/overview/opuviz-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (168.6 KB - PDF)
-
-**First published:** 10/12/2024
-
-[View](/hu/documents/overview/opuviz-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (173.42 KB - PDF)
-
-**First published:** 10/12/2024
-
-[View](/mt/documents/overview/opuviz-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (147.3 KB - PDF)
-
-**First published:** 10/12/2024
-
-[View](/nl/documents/overview/opuviz-epar-medicine-overview_nl.pdf)
-
-polski (PL) (171.34 KB - PDF)
-
-**First published:** 10/12/2024
-
-[View](/pl/documents/overview/opuviz-epar-medicine-overview_pl.pdf)
-
-português (PT) (148.04 KB - PDF)
-
-**First published:** 10/12/2024
-
-[View](/pt/documents/overview/opuviz-epar-medicine-overview_pt.pdf)
-
-română (RO) (167.93 KB - PDF)
-
-**First published:** 10/12/2024
-
-[View](/ro/documents/overview/opuviz-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (169.81 KB - PDF)
-
-**First published:** 10/12/2024
-
-[View](/sk/documents/overview/opuviz-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (167.15 KB - PDF)
-
-**First published:** 10/12/2024
-
-[View](/sl/documents/overview/opuviz-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (144.71 KB - PDF)
-
-**First published:** 10/12/2024
-
-[View](/fi/documents/overview/opuviz-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (147.63 KB - PDF)
-
-**First published:** 10/12/2024
-
-[View](/sv/documents/overview/opuviz-epar-medicine-overview_sv.pdf)
-
-Opuviz: EPAR - Risk management plan
-
-English (EN) (729.76 KB - PDF)
-
-**First published:** 10/12/2024
-
-[View](/en/documents/rmp/opuviz-epar-risk-management-plan_en.pdf)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/opuviz-epar-medicine-overview_bg.pdf) (bg) (PDF - 172.77 KB) **First published:** 10/12/2024
+- [español Opens in a new window](/es/documents/overview/opuviz-epar-medicine-overview_es.pdf) (es) (PDF - 148.08 KB) **First published:** 10/12/2024
+- [čeština Opens in a new window](/cs/documents/overview/opuviz-epar-medicine-overview_cs.pdf) (cs) (PDF - 170.43 KB) **First published:** 10/12/2024
+- [dansk Opens in a new window](/da/documents/overview/opuviz-epar-medicine-overview_da.pdf) (da) (PDF - 145.99 KB) **First published:** 10/12/2024
+- [Deutsch Opens in a new window](/de/documents/overview/opuviz-epar-medicine-overview_de.pdf) (de) (PDF - 150.68 KB) **First published:** 10/12/2024
+- [eesti Opens in a new window](/et/documents/overview/opuviz-epar-medicine-overview_et.pdf) (et) (PDF - 134.91 KB) **First published:** 10/12/2024
+- [ελληνικά Opens in a new window](/el/documents/overview/opuviz-epar-medicine-overview_el.pdf) (el) (PDF - 172.47 KB) **First published:** 10/12/2024
+- [français Opens in a new window](/fr/documents/overview/opuviz-epar-medicine-overview_fr.pdf) (fr) (PDF - 150.52 KB) **First published:** 10/12/2024
+- [hrvatski Opens in a new window](/hr/documents/overview/opuviz-epar-medicine-overview_hr.pdf) (hr) (PDF - 169.3 KB) **First published:** 10/12/2024
+- [italiano Opens in a new window](/it/documents/overview/opuviz-epar-medicine-overview_it.pdf) (it) (PDF - 145.89 KB) **First published:** 10/12/2024
+- [latviešu Opens in a new window](/lv/documents/overview/opuviz-epar-medicine-overview_lv.pdf) (lv) (PDF - 178 KB) **First published:** 10/12/2024
+- [lietuvių Opens in a new window](/lt/documents/overview/opuviz-epar-medicine-overview_lt.pdf) (lt) (PDF - 169.93 KB) **First published:** 10/12/2024
+- [magyar Opens in a new window](/hu/documents/overview/opuviz-epar-medicine-overview_hu.pdf) (hu) (PDF - 168.6 KB) **First published:** 10/12/2024
+- [Malti Opens in a new window](/mt/documents/overview/opuviz-epar-medicine-overview_mt.pdf) (mt) (PDF - 173.42 KB) **First published:** 10/12/2024
+- [Nederlands Opens in a new window](/nl/documents/overview/opuviz-epar-medicine-overview_nl.pdf) (nl) (PDF - 147.3 KB) **First published:** 10/12/2024
+- [polski Opens in a new window](/pl/documents/overview/opuviz-epar-medicine-overview_pl.pdf) (pl) (PDF - 171.34 KB) **First published:** 10/12/2024
+- [português Opens in a new window](/pt/documents/overview/opuviz-epar-medicine-overview_pt.pdf) (pt) (PDF - 148.04 KB) **First published:** 10/12/2024
+- [română Opens in a new window](/ro/documents/overview/opuviz-epar-medicine-overview_ro.pdf) (ro) (PDF - 167.93 KB) **First published:** 10/12/2024
+- [slovenčina Opens in a new window](/sk/documents/overview/opuviz-epar-medicine-overview_sk.pdf) (sk) (PDF - 169.81 KB) **First published:** 10/12/2024
+- [slovenščina Opens in a new window](/sl/documents/overview/opuviz-epar-medicine-overview_sl.pdf) (sl) (PDF - 167.15 KB) **First published:** 10/12/2024
+- [suomi Opens in a new window](/fi/documents/overview/opuviz-epar-medicine-overview_fi.pdf) (fi) (PDF - 144.71 KB) **First published:** 10/12/2024
+- [svenska Opens in a new window](/sv/documents/overview/opuviz-epar-medicine-overview_sv.pdf) (sv) (PDF - 147.63 KB) **First published:** 10/12/2024
+
+Available translations: (22)
+
+##### Opuviz: EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/opuviz-epar-risk-management-plan_en.pdf) (en) (PDF - 1.01 MB)
+
+**First published:** 10/12/2024 **Last updated:** 08/12/2026
 
 ## Product information
 
-Opuviz: EPAR - Product information
-
-English (EN) (1.58 MB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/10/2026
-
-[View](/en/documents/product-information/opuviz-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-655)
-
-български (BG) (1.65 MB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/10/2026
-
-[View](/bg/documents/product-information/opuviz-epar-product-information_bg.pdf)
-
-español (ES) (1.45 MB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/10/2026
-
-[View](/es/documents/product-information/opuviz-epar-product-information_es.pdf)
-
-čeština (CS) (1.69 MB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/10/2026
-
-[View](/cs/documents/product-information/opuviz-epar-product-information_cs.pdf)
-
-dansk (DA) (1.51 MB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/10/2026
-
-[View](/da/documents/product-information/opuviz-epar-product-information_da.pdf)
-
-Deutsch (DE) (1.45 MB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/10/2026
-
-[View](/de/documents/product-information/opuviz-epar-product-information_de.pdf)
-
-eesti (ET) (1.4 MB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/10/2026
-
-[View](/et/documents/product-information/opuviz-epar-product-information_et.pdf)
-
-ελληνικά (EL) (1.85 MB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/10/2026
-
-[View](/el/documents/product-information/opuviz-epar-product-information_el.pdf)
-
-français (FR) (1.8 MB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/10/2026
-
-[View](/fr/documents/product-information/opuviz-epar-product-information_fr.pdf)
-
-hrvatski (HR) (1.54 MB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/10/2026
-
-[View](/hr/documents/product-information/opuviz-epar-product-information_hr.pdf)
-
-italiano (IT) (1.84 MB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/10/2026
-
-[View](/it/documents/product-information/opuviz-epar-product-information_it.pdf)
-
-latviešu (LV) (1.57 MB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/10/2026
-
-[View](/lv/documents/product-information/opuviz-epar-product-information_lv.pdf)
-
-lietuvių (LT) (1.65 MB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/10/2026
-
-[View](/lt/documents/product-information/opuviz-epar-product-information_lt.pdf)
-
-magyar (HU) (1.67 MB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/10/2026
-
-[View](/hu/documents/product-information/opuviz-epar-product-information_hu.pdf)
-
-Malti (MT) (1.69 MB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/10/2026
-
-[View](/mt/documents/product-information/opuviz-epar-product-information_mt.pdf)
-
-Nederlands (NL) (1.42 MB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/10/2026
-
-[View](/nl/documents/product-information/opuviz-epar-product-information_nl.pdf)
-
-polski (PL) (1.9 MB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/10/2026
-
-[View](/pl/documents/product-information/opuviz-epar-product-information_pl.pdf)
-
-português (PT) (1.78 MB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/10/2026
-
-[View](/pt/documents/product-information/opuviz-epar-product-information_pt.pdf)
-
-română (RO) (1.87 MB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/10/2026
-
-[View](/ro/documents/product-information/opuviz-epar-product-information_ro.pdf)
-
-slovenčina (SK) (1.53 MB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/10/2026
-
-[View](/sk/documents/product-information/opuviz-epar-product-information_sk.pdf)
-
-slovenščina (SL) (1.44 MB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/10/2026
-
-[View](/sl/documents/product-information/opuviz-epar-product-information_sl.pdf)
-
-suomi (FI) (1.67 MB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/10/2026
-
-[View](/fi/documents/product-information/opuviz-epar-product-information_fi.pdf)
-
-svenska (SV) (1.41 MB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/10/2026
-
-[View](/sv/documents/product-information/opuviz-epar-product-information_sv.pdf)
-
-Íslenska (IS) (1.41 MB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/10/2026
-
-[View](/is/documents/product-information/opuviz-epar-product-information_is.pdf)
-
-norsk (NO) (1.33 MB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/10/2026
-
-[View](/no/documents/product-information/opuviz-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** N/0000365690
-
-08/10/2026
+##### Opuviz : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/opuviz-epar-product-information_en.pdf) (en) (PDF - 1.85 MB)
+
+**First published:** 10/12/2024 **Last updated:** 08/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/opuviz-epar-product-information_bg.pdf) (bg) (PDF - 1.8 MB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [español Opens in a new window](/es/documents/product-information/opuviz-epar-product-information_es.pdf) (es) (PDF - 1.59 MB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/opuviz-epar-product-information_cs.pdf) (cs) (PDF - 1.78 MB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/opuviz-epar-product-information_da.pdf) (da) (PDF - 1.64 MB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/opuviz-epar-product-information_de.pdf) (de) (PDF - 1.63 MB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/opuviz-epar-product-information_et.pdf) (et) (PDF - 1.52 MB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/opuviz-epar-product-information_el.pdf) (el) (PDF - 1.94 MB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [français Opens in a new window](/fr/documents/product-information/opuviz-epar-product-information_fr.pdf) (fr) (PDF - 1.9 MB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/opuviz-epar-product-information_hr.pdf) (hr) (PDF - 1.64 MB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/opuviz-epar-product-information_it.pdf) (it) (PDF - 1.93 MB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/opuviz-epar-product-information_lv.pdf) (lv) (PDF - 1.63 MB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/opuviz-epar-product-information_lt.pdf) (lt) (PDF - 1.73 MB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/opuviz-epar-product-information_hu.pdf) (hu) (PDF - 1.82 MB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/opuviz-epar-product-information_mt.pdf) (mt) (PDF - 1.82 MB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/opuviz-epar-product-information_nl.pdf) (nl) (PDF - 1.57 MB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/opuviz-epar-product-information_pl.pdf) (pl) (PDF - 1.97 MB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [português Opens in a new window](/pt/documents/product-information/opuviz-epar-product-information_pt.pdf) (pt) (PDF - 1.85 MB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [română Opens in a new window](/ro/documents/product-information/opuviz-epar-product-information_ro.pdf) (ro) (PDF - 1.99 MB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/opuviz-epar-product-information_sk.pdf) (sk) (PDF - 1.62 MB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/opuviz-epar-product-information_sl.pdf) (sl) (PDF - 1.54 MB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/opuviz-epar-product-information_fi.pdf) (fi) (PDF - 1.8 MB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/opuviz-epar-product-information_sv.pdf) (sv) (PDF - 1.54 MB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/opuviz-epar-product-information_is.pdf) (is) (PDF - 1.57 MB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/opuviz-epar-product-information_no.pdf) (no) (PDF - 1.43 MB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000357444
+
+22/10/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
+This medicine's product information is available in all **official EU languages**.  
 Select 'available languages' to access the language you need.
 
 Product information documents contain:
@@ -437,159 +205,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Opuviz: EPAR - All authorised presentations
-
-English (EN) (56.33 KB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/01/2026
-
-[View](/en/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-202)
-
-български (BG) (63.77 KB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/01/2026
-
-[View](/bg/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (46.26 KB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/01/2026
-
-[View](/es/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (64.75 KB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/01/2026
-
-[View](/cs/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (49.02 KB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/01/2026
-
-[View](/da/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (49.23 KB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/01/2026
-
-[View](/de/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (46.28 KB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/01/2026
-
-[View](/et/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (62.64 KB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/01/2026
-
-[View](/el/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (47.8 KB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/01/2026
-
-[View](/fr/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (63.18 KB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/01/2026
-
-[View](/hr/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (47.34 KB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/01/2026
-
-[View](/it/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (64.65 KB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/01/2026
-
-[View](/lv/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (66.5 KB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/01/2026
-
-[View](/lt/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (64.67 KB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/01/2026
-
-[View](/hu/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (68.54 KB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/01/2026
-
-[View](/mt/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (47.22 KB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/01/2026
-
-[View](/nl/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (68.78 KB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/01/2026
-
-[View](/pl/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (48.5 KB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/01/2026
-
-[View](/pt/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (55.65 KB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/01/2026
-
-[View](/ro/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (64.8 KB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/01/2026
-
-[View](/sk/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (54.4 KB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/01/2026
-
-[View](/sl/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (64.65 KB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/01/2026
-
-[View](/fi/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (47.17 KB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/01/2026
-
-[View](/sv/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (47.86 KB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/01/2026
-
-[View](/is/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (48.9 KB - PDF)
-
-**First published:** 10/12/2024 **Last updated:** 19/01/2026
-
-[View](/no/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_no.pdf)
+##### Opuviz: EPAR - All authorised presentations
+
+[English Opens in a new window](/en/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_en.pdf) (en) (PDF - 48.97 KB)
+
+**First published:** 10/12/2024 **Last updated:** 08/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 58.8 KB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [español Opens in a new window](/es/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_es.pdf) (es) (PDF - 47.97 KB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 60.12 KB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_da.pdf) (da) (PDF - 51.74 KB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_de.pdf) (de) (PDF - 45.6 KB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_et.pdf) (et) (PDF - 47.05 KB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_el.pdf) (el) (PDF - 59.38 KB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 42.11 KB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 59.37 KB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_it.pdf) (it) (PDF - 41.71 KB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 49.6 KB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 51.7 KB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 62.45 KB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 63.9 KB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 48.26 KB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 63.54 KB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 44.63 KB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 50.42 KB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 59.6 KB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 50.56 KB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 60.88 KB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 41.05 KB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_is.pdf) (is) (PDF - 50.71 KB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/opuviz-epar-all-authorised-presentations_no.pdf) (no) (PDF - 45.05 KB) **First published:** 10/12/2024 **Last updated:** 08/12/2026
+
+Available translations: (24)
 
 ## Product details
 
@@ -600,7 +249,7 @@ norsk (NO) (48.9 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - aflibercept
 - **Therapeutic area (MeSH)**
-        - Wet Macular Degeneration
+    -   - Wet Macular Degeneration
         - Macular Edema
         - Diabetes Complications
         - Retinal Vein Occlusion
@@ -625,17 +274,17 @@ Opuviz is indicated for adults for the treatment of:
 - **EMA product number**
     - EMEA/H/C/006056
 - **Biosimilar**
-    - This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323) .
+    - This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323).
 - **Marketing authorisation holder**
     - Samsung Bioepis NL B.V. Olof Palmestraat 10  
-2616 LR Delft  
-The Netherlands
+    2616 LR Delft  
+    The Netherlands
 - **Opinion adopted**
     - 19/09/2024
 - **Marketing authorisation issued**
     - 13/11/2024
 - **Revision**
-    - 6
+    - 7
 
 ## Assessment history
 
@@ -645,45 +294,41 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Opuviz : EPAR - Procedural steps taken and scientific information after authorisation
+##### Opuviz : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (176.64 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/opuviz-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 186.56 KB)
 
-**First published:** 15/05/2025 **Last updated:** 19/10/2026
+**First published:** 15/05/2025 **Last updated:** 08/12/2026
 
-[View](/en/documents/procedural-steps-after/opuviz-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Opuviz-PSUSA-00010020-202511 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Opuviz-PSUSA-00010020-202511 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMADOC-1700519818-3486486
 
-Reference Number: EMADOC-1700519818-3486486
-
-English (EN) (166.92 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/opuviz-psusa-00010020-202511-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 166.92 KB)
 
 **First published:** 15/10/2026
 
-[View](/en/documents/scientific-conclusion/opuviz-psusa-00010020-202511-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Opuviz: EPAR - Public assessment report
+##### Opuviz: EPAR - Public assessment report
 
-Adopted Reference Number: EMA/466892/2024
+Adopted
 
-English (EN) (5.54 MB - PDF)
+**Reference number:**EMA/466892/2024
+
+[English Opens in a new window](/en/documents/assessment-report/opuviz-epar-public-assessment-report_en.pdf) (en) (PDF - 5.54 MB)
 
 **First published:** 10/12/2024
 
-[View](/en/documents/assessment-report/opuviz-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Opuviz
 
-CHMP summary of positive opinion for Opuviz
+Adopted
 
-Adopted Reference Number: EMA/364707/2024
+**Reference number:**EMA/364707/2024
 
-English (EN) (160.18 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-opuviz_en.pdf) (en) (PDF - 160.18 KB)
 
 **First published:** 20/09/2024
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-opuviz_en.pdf)
 
 ## News on Opuviz
 
@@ -691,310 +336,8 @@ English (EN) (160.18 KB - PDF)
 
 20/09/2024
 
-## Product information - with tracked changes
-
-The approved product information for this medicine is available below showing the changes since the previous procedure affecting the product information. The same document without tracked changes is above under 'Product information'.
-
-Opuviz : EPAR - Product information - tracked changes
-
-English (EN) (1.9 MB - DOCX)
-
-**First published:** 16/07/2025 **Last updated:** 19/01/2026
-
-[View](/en/documents/product-information-tracked-changes/opuviz-epar-product-information-tracked-changes_en.docx)
-
-[Other languages (24)](#file-language-dropdown-902)
-
-български (BG) (1.38 MB - DOCX)
-
-**First published:** 16/07/2025 **Last updated:** 19/01/2026
-
-[View](/bg/documents/product-information-tracked-changes/opuviz-epar-product-information-tracked-changes_bg.docx)
-
-español (ES) (1.58 MB - DOCX)
-
-**First published:** 16/07/2025 **Last updated:** 19/01/2026
-
-[View](/es/documents/product-information-tracked-changes/opuviz-epar-product-information-tracked-changes_es.docx)
-
-čeština (CS) (1.41 MB - DOCX)
-
-**First published:** 16/07/2025 **Last updated:** 19/01/2026
-
-[View](/cs/documents/product-information-tracked-changes/opuviz-epar-product-information-tracked-changes_cs.docx)
-
-dansk (DA) (1.43 MB - DOCX)
-
-**First published:** 16/07/2025 **Last updated:** 19/01/2026
-
-[View](/da/documents/product-information-tracked-changes/opuviz-epar-product-information-tracked-changes_da.docx)
-
-Deutsch (DE) (1.48 MB - DOCX)
-
-**First published:** 16/07/2025 **Last updated:** 19/01/2026
-
-[View](/de/documents/product-information-tracked-changes/opuviz-epar-product-information-tracked-changes_de.docx)
-
-eesti (ET) (1.18 MB - DOCX)
-
-**First published:** 16/07/2025 **Last updated:** 19/01/2026
-
-[View](/et/documents/product-information-tracked-changes/opuviz-epar-product-information-tracked-changes_et.docx)
-
-ελληνικά (EL) (1.64 MB - DOCX)
-
-**First published:** 16/07/2025 **Last updated:** 19/01/2026
-
-[View](/el/documents/product-information-tracked-changes/opuviz-epar-product-information-tracked-changes_el.docx)
-
-français (FR) (1.84 MB - DOCX)
-
-**First published:** 16/07/2025 **Last updated:** 19/01/2026
-
-[View](/fr/documents/product-information-tracked-changes/opuviz-epar-product-information-tracked-changes_fr.docx)
-
-hrvatski (HR) (1.35 MB - DOCX)
-
-**First published:** 16/07/2025 **Last updated:** 19/01/2026
-
-[View](/hr/documents/product-information-tracked-changes/opuviz-epar-product-information-tracked-changes_hr.docx)
-
-italiano (IT) (1.69 MB - DOCX)
-
-**First published:** 16/07/2025 **Last updated:** 19/01/2026
-
-[View](/it/documents/product-information-tracked-changes/opuviz-epar-product-information-tracked-changes_it.docx)
-
-latviešu (LV) (2.91 MB - DOCX)
-
-**First published:** 16/07/2025 **Last updated:** 19/01/2026
-
-[View](/lv/documents/product-information-tracked-changes/opuviz-epar-product-information-tracked-changes_lv.docx)
-
-lietuvių (LT) (1.44 MB - DOCX)
-
-**First published:** 16/07/2025 **Last updated:** 19/01/2026
-
-[View](/lt/documents/product-information-tracked-changes/opuviz-epar-product-information-tracked-changes_lt.docx)
-
-magyar (HU) (1.41 MB - DOCX)
-
-**First published:** 16/07/2025 **Last updated:** 19/01/2026
-
-[View](/hu/documents/product-information-tracked-changes/opuviz-epar-product-information-tracked-changes_hu.docx)
-
-Malti (MT) (1.57 MB - DOCX)
-
-**First published:** 16/07/2025 **Last updated:** 19/01/2026
-
-[View](/mt/documents/product-information-tracked-changes/opuviz-epar-product-information-tracked-changes_mt.docx)
-
-Nederlands (NL) (1.85 MB - DOCX)
-
-**First published:** 16/07/2025 **Last updated:** 19/01/2026
-
-[View](/nl/documents/product-information-tracked-changes/opuviz-epar-product-information-tracked-changes_nl.docx)
-
-polski (PL) (1.78 MB - DOCX)
-
-**First published:** 16/07/2025 **Last updated:** 19/01/2026
-
-[View](/pl/documents/product-information-tracked-changes/opuviz-epar-product-information-tracked-changes_pl.docx)
-
-português (PT) (1.76 MB - DOCX)
-
-**First published:** 16/07/2025 **Last updated:** 19/01/2026
-
-[View](/pt/documents/product-information-tracked-changes/opuviz-epar-product-information-tracked-changes_pt.docx)
-
-română (RO) (1.52 MB - DOCX)
-
-**First published:** 16/07/2025 **Last updated:** 19/01/2026
-
-[View](/ro/documents/product-information-tracked-changes/opuviz-epar-product-information-tracked-changes_ro.docx)
-
-slovenčina (SK) (1.22 MB - DOCX)
-
-**First published:** 16/07/2025 **Last updated:** 19/01/2026
-
-[View](/sk/documents/product-information-tracked-changes/opuviz-epar-product-information-tracked-changes_sk.docx)
-
-slovenščina (SL) (1.19 MB - DOCX)
-
-**First published:** 16/07/2025 **Last updated:** 19/01/2026
-
-[View](/sl/documents/product-information-tracked-changes/opuviz-epar-product-information-tracked-changes_sl.docx)
-
-suomi (FI) (1.65 MB - DOCX)
-
-**First published:** 16/07/2025 **Last updated:** 19/01/2026
-
-[View](/fi/documents/product-information-tracked-changes/opuviz-epar-product-information-tracked-changes_fi.docx)
-
-svenska (SV) (1.44 MB - DOCX)
-
-**First published:** 16/07/2025 **Last updated:** 19/01/2026
-
-[View](/sv/documents/product-information-tracked-changes/opuviz-epar-product-information-tracked-changes_sv.docx)
-
-Íslenska (IS) (1.44 MB - DOCX)
-
-**First published:** 16/07/2025 **Last updated:** 19/01/2026
-
-[View](/is/documents/product-information-tracked-changes/opuviz-epar-product-information-tracked-changes_is.docx)
-
-norsk (NO) (1.49 MB - DOCX)
-
-**First published:** 16/07/2025 **Last updated:** 19/01/2026
-
-[View](/no/documents/product-information-tracked-changes/opuviz-epar-product-information-tracked-changes_no.docx)
-
-## Related content
-
-Biosimilars in the EU - Information guide for healthcare professionals
-
-English (EN) (1.96 MB - PDF)
-
-**First published:** 05/05/2017 **Last updated:** 13/11/2023
-
-[View](/en/documents/leaflet/biosimilars-eu-information-guide-healthcare-professionals_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-888)
-
-български (BG) (1.9 MB - PDF)
-
-**First published:** 05/05/2017 **Last updated:** 13/11/2023
-
-[View](/bg/documents/leaflet/biosimilars-eu-information-guide-healthcare-professionals_bg.pdf)
-
-español (ES) (1.94 MB - PDF)
-
-**First published:** 05/05/2017 **Last updated:** 13/11/2023
-
-[View](/es/documents/leaflet/biosimilars-eu-information-guide-healthcare-professionals_es.pdf)
-
-čeština (CS) (1.89 MB - PDF)
-
-**First published:** 05/05/2017 **Last updated:** 13/11/2023
-
-[View](/cs/documents/leaflet/biosimilars-eu-information-guide-healthcare-professionals_cs.pdf)
-
-dansk (DA) (1.87 MB - PDF)
-
-**First published:** 05/05/2017 **Last updated:** 13/11/2023
-
-[View](/da/documents/leaflet/biosimilars-eu-information-guide-healthcare-professionals_da.pdf)
-
-Deutsch (DE) (1.9 MB - PDF)
-
-**First published:** 05/05/2017 **Last updated:** 13/11/2023
-
-[View](/de/documents/leaflet/biosimilars-eu-information-guide-healthcare-professionals_de.pdf)
-
-eesti (ET) (755.5 KB - PDF)
-
-**First published:** 05/05/2017 **Last updated:** 13/11/2023
-
-[View](/et/documents/leaflet/biosimilars-eu-information-guide-healthcare-professionals_et.pdf)
-
-ελληνικά (EL) (1.94 MB - PDF)
-
-**First published:** 05/05/2017 **Last updated:** 13/11/2023
-
-[View](/el/documents/leaflet/biosimilars-eu-information-guide-healthcare-professionals_el.pdf)
-
-français (FR) (1.89 MB - PDF)
-
-**First published:** 05/05/2017 **Last updated:** 13/11/2023
-
-[View](/fr/documents/leaflet/biosimilars-eu-information-guide-healthcare-professionals_fr.pdf)
-
-hrvatski (HR) (1.95 MB - PDF)
-
-**First published:** 05/05/2017 **Last updated:** 13/11/2023
-
-[View](/hr/documents/leaflet/biosimilars-eu-information-guide-healthcare-professionals_hr.pdf)
-
-italiano (IT) (1.95 MB - PDF)
-
-**First published:** 05/05/2017 **Last updated:** 13/11/2023
-
-[View](/it/documents/leaflet/biosimilars-eu-information-guide-healthcare-professionals_it.pdf)
-
-latviešu (LV) (1.9 MB - PDF)
-
-**First published:** 05/05/2017 **Last updated:** 13/11/2023
-
-[View](/lv/documents/leaflet/biosimilars-eu-information-guide-healthcare-professionals_lv.pdf)
-
-lietuvių (LT) (1.94 MB - PDF)
-
-**First published:** 05/05/2017 **Last updated:** 13/11/2023
-
-[View](/lt/documents/leaflet/biosimilars-eu-information-guide-healthcare-professionals_lt.pdf)
-
-magyar (HU) (1.96 MB - PDF)
-
-**First published:** 05/05/2017 **Last updated:** 13/11/2023
-
-[View](/hu/documents/leaflet/biosimilars-eu-information-guide-healthcare-professionals_hu.pdf)
-
-Malti (MT) (825.65 KB - PDF)
-
-**First published:** 05/05/2017 **Last updated:** 13/11/2023
-
-[View](/mt/documents/leaflet/biosimilars-eu-information-guide-healthcare-professionals_mt.pdf)
-
-Nederlands (NL) (1.97 MB - PDF)
-
-**First published:** 05/05/2017 **Last updated:** 13/11/2023
-
-[View](/nl/documents/leaflet/biosimilars-eu-information-guide-healthcare-professionals_nl.pdf)
-
-polski (PL) (2 MB - PDF)
-
-**First published:** 05/05/2017 **Last updated:** 13/11/2023
-
-[View](/pl/documents/leaflet/biosimilars-eu-information-guide-healthcare-professionals_pl.pdf)
-
-português (PT) (1.95 MB - PDF)
-
-**First published:** 05/05/2017 **Last updated:** 13/11/2023
-
-[View](/pt/documents/leaflet/biosimilars-eu-information-guide-healthcare-professionals_pt.pdf)
-
-română (RO) (1.96 MB - PDF)
-
-**First published:** 05/05/2017 **Last updated:** 13/11/2023
-
-[View](/ro/documents/leaflet/biosimilars-eu-information-guide-healthcare-professionals_ro.pdf)
-
-slovenčina (SK) (1.96 MB - PDF)
-
-**First published:** 05/05/2017 **Last updated:** 13/11/2023
-
-[View](/sk/documents/leaflet/biosimilars-eu-information-guide-healthcare-professionals_sk.pdf)
-
-slovenščina (SL) (1.96 MB - PDF)
-
-**First published:** 05/05/2017 **Last updated:** 13/11/2023
-
-[View](/sl/documents/leaflet/biosimilars-eu-information-guide-healthcare-professionals_sl.pdf)
-
-suomi (FI) (1.79 MB - PDF)
-
-**First published:** 05/05/2017 **Last updated:** 13/11/2023
-
-[View](/fi/documents/leaflet/biosimilars-eu-information-guide-healthcare-professionals_fi.pdf)
-
-svenska (SV) (1.93 MB - PDF)
-
-**First published:** 05/05/2017 **Last updated:** 13/11/2023
-
-[View](/sv/documents/leaflet/biosimilars-eu-information-guide-healthcare-professionals_sv.pdf)
-
 **This page was last updated on**
 
-19/10/2026
+08/12/2026
 
 ## Share this page

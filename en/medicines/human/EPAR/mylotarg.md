@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-10-16 12:00:00
+document_datetime: 2026-12-08 12:00:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/mylotarg.html
 document_name: mylotarg.html
 version: success
-processing_time: 0.1832704
-conversion_datetime: 2026-10-19 23:47:25.869143
+processing_time: 0.2076406
+conversion_datetime: 2026-12-12 08:34:45.844901
 docling_version:
-  docling-serve: 1.37.0
-  docling-jobkit: 3.8.2
-  docling: 2.140.0
-  docling-core: 2.103.0
-  docling-ibm-models: 4.0.3
-  docling-parse: 7.22.3
+  docling-serve: 1.42.0
+  docling-jobkit: 3.10.1
+  docling: 2.158.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.1-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Mylotarg
 
@@ -26,7 +26,7 @@ This medicine is authorised for use in the European Union
 
 gemtuzumab ozogamicin
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -106,323 +106,93 @@ As for all medicines, data on the use of Mylotarg are continuously monitored. Si
 
 Mylotarg received a marketing authorisation valid throughout the EU on 19 April 2018.
 
-Mylotarg : EPAR - Summary for the public
+##### Mylotarg : EPAR - Summary for the public
 
-Reference Number: EMA/246931/2018
+**Reference number:**EMA/246931/2018
 
-English (EN) (75.51 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/en/documents/overview/mylotarg-epar-summary-public_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-621)
-
-български (BG) (102.47 KB - PDF)
+[English Opens in a new window](/en/documents/overview/mylotarg-epar-summary-public_en.pdf) (en) (PDF - 75.51 KB)
 
 **First published:** 04/05/2018 **Last updated:** 04/05/2018
 
-[View](/bg/documents/overview/mylotarg-epar-summary-public_bg.pdf)
-
-español (ES) (75.42 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/es/documents/overview/mylotarg-epar-summary-public_es.pdf)
-
-čeština (CS) (99.89 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/cs/documents/overview/mylotarg-epar-summary-public_cs.pdf)
-
-dansk (DA) (73.58 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/da/documents/overview/mylotarg-epar-summary-public_da.pdf)
-
-Deutsch (DE) (76.44 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/de/documents/overview/mylotarg-epar-summary-public_de.pdf)
-
-eesti (ET) (73.55 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/et/documents/overview/mylotarg-epar-summary-public_et.pdf)
-
-ελληνικά (EL) (108.78 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/el/documents/overview/mylotarg-epar-summary-public_el.pdf)
-
-français (FR) (76.35 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/fr/documents/overview/mylotarg-epar-summary-public_fr.pdf)
-
-hrvatski (HR) (94.96 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/hr/documents/overview/mylotarg-epar-summary-public_hr.pdf)
-
-italiano (IT) (75.07 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/it/documents/overview/mylotarg-epar-summary-public_it.pdf)
-
-latviešu (LV) (104.01 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/lv/documents/overview/mylotarg-epar-summary-public_lv.pdf)
-
-lietuvių (LT) (98.26 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/lt/documents/overview/mylotarg-epar-summary-public_lt.pdf)
-
-magyar (HU) (95.1 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/hu/documents/overview/mylotarg-epar-summary-public_hu.pdf)
-
-Malti (MT) (99.43 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/mt/documents/overview/mylotarg-epar-summary-public_mt.pdf)
-
-Nederlands (NL) (75.07 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/nl/documents/overview/mylotarg-epar-summary-public_nl.pdf)
-
-polski (PL) (99.31 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/pl/documents/overview/mylotarg-epar-summary-public_pl.pdf)
-
-português (PT) (75.7 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/pt/documents/overview/mylotarg-epar-summary-public_pt.pdf)
-
-română (RO) (104.3 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/ro/documents/overview/mylotarg-epar-summary-public_ro.pdf)
-
-slovenčina (SK) (99.13 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/sk/documents/overview/mylotarg-epar-summary-public_sk.pdf)
-
-slovenščina (SL) (93.91 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/sl/documents/overview/mylotarg-epar-summary-public_sl.pdf)
-
-suomi (FI) (74.75 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/fi/documents/overview/mylotarg-epar-summary-public_fi.pdf)
-
-svenska (SV) (73.99 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/sv/documents/overview/mylotarg-epar-summary-public_sv.pdf)
-
-Mylotarg : EPAR - Risk-management-plan summary
-
-English (EN) (1.76 MB - PDF)
-
-**First published:** 21/07/2022
-
-[View](/en/documents/rmp-summary/mylotarg-epar-risk-management-plan-summary_en.pdf)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/mylotarg-epar-summary-public_bg.pdf) (bg) (PDF - 102.47 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [español Opens in a new window](/es/documents/overview/mylotarg-epar-summary-public_es.pdf) (es) (PDF - 75.42 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [čeština Opens in a new window](/cs/documents/overview/mylotarg-epar-summary-public_cs.pdf) (cs) (PDF - 99.89 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [dansk Opens in a new window](/da/documents/overview/mylotarg-epar-summary-public_da.pdf) (da) (PDF - 73.58 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [Deutsch Opens in a new window](/de/documents/overview/mylotarg-epar-summary-public_de.pdf) (de) (PDF - 76.44 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [eesti Opens in a new window](/et/documents/overview/mylotarg-epar-summary-public_et.pdf) (et) (PDF - 73.55 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [ελληνικά Opens in a new window](/el/documents/overview/mylotarg-epar-summary-public_el.pdf) (el) (PDF - 108.78 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [français Opens in a new window](/fr/documents/overview/mylotarg-epar-summary-public_fr.pdf) (fr) (PDF - 76.35 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [hrvatski Opens in a new window](/hr/documents/overview/mylotarg-epar-summary-public_hr.pdf) (hr) (PDF - 94.96 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [italiano Opens in a new window](/it/documents/overview/mylotarg-epar-summary-public_it.pdf) (it) (PDF - 75.07 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [latviešu Opens in a new window](/lv/documents/overview/mylotarg-epar-summary-public_lv.pdf) (lv) (PDF - 104.01 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [lietuvių Opens in a new window](/lt/documents/overview/mylotarg-epar-summary-public_lt.pdf) (lt) (PDF - 98.26 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [magyar Opens in a new window](/hu/documents/overview/mylotarg-epar-summary-public_hu.pdf) (hu) (PDF - 95.1 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [Malti Opens in a new window](/mt/documents/overview/mylotarg-epar-summary-public_mt.pdf) (mt) (PDF - 99.43 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [Nederlands Opens in a new window](/nl/documents/overview/mylotarg-epar-summary-public_nl.pdf) (nl) (PDF - 75.07 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [polski Opens in a new window](/pl/documents/overview/mylotarg-epar-summary-public_pl.pdf) (pl) (PDF - 99.31 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [português Opens in a new window](/pt/documents/overview/mylotarg-epar-summary-public_pt.pdf) (pt) (PDF - 75.7 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [română Opens in a new window](/ro/documents/overview/mylotarg-epar-summary-public_ro.pdf) (ro) (PDF - 104.3 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [slovenčina Opens in a new window](/sk/documents/overview/mylotarg-epar-summary-public_sk.pdf) (sk) (PDF - 99.13 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [slovenščina Opens in a new window](/sl/documents/overview/mylotarg-epar-summary-public_sl.pdf) (sl) (PDF - 93.91 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [suomi Opens in a new window](/fi/documents/overview/mylotarg-epar-summary-public_fi.pdf) (fi) (PDF - 74.75 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [svenska Opens in a new window](/sv/documents/overview/mylotarg-epar-summary-public_sv.pdf) (sv) (PDF - 73.99 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+
+Available translations: (22)
+
+##### Mylotarg : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/mylotarg-epar-risk-management-plan_en.pdf) (en) (PDF - 5.12 MB)
+
+**First published:** 21/07/2022 **Last updated:** 08/12/2026
 
 ## Product information
 
-Mylotarg : EPAR - Product Information
-
-English (EN) (554.02 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 17/09/2025
-
-[View](/en/documents/product-information/mylotarg-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-226)
-
-български (BG) (360.77 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 17/09/2025
-
-[View](/bg/documents/product-information/mylotarg-epar-product-information_bg.pdf)
-
-español (ES) (343.7 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 17/09/2025
-
-[View](/es/documents/product-information/mylotarg-epar-product-information_es.pdf)
-
-čeština (CS) (363.69 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 17/09/2025
-
-[View](/cs/documents/product-information/mylotarg-epar-product-information_cs.pdf)
-
-dansk (DA) (337.78 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 17/09/2025
-
-[View](/da/documents/product-information/mylotarg-epar-product-information_da.pdf)
-
-Deutsch (DE) (367.54 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 17/09/2025
-
-[View](/de/documents/product-information/mylotarg-epar-product-information_de.pdf)
-
-eesti (ET) (352.2 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 17/09/2025
-
-[View](/et/documents/product-information/mylotarg-epar-product-information_et.pdf)
-
-ελληνικά (EL) (376.69 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 17/09/2025
-
-[View](/el/documents/product-information/mylotarg-epar-product-information_el.pdf)
-
-français (FR) (359.82 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 17/09/2025
-
-[View](/fr/documents/product-information/mylotarg-epar-product-information_fr.pdf)
-
-hrvatski (HR) (364.73 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 17/09/2025
-
-[View](/hr/documents/product-information/mylotarg-epar-product-information_hr.pdf)
-
-italiano (IT) (334.49 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 17/09/2025
-
-[View](/it/documents/product-information/mylotarg-epar-product-information_it.pdf)
-
-latviešu (LV) (363.9 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 17/09/2025
-
-[View](/lv/documents/product-information/mylotarg-epar-product-information_lv.pdf)
-
-lietuvių (LT) (355.65 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 17/09/2025
-
-[View](/lt/documents/product-information/mylotarg-epar-product-information_lt.pdf)
-
-magyar (HU) (371.33 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 17/09/2025
-
-[View](/hu/documents/product-information/mylotarg-epar-product-information_hu.pdf)
-
-Malti (MT) (394.37 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 17/09/2025
-
-[View](/mt/documents/product-information/mylotarg-epar-product-information_mt.pdf)
-
-Nederlands (NL) (354.45 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 17/09/2025
-
-[View](/nl/documents/product-information/mylotarg-epar-product-information_nl.pdf)
-
-polski (PL) (358.72 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 17/09/2025
-
-[View](/pl/documents/product-information/mylotarg-epar-product-information_pl.pdf)
-
-português (PT) (331.73 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 17/09/2025
-
-[View](/pt/documents/product-information/mylotarg-epar-product-information_pt.pdf)
-
-română (RO) (367.1 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 17/09/2025
-
-[View](/ro/documents/product-information/mylotarg-epar-product-information_ro.pdf)
-
-slovenčina (SK) (353.71 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 17/09/2025
-
-[View](/sk/documents/product-information/mylotarg-epar-product-information_sk.pdf)
-
-slovenščina (SL) (352.72 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 17/09/2025
-
-[View](/sl/documents/product-information/mylotarg-epar-product-information_sl.pdf)
-
-suomi (FI) (362.61 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 17/09/2025
-
-[View](/fi/documents/product-information/mylotarg-epar-product-information_fi.pdf)
-
-svenska (SV) (342.47 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 17/09/2025
-
-[View](/sv/documents/product-information/mylotarg-epar-product-information_sv.pdf)
-
-Íslenska (IS) (358.31 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 17/09/2025
-
-[View](/is/documents/product-information/mylotarg-epar-product-information_is.pdf)
-
-norsk (NO) (358.45 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 17/09/2025
-
-[View](/no/documents/product-information/mylotarg-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000278463
-
-11/09/2025
+##### Mylotarg : EPAR - Product Information
+
+[English Opens in a new window](/en/documents/product-information/mylotarg-epar-product-information_en.pdf) (en) (PDF - 602.52 KB)
+
+**First published:** 04/05/2018 **Last updated:** 08/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/mylotarg-epar-product-information_bg.pdf) (bg) (PDF - 566.65 KB) **First published:** 04/05/2018 **Last updated:** 08/12/2026
+- [español Opens in a new window](/es/documents/product-information/mylotarg-epar-product-information_es.pdf) (es) (PDF - 460.41 KB) **First published:** 04/05/2018 **Last updated:** 08/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/mylotarg-epar-product-information_cs.pdf) (cs) (PDF - 535.59 KB) **First published:** 04/05/2018 **Last updated:** 08/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/mylotarg-epar-product-information_da.pdf) (da) (PDF - 426.53 KB) **First published:** 04/05/2018 **Last updated:** 08/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/mylotarg-epar-product-information_de.pdf) (de) (PDF - 461.11 KB) **First published:** 04/05/2018 **Last updated:** 08/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/mylotarg-epar-product-information_et.pdf) (et) (PDF - 532.79 KB) **First published:** 04/05/2018 **Last updated:** 08/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/mylotarg-epar-product-information_el.pdf) (el) (PDF - 586.93 KB) **First published:** 04/05/2018 **Last updated:** 08/12/2026
+- [français Opens in a new window](/fr/documents/product-information/mylotarg-epar-product-information_fr.pdf) (fr) (PDF - 544.76 KB) **First published:** 04/05/2018 **Last updated:** 08/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/mylotarg-epar-product-information_hr.pdf) (hr) (PDF - 557.17 KB) **First published:** 04/05/2018 **Last updated:** 08/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/mylotarg-epar-product-information_it.pdf) (it) (PDF - 501.33 KB) **First published:** 04/05/2018 **Last updated:** 08/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/mylotarg-epar-product-information_lv.pdf) (lv) (PDF - 583.9 KB) **First published:** 04/05/2018 **Last updated:** 08/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/mylotarg-epar-product-information_lt.pdf) (lt) (PDF - 555.69 KB) **First published:** 04/05/2018 **Last updated:** 08/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/mylotarg-epar-product-information_hu.pdf) (hu) (PDF - 518.58 KB) **First published:** 04/05/2018 **Last updated:** 08/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/mylotarg-epar-product-information_mt.pdf) (mt) (PDF - 572.14 KB) **First published:** 04/05/2018 **Last updated:** 08/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/mylotarg-epar-product-information_nl.pdf) (nl) (PDF - 452.7 KB) **First published:** 04/05/2018 **Last updated:** 08/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/mylotarg-epar-product-information_pl.pdf) (pl) (PDF - 567.48 KB) **First published:** 04/05/2018 **Last updated:** 08/12/2026
+- [português Opens in a new window](/pt/documents/product-information/mylotarg-epar-product-information_pt.pdf) (pt) (PDF - 447.77 KB) **First published:** 04/05/2018 **Last updated:** 08/12/2026
+- [română Opens in a new window](/ro/documents/product-information/mylotarg-epar-product-information_ro.pdf) (ro) (PDF - 552.83 KB) **First published:** 04/05/2018 **Last updated:** 08/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/mylotarg-epar-product-information_sk.pdf) (sk) (PDF - 557.24 KB) **First published:** 04/05/2018 **Last updated:** 08/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/mylotarg-epar-product-information_sl.pdf) (sl) (PDF - 588.98 KB) **First published:** 04/05/2018 **Last updated:** 08/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/mylotarg-epar-product-information_fi.pdf) (fi) (PDF - 547.12 KB) **First published:** 04/05/2018 **Last updated:** 08/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/mylotarg-epar-product-information_sv.pdf) (sv) (PDF - 421.7 KB) **First published:** 04/05/2018 **Last updated:** 08/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/mylotarg-epar-product-information_is.pdf) (is) (PDF - 462.96 KB) **First published:** 04/05/2018 **Last updated:** 08/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/mylotarg-epar-product-information_no.pdf) (no) (PDF - 443.06 KB) **First published:** 04/05/2018 **Last updated:** 08/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000304835
+
+13/11/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
+This medicine's product information is available in all **official EU languages**.  
 Select 'available languages' to access the language you need.
 
 Product information documents contain:
@@ -433,159 +203,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Mylotarg : EPAR - All Authorised presentations
+##### Mylotarg : EPAR - All Authorised presentations
 
-English (EN) (89.79 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/en/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-144)
-
-български (BG) (31.15 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_en.pdf) (en) (PDF - 89.79 KB)
 
 **First published:** 04/05/2018 **Last updated:** 04/05/2018
 
-[View](/bg/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (28.49 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/es/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (30.16 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/cs/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (30.3 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/da/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (28.57 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/de/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (28.44 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/et/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (30.83 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/el/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (28.76 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/fr/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (28.64 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/hr/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (28.3 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/it/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (29.89 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/lv/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (29.14 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/lt/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (30.81 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/hu/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (29.6 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/mt/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (28.68 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/nl/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (30.21 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/pl/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (29.52 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/pt/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (29.28 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/ro/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (30.14 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/sk/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (29.03 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/sl/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (28.05 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/fi/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (28.78 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/sv/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (29.64 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/is/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (30.24 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/no/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 31.15 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [español Opens in a new window](/es/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_es.pdf) (es) (PDF - 28.49 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 30.16 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_da.pdf) (da) (PDF - 30.3 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_de.pdf) (de) (PDF - 28.57 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_et.pdf) (et) (PDF - 28.44 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_el.pdf) (el) (PDF - 30.83 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 28.76 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 28.64 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_it.pdf) (it) (PDF - 28.3 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 29.89 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 29.14 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 30.81 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 29.6 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 28.68 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 30.21 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 29.52 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 29.28 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 30.14 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 29.03 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 28.05 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 28.78 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_is.pdf) (is) (PDF - 29.64 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/mylotarg-epar-all-authorised-presentations_no.pdf) (no) (PDF - 30.24 KB) **First published:** 04/05/2018 **Last updated:** 04/05/2018
+
+Available translations: (24)
 
 ## Product details
 
@@ -611,17 +262,17 @@ Mylotarg is indicated for combination therapy with daunorubicin (DNR) and cytara
 - **EMA product number**
     - EMEA/H/C/004204
 - **Orphan**
-    - This medicine was designated an orphan medicine. This means that it was developed for use against a rare, life-threatening or chronically debilitating condition or, for economic reasons, it would be unlikely to have been developed without incentives. For more information, see [Orphan designation](/node/69983) .
+    - This medicine was designated an orphan medicine. This means that it was developed for use against a rare, life-threatening or chronically debilitating condition or, for economic reasons, it would be unlikely to have been developed without incentives. For more information, see [Orphan designation](/node/69983).
 - **Marketing authorisation holder**
     - Pfizer Europe MA EEIG Boulevard de la Plaine 17  
-1050 Bruxelles  
-Belgium
+    1050 Bruxelles  
+    Belgium
 - **Opinion adopted**
     - 22/02/2018
 - **Marketing authorisation issued**
     - 19/04/2018
 - **Revision**
-    - 13
+    - 14
 
 ## Assessment history
 
@@ -631,73 +282,83 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Mylotarg : EPAR - Procedural steps taken and scientific information after authorisation
+##### Mylotarg : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (218.38 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/mylotarg-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 129.62 KB)
 
-**First published:** 17/09/2025
+**First published:** 17/09/2025 **Last updated:** 08/12/2026
 
-[View](/en/documents/procedural-steps-after/mylotarg-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Mylotarg : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Mylotarg : EPAR - Procedural steps taken and scientific information after authorisation (archive)
+[English Opens in a new window](/en/documents/procedural-steps-after/mylotarg-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 171.53 KB)
 
-English (EN) (204.25 KB - PDF)
+**First published:** 15/08/2018 **Last updated:** 08/12/2026
 
-**First published:** 15/08/2018 **Last updated:** 17/09/2025
+##### Mylotarg : EPAR - Statement indicating compliance with the agreed completed paediatric investigation plan
 
-[View](/en/documents/procedural-steps-after/mylotarg-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+**Reference number:**EMADOC-1700519818-3537832
 
-Mylotarg-H-C-4204-II-0007 : EPAR - Assessment report - Variation
+[English Opens in a new window](/en/documents/pip-compliance/mylotarg-epar-statement-indicating-compliance-agreed-completed-paediatric-investigation-plan_en.pdf) (en) (PDF - 189.67 KB)
 
-Adopted Reference Number: EMA/CHMP/393390/2019
+**First published:** 08/12/2026
 
-English (EN) (178.77 KB - PDF)
+##### Mylotarg-H-C-4204-VR-0000304835 : EPAR - Assessment report - Variation
+
+Adopted
+
+**Reference number:**EMADOC-1700519818-3537820
+
+[English Opens in a new window](/en/documents/variation-report/mylotarg-h-c-4204-vr-0000304835-epar-assessment-report-variation_en.pdf) (en) (PDF - 2.93 MB)
+
+**First published:** 08/12/2026
+
+##### Mylotarg-H-C-4204-II-0007 : EPAR - Assessment report - Variation
+
+Adopted
+
+**Reference number:**EMA/CHMP/393390/2019
+
+[English Opens in a new window](/en/documents/variation-report/mylotarg-h-c-4204-ii-0007-epar-assessment-report-variation_en.pdf) (en) (PDF - 178.77 KB)
 
 **First published:** 25/10/2019
 
-[View](/en/documents/variation-report/mylotarg-h-c-4204-ii-0007-epar-assessment-report-variation_en.pdf)
+##### Mylotarg-H-C-4204-P46-003 : EPAR - Assessment report
 
-Mylotarg-H-C-4204-P46-003 : EPAR - Assessment report
+Adopted
 
-Adopted Reference Number: EMA/780336/2018
+**Reference number:**EMA/780336/2018
 
-English (EN) (857.1 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/mylotarg-h-c-4204-p46-003-epar-assessment-report_en.pdf) (en) (PDF - 857.1 KB)
 
 **First published:** 08/01/2019
 
-[View](/en/documents/variation-report/mylotarg-h-c-4204-p46-003-epar-assessment-report_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Mylotarg : Orphan maintenance assessment report (initial authorisation)
+##### Mylotarg : Orphan maintenance assessment report (initial authorisation)
 
-Reference Number: EMA/164384/2018
+**Reference number:**EMA/164384/2018
 
-English (EN) (276.25 KB - PDF)
-
-**First published:** 04/05/2018 **Last updated:** 04/05/2018
-
-[View](/en/documents/orphan-maintenance-report/mylotarg-orphan-maintenance-assessment-report-initial-authorisation_en.pdf)
-
-Mylotarg : EPAR - Public assessment report
-
-Reference Number: EMA/155284/2018
-
-English (EN) (5.8 MB - PDF)
+[English Opens in a new window](/en/documents/orphan-maintenance-report/mylotarg-orphan-maintenance-assessment-report-initial-authorisation_en.pdf) (en) (PDF - 276.25 KB)
 
 **First published:** 04/05/2018 **Last updated:** 04/05/2018
 
-[View](/en/documents/assessment-report/mylotarg-epar-public-assessment-report_en.pdf)
+##### Mylotarg : EPAR - Public assessment report
 
-CHMP summary of positive opinion for Mylotarg
+**Reference number:**EMA/155284/2018
 
-Adopted Reference Number: EMA/CHMP/85476/2018
+[English Opens in a new window](/en/documents/assessment-report/mylotarg-epar-public-assessment-report_en.pdf) (en) (PDF - 5.8 MB)
 
-English (EN) (69.1 KB - PDF)
+**First published:** 04/05/2018 **Last updated:** 04/05/2018
+
+##### CHMP summary of positive opinion for Mylotarg
+
+Adopted
+
+**Reference number:**EMA/CHMP/85476/2018
+
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-mylotarg_en.pdf) (en) (PDF - 69.1 KB)
 
 **First published:** 23/02/2018 **Last updated:** 23/02/2018
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-mylotarg_en.pdf)
 
 ## News on Mylotarg
 
@@ -711,15 +372,40 @@ English (EN) (69.1 KB - PDF)
 
 ## Related documents
 
-Questions and answers on the outcome of assessment on use of Mylotarg in treatment of acute myeloid leukaemia in children
+##### Questions and answers on the outcome of assessment on use of Mylotarg in treatment of acute myeloid leukaemia in children
 
-Reference Number: EMADOC-1700519818-3508571
+**Reference number:**EMADOC-1700519818-3508571
 
-English (EN) (162.71 KB - PDF)
+[English Opens in a new window](/en/documents/medicine-qa/questions-answers-outcome-assessment-use-mylotarg-treatment-acute-myeloid-leukaemia-children_en.pdf) (en) (PDF - 162.71 KB)
 
-**First published:** 16/10/2026
+**First published:** 16/10/2026 **Last updated:** 08/12/2026
 
-[View](/en/documents/medicine-qa/questions-answers-outcome-assessment-use-mylotarg-treatment-acute-myeloid-leukaemia-children_en.pdf)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/medicine-qa/questions-answers-outcome-assessment-use-mylotarg-treatment-acute-myeloid-leukaemia-children_bg.pdf) (bg) (PDF - 175.29 KB) **First published:** 16/10/2026 **Last updated:** 08/12/2026
+- [español Opens in a new window](/es/documents/medicine-qa/questions-answers-outcome-assessment-use-mylotarg-treatment-acute-myeloid-leukaemia-children_es.pdf) (es) (PDF - 148.63 KB) **First published:** 16/10/2026 **Last updated:** 08/12/2026
+- [čeština Opens in a new window](/cs/documents/medicine-qa/questions-answers-outcome-assessment-use-mylotarg-treatment-acute-myeloid-leukaemia-children_cs.pdf) (cs) (PDF - 183.21 KB) **First published:** 16/10/2026 **Last updated:** 08/12/2026
+- [dansk Opens in a new window](/da/documents/medicine-qa/questions-answers-outcome-assessment-use-mylotarg-treatment-acute-myeloid-leukaemia-children_da.pdf) (da) (PDF - 149.25 KB) **First published:** 16/10/2026 **Last updated:** 08/12/2026
+- [Deutsch Opens in a new window](/de/documents/medicine-qa/questions-answers-outcome-assessment-use-mylotarg-treatment-acute-myeloid-leukaemia-children_de.pdf) (de) (PDF - 152.87 KB) **First published:** 16/10/2026 **Last updated:** 08/12/2026
+- [eesti Opens in a new window](/et/documents/medicine-qa/questions-answers-outcome-assessment-use-mylotarg-treatment-acute-myeloid-leukaemia-children_et.pdf) (et) (PDF - 154.7 KB) **First published:** 16/10/2026 **Last updated:** 08/12/2026
+- [ελληνικά Opens in a new window](/el/documents/medicine-qa/questions-answers-outcome-assessment-use-mylotarg-treatment-acute-myeloid-leukaemia-children_el.pdf) (el) (PDF - 175.98 KB) **First published:** 16/10/2026 **Last updated:** 08/12/2026
+- [français Opens in a new window](/fr/documents/medicine-qa/questions-answers-outcome-assessment-use-mylotarg-treatment-acute-myeloid-leukaemia-children_fr.pdf) (fr) (PDF - 150.6 KB) **First published:** 16/10/2026 **Last updated:** 08/12/2026
+- [hrvatski Opens in a new window](/hr/documents/medicine-qa/questions-answers-outcome-assessment-use-mylotarg-treatment-acute-myeloid-leukaemia-children_hr.pdf) (hr) (PDF - 181.34 KB) **First published:** 16/10/2026 **Last updated:** 08/12/2026
+- [italiano Opens in a new window](/it/documents/medicine-qa/questions-answers-outcome-assessment-use-mylotarg-treatment-acute-myeloid-leukaemia-children_it.pdf) (it) (PDF - 148.06 KB) **First published:** 16/10/2026 **Last updated:** 08/12/2026
+- [latviešu Opens in a new window](/lv/documents/medicine-qa/questions-answers-outcome-assessment-use-mylotarg-treatment-acute-myeloid-leukaemia-children_lv.pdf) (lv) (PDF - 190.08 KB) **First published:** 16/10/2026 **Last updated:** 08/12/2026
+- [lietuvių Opens in a new window](/lt/documents/medicine-qa/questions-answers-outcome-assessment-use-mylotarg-treatment-acute-myeloid-leukaemia-children_lt.pdf) (lt) (PDF - 171.31 KB) **First published:** 16/10/2026 **Last updated:** 08/12/2026
+- [magyar Opens in a new window](/hu/documents/medicine-qa/questions-answers-outcome-assessment-use-mylotarg-treatment-acute-myeloid-leukaemia-children_hu.pdf) (hu) (PDF - 173.03 KB) **First published:** 16/10/2026 **Last updated:** 08/12/2026
+- [Malti Opens in a new window](/mt/documents/medicine-qa/questions-answers-outcome-assessment-use-mylotarg-treatment-acute-myeloid-leukaemia-children_mt.pdf) (mt) (PDF - 183.04 KB) **First published:** 16/10/2026 **Last updated:** 08/12/2026
+- [Nederlands Opens in a new window](/nl/documents/medicine-qa/questions-answers-outcome-assessment-use-mylotarg-treatment-acute-myeloid-leukaemia-children_nl.pdf) (nl) (PDF - 151.2 KB) **First published:** 16/10/2026 **Last updated:** 08/12/2026
+- [polski Opens in a new window](/pl/documents/medicine-qa/questions-answers-outcome-assessment-use-mylotarg-treatment-acute-myeloid-leukaemia-children_pl.pdf) (pl) (PDF - 184.14 KB) **First published:** 16/10/2026 **Last updated:** 08/12/2026
+- [português Opens in a new window](/pt/documents/medicine-qa/questions-answers-outcome-assessment-use-mylotarg-treatment-acute-myeloid-leukaemia-children_pt.pdf) (pt) (PDF - 149.31 KB) **First published:** 16/10/2026 **Last updated:** 08/12/2026
+- [română Opens in a new window](/ro/documents/medicine-qa/questions-answers-outcome-assessment-use-mylotarg-treatment-acute-myeloid-leukaemia-children_ro.pdf) (ro) (PDF - 167.83 KB) **First published:** 16/10/2026 **Last updated:** 08/12/2026
+- [slovenčina Opens in a new window](/sk/documents/medicine-qa/questions-answers-outcome-assessment-use-mylotarg-treatment-acute-myeloid-leukaemia-children_sk.pdf) (sk) (PDF - 173.73 KB) **First published:** 16/10/2026 **Last updated:** 08/12/2026
+- [slovenščina Opens in a new window](/sl/documents/medicine-qa/questions-answers-outcome-assessment-use-mylotarg-treatment-acute-myeloid-leukaemia-children_sl.pdf) (sl) (PDF - 171.63 KB) **First published:** 16/10/2026 **Last updated:** 08/12/2026
+- [suomi Opens in a new window](/fi/documents/medicine-qa/questions-answers-outcome-assessment-use-mylotarg-treatment-acute-myeloid-leukaemia-children_fi.pdf) (fi) (PDF - 155.63 KB) **First published:** 16/10/2026 **Last updated:** 08/12/2026
+- [svenska Opens in a new window](/sv/documents/medicine-qa/questions-answers-outcome-assessment-use-mylotarg-treatment-acute-myeloid-leukaemia-children_sv.pdf) (sv) (PDF - 148.23 KB) **First published:** 16/10/2026 **Last updated:** 08/12/2026
+
+Available translations: (22)
 
 ## More information on Mylotarg
 
@@ -733,6 +419,6 @@ English (EN) (162.71 KB - PDF)
 
 **This page was last updated on**
 
-16/10/2026
+08/12/2026
 
 ## Share this page

@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-10-26 16:20:00
+document_datetime: 2026-12-08 16:37:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/bavencio.html
 document_name: bavencio.html
 version: success
-processing_time: 0.2800898
-conversion_datetime: 2026-10-28 20:27:08.239309
+processing_time: 0.1809488
+conversion_datetime: 2026-12-12 08:32:57.368736
 docling_version:
-  docling-serve: 1.38.2
-  docling-jobkit: 3.9.1
-  docling: 2.144.0
-  docling-core: 2.105.0
-  docling-ibm-models: 4.0.4
-  docling-parse: 7.24.1
+  docling-serve: 1.42.0
+  docling-jobkit: 3.10.1
+  docling: 2.158.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.1-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Bavencio
 
@@ -26,7 +26,7 @@ This medicine is authorised for use in the European Union
 
 avelumab
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -47,8 +47,6 @@ Page contents
 - European Commission decision
 
 ## Overview
-
-Introduction
 
 Bavencio is a cancer medicine used to treat adults with:
 
@@ -126,323 +124,93 @@ As for all medicines, data on the use of Bavencio are continuously monitored. Si
 
 Bavencio received a conditional marketing authorisation valid throughout the European Union on 18 September 2017. This was switched to a full marketing authorisation on 19 August 2020.
 
-Bavencio : EPAR - Medicine overview
+##### Bavencio : EPAR - Medicine overview
 
-Reference Number: EMA/584705/2022
+**Reference number:**EMA/584705/2022
 
-English (EN) (158.66 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 26/07/2022
-
-[View](/en/documents/overview/bavencio-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-446)
-
-български (BG) (175.23 KB - PDF)
+[English Opens in a new window](/en/documents/overview/bavencio-epar-medicine-overview_en.pdf) (en) (PDF - 158.66 KB)
 
 **First published:** 13/10/2017 **Last updated:** 26/07/2022
 
-[View](/bg/documents/overview/bavencio-epar-medicine-overview_bg.pdf)
-
-español (ES) (148.3 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 26/07/2022
-
-[View](/es/documents/overview/bavencio-epar-medicine-overview_es.pdf)
-
-čeština (CS) (172.6 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 26/07/2022
-
-[View](/cs/documents/overview/bavencio-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (146.62 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 26/07/2022
-
-[View](/da/documents/overview/bavencio-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (151.41 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 26/07/2022
-
-[View](/de/documents/overview/bavencio-epar-medicine-overview_de.pdf)
-
-eesti (ET) (135.15 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 26/07/2022
-
-[View](/et/documents/overview/bavencio-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (174.32 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 26/07/2022
-
-[View](/el/documents/overview/bavencio-epar-medicine-overview_el.pdf)
-
-français (FR) (150.12 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 26/07/2022
-
-[View](/fr/documents/overview/bavencio-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (172.47 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 26/07/2022
-
-[View](/hr/documents/overview/bavencio-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (148.27 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 26/07/2022
-
-[View](/it/documents/overview/bavencio-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (179.79 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 26/07/2022
-
-[View](/lv/documents/overview/bavencio-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (171.55 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 26/07/2022
-
-[View](/lt/documents/overview/bavencio-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (173.37 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 26/07/2022
-
-[View](/hu/documents/overview/bavencio-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (175.4 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 26/07/2022
-
-[View](/mt/documents/overview/bavencio-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (147.3 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 26/07/2022
-
-[View](/nl/documents/overview/bavencio-epar-medicine-overview_nl.pdf)
-
-polski (PL) (175.89 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 26/07/2022
-
-[View](/pl/documents/overview/bavencio-epar-medicine-overview_pl.pdf)
-
-português (PT) (149.14 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 26/07/2022
-
-[View](/pt/documents/overview/bavencio-epar-medicine-overview_pt.pdf)
-
-română (RO) (172.25 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 26/07/2022
-
-[View](/ro/documents/overview/bavencio-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (172.45 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 26/07/2022
-
-[View](/sk/documents/overview/bavencio-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (170.46 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 26/07/2022
-
-[View](/sl/documents/overview/bavencio-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (144.87 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 26/07/2022
-
-[View](/fi/documents/overview/bavencio-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (145.35 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 26/07/2022
-
-[View](/sv/documents/overview/bavencio-epar-medicine-overview_sv.pdf)
-
-Bavencio : EPAR - Risk management plan
-
-English (EN) (2.2 MB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/bavencio-epar-medicine-overview_bg.pdf) (bg) (PDF - 175.23 KB) **First published:** 13/10/2017 **Last updated:** 26/07/2022
+- [español Opens in a new window](/es/documents/overview/bavencio-epar-medicine-overview_es.pdf) (es) (PDF - 148.3 KB) **First published:** 13/10/2017 **Last updated:** 26/07/2022
+- [čeština Opens in a new window](/cs/documents/overview/bavencio-epar-medicine-overview_cs.pdf) (cs) (PDF - 172.6 KB) **First published:** 13/10/2017 **Last updated:** 26/07/2022
+- [dansk Opens in a new window](/da/documents/overview/bavencio-epar-medicine-overview_da.pdf) (da) (PDF - 146.62 KB) **First published:** 13/10/2017 **Last updated:** 26/07/2022
+- [Deutsch Opens in a new window](/de/documents/overview/bavencio-epar-medicine-overview_de.pdf) (de) (PDF - 151.41 KB) **First published:** 13/10/2017 **Last updated:** 26/07/2022
+- [eesti Opens in a new window](/et/documents/overview/bavencio-epar-medicine-overview_et.pdf) (et) (PDF - 135.15 KB) **First published:** 13/10/2017 **Last updated:** 26/07/2022
+- [ελληνικά Opens in a new window](/el/documents/overview/bavencio-epar-medicine-overview_el.pdf) (el) (PDF - 174.32 KB) **First published:** 13/10/2017 **Last updated:** 26/07/2022
+- [français Opens in a new window](/fr/documents/overview/bavencio-epar-medicine-overview_fr.pdf) (fr) (PDF - 150.12 KB) **First published:** 13/10/2017 **Last updated:** 26/07/2022
+- [hrvatski Opens in a new window](/hr/documents/overview/bavencio-epar-medicine-overview_hr.pdf) (hr) (PDF - 172.47 KB) **First published:** 13/10/2017 **Last updated:** 26/07/2022
+- [italiano Opens in a new window](/it/documents/overview/bavencio-epar-medicine-overview_it.pdf) (it) (PDF - 148.27 KB) **First published:** 13/10/2017 **Last updated:** 26/07/2022
+- [latviešu Opens in a new window](/lv/documents/overview/bavencio-epar-medicine-overview_lv.pdf) (lv) (PDF - 179.79 KB) **First published:** 13/10/2017 **Last updated:** 26/07/2022
+- [lietuvių Opens in a new window](/lt/documents/overview/bavencio-epar-medicine-overview_lt.pdf) (lt) (PDF - 171.55 KB) **First published:** 13/10/2017 **Last updated:** 26/07/2022
+- [magyar Opens in a new window](/hu/documents/overview/bavencio-epar-medicine-overview_hu.pdf) (hu) (PDF - 173.37 KB) **First published:** 13/10/2017 **Last updated:** 26/07/2022
+- [Malti Opens in a new window](/mt/documents/overview/bavencio-epar-medicine-overview_mt.pdf) (mt) (PDF - 175.4 KB) **First published:** 13/10/2017 **Last updated:** 26/07/2022
+- [Nederlands Opens in a new window](/nl/documents/overview/bavencio-epar-medicine-overview_nl.pdf) (nl) (PDF - 147.3 KB) **First published:** 13/10/2017 **Last updated:** 26/07/2022
+- [polski Opens in a new window](/pl/documents/overview/bavencio-epar-medicine-overview_pl.pdf) (pl) (PDF - 175.89 KB) **First published:** 13/10/2017 **Last updated:** 26/07/2022
+- [português Opens in a new window](/pt/documents/overview/bavencio-epar-medicine-overview_pt.pdf) (pt) (PDF - 149.14 KB) **First published:** 13/10/2017 **Last updated:** 26/07/2022
+- [română Opens in a new window](/ro/documents/overview/bavencio-epar-medicine-overview_ro.pdf) (ro) (PDF - 172.25 KB) **First published:** 13/10/2017 **Last updated:** 26/07/2022
+- [slovenčina Opens in a new window](/sk/documents/overview/bavencio-epar-medicine-overview_sk.pdf) (sk) (PDF - 172.45 KB) **First published:** 13/10/2017 **Last updated:** 26/07/2022
+- [slovenščina Opens in a new window](/sl/documents/overview/bavencio-epar-medicine-overview_sl.pdf) (sl) (PDF - 170.46 KB) **First published:** 13/10/2017 **Last updated:** 26/07/2022
+- [suomi Opens in a new window](/fi/documents/overview/bavencio-epar-medicine-overview_fi.pdf) (fi) (PDF - 144.87 KB) **First published:** 13/10/2017 **Last updated:** 26/07/2022
+- [svenska Opens in a new window](/sv/documents/overview/bavencio-epar-medicine-overview_sv.pdf) (sv) (PDF - 145.35 KB) **First published:** 13/10/2017 **Last updated:** 26/07/2022
+
+Available translations: (22)
+
+##### Bavencio : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/bavencio-epar-risk-management-plan_en.pdf) (en) (PDF - 2.2 MB)
 
 **First published:** 04/11/2019 **Last updated:** 21/05/2026
 
-[View](/en/documents/rmp/bavencio-epar-risk-management-plan_en.pdf)
-
 ## Product information
 
-Bavencio : EPAR - Product Information
-
-English (EN) (567.23 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 21/05/2026
-
-[View](/en/documents/product-information/bavencio-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-494)
-
-български (BG) (747.15 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 21/05/2026
-
-[View](/bg/documents/product-information/bavencio-epar-product-information_bg.pdf)
-
-español (ES) (667.66 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 21/05/2026
-
-[View](/es/documents/product-information/bavencio-epar-product-information_es.pdf)
-
-čeština (CS) (820.17 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 21/05/2026
-
-[View](/cs/documents/product-information/bavencio-epar-product-information_cs.pdf)
-
-dansk (DA) (579.25 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 21/05/2026
-
-[View](/da/documents/product-information/bavencio-epar-product-information_da.pdf)
-
-Deutsch (DE) (667.31 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 21/05/2026
-
-[View](/de/documents/product-information/bavencio-epar-product-information_de.pdf)
-
-eesti (ET) (603.53 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 21/05/2026
-
-[View](/et/documents/product-information/bavencio-epar-product-information_et.pdf)
-
-ελληνικά (EL) (746.28 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 21/05/2026
-
-[View](/el/documents/product-information/bavencio-epar-product-information_el.pdf)
-
-français (FR) (707.25 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 21/05/2026
-
-[View](/fr/documents/product-information/bavencio-epar-product-information_fr.pdf)
-
-hrvatski (HR) (787.07 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 21/05/2026
-
-[View](/hr/documents/product-information/bavencio-epar-product-information_hr.pdf)
-
-italiano (IT) (641.27 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 21/05/2026
-
-[View](/it/documents/product-information/bavencio-epar-product-information_it.pdf)
-
-latviešu (LV) (701.67 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 21/05/2026
-
-[View](/lv/documents/product-information/bavencio-epar-product-information_lv.pdf)
-
-lietuvių (LT) (702.08 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 21/05/2026
-
-[View](/lt/documents/product-information/bavencio-epar-product-information_lt.pdf)
-
-magyar (HU) (805.68 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 21/05/2026
-
-[View](/hu/documents/product-information/bavencio-epar-product-information_hu.pdf)
-
-Malti (MT) (718.07 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 21/05/2026
-
-[View](/mt/documents/product-information/bavencio-epar-product-information_mt.pdf)
-
-Nederlands (NL) (598.66 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 21/05/2026
-
-[View](/nl/documents/product-information/bavencio-epar-product-information_nl.pdf)
-
-polski (PL) (708.13 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 21/05/2026
-
-[View](/pl/documents/product-information/bavencio-epar-product-information_pl.pdf)
-
-português (PT) (609.59 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 21/05/2026
-
-[View](/pt/documents/product-information/bavencio-epar-product-information_pt.pdf)
-
-română (RO) (715.82 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 21/05/2026
-
-[View](/ro/documents/product-information/bavencio-epar-product-information_ro.pdf)
-
-slovenčina (SK) (723.51 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 21/05/2026
-
-[View](/sk/documents/product-information/bavencio-epar-product-information_sk.pdf)
-
-slovenščina (SL) (706.16 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 21/05/2026
-
-[View](/sl/documents/product-information/bavencio-epar-product-information_sl.pdf)
-
-suomi (FI) (615.98 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 21/05/2026
-
-[View](/fi/documents/product-information/bavencio-epar-product-information_fi.pdf)
-
-svenska (SV) (653.08 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 21/05/2026
-
-[View](/sv/documents/product-information/bavencio-epar-product-information_sv.pdf)
-
-Íslenska (IS) (601.21 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 21/05/2026
-
-[View](/is/documents/product-information/bavencio-epar-product-information_is.pdf)
-
-norsk (NO) (592.32 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 21/05/2026
-
-[View](/no/documents/product-information/bavencio-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000314741
-
-10/04/2026
+##### Bavencio : EPAR - Product Information
+
+[English Opens in a new window](/en/documents/product-information/bavencio-epar-product-information_en.pdf) (en) (PDF - 567.19 KB)
+
+**First published:** 13/10/2017 **Last updated:** 08/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/bavencio-epar-product-information_bg.pdf) (bg) (PDF - 749.18 KB) **First published:** 13/10/2017 **Last updated:** 08/12/2026
+- [español Opens in a new window](/es/documents/product-information/bavencio-epar-product-information_es.pdf) (es) (PDF - 584 KB) **First published:** 13/10/2017 **Last updated:** 08/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/bavencio-epar-product-information_cs.pdf) (cs) (PDF - 803.42 KB) **First published:** 13/10/2017 **Last updated:** 08/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/bavencio-epar-product-information_da.pdf) (da) (PDF - 579.25 KB) **First published:** 13/10/2017 **Last updated:** 08/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/bavencio-epar-product-information_de.pdf) (de) (PDF - 668.28 KB) **First published:** 13/10/2017 **Last updated:** 08/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/bavencio-epar-product-information_et.pdf) (et) (PDF - 604.22 KB) **First published:** 13/10/2017 **Last updated:** 08/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/bavencio-epar-product-information_el.pdf) (el) (PDF - 746.77 KB) **First published:** 13/10/2017 **Last updated:** 08/12/2026
+- [français Opens in a new window](/fr/documents/product-information/bavencio-epar-product-information_fr.pdf) (fr) (PDF - 713.97 KB) **First published:** 13/10/2017 **Last updated:** 08/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/bavencio-epar-product-information_hr.pdf) (hr) (PDF - 770.97 KB) **First published:** 13/10/2017 **Last updated:** 08/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/bavencio-epar-product-information_it.pdf) (it) (PDF - 642.92 KB) **First published:** 13/10/2017 **Last updated:** 08/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/bavencio-epar-product-information_lv.pdf) (lv) (PDF - 702.09 KB) **First published:** 13/10/2017 **Last updated:** 08/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/bavencio-epar-product-information_lt.pdf) (lt) (PDF - 702.77 KB) **First published:** 13/10/2017 **Last updated:** 08/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/bavencio-epar-product-information_hu.pdf) (hu) (PDF - 788.58 KB) **First published:** 13/10/2017 **Last updated:** 08/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/bavencio-epar-product-information_mt.pdf) (mt) (PDF - 719.35 KB) **First published:** 13/10/2017 **Last updated:** 08/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/bavencio-epar-product-information_nl.pdf) (nl) (PDF - 599.53 KB) **First published:** 13/10/2017 **Last updated:** 08/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/bavencio-epar-product-information_pl.pdf) (pl) (PDF - 708.51 KB) **First published:** 13/10/2017 **Last updated:** 08/12/2026
+- [português Opens in a new window](/pt/documents/product-information/bavencio-epar-product-information_pt.pdf) (pt) (PDF - 610.05 KB) **First published:** 13/10/2017 **Last updated:** 08/12/2026
+- [română Opens in a new window](/ro/documents/product-information/bavencio-epar-product-information_ro.pdf) (ro) (PDF - 716.21 KB) **First published:** 13/10/2017 **Last updated:** 08/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/bavencio-epar-product-information_sk.pdf) (sk) (PDF - 821.66 KB) **First published:** 13/10/2017 **Last updated:** 08/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/bavencio-epar-product-information_sl.pdf) (sl) (PDF - 705.94 KB) **First published:** 13/10/2017 **Last updated:** 08/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/bavencio-epar-product-information_fi.pdf) (fi) (PDF - 617.16 KB) **First published:** 13/10/2017 **Last updated:** 08/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/bavencio-epar-product-information_sv.pdf) (sv) (PDF - 636.66 KB) **First published:** 13/10/2017 **Last updated:** 08/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/bavencio-epar-product-information_is.pdf) (is) (PDF - 601.32 KB) **First published:** 13/10/2017 **Last updated:** 08/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/bavencio-epar-product-information_no.pdf) (no) (PDF - 592.48 KB) **First published:** 13/10/2017 **Last updated:** 08/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000361745
+
+24/09/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
+This medicine's product information is available in all **official EU languages**.  
 Select 'available languages' to access the language you need.
 
 Product information documents contain:
@@ -453,159 +221,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Bavencio : EPAR - All Authorised presentations
+##### Bavencio : EPAR - All Authorised presentations
 
-English (EN) (11.79 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 13/10/2017
-
-[View](/en/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-639)
-
-български (BG) (33.15 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_en.pdf) (en) (PDF - 11.79 KB)
 
 **First published:** 13/10/2017 **Last updated:** 13/10/2017
 
-[View](/bg/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (11.2 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 13/10/2017
-
-[View](/es/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (30.2 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 13/10/2017
-
-[View](/cs/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (11 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 13/10/2017
-
-[View](/da/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (11.08 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 13/10/2017
-
-[View](/de/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (11.03 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 13/10/2017
-
-[View](/et/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (34.58 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 13/10/2017
-
-[View](/el/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (11.06 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 13/10/2017
-
-[View](/fr/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (28.55 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 13/10/2017
-
-[View](/hr/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (11.12 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 13/10/2017
-
-[View](/it/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (60.9 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 13/10/2017
-
-[View](/lv/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (28.2 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 13/10/2017
-
-[View](/lt/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (18.97 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 13/10/2017
-
-[View](/hu/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (32.38 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 13/10/2017
-
-[View](/mt/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (11.12 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 13/10/2017
-
-[View](/nl/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (32.12 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 13/10/2017
-
-[View](/pl/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (11.16 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 13/10/2017
-
-[View](/pt/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (30.33 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 13/10/2017
-
-[View](/ro/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (74 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 13/10/2017
-
-[View](/sk/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (18.67 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 13/10/2017
-
-[View](/sl/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (11.24 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 13/10/2017
-
-[View](/fi/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (11.08 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 13/10/2017
-
-[View](/sv/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (10.99 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 13/10/2017
-
-[View](/is/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (11.1 KB - PDF)
-
-**First published:** 13/10/2017 **Last updated:** 13/10/2017
-
-[View](/no/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 33.15 KB) **First published:** 13/10/2017 **Last updated:** 13/10/2017
+- [español Opens in a new window](/es/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_es.pdf) (es) (PDF - 11.2 KB) **First published:** 13/10/2017 **Last updated:** 13/10/2017
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 30.2 KB) **First published:** 13/10/2017 **Last updated:** 13/10/2017
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_da.pdf) (da) (PDF - 11 KB) **First published:** 13/10/2017 **Last updated:** 13/10/2017
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_de.pdf) (de) (PDF - 11.08 KB) **First published:** 13/10/2017 **Last updated:** 13/10/2017
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_et.pdf) (et) (PDF - 11.03 KB) **First published:** 13/10/2017 **Last updated:** 13/10/2017
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_el.pdf) (el) (PDF - 34.58 KB) **First published:** 13/10/2017 **Last updated:** 13/10/2017
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 11.06 KB) **First published:** 13/10/2017 **Last updated:** 13/10/2017
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 28.55 KB) **First published:** 13/10/2017 **Last updated:** 13/10/2017
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_it.pdf) (it) (PDF - 11.12 KB) **First published:** 13/10/2017 **Last updated:** 13/10/2017
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 60.9 KB) **First published:** 13/10/2017 **Last updated:** 13/10/2017
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 28.2 KB) **First published:** 13/10/2017 **Last updated:** 13/10/2017
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 18.97 KB) **First published:** 13/10/2017 **Last updated:** 13/10/2017
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 32.38 KB) **First published:** 13/10/2017 **Last updated:** 13/10/2017
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 11.12 KB) **First published:** 13/10/2017 **Last updated:** 13/10/2017
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 32.12 KB) **First published:** 13/10/2017 **Last updated:** 13/10/2017
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 11.16 KB) **First published:** 13/10/2017 **Last updated:** 13/10/2017
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 30.33 KB) **First published:** 13/10/2017 **Last updated:** 13/10/2017
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 74 KB) **First published:** 13/10/2017 **Last updated:** 13/10/2017
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 18.67 KB) **First published:** 13/10/2017 **Last updated:** 13/10/2017
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 11.24 KB) **First published:** 13/10/2017 **Last updated:** 13/10/2017
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 11.08 KB) **First published:** 13/10/2017 **Last updated:** 13/10/2017
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_is.pdf) (is) (PDF - 10.99 KB) **First published:** 13/10/2017 **Last updated:** 13/10/2017
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/bavencio-epar-all-authorised-presentations_no.pdf) (no) (PDF - 11.1 KB) **First published:** 13/10/2017 **Last updated:** 13/10/2017
+
+Available translations: (24)
 
 ## Product details
 
@@ -637,14 +286,14 @@ Bavencio is indicated as monotherapy for the first?line maintenance treatment of
     - EMEA/H/C/004338
 - **Marketing authorisation holder**
     - Merck Europe B.V. Gustav Mahlerplein 102  
-1082 MA Amsterdam  
-The Netherlands
+    1082 MA Amsterdam  
+    The Netherlands
 - **Opinion adopted**
     - 20/07/2017
 - **Marketing authorisation issued**
     - 18/09/2017
 - **Revision**
-    - 24
+    - 25
 
 ## Assessment history
 
@@ -654,141 +303,131 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Bavencio : EPAR - Procedural steps taken and scientific information after authorisation
+##### Bavencio : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (172.67 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/bavencio-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 180.98 KB)
 
-**First published:** 22/01/2026 **Last updated:** 21/05/2026
+**First published:** 22/01/2026 **Last updated:** 08/12/2026
 
-[View](/en/documents/procedural-steps-after/bavencio-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Bavencio : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Bavencio : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (248.62 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/bavencio-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 248.62 KB)
 
 **First published:** 17/01/2018 **Last updated:** 22/01/2026
 
-[View](/en/documents/procedural-steps-after/bavencio-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### Bavencio-PAM-0000360473 : EPAR - Assessment report
 
-Bavencio-PAM-0000360473 : EPAR - Assessment report
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-3304632
+**Reference number:**EMADOC-1700519818-3304632
 
-English (EN) (1.23 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/bavencio-pam-0000360473-epar-assessment-report_en.pdf) (en) (PDF - 1.23 MB)
 
 **First published:** 26/10/2026
 
-[View](/en/documents/variation-report/bavencio-pam-0000360473-epar-assessment-report_en.pdf)
+##### Bavencio-H-C-PSUSA-00010635-202303 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Bavencio-H-C-PSUSA-00010635-202303 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+Adopted
 
-Adopted Reference Number: EMA/12383/2024
+**Reference number:**EMA/12383/2024
 
-English (EN) (103.94 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/bavencio-h-c-psusa-00010635-202303-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 103.94 KB)
 
 **First published:** 10/01/2024
 
-[View](/en/documents/scientific-conclusion/bavencio-h-c-psusa-00010635-202303-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Bavencio-H-C-004338-P46-009 : EPAR - Assessment report
 
-Bavencio-H-C-004338-P46-009 : EPAR - Assessment report
+Adopted
 
-Adopted Reference Number: EMA/155892/2022
+**Reference number:**EMA/155892/2022
 
-English (EN) (671.56 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/bavencio-h-c-004338-p46-009-epar-assessment-report_en.pdf) (en) (PDF - 671.56 KB)
 
 **First published:** 05/04/2022
 
-[View](/en/documents/variation-report/bavencio-h-c-004338-p46-009-epar-assessment-report_en.pdf)
+##### Bavencio-H-C-PSUSA-00010635-202103 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Bavencio-H-C-PSUSA-00010635-202103 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/760025/2021
 
-Reference Number: EMA/760025/2021
-
-English (EN) (124.2 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/bavencio-h-c-psusa-00010635-202103-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 124.2 KB)
 
 **First published:** 21/01/2022
 
-[View](/en/documents/scientific-conclusion/bavencio-h-c-psusa-00010635-202103-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Bavencio-H-C-004338-II-0018 : EPAR - Assessment report - Variation
 
-Bavencio-H-C-004338-II-0018 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/CHMP/3166/2021
+**Reference number:**EMA/CHMP/3166/2021
 
-English (EN) (7.4 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/bavencio-h-c-004338-ii-0018-epar-assessment-report-variation_en.pdf) (en) (PDF - 7.4 MB)
 
 **First published:** 11/02/2021
 
-[View](/en/documents/variation-report/bavencio-h-c-004338-ii-0018-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Bavencio (II-18)
 
-CHMP post-authorisation summary of positive opinion for Bavencio (II-18)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/627792/2020
+**Reference number:**EMA/CHMP/627792/2020
 
-English (EN) (128.1 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-bavencio-ii-18_en.pdf) (en) (PDF - 128.1 KB)
 
 **First published:** 11/12/2020
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-bavencio-ii-18_en.pdf)
+##### Bavencio-H-C-004338-II-0013 : EPAR - Assessment report - Variation
 
-Bavencio-H-C-004338-II-0013 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/CHMP/333708/2020
+**Reference number:**EMA/CHMP/333708/2020
 
-English (EN) (938.01 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/bavencio-h-c-004338-ii-0013-epar-assessment-report-variation_en.pdf) (en) (PDF - 938.01 KB)
 
 **First published:** 31/08/2020
 
-[View](/en/documents/variation-report/bavencio-h-c-004338-ii-0013-epar-assessment-report-variation_en.pdf)
+##### Bavencio-H-C-004338-II-0009-G : EPAR - Assessment report - Variation
 
-Bavencio-H-C-004338-II-0009-G : EPAR - Assessment report - Variation
-
-English (EN) (5.64 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/bavencio-h-c-004338-ii-0009-g-epar-assessment-report-variation_en.pdf) (en) (PDF - 5.64 MB)
 
 **First published:** 04/11/2019
 
-[View](/en/documents/variation-report/bavencio-h-c-004338-ii-0009-g-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Bavencio (II-09)
 
-CHMP post-authorisation summary of positive opinion for Bavencio (II-09)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/473440/2019
+**Reference number:**EMA/CHMP/473440/2019
 
-English (EN) (114.8 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-bavencio-ii-09_en.pdf) (en) (PDF - 114.8 KB)
 
 **First published:** 20/09/2019
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-bavencio-ii-09_en.pdf)
+##### Bavencio-H-C-PSUSA-00010635-201809 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Bavencio-H-C-PSUSA-00010635-201809 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+Adopted
 
-Adopted Reference Number: EMA/CHMP/357412/2019
+**Reference number:**EMA/CHMP/357412/2019
 
-English (EN) (112.11 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/bavencio-h-c-psusa-00010635-201809-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 112.11 KB)
 
 **First published:** 25/06/2019
 
-[View](/en/documents/scientific-conclusion/bavencio-h-c-psusa-00010635-201809-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Bavencio : EPAR - Public assessment report
+##### Bavencio : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/496529/2017
+Adopted
 
-English (EN) (4.54 MB - PDF)
+**Reference number:**EMA/496529/2017
+
+[English Opens in a new window](/en/documents/assessment-report/bavencio-epar-public-assessment-report_en.pdf) (en) (PDF - 4.54 MB)
 
 **First published:** 13/10/2017 **Last updated:** 13/10/2017
 
-[View](/en/documents/assessment-report/bavencio-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Bavencio
 
-CHMP summary of positive opinion for Bavencio
+**Reference number:**EMA/CHMP/426201/2017
 
-Reference Number: EMA/CHMP/426201/2017
-
-English (EN) (61.97 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-bavencio_en.pdf) (en) (PDF - 61.97 KB)
 
 **First published:** 21/07/2017 **Last updated:** 21/07/2017
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-bavencio_en.pdf)
 
 ## News on Bavencio
 
@@ -819,6 +458,6 @@ This product is no longer an orphan medicine. It was originally designated an [o
 
 **This page was last updated on**
 
-26/10/2026
+08/12/2026
 
 ## Share this page

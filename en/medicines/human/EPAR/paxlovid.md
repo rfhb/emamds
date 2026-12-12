@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-07-13 10:04:00
+document_datetime: 2026-12-08 15:18:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/paxlovid.html
 document_name: paxlovid.html
 version: success
-processing_time: 0.1676018
-conversion_datetime: 2026-07-16 13:16:38.820061
+processing_time: 0.1739155
+conversion_datetime: 2026-12-12 08:35:32.723895
 docling_version:
-  docling-serve: 1.26.0
-  docling-jobkit: 2.0.0
-  docling: 2.113.0
-  docling-core: 2.87.1
-  docling-ibm-models: 3.13.3
-  docling-parse: 7.8.0
+  docling-serve: 1.42.0
+  docling-jobkit: 3.10.1
+  docling: 2.158.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.5.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Paxlovid
 
 [RSS](/en/individual-human-medicine.xml/67535)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 nirmatrelvir / ritonavir
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -63,7 +63,7 @@ For more information about using Paxlovid, see the package leaflet or contact yo
 
 ### How does Paxlovid work?
 
-Paxlovid is an antiviral medicine that reduces the ability of SARS-CoV-2 (the virus that causes COVID-19) to multiply in the body. The [active substance](https://www.ema.europa.eu/en/glossary/active-substance) , nirmatrelvir, blocks the activity of an enzyme needed by the virus to multiply. Paxlovid also contains a low dose of ritonavir, which slows the breakdown of nirmatrelvir, enabling it to remain longer in the body at levels that affect the multiplication of the virus. Together, the two active substances can help the body to overcome the infection and prevent the disease from becoming severe.
+Paxlovid is an antiviral medicine that reduces the ability of SARS-CoV-2 (the virus that causes COVID-19) to multiply in the body. The active substance, nirmatrelvir, blocks the activity of an enzyme needed by the virus to multiply. Paxlovid also contains a low dose of ritonavir, which slows the breakdown of nirmatrelvir, enabling it to remain longer in the body at levels that affect the multiplication of the virus. Together, the two active substances can help the body to overcome the infection and prevent the disease from becoming severe.
 
 ### What benefits of Paxlovid have been shown in studies?
 
@@ -97,323 +97,93 @@ As for all medicines, data on the use of Paxlovid are continuously monitored. Su
 
 Paxlovid received a conditional marketing authorisation valid throughout the EU on 28 January 2022. The conditional marketing authorisation was switched to a standard marketing authorisation on 24 February 2023.
 
-Paxlovid : EPAR - Medicine overview
+##### Paxlovid : EPAR - Medicine overview
 
-Reference Number: EMA/342276/2025
+**Reference number:**EMA/342276/2025
 
-English (EN) (126.09 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/en/documents/overview/paxlovid-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-43)
-
-български (BG) (153.54 KB - PDF)
+[English Opens in a new window](/en/documents/overview/paxlovid-epar-medicine-overview_en.pdf) (en) (PDF - 126.09 KB)
 
 **First published:** 28/01/2022 **Last updated:** 04/12/2025
 
-[View](/bg/documents/overview/paxlovid-epar-medicine-overview_bg.pdf)
-
-español (ES) (125.33 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/es/documents/overview/paxlovid-epar-medicine-overview_es.pdf)
-
-čeština (CS) (149.66 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/cs/documents/overview/paxlovid-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (125.79 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/da/documents/overview/paxlovid-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (129.85 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/de/documents/overview/paxlovid-epar-medicine-overview_de.pdf)
-
-eesti (ET) (121.77 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/et/documents/overview/paxlovid-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (152.98 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/el/documents/overview/paxlovid-epar-medicine-overview_el.pdf)
-
-français (FR) (126.5 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/fr/documents/overview/paxlovid-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (148.56 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/hr/documents/overview/paxlovid-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (124.6 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/it/documents/overview/paxlovid-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (155.15 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/lv/documents/overview/paxlovid-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (148.3 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/lt/documents/overview/paxlovid-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (147.64 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/hu/documents/overview/paxlovid-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (150.65 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/mt/documents/overview/paxlovid-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (126.81 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/nl/documents/overview/paxlovid-epar-medicine-overview_nl.pdf)
-
-polski (PL) (152.6 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/pl/documents/overview/paxlovid-epar-medicine-overview_pl.pdf)
-
-português (PT) (126.31 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/pt/documents/overview/paxlovid-epar-medicine-overview_pt.pdf)
-
-română (RO) (147.09 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/ro/documents/overview/paxlovid-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (149.78 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/sk/documents/overview/paxlovid-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (146.12 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/sl/documents/overview/paxlovid-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (122.25 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/fi/documents/overview/paxlovid-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (123.67 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/sv/documents/overview/paxlovid-epar-medicine-overview_sv.pdf)
-
-Paxlovid : EPAR - Risk-management-plan
-
-English (EN) (2.92 MB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/paxlovid-epar-medicine-overview_bg.pdf) (bg) (PDF - 153.54 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [español Opens in a new window](/es/documents/overview/paxlovid-epar-medicine-overview_es.pdf) (es) (PDF - 125.33 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [čeština Opens in a new window](/cs/documents/overview/paxlovid-epar-medicine-overview_cs.pdf) (cs) (PDF - 149.66 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [dansk Opens in a new window](/da/documents/overview/paxlovid-epar-medicine-overview_da.pdf) (da) (PDF - 125.79 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [Deutsch Opens in a new window](/de/documents/overview/paxlovid-epar-medicine-overview_de.pdf) (de) (PDF - 129.85 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [eesti Opens in a new window](/et/documents/overview/paxlovid-epar-medicine-overview_et.pdf) (et) (PDF - 121.77 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [ελληνικά Opens in a new window](/el/documents/overview/paxlovid-epar-medicine-overview_el.pdf) (el) (PDF - 152.98 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [français Opens in a new window](/fr/documents/overview/paxlovid-epar-medicine-overview_fr.pdf) (fr) (PDF - 126.5 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [hrvatski Opens in a new window](/hr/documents/overview/paxlovid-epar-medicine-overview_hr.pdf) (hr) (PDF - 148.56 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [italiano Opens in a new window](/it/documents/overview/paxlovid-epar-medicine-overview_it.pdf) (it) (PDF - 124.6 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [latviešu Opens in a new window](/lv/documents/overview/paxlovid-epar-medicine-overview_lv.pdf) (lv) (PDF - 155.15 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [lietuvių Opens in a new window](/lt/documents/overview/paxlovid-epar-medicine-overview_lt.pdf) (lt) (PDF - 148.3 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [magyar Opens in a new window](/hu/documents/overview/paxlovid-epar-medicine-overview_hu.pdf) (hu) (PDF - 147.64 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [Malti Opens in a new window](/mt/documents/overview/paxlovid-epar-medicine-overview_mt.pdf) (mt) (PDF - 150.65 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [Nederlands Opens in a new window](/nl/documents/overview/paxlovid-epar-medicine-overview_nl.pdf) (nl) (PDF - 126.81 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [polski Opens in a new window](/pl/documents/overview/paxlovid-epar-medicine-overview_pl.pdf) (pl) (PDF - 152.6 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [português Opens in a new window](/pt/documents/overview/paxlovid-epar-medicine-overview_pt.pdf) (pt) (PDF - 126.31 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [română Opens in a new window](/ro/documents/overview/paxlovid-epar-medicine-overview_ro.pdf) (ro) (PDF - 147.09 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [slovenčina Opens in a new window](/sk/documents/overview/paxlovid-epar-medicine-overview_sk.pdf) (sk) (PDF - 149.78 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [slovenščina Opens in a new window](/sl/documents/overview/paxlovid-epar-medicine-overview_sl.pdf) (sl) (PDF - 146.12 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [suomi Opens in a new window](/fi/documents/overview/paxlovid-epar-medicine-overview_fi.pdf) (fi) (PDF - 122.25 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [svenska Opens in a new window](/sv/documents/overview/paxlovid-epar-medicine-overview_sv.pdf) (sv) (PDF - 123.67 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+
+Available translations: (22)
+
+##### Paxlovid : EPAR - Risk-management-plan
+
+[English Opens in a new window](/en/documents/rmp/paxlovid-epar-risk-management-plan_en.pdf) (en) (PDF - 2.92 MB)
 
 **First published:** 27/01/2022 **Last updated:** 04/12/2025
 
-[View](/en/documents/rmp/paxlovid-epar-risk-management-plan_en.pdf)
-
 ## Product information
 
-Paxlovid : EPAR - Product Information
-
-English (EN) (470.65 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 18/05/2026
-
-[View](/en/documents/product-information/paxlovid-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-186)
-
-български (BG) (625.93 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 18/05/2026
-
-[View](/bg/documents/product-information/paxlovid-epar-product-information_bg.pdf)
-
-español (ES) (449.34 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 18/05/2026
-
-[View](/es/documents/product-information/paxlovid-epar-product-information_es.pdf)
-
-čeština (CS) (540.53 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 18/05/2026
-
-[View](/cs/documents/product-information/paxlovid-epar-product-information_cs.pdf)
-
-dansk (DA) (498.95 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 18/05/2026
-
-[View](/da/documents/product-information/paxlovid-epar-product-information_da.pdf)
-
-Deutsch (DE) (530.9 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 18/05/2026
-
-[View](/de/documents/product-information/paxlovid-epar-product-information_de.pdf)
-
-eesti (ET) (438.37 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 18/05/2026
-
-[View](/et/documents/product-information/paxlovid-epar-product-information_et.pdf)
-
-ελληνικά (EL) (638.1 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 18/05/2026
-
-[View](/el/documents/product-information/paxlovid-epar-product-information_el.pdf)
-
-français (FR) (601.03 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 18/05/2026
-
-[View](/fr/documents/product-information/paxlovid-epar-product-information_fr.pdf)
-
-hrvatski (HR) (599.55 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 18/05/2026
-
-[View](/hr/documents/product-information/paxlovid-epar-product-information_hr.pdf)
-
-italiano (IT) (572.06 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 18/05/2026
-
-[View](/it/documents/product-information/paxlovid-epar-product-information_it.pdf)
-
-latviešu (LV) (573.61 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 18/05/2026
-
-[View](/lv/documents/product-information/paxlovid-epar-product-information_lv.pdf)
-
-lietuvių (LT) (570.87 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 18/05/2026
-
-[View](/lt/documents/product-information/paxlovid-epar-product-information_lt.pdf)
-
-magyar (HU) (583.64 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 18/05/2026
-
-[View](/hu/documents/product-information/paxlovid-epar-product-information_hu.pdf)
-
-Malti (MT) (661.9 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 18/05/2026
-
-[View](/mt/documents/product-information/paxlovid-epar-product-information_mt.pdf)
-
-Nederlands (NL) (495.55 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 18/05/2026
-
-[View](/nl/documents/product-information/paxlovid-epar-product-information_nl.pdf)
-
-polski (PL) (581.15 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 18/05/2026
-
-[View](/pl/documents/product-information/paxlovid-epar-product-information_pl.pdf)
-
-português (PT) (518.12 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 18/05/2026
-
-[View](/pt/documents/product-information/paxlovid-epar-product-information_pt.pdf)
-
-română (RO) (590.33 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 18/05/2026
-
-[View](/ro/documents/product-information/paxlovid-epar-product-information_ro.pdf)
-
-slovenčina (SK) (623.29 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 18/05/2026
-
-[View](/sk/documents/product-information/paxlovid-epar-product-information_sk.pdf)
-
-slovenščina (SL) (557.29 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 18/05/2026
-
-[View](/sl/documents/product-information/paxlovid-epar-product-information_sl.pdf)
-
-suomi (FI) (480.46 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 18/05/2026
-
-[View](/fi/documents/product-information/paxlovid-epar-product-information_fi.pdf)
-
-svenska (SV) (496.99 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 18/05/2026
-
-[View](/sv/documents/product-information/paxlovid-epar-product-information_sv.pdf)
-
-Íslenska (IS) (504.24 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 18/05/2026
-
-[View](/is/documents/product-information/paxlovid-epar-product-information_is.pdf)
-
-norsk (NO) (474.78 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 18/05/2026
-
-[View](/no/documents/product-information/paxlovid-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000310898
-
-16/04/2026
+##### Paxlovid : EPAR - Product Information
+
+[English Opens in a new window](/en/documents/product-information/paxlovid-epar-product-information_en.pdf) (en) (PDF - 666.15 KB)
+
+**First published:** 28/01/2022 **Last updated:** 08/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/paxlovid-epar-product-information_bg.pdf) (bg) (PDF - 660.55 KB) **First published:** 28/01/2022 **Last updated:** 08/12/2026
+- [español Opens in a new window](/es/documents/product-information/paxlovid-epar-product-information_es.pdf) (es) (PDF - 447.63 KB) **First published:** 28/01/2022 **Last updated:** 08/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/paxlovid-epar-product-information_cs.pdf) (cs) (PDF - 547.49 KB) **First published:** 28/01/2022 **Last updated:** 08/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/paxlovid-epar-product-information_da.pdf) (da) (PDF - 548.78 KB) **First published:** 28/01/2022 **Last updated:** 08/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/paxlovid-epar-product-information_de.pdf) (de) (PDF - 350.09 KB) **First published:** 28/01/2022 **Last updated:** 08/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/paxlovid-epar-product-information_et.pdf) (et) (PDF - 486.27 KB) **First published:** 28/01/2022 **Last updated:** 08/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/paxlovid-epar-product-information_el.pdf) (el) (PDF - 677.3 KB) **First published:** 28/01/2022 **Last updated:** 08/12/2026
+- [français Opens in a new window](/fr/documents/product-information/paxlovid-epar-product-information_fr.pdf) (fr) (PDF - 582.51 KB) **First published:** 28/01/2022 **Last updated:** 08/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/paxlovid-epar-product-information_hr.pdf) (hr) (PDF - 557.64 KB) **First published:** 28/01/2022 **Last updated:** 08/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/paxlovid-epar-product-information_it.pdf) (it) (PDF - 557.1 KB) **First published:** 28/01/2022 **Last updated:** 08/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/paxlovid-epar-product-information_lv.pdf) (lv) (PDF - 580.85 KB) **First published:** 28/01/2022 **Last updated:** 08/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/paxlovid-epar-product-information_lt.pdf) (lt) (PDF - 550.35 KB) **First published:** 28/01/2022 **Last updated:** 08/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/paxlovid-epar-product-information_hu.pdf) (hu) (PDF - 572.59 KB) **First published:** 28/01/2022 **Last updated:** 08/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/paxlovid-epar-product-information_mt.pdf) (mt) (PDF - 691.78 KB) **First published:** 28/01/2022 **Last updated:** 08/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/paxlovid-epar-product-information_nl.pdf) (nl) (PDF - 488.88 KB) **First published:** 28/01/2022 **Last updated:** 08/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/paxlovid-epar-product-information_pl.pdf) (pl) (PDF - 574.44 KB) **First published:** 28/01/2022 **Last updated:** 08/12/2026
+- [português Opens in a new window](/pt/documents/product-information/paxlovid-epar-product-information_pt.pdf) (pt) (PDF - 509.84 KB) **First published:** 28/01/2022 **Last updated:** 08/12/2026
+- [română Opens in a new window](/ro/documents/product-information/paxlovid-epar-product-information_ro.pdf) (ro) (PDF - 620.6 KB) **First published:** 28/01/2022 **Last updated:** 08/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/paxlovid-epar-product-information_sk.pdf) (sk) (PDF - 605.84 KB) **First published:** 28/01/2022 **Last updated:** 08/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/paxlovid-epar-product-information_sl.pdf) (sl) (PDF - 540.51 KB) **First published:** 28/01/2022 **Last updated:** 08/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/paxlovid-epar-product-information_fi.pdf) (fi) (PDF - 470.21 KB) **First published:** 28/01/2022 **Last updated:** 08/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/paxlovid-epar-product-information_sv.pdf) (sv) (PDF - 485.55 KB) **First published:** 28/01/2022 **Last updated:** 08/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/paxlovid-epar-product-information_is.pdf) (is) (PDF - 460.98 KB) **First published:** 28/01/2022 **Last updated:** 08/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/paxlovid-epar-product-information_no.pdf) (no) (PDF - 487.72 KB) **First published:** 28/01/2022 **Last updated:** 08/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000366022
+
+12/11/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .
+This medicine's product information is available in all **official EU languages**.  
 Select 'available languages' to access the language you need.
 
 Product information documents contain:
@@ -424,169 +194,50 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Paxlovid : EPAR - All Authorised presentations
+##### Paxlovid : EPAR - All Authorised presentations
 
-English (EN) (36.74 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/en/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-261)
-
-български (BG) (38.83 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_en.pdf) (en) (PDF - 36.74 KB)
 
 **First published:** 28/01/2022 **Last updated:** 04/12/2025
 
-[View](/bg/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (36.68 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/es/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (36.84 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/cs/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (37.18 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/da/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (38.41 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/de/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (37.29 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/et/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (38.22 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/el/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (36.57 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/fr/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (36.47 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/hr/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (36.59 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/it/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (36.79 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/lv/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (37.84 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/lt/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (38.33 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/hu/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (37.57 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/mt/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (36.69 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/nl/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (37.74 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/pl/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (36.83 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/pt/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (36.86 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/ro/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (37.72 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/sk/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (37.12 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/sl/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (36.82 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/fi/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (36.04 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/sv/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (37.21 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/is/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (37.85 KB - PDF)
-
-**First published:** 28/01/2022 **Last updated:** 04/12/2025
-
-[View](/no/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 38.83 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [español Opens in a new window](/es/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_es.pdf) (es) (PDF - 36.68 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 36.84 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_da.pdf) (da) (PDF - 37.18 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_de.pdf) (de) (PDF - 38.41 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_et.pdf) (et) (PDF - 37.29 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_el.pdf) (el) (PDF - 38.22 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 36.57 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 36.47 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_it.pdf) (it) (PDF - 36.59 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 36.79 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 37.84 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 38.33 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 37.57 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 36.69 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 37.74 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 36.83 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 36.86 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 37.72 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 37.12 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 36.82 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 36.04 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_is.pdf) (is) (PDF - 37.21 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/paxlovid-epar-all-authorised-presentations_no.pdf) (no) (PDF - 37.85 KB) **First published:** 28/01/2022 **Last updated:** 04/12/2025
+
+Available translations: (24)
 
 ## Product details
 
 - **Name of medicine**
     - Paxlovid
 - **Active substance**
-        - nirmatrelvir
+    -   - nirmatrelvir
         - ritonavir
 - **International non-proprietary name (INN) or common name**
-        - nirmatrelvir
+    -   - nirmatrelvir
         - ritonavir
 - **Therapeutic area (MeSH)**
     - COVID-19 virus infection
@@ -602,13 +253,15 @@ Paxlovid is indicated for the treatment of coronavirus disease 2019 (COVID-19) i
 - **EMA product number**
     - EMEA/H/C/005973
 - **Marketing authorisation holder**
-    - Pfizer Europe MA EEIG Boulevard de la Plaine 17  1050 Bruxelles  Belgium
+    - Pfizer Europe MA EEIG Boulevard de la Plaine 17  
+    1050 Bruxelles  
+    Belgium
 - **Opinion adopted**
     - 27/01/2022
 - **Marketing authorisation issued**
     - 28/01/2022
 - **Revision**
-    - 31
+    - 32
 
 ## Assessment history
 
@@ -618,151 +271,141 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Paxlovid : EPAR - Procedural steps taken and scientific information after authorisation
+##### Paxlovid : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (174.68 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/paxlovid-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 186.47 KB)
 
-**First published:** 14/02/2025 **Last updated:** 18/05/2026
+**First published:** 14/02/2025 **Last updated:** 08/12/2026
 
-[View](/en/documents/procedural-steps-after/paxlovid-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Paxlovid : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Paxlovid : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (307.38 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/paxlovid-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 307.38 KB)
 
 **First published:** 29/04/2022 **Last updated:** 04/12/2025
 
-[View](/en/documents/procedural-steps-after/paxlovid-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### Paxlovid-PAM-0000338024 : EPAR - Assessment report
 
-Paxlovid-PAM-0000338024 : EPAR - Assessment report
+**Reference number:**EMADOC-1700519818-3323611
 
-Reference Number: EMADOC-1700519818-3323611
-
-English (EN) (655.96 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/paxlovid-pam-0000338024-epar-assessment-report_en.pdf) (en) (PDF - 655.96 KB)
 
 **First published:** 13/07/2026
 
-[View](/en/documents/variation-report/paxlovid-pam-0000338024-epar-assessment-report_en.pdf)
+##### Paxlovid-VR-0000262540 : EPAR - Assessment report - Variation
 
-Paxlovid-VR-0000262540 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-2050861
+**Reference number:**EMADOC-1700519818-2050861
 
-English (EN) (1.82 MB - PDF)
-
-**First published:** 04/12/2025
-
-[View](/en/documents/variation-report/paxlovid-vr-0000262540-epar-assessment-report-variation_en.pdf)
-
-Paxlovid : EPAR - Scientific conclusions on the request for one-year marketing protection presented by the European Medicines Agency
-
-English (EN) (132.66 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/paxlovid-vr-0000262540-epar-assessment-report-variation_en.pdf) (en) (PDF - 1.82 MB)
 
 **First published:** 04/12/2025
 
-[View](/en/documents/scientific-conclusion/paxlovid-epar-scientific-conclusions-request-one-year-marketing-protection-presented-european-medicines-agency_en.pdf)
+##### Paxlovid : EPAR - Scientific conclusions on the request for one-year marketing protection presented by the European Medicines Agency
 
-Paxlovid-H-C-005973-II-0061-G : EPAR - Assessment report - Variation
-
-Adopted Reference Number: EMA/CHMP/308349/2025
-
-English (EN) (3.84 MB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/paxlovid-epar-scientific-conclusions-request-one-year-marketing-protection-presented-european-medicines-agency_en.pdf) (en) (PDF - 132.66 KB)
 
 **First published:** 04/12/2025
 
-[View](/en/documents/variation-report/paxlovid-h-c-005973-ii-0061-g-epar-assessment-report-variation_en.pdf)
+##### Paxlovid-H-C-005973-II-0061-G : EPAR - Assessment report - Variation
 
-CHMP post-authorisation summary of positive opinion for Paxlovid (II-61-G)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/308348/2025
+**Reference number:**EMA/CHMP/308349/2025
 
-English (EN) (129.03 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/paxlovid-h-c-005973-ii-0061-g-epar-assessment-report-variation_en.pdf) (en) (PDF - 3.84 MB)
+
+**First published:** 04/12/2025
+
+##### CHMP post-authorisation summary of positive opinion for Paxlovid (II-61-G)
+
+Adopted
+
+**Reference number:**EMA/CHMP/308348/2025
+
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-paxlovid-ii-61-g_en.pdf) (en) (PDF - 129.03 KB)
 
 **First published:** 17/10/2025
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-paxlovid-ii-61-g_en.pdf)
+##### Paxlovid-H-C-005973-P46-024 : EPAR - Assessment report
 
-Paxlovid-H-C-005973-P46-024 : EPAR - Assessment report
+Adopted
 
-Adopted Reference Number: EMA/53726/2025
+**Reference number:**EMA/53726/2025
 
-English (EN) (627.83 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/paxlovid-h-c-005973-p46-024-epar-assessment-report_en.pdf) (en) (PDF - 627.83 KB)
 
 **First published:** 12/02/2025
 
-[View](/en/documents/variation-report/paxlovid-h-c-005973-p46-024-epar-assessment-report_en.pdf)
+##### Paxlovid-H-C-005973-P46-023 : EPAR - Assessment report
 
-Paxlovid-H-C-005973-P46-023 : EPAR - Assessment report
+Adopted
 
-Adopted Reference Number: EMA/24837/2025
+**Reference number:**EMA/24837/2025
 
-English (EN) (348.92 KB - PDF)
-
-**First published:** 24/01/2025
-
-[View](/en/documents/variation-report/paxlovid-h-c-005973-p46-023-epar-assessment-report_en.pdf)
-
-Paxlovid-H-C-005973-P46-022 : EPAR - Assessment report
-
-Adopted Reference Number: EMA/447042/2024
-
-English (EN) (1.22 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/paxlovid-h-c-005973-p46-023-epar-assessment-report_en.pdf) (en) (PDF - 348.92 KB)
 
 **First published:** 24/01/2025
 
-[View](/en/documents/variation-report/paxlovid-h-c-005973-p46-022-epar-assessment-report_en.pdf)
+##### Paxlovid-H-C-005973-P46-022 : EPAR - Assessment report
 
-Paxlovid-H-C-005973-P46-021 : EPAR - Assessment report
+Adopted
 
-Adopted Reference Number: EMA/303746/2024
+**Reference number:**EMA/447042/2024
 
-English (EN) (1.02 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/paxlovid-h-c-005973-p46-022-epar-assessment-report_en.pdf) (en) (PDF - 1.22 MB)
+
+**First published:** 24/01/2025
+
+##### Paxlovid-H-C-005973-P46-021 : EPAR - Assessment report
+
+Adopted
+
+**Reference number:**EMA/303746/2024
+
+[English Opens in a new window](/en/documents/variation-report/paxlovid-h-c-005973-p46-021-epar-assessment-report_en.pdf) (en) (PDF - 1.02 MB)
 
 **First published:** 06/09/2024
 
-[View](/en/documents/variation-report/paxlovid-h-c-005973-p46-021-epar-assessment-report_en.pdf)
+##### Paxlovid-H-C-005973-II-0042 : EPAR - Assessment report - variation
 
-Paxlovid-H-C-005973-II-0042 : EPAR - Assessment report - variation
+Adopted
 
-Adopted Reference Number: EMA/CHMP/214389/2023
+**Reference number:**EMA/CHMP/214389/2023
 
-English (EN) (1.29 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/paxlovid-h-c-005973-ii-0042-epar-assessment-report-variation_en.pdf) (en) (PDF - 1.29 MB)
 
 **First published:** 20/12/2023
 
-[View](/en/documents/variation-report/paxlovid-h-c-005973-ii-0042-epar-assessment-report-variation_en.pdf)
+##### Paxlovid-H-C-PSUSA-00010984-202212 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Paxlovid-H-C-PSUSA-00010984-202212 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/533949/2023
 
-Reference Number: EMA/533949/2023
-
-English (EN) (140.35 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/paxlovid-h-c-psusa-00010984-202212-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 140.35 KB)
 
 **First published:** 05/12/2023
 
-[View](/en/documents/scientific-conclusion/paxlovid-h-c-psusa-00010984-202212-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Paxlovid : EPAR - Public assessment report
+##### Paxlovid : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/95110/2022 Rev. 1
+Adopted
 
-English (EN) (5.44 MB - PDF)
+**Reference number:**EMA/95110/2022 Rev. 1
+
+[English Opens in a new window](/en/documents/assessment-report/paxlovid-epar-public-assessment-report_en.pdf) (en) (PDF - 5.44 MB)
 
 **First published:** 18/02/2022 **Last updated:** 24/02/2022
 
-[View](/en/documents/assessment-report/paxlovid-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Paxlovid
 
-CHMP summary of positive opinion for Paxlovid
+Adopted
 
-Adopted Reference Number: EMA/CHMP/18383/2022
+**Reference number:**EMA/CHMP/18383/2022
 
-English (EN) (129.01 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-paxlovid_en.pdf) (en) (PDF - 129.01 KB)
 
 **First published:** 27/01/2022
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-paxlovid_en.pdf)
 
 ## News on Paxlovid
 
@@ -794,17 +437,17 @@ English (EN) (129.01 KB - PDF)
 
 - [EMA/PE/0000225184 - paediatric investigation plan](/en/medicines/human/paediatric-investigation-plans/ema-pe-0000225184)
 - [Paxlovid - direct healthcare professional communication (DHPC)](/en/medicines/dhpc/paxlovid)
+- [Safety of Paxlovid Among Patients with Moderate or Severe Hepatic or Renal Impairment - post-authorisation study](https://catalogues.ema.europa.eu/study/50124)
+- [Safety of Paxlovid During Pregnancy - post-authorisation study](https://catalogues.ema.europa.eu/study/50118)
 - [A standing cohort to understand the characteristics of patients with COVID-19 and contextualize the COVID-19 complication and safety events of interests using US OPTUM EHR data - post-authorisation study](https://catalogues.ema.europa.eu/study/48655)
 - [Pregnancy and Infant Outcomes Following Exposure to PAXLOVID: A Post-Authorization Safety Study - post-authorisation study](https://catalogues.ema.europa.eu/study/106322)
 - [Post-marketing Surveillance Study of the Effectiveness and Safety of new Oral Antivirals for outpatients with mild-moderate COVID-19. (ESOA-19) - post-authorisation study](https://catalogues.ema.europa.eu/study/49575)
 - [A Multicenter, Retrospective, Observational Study Using Real-world Data to Describe the Safety, Treatment Pattern and Effectiveness of Nirmatrelvir/Ritonavir among Patients treated with Nirmatrelvir/Ritonavir in China - post-authorisation study](https://catalogues.ema.europa.eu/study/103410)
 - [Viral SARS-CoV-2 rebounds in commercial pharmacy-based SARS-CoV-2 PCR testing - post-authorisation study](https://catalogues.ema.europa.eu/study/105624)
-- [Safety of Paxlovid During Pregnancy - post-authorisation study](https://catalogues.ema.europa.eu/study/50118)
-- [Safety of Paxlovid Among Patients with Moderate or Severe Hepatic or Renal Impairment - post-authorisation study](https://catalogues.ema.europa.eu/study/50124)
 - [A Cohort Study to Evaluate the Real-World Utilization and Effectiveness of Bebtelovimab Compared to Paxlovid among Patients with Mild-to-Moderate COVID-19 Who Are at High Risk for Progressing to Severe Illness (J2X-MC-B003) - post-authorisation study](https://catalogues.ema.europa.eu/study/50701)
 
 **This page was last updated on**
 
-13/07/2026
+08/12/2026
 
 ## Share this page

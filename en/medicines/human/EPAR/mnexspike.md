@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-10-19 17:10:00
+document_datetime: 2026-12-08 15:02:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/mnexspike.html
 document_name: mnexspike.html
 version: success
-processing_time: 0.1379784
-conversion_datetime: 2026-10-25 15:22:23.228527
+processing_time: 0.1383111
+conversion_datetime: 2026-12-12 08:34:30.470257
 docling_version:
-  docling-serve: 1.38.1
-  docling-jobkit: 3.9.1
-  docling: 2.142.1
-  docling-core: 2.104.0
-  docling-ibm-models: 4.0.4
-  docling-parse: 7.23.0
+  docling-serve: 1.42.0
+  docling-jobkit: 3.10.1
+  docling: 2.158.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.1-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # mNexspike
 
@@ -26,7 +26,7 @@ This medicine is authorised for use in the European Union
 
 COVID-19 mRNA vaccine
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -133,189 +133,66 @@ As for all medicines, data on the use of mNexspike are continuously monitored. S
 
 mNexspike received a marketing authorisation valid throughout the EU on 12 February 2026.
 
-mNexspike : EPAR - Medicine overview
+##### mNexspike : EPAR - Medicine overview
 
-Reference Number: EMA/398566/2025
+**Reference number:**EMA/398566/2025
 
-English (EN) (130.42 KB - PDF)
-
-**First published:** 04/03/2026
-
-[View](/en/documents/overview/mnexspike-epar-medicine-overview_en.pdf)
-
-mNexspike : EPAR - Risk management plan
-
-English (EN) (645.62 KB - PDF)
+[English Opens in a new window](/en/documents/overview/mnexspike-epar-medicine-overview_en.pdf) (en) (PDF - 130.42 KB)
 
 **First published:** 04/03/2026
 
-[View](/en/documents/rmp/mnexspike-epar-risk-management-plan_en.pdf)
+##### mNexspike : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/mnexspike-epar-risk-management-plan_en.pdf) (en) (PDF - 645.62 KB)
+
+**First published:** 04/03/2026
 
 ## Product information
 
-mNexspike : EPAR - Product information
-
-English (EN) (428.32 KB - PDF)
-
-**First published:** 04/03/2026 **Last updated:** 19/10/2026
-
-[View](/en/documents/product-information/mnexspike-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-959)
-
-български (BG) (507.62 KB - PDF)
-
-**First published:** 04/03/2026 **Last updated:** 19/10/2026
-
-[View](/bg/documents/product-information/mnexspike-epar-product-information_bg.pdf)
-
-español (ES) (485.66 KB - PDF)
-
-**First published:** 04/03/2026 **Last updated:** 19/10/2026
-
-[View](/es/documents/product-information/mnexspike-epar-product-information_es.pdf)
-
-čeština (CS) (500.15 KB - PDF)
-
-**First published:** 04/03/2026 **Last updated:** 19/10/2026
-
-[View](/cs/documents/product-information/mnexspike-epar-product-information_cs.pdf)
-
-dansk (DA) (475.92 KB - PDF)
-
-**First published:** 04/03/2026 **Last updated:** 19/10/2026
-
-[View](/da/documents/product-information/mnexspike-epar-product-information_da.pdf)
-
-Deutsch (DE) (496.26 KB - PDF)
-
-**First published:** 04/03/2026 **Last updated:** 19/10/2026
-
-[View](/de/documents/product-information/mnexspike-epar-product-information_de.pdf)
-
-eesti (ET) (425.87 KB - PDF)
-
-**First published:** 04/03/2026 **Last updated:** 19/10/2026
-
-[View](/et/documents/product-information/mnexspike-epar-product-information_et.pdf)
-
-ελληνικά (EL) (512.98 KB - PDF)
-
-**First published:** 04/03/2026 **Last updated:** 19/10/2026
-
-[View](/el/documents/product-information/mnexspike-epar-product-information_el.pdf)
-
-français (FR) (478.4 KB - PDF)
-
-**First published:** 04/03/2026 **Last updated:** 19/10/2026
-
-[View](/fr/documents/product-information/mnexspike-epar-product-information_fr.pdf)
-
-hrvatski (HR) (496.37 KB - PDF)
-
-**First published:** 04/03/2026 **Last updated:** 19/10/2026
-
-[View](/hr/documents/product-information/mnexspike-epar-product-information_hr.pdf)
-
-italiano (IT) (658.08 KB - PDF)
-
-**First published:** 04/03/2026 **Last updated:** 19/10/2026
-
-[View](/it/documents/product-information/mnexspike-epar-product-information_it.pdf)
-
-latviešu (LV) (443.5 KB - PDF)
-
-**First published:** 04/03/2026 **Last updated:** 19/10/2026
-
-[View](/lv/documents/product-information/mnexspike-epar-product-information_lv.pdf)
-
-lietuvių (LT) (506.85 KB - PDF)
-
-**First published:** 04/03/2026 **Last updated:** 19/10/2026
-
-[View](/lt/documents/product-information/mnexspike-epar-product-information_lt.pdf)
-
-magyar (HU) (537.41 KB - PDF)
-
-**First published:** 04/03/2026 **Last updated:** 19/10/2026
-
-[View](/hu/documents/product-information/mnexspike-epar-product-information_hu.pdf)
-
-Malti (MT) (531.38 KB - PDF)
-
-**First published:** 04/03/2026 **Last updated:** 19/10/2026
-
-[View](/mt/documents/product-information/mnexspike-epar-product-information_mt.pdf)
-
-Nederlands (NL) (433.13 KB - PDF)
-
-**First published:** 04/03/2026 **Last updated:** 19/10/2026
-
-[View](/nl/documents/product-information/mnexspike-epar-product-information_nl.pdf)
-
-polski (PL) (520.12 KB - PDF)
-
-**First published:** 04/03/2026 **Last updated:** 19/10/2026
-
-[View](/pl/documents/product-information/mnexspike-epar-product-information_pl.pdf)
-
-português (PT) (466.5 KB - PDF)
-
-**First published:** 04/03/2026 **Last updated:** 19/10/2026
-
-[View](/pt/documents/product-information/mnexspike-epar-product-information_pt.pdf)
-
-română (RO) (476.71 KB - PDF)
-
-**First published:** 04/03/2026 **Last updated:** 19/10/2026
-
-[View](/ro/documents/product-information/mnexspike-epar-product-information_ro.pdf)
-
-slovenčina (SK) (518.85 KB - PDF)
-
-**First published:** 04/03/2026 **Last updated:** 19/10/2026
-
-[View](/sk/documents/product-information/mnexspike-epar-product-information_sk.pdf)
-
-slovenščina (SL) (475.4 KB - PDF)
-
-**First published:** 04/03/2026 **Last updated:** 19/10/2026
-
-[View](/sl/documents/product-information/mnexspike-epar-product-information_sl.pdf)
-
-suomi (FI) (398.54 KB - PDF)
-
-**First published:** 04/03/2026 **Last updated:** 19/10/2026
-
-[View](/fi/documents/product-information/mnexspike-epar-product-information_fi.pdf)
-
-svenska (SV) (458.75 KB - PDF)
-
-**First published:** 04/03/2026 **Last updated:** 19/10/2026
-
-[View](/sv/documents/product-information/mnexspike-epar-product-information_sv.pdf)
-
-Íslenska (IS) (466.12 KB - PDF)
-
-**First published:** 04/03/2026 **Last updated:** 19/10/2026
-
-[View](/is/documents/product-information/mnexspike-epar-product-information_is.pdf)
-
-norsk (NO) (438.13 KB - PDF)
-
-**First published:** 04/03/2026 **Last updated:** 19/10/2026
-
-[View](/no/documents/product-information/mnexspike-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000333455
-
-03/09/2026
+##### mNexspike : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/mnexspike-epar-product-information_en.pdf) (en) (PDF - 395.66 KB)
+
+**First published:** 04/03/2026 **Last updated:** 08/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/mnexspike-epar-product-information_bg.pdf) (bg) (PDF - 510.03 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [español Opens in a new window](/es/documents/product-information/mnexspike-epar-product-information_es.pdf) (es) (PDF - 639.03 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/mnexspike-epar-product-information_cs.pdf) (cs) (PDF - 654.76 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/mnexspike-epar-product-information_da.pdf) (da) (PDF - 593.15 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/mnexspike-epar-product-information_de.pdf) (de) (PDF - 660.98 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/mnexspike-epar-product-information_et.pdf) (et) (PDF - 575.83 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/mnexspike-epar-product-information_el.pdf) (el) (PDF - 679.35 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [français Opens in a new window](/fr/documents/product-information/mnexspike-epar-product-information_fr.pdf) (fr) (PDF - 478.88 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/mnexspike-epar-product-information_hr.pdf) (hr) (PDF - 623.78 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/mnexspike-epar-product-information_it.pdf) (it) (PDF - 499.38 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/mnexspike-epar-product-information_lv.pdf) (lv) (PDF - 594.73 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/mnexspike-epar-product-information_lt.pdf) (lt) (PDF - 660.26 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/mnexspike-epar-product-information_hu.pdf) (hu) (PDF - 699.36 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/mnexspike-epar-product-information_mt.pdf) (mt) (PDF - 535.31 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/mnexspike-epar-product-information_nl.pdf) (nl) (PDF - 467.86 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/mnexspike-epar-product-information_pl.pdf) (pl) (PDF - 674.61 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [português Opens in a new window](/pt/documents/product-information/mnexspike-epar-product-information_pt.pdf) (pt) (PDF - 616.64 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [română Opens in a new window](/ro/documents/product-information/mnexspike-epar-product-information_ro.pdf) (ro) (PDF - 513.91 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/mnexspike-epar-product-information_sk.pdf) (sk) (PDF - 673.98 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/mnexspike-epar-product-information_sl.pdf) (sl) (PDF - 509.35 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/mnexspike-epar-product-information_fi.pdf) (fi) (PDF - 398.95 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/mnexspike-epar-product-information_sv.pdf) (sv) (PDF - 602.14 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/mnexspike-epar-product-information_is.pdf) (is) (PDF - 465.47 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/mnexspike-epar-product-information_no.pdf) (no) (PDF - 535.21 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000371686
+
+03/12/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
+This medicine's product information is available in all **official EU languages**.  
 Select 'available languages' to access the language you need.
 
 Product information documents contain:
@@ -326,159 +203,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-mNexspike : EPAR - All authorised presentations
-
-English (EN) (60.13 KB - PDF)
-
-**First published:** 04/03/2026
-
-[View](/en/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-981)
-
-български (BG) (82.9 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/bg/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (69.79 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/es/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (88.9 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/cs/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (74 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/da/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (74.57 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/de/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (70.34 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/et/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (77.63 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/el/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (69.71 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/fr/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (91.24 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/hr/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (71.58 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/it/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (92.32 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/lv/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (91.11 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/lt/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (89.25 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/hu/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (101.35 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/mt/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (69.02 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/nl/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (114.54 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/pl/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (70.97 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/pt/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (76.07 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/ro/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (101.58 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/sk/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (87.37 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/sl/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (68.43 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/fi/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (69.97 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/sv/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (70.38 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/is/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (91.46 KB - PDF)
-
-**First published:** 24/02/2026
-
-[View](/no/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_no.pdf)
+##### mNexspike : EPAR - All authorised presentations
+
+[English Opens in a new window](/en/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_en.pdf) (en) (PDF - 60.49 KB)
+
+**First published:** 04/03/2026 **Last updated:** 08/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 82.81 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [español Opens in a new window](/es/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_es.pdf) (es) (PDF - 69.74 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 89.33 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_da.pdf) (da) (PDF - 73.81 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_de.pdf) (de) (PDF - 74.63 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_et.pdf) (et) (PDF - 71.57 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_el.pdf) (el) (PDF - 79.2 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 70.12 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 91.22 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_it.pdf) (it) (PDF - 71.86 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 92 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 90.01 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 89.37 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 100.79 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 69.23 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 114.57 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 70.92 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 76.44 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 101.51 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 87.76 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 68.73 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 69.87 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_is.pdf) (is) (PDF - 70.79 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/mnexspike-epar-all-authorised-presentations_no.pdf) (no) (PDF - 91.12 KB) **First published:** 04/03/2026 **Last updated:** 08/12/2026
+
+Available translations: (24)
 
 ## Product details
 
@@ -508,17 +266,17 @@ The use of this vaccine should be in accordance with official recommendations.
 - **EMA product number**
     - EMEA/H/C/006428
 - **Additional monitoring**
-    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821) .
+    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
 - **Marketing authorisation holder**
     - Moderna Biotech Spain, S.L. C/ Julián Camarillo nº 31  
-28037 Madrid  
-Spain
+    28037 Madrid  
+    Spain
 - **Opinion adopted**
     - 11/12/2025
 - **Marketing authorisation issued**
     - 12/02/2026
 - **Revision**
-    - 1
+    - 2
 
 ## Assessment history
 
@@ -528,45 +286,43 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-mNexspike : EPAR - Procedural steps taken and scientific information after authorisation
+##### mNexspike : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (135.45 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/mnexspike-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 162.66 KB)
+
+**First published:** 19/10/2026 **Last updated:** 08/12/2026
+
+##### mNexspike-PAM-0000343673 : EPAR - Assessment report
+
+Adopted
+
+**Reference number:**EMADOC-1700519818-3119430
+
+[English Opens in a new window](/en/documents/variation-report/mnexspike-pam-0000343673-epar-assessment-report_en.pdf) (en) (PDF - 2.4 MB)
 
 **First published:** 19/10/2026
-
-[View](/en/documents/procedural-steps-after/mnexspike-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
-
-mNexspike-PAM-0000343673 : EPAR - Assessment report
-
-Adopted Reference Number: EMADOC-1700519818-3119430
-
-English (EN) (2.4 MB - PDF)
-
-**First published:** 19/10/2026
-
-[View](/en/documents/variation-report/mnexspike-pam-0000343673-epar-assessment-report_en.pdf)
 
 ### Initial marketing authorisation documents
 
-mNexspike : EPAR - Public assessment report
+##### mNexspike : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/6890/2026
+Adopted
 
-English (EN) (2.36 MB - PDF)
+**Reference number:**EMA/6890/2026
+
+[English Opens in a new window](/en/documents/assessment-report/mnexspike-epar-public-assessment-report_en.pdf) (en) (PDF - 2.36 MB)
 
 **First published:** 04/03/2026
 
-[View](/en/documents/assessment-report/mnexspike-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for mNexspike
 
-CHMP summary of positive opinion for mNexspike
+Adopted
 
-Adopted Reference Number: EMA/CHMP/381880/2025
+**Reference number:**EMA/CHMP/381880/2025
 
-English (EN) (135 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-mnexspike_en.pdf) (en) (PDF - 135 KB)
 
 **First published:** 12/12/2025
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-mnexspike_en.pdf)
 
 ## News on mNexspike
 
@@ -576,6 +332,6 @@ English (EN) (135 KB - PDF)
 
 **This page was last updated on**
 
-19/10/2026
+08/12/2026
 
 ## Share this page

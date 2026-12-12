@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-10-16 15:33:00
+document_datetime: 2026-12-09 12:30:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/hyqvia.html
 document_name: hyqvia.html
 version: success
-processing_time: 0.2009675
-conversion_datetime: 2026-10-19 23:44:35.162511
+processing_time: 0.1783457
+conversion_datetime: 2026-12-12 08:33:43.922015
 docling_version:
-  docling-serve: 1.37.0
-  docling-jobkit: 3.8.2
-  docling: 2.140.0
-  docling-core: 2.103.0
-  docling-ibm-models: 4.0.3
-  docling-parse: 7.22.3
+  docling-serve: 1.42.0
+  docling-jobkit: 3.10.1
+  docling: 2.158.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.1-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # HyQvia
 
@@ -26,7 +26,7 @@ This medicine is authorised for use in the European Union
 
 human normal immunoglobulin
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -114,315 +114,85 @@ The European Commission granted a marketing authorisation valid throughout the E
 
 This overview was last updated in 12-2023.
 
-HyQvia : EPAR - Summary for the public
+##### HyQvia : EPAR - Summary for the public
 
-Reference Number: EMA/193642/2013
+**Reference number:**EMA/193642/2013
 
-English (EN) (148.29 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 08/03/2024
-
-[View](/en/documents/overview/hyqvia-epar-summary-public_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-124)
-
-български (BG) (135.83 KB - PDF)
+[English Opens in a new window](/en/documents/overview/hyqvia-epar-summary-public_en.pdf) (en) (PDF - 148.29 KB)
 
 **First published:** 03/06/2013 **Last updated:** 08/03/2024
 
-[View](/bg/documents/overview/hyqvia-epar-summary-public_bg.pdf)
-
-español (ES) (146.88 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 08/03/2024
-
-[View](/es/documents/overview/hyqvia-epar-summary-public_es.pdf)
-
-čeština (CS) (128.57 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 08/03/2024
-
-[View](/cs/documents/overview/hyqvia-epar-summary-public_cs.pdf)
-
-dansk (DA) (120.6 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 08/03/2024
-
-[View](/da/documents/overview/hyqvia-epar-summary-public_da.pdf)
-
-Deutsch (DE) (122.7 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 08/03/2024
-
-[View](/de/documents/overview/hyqvia-epar-summary-public_de.pdf)
-
-eesti (ET) (145.73 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 08/03/2024
-
-[View](/et/documents/overview/hyqvia-epar-summary-public_et.pdf)
-
-ελληνικά (EL) (173.57 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 08/03/2024
-
-[View](/el/documents/overview/hyqvia-epar-summary-public_el.pdf)
-
-français (FR) (149.36 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 08/03/2024
-
-[View](/fr/documents/overview/hyqvia-epar-summary-public_fr.pdf)
-
-hrvatski (HR) (173.23 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 08/03/2024
-
-[View](/hr/documents/overview/hyqvia-epar-summary-public_hr.pdf)
-
-italiano (IT) (121.09 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 08/03/2024
-
-[View](/it/documents/overview/hyqvia-epar-summary-public_it.pdf)
-
-latviešu (LV) (130.01 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 08/03/2024
-
-[View](/lv/documents/overview/hyqvia-epar-summary-public_lv.pdf)
-
-lietuvių (LT) (125.07 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 08/03/2024
-
-[View](/lt/documents/overview/hyqvia-epar-summary-public_lt.pdf)
-
-magyar (HU) (171.88 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 08/03/2024
-
-[View](/hu/documents/overview/hyqvia-epar-summary-public_hu.pdf)
-
-Malti (MT) (174.56 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 08/03/2024
-
-[View](/mt/documents/overview/hyqvia-epar-summary-public_mt.pdf)
-
-Nederlands (NL) (147.25 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 08/03/2024
-
-[View](/nl/documents/overview/hyqvia-epar-summary-public_nl.pdf)
-
-polski (PL) (174.5 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 08/03/2024
-
-[View](/pl/documents/overview/hyqvia-epar-summary-public_pl.pdf)
-
-português (PT) (147.66 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 08/03/2024
-
-[View](/pt/documents/overview/hyqvia-epar-summary-public_pt.pdf)
-
-română (RO) (167.43 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 08/03/2024
-
-[View](/ro/documents/overview/hyqvia-epar-summary-public_ro.pdf)
-
-slovenčina (SK) (170.17 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 08/03/2024
-
-[View](/sk/documents/overview/hyqvia-epar-summary-public_sk.pdf)
-
-slovenščina (SL) (169.4 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 08/03/2024
-
-[View](/sl/documents/overview/hyqvia-epar-summary-public_sl.pdf)
-
-suomi (FI) (145.57 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 08/03/2024
-
-[View](/fi/documents/overview/hyqvia-epar-summary-public_fi.pdf)
-
-svenska (SV) (145.91 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 08/03/2024
-
-[View](/sv/documents/overview/hyqvia-epar-summary-public_sv.pdf)
-
-HyQvia : EPAR - Risk management plan
-
-English (EN) (1.15 MB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/hyqvia-epar-summary-public_bg.pdf) (bg) (PDF - 135.83 KB) **First published:** 03/06/2013 **Last updated:** 08/03/2024
+- [español Opens in a new window](/es/documents/overview/hyqvia-epar-summary-public_es.pdf) (es) (PDF - 146.88 KB) **First published:** 03/06/2013 **Last updated:** 08/03/2024
+- [čeština Opens in a new window](/cs/documents/overview/hyqvia-epar-summary-public_cs.pdf) (cs) (PDF - 128.57 KB) **First published:** 03/06/2013 **Last updated:** 08/03/2024
+- [dansk Opens in a new window](/da/documents/overview/hyqvia-epar-summary-public_da.pdf) (da) (PDF - 120.6 KB) **First published:** 03/06/2013 **Last updated:** 08/03/2024
+- [Deutsch Opens in a new window](/de/documents/overview/hyqvia-epar-summary-public_de.pdf) (de) (PDF - 122.7 KB) **First published:** 03/06/2013 **Last updated:** 08/03/2024
+- [eesti Opens in a new window](/et/documents/overview/hyqvia-epar-summary-public_et.pdf) (et) (PDF - 145.73 KB) **First published:** 03/06/2013 **Last updated:** 08/03/2024
+- [ελληνικά Opens in a new window](/el/documents/overview/hyqvia-epar-summary-public_el.pdf) (el) (PDF - 173.57 KB) **First published:** 03/06/2013 **Last updated:** 08/03/2024
+- [français Opens in a new window](/fr/documents/overview/hyqvia-epar-summary-public_fr.pdf) (fr) (PDF - 149.36 KB) **First published:** 03/06/2013 **Last updated:** 08/03/2024
+- [hrvatski Opens in a new window](/hr/documents/overview/hyqvia-epar-summary-public_hr.pdf) (hr) (PDF - 173.23 KB) **First published:** 03/06/2013 **Last updated:** 08/03/2024
+- [italiano Opens in a new window](/it/documents/overview/hyqvia-epar-summary-public_it.pdf) (it) (PDF - 121.09 KB) **First published:** 03/06/2013 **Last updated:** 08/03/2024
+- [latviešu Opens in a new window](/lv/documents/overview/hyqvia-epar-summary-public_lv.pdf) (lv) (PDF - 130.01 KB) **First published:** 03/06/2013 **Last updated:** 08/03/2024
+- [lietuvių Opens in a new window](/lt/documents/overview/hyqvia-epar-summary-public_lt.pdf) (lt) (PDF - 125.07 KB) **First published:** 03/06/2013 **Last updated:** 08/03/2024
+- [magyar Opens in a new window](/hu/documents/overview/hyqvia-epar-summary-public_hu.pdf) (hu) (PDF - 171.88 KB) **First published:** 03/06/2013 **Last updated:** 08/03/2024
+- [Malti Opens in a new window](/mt/documents/overview/hyqvia-epar-summary-public_mt.pdf) (mt) (PDF - 174.56 KB) **First published:** 03/06/2013 **Last updated:** 08/03/2024
+- [Nederlands Opens in a new window](/nl/documents/overview/hyqvia-epar-summary-public_nl.pdf) (nl) (PDF - 147.25 KB) **First published:** 03/06/2013 **Last updated:** 08/03/2024
+- [polski Opens in a new window](/pl/documents/overview/hyqvia-epar-summary-public_pl.pdf) (pl) (PDF - 174.5 KB) **First published:** 03/06/2013 **Last updated:** 08/03/2024
+- [português Opens in a new window](/pt/documents/overview/hyqvia-epar-summary-public_pt.pdf) (pt) (PDF - 147.66 KB) **First published:** 03/06/2013 **Last updated:** 08/03/2024
+- [română Opens in a new window](/ro/documents/overview/hyqvia-epar-summary-public_ro.pdf) (ro) (PDF - 167.43 KB) **First published:** 03/06/2013 **Last updated:** 08/03/2024
+- [slovenčina Opens in a new window](/sk/documents/overview/hyqvia-epar-summary-public_sk.pdf) (sk) (PDF - 170.17 KB) **First published:** 03/06/2013 **Last updated:** 08/03/2024
+- [slovenščina Opens in a new window](/sl/documents/overview/hyqvia-epar-summary-public_sl.pdf) (sl) (PDF - 169.4 KB) **First published:** 03/06/2013 **Last updated:** 08/03/2024
+- [suomi Opens in a new window](/fi/documents/overview/hyqvia-epar-summary-public_fi.pdf) (fi) (PDF - 145.57 KB) **First published:** 03/06/2013 **Last updated:** 08/03/2024
+- [svenska Opens in a new window](/sv/documents/overview/hyqvia-epar-summary-public_sv.pdf) (sv) (PDF - 145.91 KB) **First published:** 03/06/2013 **Last updated:** 08/03/2024
+
+Available translations: (22)
+
+##### HyQvia : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/hyqvia-epar-risk-management-plan_en.pdf) (en) (PDF - 1.15 MB)
 
 **First published:** 28/04/2021 **Last updated:** 05/05/2025
 
-[View](/en/documents/rmp/hyqvia-epar-risk-management-plan_en.pdf)
-
 ## Product information
 
-HyQvia : EPAR - Product information
+##### HyQvia : EPAR - Product information
 
-English (EN) (764.72 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 27/05/2025
-
-[View](/en/documents/product-information/hyqvia-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-861)
-
-български (BG) (1.08 MB - PDF)
+[English Opens in a new window](/en/documents/product-information/hyqvia-epar-product-information_en.pdf) (en) (PDF - 764.72 KB)
 
 **First published:** 03/06/2013 **Last updated:** 27/05/2025
 
-[View](/bg/documents/product-information/hyqvia-epar-product-information_bg.pdf)
-
-español (ES) (1018.47 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 27/05/2025
-
-[View](/es/documents/product-information/hyqvia-epar-product-information_es.pdf)
-
-čeština (CS) (1.14 MB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 27/05/2025
-
-[View](/cs/documents/product-information/hyqvia-epar-product-information_cs.pdf)
-
-dansk (DA) (1.01 MB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 27/05/2025
-
-[View](/da/documents/product-information/hyqvia-epar-product-information_da.pdf)
-
-Deutsch (DE) (1.04 MB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 27/05/2025
-
-[View](/de/documents/product-information/hyqvia-epar-product-information_de.pdf)
-
-eesti (ET) (967.8 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 27/05/2025
-
-[View](/et/documents/product-information/hyqvia-epar-product-information_et.pdf)
-
-ελληνικά (EL) (1.11 MB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 27/05/2025
-
-[View](/el/documents/product-information/hyqvia-epar-product-information_el.pdf)
-
-français (FR) (1.13 MB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 27/05/2025
-
-[View](/fr/documents/product-information/hyqvia-epar-product-information_fr.pdf)
-
-hrvatski (HR) (1.05 MB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 27/05/2025
-
-[View](/hr/documents/product-information/hyqvia-epar-product-information_hr.pdf)
-
-italiano (IT) (1.08 MB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 27/05/2025
-
-[View](/it/documents/product-information/hyqvia-epar-product-information_it.pdf)
-
-latviešu (LV) (1.04 MB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 27/05/2025
-
-[View](/lv/documents/product-information/hyqvia-epar-product-information_lv.pdf)
-
-lietuvių (LT) (1.06 MB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 27/05/2025
-
-[View](/lt/documents/product-information/hyqvia-epar-product-information_lt.pdf)
-
-magyar (HU) (1.07 MB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 27/05/2025
-
-[View](/hu/documents/product-information/hyqvia-epar-product-information_hu.pdf)
-
-Malti (MT) (1.34 MB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 27/05/2025
-
-[View](/mt/documents/product-information/hyqvia-epar-product-information_mt.pdf)
-
-Nederlands (NL) (1.01 MB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 27/05/2025
-
-[View](/nl/documents/product-information/hyqvia-epar-product-information_nl.pdf)
-
-polski (PL) (1.12 MB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 27/05/2025
-
-[View](/pl/documents/product-information/hyqvia-epar-product-information_pl.pdf)
-
-português (PT) (1014.71 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 27/05/2025
-
-[View](/pt/documents/product-information/hyqvia-epar-product-information_pt.pdf)
-
-română (RO) (1.11 MB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 27/05/2025
-
-[View](/ro/documents/product-information/hyqvia-epar-product-information_ro.pdf)
-
-slovenčina (SK) (1.12 MB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 27/05/2025
-
-[View](/sk/documents/product-information/hyqvia-epar-product-information_sk.pdf)
-
-slovenščina (SL) (1.09 MB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 27/05/2025
-
-[View](/sl/documents/product-information/hyqvia-epar-product-information_sl.pdf)
-
-suomi (FI) (1.05 MB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 27/05/2025
-
-[View](/fi/documents/product-information/hyqvia-epar-product-information_fi.pdf)
-
-svenska (SV) (1.02 MB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 27/05/2025
-
-[View](/sv/documents/product-information/hyqvia-epar-product-information_sv.pdf)
-
-Íslenska (IS) (945.18 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 27/05/2025
-
-[View](/is/documents/product-information/hyqvia-epar-product-information_is.pdf)
-
-norsk (NO) (999.7 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 27/05/2025
-
-[View](/no/documents/product-information/hyqvia-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** II/0101
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/hyqvia-epar-product-information_bg.pdf) (bg) (PDF - 1.08 MB) **First published:** 03/06/2013 **Last updated:** 27/05/2025
+- [español Opens in a new window](/es/documents/product-information/hyqvia-epar-product-information_es.pdf) (es) (PDF - 1018.47 KB) **First published:** 03/06/2013 **Last updated:** 27/05/2025
+- [čeština Opens in a new window](/cs/documents/product-information/hyqvia-epar-product-information_cs.pdf) (cs) (PDF - 1.14 MB) **First published:** 03/06/2013 **Last updated:** 27/05/2025
+- [dansk Opens in a new window](/da/documents/product-information/hyqvia-epar-product-information_da.pdf) (da) (PDF - 1.01 MB) **First published:** 03/06/2013 **Last updated:** 27/05/2025
+- [Deutsch Opens in a new window](/de/documents/product-information/hyqvia-epar-product-information_de.pdf) (de) (PDF - 1.04 MB) **First published:** 03/06/2013 **Last updated:** 27/05/2025
+- [eesti Opens in a new window](/et/documents/product-information/hyqvia-epar-product-information_et.pdf) (et) (PDF - 967.8 KB) **First published:** 03/06/2013 **Last updated:** 27/05/2025
+- [ελληνικά Opens in a new window](/el/documents/product-information/hyqvia-epar-product-information_el.pdf) (el) (PDF - 1.11 MB) **First published:** 03/06/2013 **Last updated:** 27/05/2025
+- [français Opens in a new window](/fr/documents/product-information/hyqvia-epar-product-information_fr.pdf) (fr) (PDF - 1.13 MB) **First published:** 03/06/2013 **Last updated:** 27/05/2025
+- [hrvatski Opens in a new window](/hr/documents/product-information/hyqvia-epar-product-information_hr.pdf) (hr) (PDF - 1.05 MB) **First published:** 03/06/2013 **Last updated:** 27/05/2025
+- [italiano Opens in a new window](/it/documents/product-information/hyqvia-epar-product-information_it.pdf) (it) (PDF - 1.08 MB) **First published:** 03/06/2013 **Last updated:** 27/05/2025
+- [latviešu Opens in a new window](/lv/documents/product-information/hyqvia-epar-product-information_lv.pdf) (lv) (PDF - 1.04 MB) **First published:** 03/06/2013 **Last updated:** 27/05/2025
+- [lietuvių Opens in a new window](/lt/documents/product-information/hyqvia-epar-product-information_lt.pdf) (lt) (PDF - 1.06 MB) **First published:** 03/06/2013 **Last updated:** 27/05/2025
+- [magyar Opens in a new window](/hu/documents/product-information/hyqvia-epar-product-information_hu.pdf) (hu) (PDF - 1.07 MB) **First published:** 03/06/2013 **Last updated:** 27/05/2025
+- [Malti Opens in a new window](/mt/documents/product-information/hyqvia-epar-product-information_mt.pdf) (mt) (PDF - 1.34 MB) **First published:** 03/06/2013 **Last updated:** 27/05/2025
+- [Nederlands Opens in a new window](/nl/documents/product-information/hyqvia-epar-product-information_nl.pdf) (nl) (PDF - 1.01 MB) **First published:** 03/06/2013 **Last updated:** 27/05/2025
+- [polski Opens in a new window](/pl/documents/product-information/hyqvia-epar-product-information_pl.pdf) (pl) (PDF - 1.12 MB) **First published:** 03/06/2013 **Last updated:** 27/05/2025
+- [português Opens in a new window](/pt/documents/product-information/hyqvia-epar-product-information_pt.pdf) (pt) (PDF - 1014.71 KB) **First published:** 03/06/2013 **Last updated:** 27/05/2025
+- [română Opens in a new window](/ro/documents/product-information/hyqvia-epar-product-information_ro.pdf) (ro) (PDF - 1.11 MB) **First published:** 03/06/2013 **Last updated:** 27/05/2025
+- [slovenčina Opens in a new window](/sk/documents/product-information/hyqvia-epar-product-information_sk.pdf) (sk) (PDF - 1.12 MB) **First published:** 03/06/2013 **Last updated:** 27/05/2025
+- [slovenščina Opens in a new window](/sl/documents/product-information/hyqvia-epar-product-information_sl.pdf) (sl) (PDF - 1.09 MB) **First published:** 03/06/2013 **Last updated:** 27/05/2025
+- [suomi Opens in a new window](/fi/documents/product-information/hyqvia-epar-product-information_fi.pdf) (fi) (PDF - 1.05 MB) **First published:** 03/06/2013 **Last updated:** 27/05/2025
+- [svenska Opens in a new window](/sv/documents/product-information/hyqvia-epar-product-information_sv.pdf) (sv) (PDF - 1.02 MB) **First published:** 03/06/2013 **Last updated:** 27/05/2025
+- [Íslenska Opens in a new window](/is/documents/product-information/hyqvia-epar-product-information_is.pdf) (is) (PDF - 945.18 KB) **First published:** 03/06/2013 **Last updated:** 27/05/2025
+- [norsk Opens in a new window](/no/documents/product-information/hyqvia-epar-product-information_no.pdf) (no) (PDF - 999.7 KB) **First published:** 03/06/2013 **Last updated:** 27/05/2025
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**II/0101
 
 03/04/2025
 
@@ -430,7 +200,7 @@ icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
+This medicine's product information is available in all **official EU languages**.  
 Select 'available languages' to access the language you need.
 
 Product information documents contain:
@@ -441,159 +211,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-HyQvia : EPAR - All Authorised presentations
+##### HyQvia : EPAR - All Authorised presentations
 
-English (EN) (21.69 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 03/06/2013
-
-[View](/en/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-502)
-
-български (BG) (41.68 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_en.pdf) (en) (PDF - 21.69 KB)
 
 **First published:** 03/06/2013 **Last updated:** 03/06/2013
 
-[View](/bg/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (21.29 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 03/06/2013
-
-[View](/es/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (37.62 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 03/06/2013
-
-[View](/cs/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (21.48 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 03/06/2013
-
-[View](/da/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (21.39 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 03/06/2013
-
-[View](/de/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (21.01 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 03/06/2013
-
-[View](/et/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (39.03 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 03/06/2013
-
-[View](/el/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (21.05 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 03/06/2013
-
-[View](/fr/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (38.07 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 03/06/2013
-
-[View](/hr/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (21.23 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 03/06/2013
-
-[View](/it/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (39.29 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 03/06/2013
-
-[View](/lv/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (28.63 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 03/06/2013
-
-[View](/lt/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (28.05 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 03/06/2013
-
-[View](/hu/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (38.67 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 03/06/2013
-
-[View](/mt/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (21.38 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 03/06/2013
-
-[View](/nl/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (29.71 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 03/06/2013
-
-[View](/pl/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (20.96 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 03/06/2013
-
-[View](/pt/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (37.68 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 03/06/2013
-
-[View](/ro/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (37.14 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 03/06/2013
-
-[View](/sk/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (27.2 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 03/06/2013
-
-[View](/sl/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (21.02 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 03/06/2013
-
-[View](/fi/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (21.33 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 03/06/2013
-
-[View](/sv/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (21.24 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 03/06/2013
-
-[View](/is/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (21.22 KB - PDF)
-
-**First published:** 03/06/2013 **Last updated:** 03/06/2013
-
-[View](/no/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 41.68 KB) **First published:** 03/06/2013 **Last updated:** 03/06/2013
+- [español Opens in a new window](/es/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_es.pdf) (es) (PDF - 21.29 KB) **First published:** 03/06/2013 **Last updated:** 03/06/2013
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 37.62 KB) **First published:** 03/06/2013 **Last updated:** 03/06/2013
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_da.pdf) (da) (PDF - 21.48 KB) **First published:** 03/06/2013 **Last updated:** 03/06/2013
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_de.pdf) (de) (PDF - 21.39 KB) **First published:** 03/06/2013 **Last updated:** 03/06/2013
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_et.pdf) (et) (PDF - 21.01 KB) **First published:** 03/06/2013 **Last updated:** 03/06/2013
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_el.pdf) (el) (PDF - 39.03 KB) **First published:** 03/06/2013 **Last updated:** 03/06/2013
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 21.05 KB) **First published:** 03/06/2013 **Last updated:** 03/06/2013
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 38.07 KB) **First published:** 03/06/2013 **Last updated:** 03/06/2013
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_it.pdf) (it) (PDF - 21.23 KB) **First published:** 03/06/2013 **Last updated:** 03/06/2013
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 39.29 KB) **First published:** 03/06/2013 **Last updated:** 03/06/2013
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 28.63 KB) **First published:** 03/06/2013 **Last updated:** 03/06/2013
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 28.05 KB) **First published:** 03/06/2013 **Last updated:** 03/06/2013
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 38.67 KB) **First published:** 03/06/2013 **Last updated:** 03/06/2013
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 21.38 KB) **First published:** 03/06/2013 **Last updated:** 03/06/2013
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 29.71 KB) **First published:** 03/06/2013 **Last updated:** 03/06/2013
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 20.96 KB) **First published:** 03/06/2013 **Last updated:** 03/06/2013
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 37.68 KB) **First published:** 03/06/2013 **Last updated:** 03/06/2013
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 37.14 KB) **First published:** 03/06/2013 **Last updated:** 03/06/2013
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 27.2 KB) **First published:** 03/06/2013 **Last updated:** 03/06/2013
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 21.02 KB) **First published:** 03/06/2013 **Last updated:** 03/06/2013
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 21.33 KB) **First published:** 03/06/2013 **Last updated:** 03/06/2013
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_is.pdf) (is) (PDF - 21.24 KB) **First published:** 03/06/2013 **Last updated:** 03/06/2013
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/hyqvia-epar-all-authorised-presentations_no.pdf) (no) (PDF - 21.22 KB) **First published:** 03/06/2013 **Last updated:** 03/06/2013
+
+Available translations: (24)
 
 ## Product details
 
@@ -604,7 +255,7 @@ norsk (NO) (21.22 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - human normal immunoglobulin
 - **Therapeutic area (MeSH)**
-        - Immunologic Deficiency Syndromes
+    -   - Immunologic Deficiency Syndromes
         - Polyradiculoneuropathy
         - Polyradiculoneuropathy, Chronic Inflammatory Demyelinating
 - **Anatomical therapeutic chemical (ATC) code**
@@ -631,14 +282,14 @@ Immunomodulatory therapy in adults, children and adolescents (0 to 18 years) in:
     - EMEA/H/C/002491
 - **Marketing authorisation holder**
     - Baxalta Innovations GmbH Industriestrasse 67  
-A-1221 Vienna  
-Austria
+    A-1221 Vienna  
+    Austria
 - **Opinion adopted**
     - 21/03/2013
 - **Marketing authorisation issued**
     - 16/05/2013
 - **Revision**
-    - 27
+    - 28
 
 ## Assessment history
 
@@ -648,155 +299,161 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-HyQvia : EPAR - Procedural steps taken and scientific information after authorisation
+##### HyQvia : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (330.49 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/hyqvia-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 330.49 KB)
 
 **First published:** 24/01/2014 **Last updated:** 27/05/2025
 
-[View](/en/documents/procedural-steps-after/hyqvia-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### HyQvia-PAM-0000362956 : EPAR - Assessment report
 
-HyQvia-PAM-0000344051 : EPAR - Assessment report
+**Reference number:**EMADOC-1700519818-3612915
 
-Adopted Reference Number: EMADOC-1700519818-3510571
+[English Opens in a new window](/en/documents/variation-report/hyqvia-pam-0000362956-epar-assessment-report_en.pdf) (en) (PDF - 2.19 MB)
 
-English (EN) (1.27 MB - PDF)
+**First published:** 09/12/2026
+
+##### HyQvia-PAM-0000344051 : EPAR - Assessment report
+
+Adopted
+
+**Reference number:**EMADOC-1700519818-3510571
+
+[English Opens in a new window](/en/documents/variation-report/hyqvia-pam-0000344051-epar-assessment-report_en.pdf) (en) (PDF - 1.27 MB)
 
 **First published:** 16/10/2026
 
-[View](/en/documents/variation-report/hyqvia-pam-0000344051-epar-assessment-report_en.pdf)
+##### HyQvia-PAM-0000332896 : EPAR - Assessment report
 
-HyQvia-PAM-0000332896 : EPAR - Assessment report
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-2941666
+**Reference number:**EMADOC-1700519818-2941666
 
-English (EN) (502.39 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/hyqvia-pam-0000332896-epar-assessment-report_en.pdf) (en) (PDF - 502.39 KB)
 
 **First published:** 05/06/2026
 
-[View](/en/documents/variation-report/hyqvia-pam-0000332896-epar-assessment-report_en.pdf)
+##### HyQvia-PAM-0000302076 : EPAR - Assessment report
 
-HyQvia-PAM-0000302076 : EPAR - Assessment report
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-2906839
+**Reference number:**EMADOC-1700519818-2906839
 
-English (EN) (539.35 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/hyqvia-pam-0000302076-epar-assessment-report_en.pdf) (en) (PDF - 539.35 KB)
 
 **First published:** 11/02/2026
 
-[View](/en/documents/variation-report/hyqvia-pam-0000302076-epar-assessment-report_en.pdf)
+##### HyQvia-H-C-002491-II-0087 : EPAR - Assessment report - Variation
 
-HyQvia-H-C-002491-II-0087 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/CHMP/10327/2024
+**Reference number:**EMA/CHMP/10327/2024
 
-English (EN) (4.06 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/hyqvia-h-c-002491-ii-0087-epar-assessment-report-variation_en.pdf-0) (en) (PDF - 4.06 MB)
 
 **First published:** 20/01/2026
 
-[View](/en/documents/variation-report/hyqvia-h-c-002491-ii-0087-epar-assessment-report-variation_en.pdf-0)
+##### CHMP post-authorisation summary of positive opinion for HyQvia (II-87)
 
-CHMP post-authorisation summary of positive opinion for HyQvia (II-87)
+Adopted
 
-Adopted Reference Number: EMA/516097/2023
+**Reference number:**EMA/516097/2023
 
-English (EN) (107.79 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-hyqvia-ii-87_en.pdf) (en) (PDF - 107.79 KB)
 
 **First published:** 15/12/2023
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-hyqvia-ii-87_en.pdf)
+##### HyQvia-H-C-2491-P46-0011 : EPAR - Assessment report
 
-HyQvia-H-C-2491-P46-0011 : EPAR - Assessment report
+Adopted
 
-Adopted Reference Number: EMA/258995/2023
+**Reference number:**EMA/258995/2023
 
-English (EN) (1.1 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/hyqvia-h-c-2491-p46-0011-epar-assessment-report_en.pdf) (en) (PDF - 1.1 MB)
 
 **First published:** 17/07/2023
 
-[View](/en/documents/variation-report/hyqvia-h-c-2491-p46-0011-epar-assessment-report_en.pdf)
+##### HyQvia-H-C-2491-II-0078 : EPAR - Assessment - Variation
 
-HyQvia-H-C-2491-II-0078 : EPAR - Assessment - Variation
+Adopted
 
-Adopted Reference Number: EMA/885669/2022
+**Reference number:**EMA/885669/2022
 
-English (EN) (1.5 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/hyqvia-h-c-2491-ii-0078-epar-assessment-variation_en.pdf) (en) (PDF - 1.5 MB)
 
 **First published:** 14/02/2023
 
-[View](/en/documents/variation-report/hyqvia-h-c-2491-ii-0078-epar-assessment-variation_en.pdf)
+##### HyQvia-H-C-2491-II-0070-G : EPAR - Assessment report - Variation
 
-HyQvia-H-C-2491-II-0070-G : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/622537/2021
+**Reference number:**EMA/622537/2021
 
-English (EN) (516.86 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/hyqvia-h-c-2491-ii-0070-g-epar-assessment-report-variation_en.pdf) (en) (PDF - 516.86 KB)
 
 **First published:** 16/11/2021
 
-[View](/en/documents/variation-report/hyqvia-h-c-2491-ii-0070-g-epar-assessment-report-variation_en.pdf)
+##### HyQvia-H-C-2491-II-0056 : EPAR - Assessment report - Variation
 
-HyQvia-H-C-2491-II-0056 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/432236/2020
+**Reference number:**EMA/432236/2020
 
-English (EN) (479.48 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/hyqvia-h-c-2491-ii-0056-epar-assessment-report-variation_en.pdf) (en) (PDF - 479.48 KB)
 
 **First published:** 03/11/2020
 
-[View](/en/documents/variation-report/hyqvia-h-c-2491-ii-0056-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for HyQvia (II-56)
 
-CHMP post-authorisation summary of positive opinion for HyQvia (II-56)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/358726/2020
+**Reference number:**EMA/CHMP/358726/2020
 
-English (EN) (128.49 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-hyqvia-ii-56_en.pdf) (en) (PDF - 128.49 KB)
 
 **First published:** 24/07/2020
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-hyqvia-ii-56_en.pdf)
+##### HyQvia-H-C-2491-II-0021 : EPAR - Assessment report - Variation
 
-HyQvia-H-C-2491-II-0021 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/CHMP/37582/2016
+**Reference number:**EMA/CHMP/37582/2016
 
-English (EN) (899.82 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/hyqvia-h-c-2491-ii-0021-epar-assessment-report-variation_en.pdf) (en) (PDF - 899.82 KB)
 
 **First published:** 16/08/2016 **Last updated:** 16/08/2016
 
-[View](/en/documents/variation-report/hyqvia-h-c-2491-ii-0021-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for HyQvia
 
-CHMP post-authorisation summary of positive opinion for HyQvia
+Adopted
 
-Adopted Reference Number: EMA/CHMP/37597/2016
+**Reference number:**EMA/CHMP/37597/2016
 
-English (EN) (76.7 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-hyqvia_en.pdf) (en) (PDF - 76.7 KB)
 
 **First published:** 29/04/2016 **Last updated:** 29/04/2016
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-hyqvia_en.pdf)
-
 ### Initial marketing authorisation documents
 
-HyQvia : EPAR - Public assessment report
+##### HyQvia : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/239112/2013
+Adopted
 
-English (EN) (809.13 KB - PDF)
+**Reference number:**EMA/239112/2013
+
+[English Opens in a new window](/en/documents/assessment-report/hyqvia-epar-public-assessment-report_en.pdf) (en) (PDF - 809.13 KB)
 
 **First published:** 03/06/2013 **Last updated:** 03/06/2013
 
-[View](/en/documents/assessment-report/hyqvia-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for HyQvia
 
-CHMP summary of positive opinion for HyQvia
+Adopted
 
-Adopted Reference Number: EMA/CHMP/38042/2013
+**Reference number:**EMA/CHMP/38042/2013
 
-English (EN) (76.38 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-hyqvia_en.pdf) (en) (PDF - 76.38 KB)
 
 **First published:** 22/03/2013 **Last updated:** 22/03/2013
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-hyqvia_en.pdf)
 
 ## News on HyQvia
 
@@ -827,6 +484,6 @@ English (EN) (76.38 KB - PDF)
 
 **This page was last updated on**
 
-16/10/2026
+09/12/2026
 
 ## Share this page

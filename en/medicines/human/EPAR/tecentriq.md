@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-07-21 15:45:00
+document_datetime: 2026-12-08 15:45:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/tecentriq.html
 document_name: tecentriq.html
 version: success
-processing_time: 0.220839
-conversion_datetime: 2026-07-28 12:53:32.26819
+processing_time: 0.2623414
+conversion_datetime: 2026-12-12 08:36:19.31359
 docling_version:
-  docling-serve: 1.28.0
-  docling-jobkit: 3.1.0
-  docling: 2.115.0
-  docling-core: 2.88.0
-  docling-ibm-models: 3.13.3
-  docling-parse: 7.8.1
+  docling-serve: 1.42.0
+  docling-jobkit: 3.10.1
+  docling: 2.158.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.5.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Tecentriq
 
 [RSS](/en/individual-human-medicine.xml/66713)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 atezolizumab
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -147,323 +147,92 @@ As for all medicines, data on the use of Tecentriq are continuously monitored. S
 
 Tecentriq received a marketing authorisation valid throughout the EU on 21 September 2017.
 
-Tecentriq : EPAR - Medicine overview
+##### Tecentriq : EPAR - Medicine overview
 
-Reference Number: EMA/361473/2024
+**Reference number:**EMA/361473/2024
 
-English (EN) (136.78 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 04/09/2024
-
-[View](/en/documents/overview/tecentriq-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-428)
-
-български (BG) (193.41 KB - PDF)
+[English Opens in a new window](/en/documents/overview/tecentriq-epar-medicine-overview_en.pdf) (en) (PDF - 136.78 KB)
 
 **First published:** 29/09/2017 **Last updated:** 04/09/2024
 
-[View](/bg/documents/overview/tecentriq-epar-medicine-overview_bg.pdf)
-
-español (ES) (155.79 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 04/09/2024
-
-[View](/es/documents/overview/tecentriq-epar-medicine-overview_es.pdf)
-
-čeština (CS) (193.91 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 04/09/2024
-
-[View](/cs/documents/overview/tecentriq-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (155.44 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 04/09/2024
-
-[View](/da/documents/overview/tecentriq-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (161.46 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 04/09/2024
-
-[View](/de/documents/overview/tecentriq-epar-medicine-overview_de.pdf)
-
-eesti (ET) (153.42 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 04/09/2024
-
-[View](/et/documents/overview/tecentriq-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (184.33 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 04/09/2024
-
-[View](/el/documents/overview/tecentriq-epar-medicine-overview_el.pdf)
-
-français (FR) (159.19 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 04/09/2024
-
-[View](/fr/documents/overview/tecentriq-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (190.56 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 04/09/2024
-
-[View](/hr/documents/overview/tecentriq-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (153.63 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 04/09/2024
-
-[View](/it/documents/overview/tecentriq-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (187.44 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 04/09/2024
-
-[View](/lv/documents/overview/tecentriq-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (190.64 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 04/09/2024
-
-[View](/lt/documents/overview/tecentriq-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (192.75 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 04/09/2024
-
-[View](/hu/documents/overview/tecentriq-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (193.04 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 04/09/2024
-
-[View](/mt/documents/overview/tecentriq-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (154.41 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 04/09/2024
-
-[View](/nl/documents/overview/tecentriq-epar-medicine-overview_nl.pdf)
-
-polski (PL) (191.16 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 04/09/2024
-
-[View](/pl/documents/overview/tecentriq-epar-medicine-overview_pl.pdf)
-
-português (PT) (157 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 04/09/2024
-
-[View](/pt/documents/overview/tecentriq-epar-medicine-overview_pt.pdf)
-
-română (RO) (190.36 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 04/09/2024
-
-[View](/ro/documents/overview/tecentriq-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (192.24 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 04/09/2024
-
-[View](/sk/documents/overview/tecentriq-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (189.44 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 04/09/2024
-
-[View](/sl/documents/overview/tecentriq-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (153.89 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 04/09/2024
-
-[View](/fi/documents/overview/tecentriq-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (154.96 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 04/09/2024
-
-[View](/sv/documents/overview/tecentriq-epar-medicine-overview_sv.pdf)
-
-Tecentriq : EPAR - Risk management plan
-
-English (EN) (2.58 MB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/tecentriq-epar-medicine-overview_bg.pdf) (bg) (PDF - 193.41 KB) **First published:** 29/09/2017 **Last updated:** 04/09/2024
+- [español Opens in a new window](/es/documents/overview/tecentriq-epar-medicine-overview_es.pdf) (es) (PDF - 155.79 KB) **First published:** 29/09/2017 **Last updated:** 04/09/2024
+- [čeština Opens in a new window](/cs/documents/overview/tecentriq-epar-medicine-overview_cs.pdf) (cs) (PDF - 193.91 KB) **First published:** 29/09/2017 **Last updated:** 04/09/2024
+- [dansk Opens in a new window](/da/documents/overview/tecentriq-epar-medicine-overview_da.pdf) (da) (PDF - 155.44 KB) **First published:** 29/09/2017 **Last updated:** 04/09/2024
+- [Deutsch Opens in a new window](/de/documents/overview/tecentriq-epar-medicine-overview_de.pdf) (de) (PDF - 161.46 KB) **First published:** 29/09/2017 **Last updated:** 04/09/2024
+- [eesti Opens in a new window](/et/documents/overview/tecentriq-epar-medicine-overview_et.pdf) (et) (PDF - 153.42 KB) **First published:** 29/09/2017 **Last updated:** 04/09/2024
+- [ελληνικά Opens in a new window](/el/documents/overview/tecentriq-epar-medicine-overview_el.pdf) (el) (PDF - 184.33 KB) **First published:** 29/09/2017 **Last updated:** 04/09/2024
+- [français Opens in a new window](/fr/documents/overview/tecentriq-epar-medicine-overview_fr.pdf) (fr) (PDF - 159.19 KB) **First published:** 29/09/2017 **Last updated:** 04/09/2024
+- [hrvatski Opens in a new window](/hr/documents/overview/tecentriq-epar-medicine-overview_hr.pdf) (hr) (PDF - 190.56 KB) **First published:** 29/09/2017 **Last updated:** 04/09/2024
+- [italiano Opens in a new window](/it/documents/overview/tecentriq-epar-medicine-overview_it.pdf) (it) (PDF - 153.63 KB) **First published:** 29/09/2017 **Last updated:** 04/09/2024
+- [latviešu Opens in a new window](/lv/documents/overview/tecentriq-epar-medicine-overview_lv.pdf) (lv) (PDF - 187.44 KB) **First published:** 29/09/2017 **Last updated:** 04/09/2024
+- [lietuvių Opens in a new window](/lt/documents/overview/tecentriq-epar-medicine-overview_lt.pdf) (lt) (PDF - 190.64 KB) **First published:** 29/09/2017 **Last updated:** 04/09/2024
+- [magyar Opens in a new window](/hu/documents/overview/tecentriq-epar-medicine-overview_hu.pdf) (hu) (PDF - 192.75 KB) **First published:** 29/09/2017 **Last updated:** 04/09/2024
+- [Malti Opens in a new window](/mt/documents/overview/tecentriq-epar-medicine-overview_mt.pdf) (mt) (PDF - 193.04 KB) **First published:** 29/09/2017 **Last updated:** 04/09/2024
+- [Nederlands Opens in a new window](/nl/documents/overview/tecentriq-epar-medicine-overview_nl.pdf) (nl) (PDF - 154.41 KB) **First published:** 29/09/2017 **Last updated:** 04/09/2024
+- [polski Opens in a new window](/pl/documents/overview/tecentriq-epar-medicine-overview_pl.pdf) (pl) (PDF - 191.16 KB) **First published:** 29/09/2017 **Last updated:** 04/09/2024
+- [português Opens in a new window](/pt/documents/overview/tecentriq-epar-medicine-overview_pt.pdf) (pt) (PDF - 157 KB) **First published:** 29/09/2017 **Last updated:** 04/09/2024
+- [română Opens in a new window](/ro/documents/overview/tecentriq-epar-medicine-overview_ro.pdf) (ro) (PDF - 190.36 KB) **First published:** 29/09/2017 **Last updated:** 04/09/2024
+- [slovenčina Opens in a new window](/sk/documents/overview/tecentriq-epar-medicine-overview_sk.pdf) (sk) (PDF - 192.24 KB) **First published:** 29/09/2017 **Last updated:** 04/09/2024
+- [slovenščina Opens in a new window](/sl/documents/overview/tecentriq-epar-medicine-overview_sl.pdf) (sl) (PDF - 189.44 KB) **First published:** 29/09/2017 **Last updated:** 04/09/2024
+- [suomi Opens in a new window](/fi/documents/overview/tecentriq-epar-medicine-overview_fi.pdf) (fi) (PDF - 153.89 KB) **First published:** 29/09/2017 **Last updated:** 04/09/2024
+- [svenska Opens in a new window](/sv/documents/overview/tecentriq-epar-medicine-overview_sv.pdf) (sv) (PDF - 154.96 KB) **First published:** 29/09/2017 **Last updated:** 04/09/2024
+
+Available translations: (22)
+
+##### Tecentriq : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/tecentriq-epar-risk-management-plan_en.pdf) (en) (PDF - 2.58 MB)
 
 **First published:** 04/09/2024 **Last updated:** 28/04/2026
 
-[View](/en/documents/rmp/tecentriq-epar-risk-management-plan_en.pdf)
-
 ## Product information
 
-Tecentriq : EPAR - Product information
-
-English (EN) (1.46 MB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 21/07/2026
-
-[View](/en/documents/product-information/tecentriq-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-692)
-
-български (BG) (2.87 MB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 21/07/2026
-
-[View](/bg/documents/product-information/tecentriq-epar-product-information_bg.pdf)
-
-español (ES) (2.23 MB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 21/07/2026
-
-[View](/es/documents/product-information/tecentriq-epar-product-information_es.pdf)
-
-čeština (CS) (2.55 MB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 21/07/2026
-
-[View](/cs/documents/product-information/tecentriq-epar-product-information_cs.pdf)
-
-dansk (DA) (1.78 MB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 21/07/2026
-
-[View](/da/documents/product-information/tecentriq-epar-product-information_da.pdf)
-
-Deutsch (DE) (3.95 MB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 21/07/2026
-
-[View](/de/documents/product-information/tecentriq-epar-product-information_de.pdf)
-
-eesti (ET) (2.16 MB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 21/07/2026
-
-[View](/et/documents/product-information/tecentriq-epar-product-information_et.pdf)
-
-ελληνικά (EL) (2.99 MB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 21/07/2026
-
-[View](/el/documents/product-information/tecentriq-epar-product-information_el.pdf)
-
-français (FR) (2.94 MB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 21/07/2026
-
-[View](/fr/documents/product-information/tecentriq-epar-product-information_fr.pdf)
-
-hrvatski (HR) (3.19 MB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 21/07/2026
-
-[View](/hr/documents/product-information/tecentriq-epar-product-information_hr.pdf)
-
-italiano (IT) (2.23 MB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 21/07/2026
-
-[View](/it/documents/product-information/tecentriq-epar-product-information_it.pdf)
-
-latviešu (LV) (2.64 MB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 21/07/2026
-
-[View](/lv/documents/product-information/tecentriq-epar-product-information_lv.pdf)
-
-lietuvių (LT) (3.67 MB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 21/07/2026
-
-[View](/lt/documents/product-information/tecentriq-epar-product-information_lt.pdf)
-
-magyar (HU) (3.36 MB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 21/07/2026
-
-[View](/hu/documents/product-information/tecentriq-epar-product-information_hu.pdf)
-
-Malti (MT) (3.47 MB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 21/07/2026
-
-[View](/mt/documents/product-information/tecentriq-epar-product-information_mt.pdf)
-
-Nederlands (NL) (2.32 MB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 21/07/2026
-
-[View](/nl/documents/product-information/tecentriq-epar-product-information_nl.pdf)
-
-polski (PL) (2.92 MB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 21/07/2026
-
-[View](/pl/documents/product-information/tecentriq-epar-product-information_pl.pdf)
-
-português (PT) (2.65 MB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 21/07/2026
-
-[View](/pt/documents/product-information/tecentriq-epar-product-information_pt.pdf)
-
-română (RO) (2.24 MB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 21/07/2026
-
-[View](/ro/documents/product-information/tecentriq-epar-product-information_ro.pdf)
-
-slovenčina (SK) (2.69 MB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 21/07/2026
-
-[View](/sk/documents/product-information/tecentriq-epar-product-information_sk.pdf)
-
-slovenščina (SL) (2.35 MB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 21/07/2026
-
-[View](/sl/documents/product-information/tecentriq-epar-product-information_sl.pdf)
-
-suomi (FI) (2.03 MB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 21/07/2026
-
-[View](/fi/documents/product-information/tecentriq-epar-product-information_fi.pdf)
-
-svenska (SV) (1.92 MB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 21/07/2026
-
-[View](/sv/documents/product-information/tecentriq-epar-product-information_sv.pdf)
-
-Íslenska (IS) (2.52 MB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 21/07/2026
-
-[View](/is/documents/product-information/tecentriq-epar-product-information_is.pdf)
-
-norsk (NO) (2.52 MB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 21/07/2026
-
-[View](/no/documents/product-information/tecentriq-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000339687
-
-18/06/2026
+##### Tecentriq : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/tecentriq-epar-product-information_en.pdf) (en) (PDF - 1.52 MB)
+
+**First published:** 29/09/2017 **Last updated:** 08/12/2026
+
+Available translations: (23)
+
+- [български Opens in a new window](/bg/documents/product-information/tecentriq-epar-product-information_bg.pdf) (bg) (PDF - 2.87 MB) **First published:** 29/09/2017 **Last updated:** 08/12/2026
+- [español Opens in a new window](/es/documents/product-information/tecentriq-epar-product-information_es.pdf) (es) (PDF - 2.25 MB) **First published:** 29/09/2017 **Last updated:** 08/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/tecentriq-epar-product-information_da.pdf) (da) (PDF - 1.79 MB) **First published:** 29/09/2017 **Last updated:** 08/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/tecentriq-epar-product-information_de.pdf) (de) (PDF - 3.96 MB) **First published:** 29/09/2017 **Last updated:** 08/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/tecentriq-epar-product-information_et.pdf) (et) (PDF - 2.26 MB) **First published:** 29/09/2017 **Last updated:** 08/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/tecentriq-epar-product-information_el.pdf) (el) (PDF - 3 MB) **First published:** 29/09/2017 **Last updated:** 08/12/2026
+- [français Opens in a new window](/fr/documents/product-information/tecentriq-epar-product-information_fr.pdf) (fr) (PDF - 2.87 MB) **First published:** 29/09/2017 **Last updated:** 08/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/tecentriq-epar-product-information_hr.pdf) (hr) (PDF - 3.18 MB) **First published:** 29/09/2017 **Last updated:** 08/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/tecentriq-epar-product-information_it.pdf) (it) (PDF - 2.16 MB) **First published:** 29/09/2017 **Last updated:** 08/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/tecentriq-epar-product-information_lv.pdf) (lv) (PDF - 2.64 MB) **First published:** 29/09/2017 **Last updated:** 08/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/tecentriq-epar-product-information_lt.pdf) (lt) (PDF - 3.68 MB) **First published:** 29/09/2017 **Last updated:** 08/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/tecentriq-epar-product-information_hu.pdf) (hu) (PDF - 3.37 MB) **First published:** 29/09/2017 **Last updated:** 08/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/tecentriq-epar-product-information_mt.pdf) (mt) (PDF - 3.4 MB) **First published:** 29/09/2017 **Last updated:** 08/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/tecentriq-epar-product-information_nl.pdf) (nl) (PDF - 2.26 MB) **First published:** 29/09/2017 **Last updated:** 08/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/tecentriq-epar-product-information_pl.pdf) (pl) (PDF - 2.89 MB) **First published:** 29/09/2017 **Last updated:** 08/12/2026
+- [português Opens in a new window](/pt/documents/product-information/tecentriq-epar-product-information_pt.pdf) (pt) (PDF - 2.71 MB) **First published:** 29/09/2017 **Last updated:** 08/12/2026
+- [română Opens in a new window](/ro/documents/product-information/tecentriq-epar-product-information_ro.pdf) (ro) (PDF - 2.25 MB) **First published:** 29/09/2017 **Last updated:** 08/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/tecentriq-epar-product-information_sk.pdf) (sk) (PDF - 2.69 MB) **First published:** 29/09/2017 **Last updated:** 08/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/tecentriq-epar-product-information_sl.pdf) (sl) (PDF - 2.36 MB) **First published:** 29/09/2017 **Last updated:** 08/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/tecentriq-epar-product-information_fi.pdf) (fi) (PDF - 1.97 MB) **First published:** 29/09/2017 **Last updated:** 08/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/tecentriq-epar-product-information_sv.pdf) (sv) (PDF - 1.96 MB) **First published:** 29/09/2017 **Last updated:** 08/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/tecentriq-epar-product-information_is.pdf) (is) (PDF - 8.81 MB) **First published:** 29/09/2017 **Last updated:** 08/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/tecentriq-epar-product-information_no.pdf) (no) (PDF - 2.37 MB) **First published:** 29/09/2017 **Last updated:** 08/12/2026
+
+Available translations: (23)
+
+**Latest procedure affecting product information:**VR/0000369191
+
+05/11/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .
+This medicine's product information is available in all **official EU languages**.  
 Select 'available languages' to access the language you need.
 
 Product information documents contain:
@@ -474,159 +243,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Tecentriq : EPAR - All Authorised presentations
+##### Tecentriq : EPAR - All Authorised presentations
 
-English (EN) (15.57 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 12/02/2024
-
-[View](/en/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-422)
-
-български (BG) (37.37 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_en.pdf) (en) (PDF - 15.57 KB)
 
 **First published:** 29/09/2017 **Last updated:** 12/02/2024
 
-[View](/bg/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (16.92 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 12/02/2024
-
-[View](/es/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (34.53 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 12/02/2024
-
-[View](/cs/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (13.79 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 12/02/2024
-
-[View](/da/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (22 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 12/02/2024
-
-[View](/de/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (16.11 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 12/02/2024
-
-[View](/et/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (36.8 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 12/02/2024
-
-[View](/el/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (14.43 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 12/02/2024
-
-[View](/fr/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (34.69 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 12/02/2024
-
-[View](/hr/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (15.51 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 12/02/2024
-
-[View](/it/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (37.36 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 12/02/2024
-
-[View](/lv/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (31.83 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 12/02/2024
-
-[View](/lt/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (24.56 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 12/02/2024
-
-[View](/hu/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (36.17 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 12/02/2024
-
-[View](/mt/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (17.04 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 12/02/2024
-
-[View](/nl/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (35.73 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 12/02/2024
-
-[View](/pl/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (16.82 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 12/02/2024
-
-[View](/pt/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (34.57 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 12/02/2024
-
-[View](/ro/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (35.74 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 12/02/2024
-
-[View](/sk/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (22.36 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 12/02/2024
-
-[View](/sl/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (16.06 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 12/02/2024
-
-[View](/fi/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (17.21 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 12/02/2024
-
-[View](/sv/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (18.85 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 12/02/2024
-
-[View](/is/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (16.62 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 12/02/2024
-
-[View](/no/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 37.37 KB) **First published:** 29/09/2017 **Last updated:** 12/02/2024
+- [español Opens in a new window](/es/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_es.pdf) (es) (PDF - 16.92 KB) **First published:** 29/09/2017 **Last updated:** 12/02/2024
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 34.53 KB) **First published:** 29/09/2017 **Last updated:** 12/02/2024
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_da.pdf) (da) (PDF - 13.79 KB) **First published:** 29/09/2017 **Last updated:** 12/02/2024
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_de.pdf) (de) (PDF - 22 KB) **First published:** 29/09/2017 **Last updated:** 12/02/2024
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_et.pdf) (et) (PDF - 16.11 KB) **First published:** 29/09/2017 **Last updated:** 12/02/2024
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_el.pdf) (el) (PDF - 36.8 KB) **First published:** 29/09/2017 **Last updated:** 12/02/2024
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 14.43 KB) **First published:** 29/09/2017 **Last updated:** 12/02/2024
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 34.69 KB) **First published:** 29/09/2017 **Last updated:** 12/02/2024
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_it.pdf) (it) (PDF - 15.51 KB) **First published:** 29/09/2017 **Last updated:** 12/02/2024
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 37.36 KB) **First published:** 29/09/2017 **Last updated:** 12/02/2024
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 31.83 KB) **First published:** 29/09/2017 **Last updated:** 12/02/2024
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 24.56 KB) **First published:** 29/09/2017 **Last updated:** 12/02/2024
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 36.17 KB) **First published:** 29/09/2017 **Last updated:** 12/02/2024
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 17.04 KB) **First published:** 29/09/2017 **Last updated:** 12/02/2024
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 35.73 KB) **First published:** 29/09/2017 **Last updated:** 12/02/2024
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 16.82 KB) **First published:** 29/09/2017 **Last updated:** 12/02/2024
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 34.57 KB) **First published:** 29/09/2017 **Last updated:** 12/02/2024
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 35.74 KB) **First published:** 29/09/2017 **Last updated:** 12/02/2024
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 22.36 KB) **First published:** 29/09/2017 **Last updated:** 12/02/2024
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 16.06 KB) **First published:** 29/09/2017 **Last updated:** 12/02/2024
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 17.21 KB) **First published:** 29/09/2017 **Last updated:** 12/02/2024
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_is.pdf) (is) (PDF - 18.85 KB) **First published:** 29/09/2017 **Last updated:** 12/02/2024
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/tecentriq-epar-all-authorised-presentations_no.pdf) (no) (PDF - 16.62 KB) **First published:** 29/09/2017 **Last updated:** 12/02/2024
+
+Available translations: (24)
 
 ## Product details
 
@@ -637,7 +287,7 @@ norsk (NO) (16.62 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - atezolizumab
 - **Therapeutic area (MeSH)**
-        - Carcinoma, Transitional Cell
+    -   - Carcinoma, Transitional Cell
         - Carcinoma, Non-Small-Cell Lung
         - Urologic Neoplasms
         - Breast Neoplasms
@@ -656,7 +306,9 @@ Antineoplastic agents
 - after prior platinum containing chemotherapy, or
 - who are considered cisplatin ineligible, and whose tumours have a PD-L1 expression ≥ 5% (see section 5.1).
 
-**Early-stage non-small cell lung cancer (NSCLC)** Tecentriq as monotherapy is indicated as adjuvant treatment following complete resection and platinum-based chemotherapy for adult patients with NSCLC with a high risk of recurrence whose tumours have PD-L1 expression on ≥ 50% of tumour cells (TC) and who do not have EGFR mutant or ALK positive NSCLC (see section 5.1 for selection criteria). **Advanced NSCLC** Tecentriq, in combination with bevacizumab, paclitaxel and carboplatin, is indicated for the first-line treatment of adult patients with metastatic non-squamous non small cell lung cancer (NSCLC). In patients with EGFR mutant or ALK-positive NSCLC, Tecentriq, in combination with bevacizumab, paclitaxel and carboplatin, is indicated only after failure of appropriate targeted therapies (see section 5.1).
+**Early-stage non-small cell lung cancer (NSCLC)** Tecentriq as monotherapy is indicated as adjuvant treatment following complete resection and platinum-based chemotherapy for adult patients with NSCLC with a high risk of recurrence whose tumours have PD-L1 expression on ≥ 50% of tumour cells (TC) and who do not have EGFR mutant or ALK positive NSCLC (see section 5.1 for selection criteria).
+
+**Advanced NSCLC** Tecentriq, in combination with bevacizumab, paclitaxel and carboplatin, is indicated for the first-line treatment of adult patients with metastatic non-squamous non small cell lung cancer (NSCLC). In patients with EGFR mutant or ALK-positive NSCLC, Tecentriq, in combination with bevacizumab, paclitaxel and carboplatin, is indicated only after failure of appropriate targeted therapies (see section 5.1).
 
 Tecentriq, in combination with nab paclitaxel and carboplatin, is indicated for the first line treatment of adult patients with metastatic non-squamous NSCLC who do not have EGFR mutant or ALK positive NSCLC (see section 5.1).
 
@@ -664,14 +316,22 @@ Tecentriq as monotherapy is indicated for the first-line treatment of adult pati
 
 Tecentriq as monotherapy is indicated for the first-line treatment of adult patients with advanced NSCLC who are ineligible for platinum-based therapy (see section 5.1 for selection criteria).
 
-Tecentriq as monotherapy is indicated for the treatment of adult patients with locally advanced or metastatic NSCLC after prior chemotherapy. Patients with EGFR mutant or ALK positive NSCLC should also have received targeted therapies before receiving Tecentriq (see section 5.1). **Small cell lung cancer (SCLC)** Tecentriq, in combination with carboplatin and etoposide, is indicated for the first-line treatment of adult patients with extensive-stage small cell lung cancer (ES-SCLC) (see section 5.1). **Triple-negative breast cancer (TNBC)** Tecentriq in combination with nab-paclitaxel is indicated for the treatment of adult patients with unresectable locally advanced or metastatic TNBC whose tumours have PD-L1 expression ≥ 1% and who have not received prior chemotherapy for metastatic disease. **Hepatocellular carcinoma** Tecentriq, in combination with bevacizumab, is indicated for the treatment of adult patients with advanced or unresectable hepatocellular carcinoma (HCC) who have not received prior systemic therapy (see section 5.1).
+Tecentriq as monotherapy is indicated for the treatment of adult patients with locally advanced or metastatic NSCLC after prior chemotherapy. Patients with EGFR mutant or ALK positive NSCLC should also have received targeted therapies before receiving Tecentriq (see section 5.1).
+
+**Small cell lung cancer (SCLC)** Tecentriq, in combination with carboplatin and etoposide, is indicated for the first-line treatment of adult patients with extensive-stage small cell lung cancer (ES-SCLC) (see section 5.1).
+
+**Triple-negative breast cancer (TNBC)** Tecentriq in combination with nab-paclitaxel is indicated for the treatment of adult patients with unresectable locally advanced or metastatic TNBC whose tumours have PD-L1 expression ≥ 1% and who have not received prior chemotherapy for metastatic disease.
+
+**Hepatocellular carcinoma** Tecentriq, in combination with bevacizumab, is indicated for the treatment of adult patients with advanced or unresectable hepatocellular carcinoma (HCC) who have not received prior systemic therapy (see section 5.1).
 
 **Urothelial carcinoma (UC)** Tecentriq as monotherapy is indicated for the treatment of adult patients with locally advanced or metastatic UC:
 
 - after prior platinum containing chemotherapy, or
 - who are considered cisplatin ineligible, and whose tumours have a PD-L1 expression ≥ 5% (see section 5.1).
 
-**Early-stage non-small cell lung cancer (NSCLC)** Tecentriq as monotherapy is indicated as adjuvant treatment following complete resection and platinum-based chemotherapy for adult patients with NSCLC with a high risk of recurrence whose tumours have PD-L1 expression on ≥ 50% of tumour cells (TC) and who do not have EGFR mutant or ALK positive NSCLC (see section 5.1 for selection criteria). **Advanced NSCLC** Tecentriq, in combination with bevacizumab, paclitaxel and carboplatin, is indicated for the first-line treatment of adult patients with metastatic non-squamous NSCLC. In patients with EGFR mutant or ALK-positive NSCLC, Tecentriq, in combination with bevacizumab, paclitaxel and carboplatin, is indicated only after failure of appropriate targeted therapies (see section 5.1).
+**Early-stage non-small cell lung cancer (NSCLC)** Tecentriq as monotherapy is indicated as adjuvant treatment following complete resection and platinum-based chemotherapy for adult patients with NSCLC with a high risk of recurrence whose tumours have PD-L1 expression on ≥ 50% of tumour cells (TC) and who do not have EGFR mutant or ALK positive NSCLC (see section 5.1 for selection criteria).
+
+**Advanced NSCLC** Tecentriq, in combination with bevacizumab, paclitaxel and carboplatin, is indicated for the first-line treatment of adult patients with metastatic non-squamous NSCLC. In patients with EGFR mutant or ALK-positive NSCLC, Tecentriq, in combination with bevacizumab, paclitaxel and carboplatin, is indicated only after failure of appropriate targeted therapies (see section 5.1).
 
 Tecentriq, in combination with nab paclitaxel and carboplatin, is indicated for the first line treatment of adult patients with metastatic non-squamous NSCLC who do not have EGFR mutant or ALK positive NSCLC (see section 5.1).
 
@@ -679,20 +339,28 @@ Tecentriq as monotherapy is indicated for the first-line treatment of adult pati
 
 Tecentriq as monotherapy is indicated for the first-line treatment of adult patients with advanced NSCLC who are ineligible for platinum-based therapy (see section 5.1 for selection criteria).
 
-Tecentriq as monotherapy is indicated for the treatment of adult patients with locally advanced or metastatic NSCLC after prior chemotherapy. Patients with EGFR mutant or ALK positive NSCLC should also have received targeted therapies before receiving Tecentriq (see section 5.1). **Small cell lung cancer (SCLC)** Tecentriq, in combination with carboplatin and etoposide, is indicated for the first-line treatment of adult patients with extensive-stage small cell lung cancer (ES-SCLC) (see section 5.1). **Triple-negative breast cancer (TNBC)** Tecentriq in combination with nab-paclitaxel is indicated for the treatment of adult patients with unresectable locally advanced or metastatic TNBC whose tumours have PD-L1 expression ≥ 1% and who have not received prior chemotherapy for metastatic disease. **Hepatocellular carcinoma (HCC)** Tecentriq, in combination with bevacizumab, is indicated for the treatment of adult patients with advanced or unresectable HCC who have not received prior systemic therapy (see section 5.1).
+Tecentriq as monotherapy is indicated for the treatment of adult patients with locally advanced or metastatic NSCLC after prior chemotherapy. Patients with EGFR mutant or ALK positive NSCLC should also have received targeted therapies before receiving Tecentriq (see section 5.1).
+
+**Small cell lung cancer (SCLC)** Tecentriq, in combination with carboplatin and etoposide, is indicated for the first-line treatment of adult patients with extensive-stage small cell lung cancer (ES-SCLC) (see section 5.1).
+
+**Triple-negative breast cancer (TNBC)** Tecentriq in combination with nab-paclitaxel is indicated for the treatment of adult patients with unresectable locally advanced or metastatic TNBC whose tumours have PD-L1 expression ≥ 1% and who have not received prior chemotherapy for metastatic disease.
+
+**Hepatocellular carcinoma (HCC)** Tecentriq, in combination with bevacizumab, is indicated for the treatment of adult patients with advanced or unresectable HCC who have not received prior systemic therapy (see section 5.1).
 
 ## Authorisation details
 
 - **EMA product number**
     - EMEA/H/C/004143
 - **Marketing authorisation holder**
-    - Roche Registration GmbH Emil-Barell-Strasse 1  79639 Grenzach-Wyhlen  Germany
+    - Roche Registration GmbH Emil-Barell-Strasse 1  
+    79639 Grenzach-Wyhlen  
+    Germany
 - **Opinion adopted**
     - 19/07/2017
 - **Marketing authorisation issued**
     - 20/09/2017
 - **Revision**
-    - 39
+    - 40
 
 ## Assessment history
 
@@ -702,303 +370,279 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Tecentriq : EPAR - Procedural steps taken and scientific information after authorisation
+##### Tecentriq : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (193.06 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/tecentriq-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 181.27 KB)
 
-**First published:** 17/06/2025 **Last updated:** 21/07/2026
+**First published:** 17/06/2025 **Last updated:** 08/12/2026
 
-[View](/en/documents/procedural-steps-after/tecentriq-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Tecentriq : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Tecentriq : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (410.01 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/tecentriq-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 410.01 KB)
 
 **First published:** 25/01/2018 **Last updated:** 17/06/2025
 
-[View](/en/documents/procedural-steps-after/tecentriq-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### Tecentriq-PAM-0000327007 : EPAR - Assessment report
 
-Tecentriq-PAM-0000327007 : EPAR - Assessment report
+**Reference number:**EMADOC-1700519818-2944627
 
-Reference Number: EMADOC-1700519818-2944627
-
-English (EN) (774.8 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/tecentriq-pam-0000327007-epar-assessment-report_en.pdf) (en) (PDF - 774.8 KB)
 
 **First published:** 22/06/2026
 
-[View](/en/documents/variation-report/tecentriq-pam-0000327007-epar-assessment-report_en.pdf)
+##### Tecentriq-PSUSA-00010644-202505 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Tecentriq-PSUSA-00010644-202505 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMADOC-1700519818-3040397
 
-Reference Number: EMADOC-1700519818-3040397
-
-English (EN) (241.41 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/tecentriq-psusa-00010644-202505-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 241.41 KB)
 
 **First published:** 30/03/2026
 
-[View](/en/documents/scientific-conclusion/tecentriq-psusa-00010644-202505-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Tecentriq-H-C-PSUSA-00010644-202405 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Tecentriq-H-C-PSUSA-00010644-202405 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/26138/2025
 
-Reference Number: EMA/26138/2025
-
-English (EN) (131.52 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/tecentriq-h-c-psusa-00010644-202405-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 131.52 KB)
 
 **First published:** 08/05/2025
 
-[View](/en/documents/scientific-conclusion/tecentriq-h-c-psusa-00010644-202405-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Tecentriq-H-C-004143-II-0082 : EPAR - Assessment report - Variation
 
-Tecentriq-H-C-004143-II-0082 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/CHMP/111305/2024
+**Reference number:**EMA/CHMP/111305/2024
 
-English (EN) (5.72 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/tecentriq-h-c-004143-ii-0082-epar-assessment-report-variation_en.pdf) (en) (PDF - 5.72 MB)
 
 **First published:** 16/09/2024
 
-[View](/en/documents/variation-report/tecentriq-h-c-004143-ii-0082-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of opinion for Tecentriq (II-82)
 
-CHMP post-authorisation summary of opinion for Tecentriq (II-82)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/324648/2024
+**Reference number:**EMA/CHMP/324648/2024
 
-English (EN) (127.21 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-opinion-tecentriq-ii-82_en.pdf) (en) (PDF - 127.21 KB)
 
 **First published:** 26/07/2024
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-opinion-tecentriq-ii-82_en.pdf)
+##### Tecentriq-H-C-PSUSA-00010644-202305: EPAR - Scientific conclusions and grounds recommending the variation to the terms of the marketing authorisation
 
-Tecentriq-H-C-PSUSA-00010644-202305: EPAR - Scientific conclusions and grounds recommending the variation to the terms of the marketing authorisation
+**Reference number:**EMA/130056/2024
 
-Reference Number: EMA/130056/2024
-
-English (EN) (100.47 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/tecentriq-h-c-psusa-00010644-202305-epar-scientific-conclusions-grounds-recommending-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 100.47 KB)
 
 **First published:** 25/03/2024
 
-[View](/en/documents/scientific-conclusion/tecentriq-h-c-psusa-00010644-202305-epar-scientific-conclusions-grounds-recommending-variation-terms-marketing-authorisation_en.pdf)
+##### Tecentriq-H-C-004143-X-0076 : EPAR - Assessment report - Extension
 
-Tecentriq-H-C-004143-X-0076 : EPAR - Assessment report - Extension
+Adopted
 
-Adopted Reference Number: EMA/537504/2023
+**Reference number:**EMA/537504/2023
 
-English (EN) (7.88 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/tecentriq-h-c-004143-x-0076-epar-assessment-report-extension_en.pdf) (en) (PDF - 7.88 MB)
 
 **First published:** 12/02/2024
 
-[View](/en/documents/variation-report/tecentriq-h-c-004143-x-0076-epar-assessment-report-extension_en.pdf)
+##### Tecentriq-H-C-PSUSA-00010644-202205 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Tecentriq-H-C-PSUSA-00010644-202205 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/108897/2023
 
-Reference Number: EMA/108897/2023
-
-English (EN) (101.82 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/tecentriq-h-c-psusa-00010644-202205-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 101.82 KB)
 
 **First published:** 07/03/2023
 
-[View](/en/documents/scientific-conclusion/tecentriq-h-c-psusa-00010644-202205-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Tecentriq-H-C-H004143-II-0064 : EPAR - Assessment report - Variation
 
-Tecentriq-H-C-H004143-II-0064 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/667840/2022
+**Reference number:**EMA/667840/2022
 
-English (EN) (7.12 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/tecentriq-h-c-h004143-ii-0064-epar-assessment-report-variation_en.pdf) (en) (PDF - 7.12 MB)
 
 **First published:** 02/08/2022
 
-[View](/en/documents/variation-report/tecentriq-h-c-h004143-ii-0064-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of opinion for Tecentriq (II-64)
 
-CHMP post-authorisation summary of opinion for Tecentriq (II-64)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/219365/2022
+**Reference number:**EMA/CHMP/219365/2022
 
-English (EN) (119.83 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-opinion-tecentriq-ii-64_en.pdf) (en) (PDF - 119.83 KB)
 
 **First published:** 22/04/2022
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-opinion-tecentriq-ii-64_en.pdf)
+##### Tecentriq-H-C-PSUSA-00010644-202105 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Tecentriq-H-C-PSUSA-00010644-202105 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/31563/2022
 
-Reference Number: EMA/31563/2022
-
-English (EN) (157.56 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/tecentriq-h-c-psusa-00010644-202105-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 157.56 KB)
 
 **First published:** 14/03/2022
 
-[View](/en/documents/scientific-conclusion/tecentriq-h-c-psusa-00010644-202105-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Tecentriq-H-C-004143-II-0033 : EPAR - Assessment report - Variation
 
-Tecentriq-H-C-004143-II-0033 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/275323/2021
+**Reference number:**EMA/275323/2021
 
-English (EN) (6.2 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/tecentriq-h-c-004143-ii-0033-epar-assessment-report-variation_en.pdf) (en) (PDF - 6.2 MB)
 
 **First published:** 01/07/2021
 
-[View](/en/documents/variation-report/tecentriq-h-c-004143-ii-0033-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Tecentriq (II-33)
 
-CHMP post-authorisation summary of positive opinion for Tecentriq (II-33)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/171659/2021
+**Reference number:**EMA/CHMP/171659/2021
 
-English (EN) (108.51 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-tecentriq-ii-33_en.pdf) (en) (PDF - 108.51 KB)
 
 **First published:** 26/03/2021
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-tecentriq-ii-33_en.pdf)
+##### Tecentriq-H-C-004143-II-0039 : EPAR - Assessment report - Variation
 
-Tecentriq-H-C-004143-II-0039 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/584169/2020
+**Reference number:**EMA/584169/2020
 
-English (EN) (11.04 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/tecentriq-h-c-004143-ii-0039-epar-assessment-report-variation_en.pdf) (en) (PDF - 11.04 MB)
 
 **First published:** 23/02/2021
 
-[View](/en/documents/variation-report/tecentriq-h-c-004143-ii-0039-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Tecentriq (II-39)
 
-CHMP post-authorisation summary of positive opinion for Tecentriq (II-39)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/488242/2020
+**Reference number:**EMA/CHMP/488242/2020
 
-English (EN) (111.53 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-tecentriq-ii-39_en.pdf) (en) (PDF - 111.53 KB)
 
 **First published:** 18/09/2020
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-tecentriq-ii-39_en.pdf)
+##### Tecentriq-H-C-PSUSA-00010644-202005 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Tecentriq-H-C-PSUSA-00010644-202005 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/455149/2020
 
-Reference Number: EMA/455149/2020
-
-English (EN) (89.75 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/tecentriq-h-c-psusa-00010644-202005-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 89.75 KB)
 
 **First published:** 02/09/2020
 
-[View](/en/documents/scientific-conclusion/tecentriq-h-c-psusa-00010644-202005-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Tecentriq : EPAR - Statement indicating compliance with the agreed completed paediatric investigation plan (II-35)
 
-Tecentriq : EPAR - Statement indicating compliance with the agreed completed paediatric investigation plan (II-35)
+**Reference number:**EMA/CHMP/82133/2020
 
-Reference Number: EMA/CHMP/82133/2020
-
-English (EN) (123.46 KB - PDF)
+[English Opens in a new window](/en/documents/pip-compliance/tecentriq-epar-statement-indicating-compliance-agreed-completed-paediatric-investigation-plan-ii-35_en.pdf) (en) (PDF - 123.46 KB)
 
 **First published:** 30/04/2020
 
-[View](/en/documents/pip-compliance/tecentriq-epar-statement-indicating-compliance-agreed-completed-paediatric-investigation-plan-ii-35_en.pdf)
+##### Tecentriq-H-C-004143-II-0018 : EPAR - Assessment report - Variation
 
-Tecentriq-H-C-004143-II-0018 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/CHMP/557475/2019
+**Reference number:**EMA/CHMP/557475/2019
 
-English (EN) (6.64 MB - PDF)
-
-**First published:** 23/10/2019
-
-[View](/en/documents/variation-report/tecentriq-h-c-004143-ii-0018-epar-assessment-report-variation_en.pdf)
-
-Tecentriq-H-C-004143-II-0019 : EPAR - Assessment report - Variation
-
-Adopted Reference Number: EMA/CHMP/557479/2019
-
-English (EN) (6.88 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/tecentriq-h-c-004143-ii-0018-epar-assessment-report-variation_en.pdf) (en) (PDF - 6.64 MB)
 
 **First published:** 23/10/2019
 
-[View](/en/documents/variation-report/tecentriq-h-c-004143-ii-0019-epar-assessment-report-variation_en.pdf)
+##### Tecentriq-H-C-004143-II-0019 : EPAR - Assessment report - Variation
 
-Tecentriq-H-C-004143-X-0017 : EPAR - Assessment Report - Extension
+Adopted
 
-Adopted Reference Number: EMA/CHMP/425313/2019
+**Reference number:**EMA/CHMP/557479/2019
 
-English (EN) (8.77 MB - PDF)
-
-**First published:** 23/10/2019
-
-[View](/en/documents/variation-report/tecentriq-h-c-004143-x-0017-epar-assessment-report-extension_en.pdf)
-
-Tecentriq-H-C-PSUSA-00010644-201811 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
-
-Reference Number: EMA/577018/2019
-
-English (EN) (115.34 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/tecentriq-h-c-004143-ii-0019-epar-assessment-report-variation_en.pdf) (en) (PDF - 6.88 MB)
 
 **First published:** 23/10/2019
 
-[View](/en/documents/scientific-conclusion/tecentriq-h-c-psusa-00010644-201811-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Tecentriq-H-C-004143-X-0017 : EPAR - Assessment Report - Extension
 
-CHMP post-authorisation summary of positive opinion for Tecentriq - II/0019
+Adopted
 
-Adopted Reference Number: EMA/CHMP/416072/2019
+**Reference number:**EMA/CHMP/425313/2019
 
-English (EN) (118.46 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/tecentriq-h-c-004143-x-0017-epar-assessment-report-extension_en.pdf) (en) (PDF - 8.77 MB)
+
+**First published:** 23/10/2019
+
+##### Tecentriq-H-C-PSUSA-00010644-201811 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+
+**Reference number:**EMA/577018/2019
+
+[English Opens in a new window](/en/documents/scientific-conclusion/tecentriq-h-c-psusa-00010644-201811-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 115.34 KB)
+
+**First published:** 23/10/2019
+
+##### CHMP post-authorisation summary of positive opinion for Tecentriq - II/0019
+
+Adopted
+
+**Reference number:**EMA/CHMP/416072/2019
+
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-tecentriq-ii-0019_en.pdf) (en) (PDF - 118.46 KB)
 
 **First published:** 26/07/2019
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-tecentriq-ii0019_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Tecentriq (X-17-II-22)
 
-CHMP post-authorisation summary of positive opinion for Tecentriq (X-17-II-22)
+Adopted
 
-Adopted Reference Number: EMA/366637/2019
+**Reference number:**EMA/366637/2019
 
-English (EN) (126.02 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-tecentriq-x-17-ii-22_en.pdf) (en) (PDF - 126.02 KB)
 
 **First published:** 28/06/2019
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-tecentriq-x-17-ii-22_en.pdf)
+##### Tecentriq-H-C-004143-II-0007-G : EPAR - Assessment report - Variation
 
-Tecentriq-H-C-004143-II-0007-G : EPAR - Assessment report - Variation
+**Reference number:**EMA/180402/2019
 
-Reference Number: EMA/180402/2019
-
-English (EN) (10.85 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/tecentriq-h-c-004143-ii-0007-g-epar-assessment-report-variation_en.pdf) (en) (PDF - 10.85 MB)
 
 **First published:** 17/06/2019 **Last updated:** 17/06/2019
 
-[View](/en/documents/variation-report/tecentriq-h-c-004143-ii-0007-g-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Tecentriq (II-07-G)
 
-CHMP post-authorisation summary of positive opinion for Tecentriq (II-07-G)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/904817/2019
+**Reference number:**EMA/CHMP/904817/2019
 
-English (EN) (104.16 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-tecentriq-ii-07-g_en.pdf) (en) (PDF - 104.16 KB)
 
 **First published:** 01/02/2019
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-tecentriq-ii-07-g_en.pdf)
+##### Tecentriq-H-C-004143-II-0010 : EPAR - Assessment Report - Variation
 
-Tecentriq-H-C-004143-II-0010 : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/387407/2018
+**Reference number:**EMA/387407/2018
 
-English (EN) (251.91 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/tecentriq-h-c-004143-ii-0010-epar-assessment-report-variation_en.pdf) (en) (PDF - 251.91 KB)
 
 **First published:** 11/07/2018 **Last updated:** 11/07/2018
 
-[View](/en/documents/variation-report/tecentriq-h-c-004143-ii-0010-epar-assessment-report-variation_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Tecentriq : EPAR - Public assessment report
+##### Tecentriq : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/505694/2017
+Adopted
 
-English (EN) (7.26 MB - PDF)
+**Reference number:**EMA/505694/2017
+
+[English Opens in a new window](/en/documents/assessment-report/tecentriq-epar-public-assessment-report_en.pdf) (en) (PDF - 7.26 MB)
 
 **First published:** 29/09/2017 **Last updated:** 16/03/2018
 
-[View](/en/documents/assessment-report/tecentriq-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Tecentriq
 
-CHMP summary of positive opinion for Tecentriq
+Adopted
 
-Adopted Reference Number: EMA/CHMP/372183/2017
+**Reference number:**EMA/CHMP/372183/2017
 
-English (EN) (71.47 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-tecentriq_en.pdf) (en) (PDF - 71.47 KB)
 
 **First published:** 21/07/2017 **Last updated:** 21/07/2017
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-tecentriq_en.pdf)
 
 ## News on Tecentriq
 
@@ -1074,159 +718,40 @@ English (EN) (71.47 KB - PDF)
 
 The approved product information for this medicine is available below showing the changes since the previous procedure affecting the product information. The same document without tracked changes is above under 'Product information'.
 
-Tecentriq : EPAR - Product information - tracked changes
+##### Tecentriq : EPAR - Product information - tracked changes
 
-English (EN) (1.69 MB - DOCX)
-
-**First published:** 06/08/2025 **Last updated:** 28/04/2026
-
-[View](/en/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_en.docx)
-
-[Other languages (24)](#file-language-dropdown-136)
-
-български (BG) (2.07 MB - DOCX)
+[English Opens in a new window](/en/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_en.docx) (en) (DOCX - 1.69 MB)
 
 **First published:** 06/08/2025 **Last updated:** 28/04/2026
 
-[View](/bg/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_bg.docx)
-
-español (ES) (1.55 MB - DOCX)
-
-**First published:** 06/08/2025 **Last updated:** 28/04/2026
-
-[View](/es/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_es.docx)
-
-čeština (CS) (1.86 MB - DOCX)
-
-**First published:** 06/08/2025 **Last updated:** 28/04/2026
-
-[View](/cs/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_cs.docx)
-
-dansk (DA) (1.56 MB - DOCX)
-
-**First published:** 06/08/2025 **Last updated:** 28/04/2026
-
-[View](/da/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_da.docx)
-
-Deutsch (DE) (3.05 MB - DOCX)
-
-**First published:** 06/08/2025 **Last updated:** 28/04/2026
-
-[View](/de/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_de.docx)
-
-eesti (ET) (1.51 MB - DOCX)
-
-**First published:** 06/08/2025 **Last updated:** 28/04/2026
-
-[View](/et/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_et.docx)
-
-ελληνικά (EL) (2.11 MB - DOCX)
-
-**First published:** 06/08/2025 **Last updated:** 28/04/2026
-
-[View](/el/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_el.docx)
-
-français (FR) (1.9 MB - DOCX)
-
-**First published:** 06/08/2025 **Last updated:** 28/04/2026
-
-[View](/fr/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_fr.docx)
-
-hrvatski (HR) (2.11 MB - DOCX)
-
-**First published:** 06/08/2025 **Last updated:** 28/04/2026
-
-[View](/hr/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_hr.docx)
-
-italiano (IT) (1.34 MB - DOCX)
-
-**First published:** 06/08/2025 **Last updated:** 28/04/2026
-
-[View](/it/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_it.docx)
-
-latviešu (LV) (1.95 MB - DOCX)
-
-**First published:** 06/08/2025 **Last updated:** 28/04/2026
-
-[View](/lv/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_lv.docx)
-
-lietuvių (LT) (2.5 MB - DOCX)
-
-**First published:** 06/08/2025 **Last updated:** 28/04/2026
-
-[View](/lt/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_lt.docx)
-
-magyar (HU) (2.44 MB - DOCX)
-
-**First published:** 06/08/2025 **Last updated:** 28/04/2026
-
-[View](/hu/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_hu.docx)
-
-Malti (MT) (2.36 MB - DOCX)
-
-**First published:** 06/08/2025 **Last updated:** 28/04/2026
-
-[View](/mt/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_mt.docx)
-
-Nederlands (NL) (1.63 MB - DOCX)
-
-**First published:** 06/08/2025 **Last updated:** 28/04/2026
-
-[View](/nl/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_nl.docx)
-
-polski (PL) (2 MB - DOCX)
-
-**First published:** 06/08/2025 **Last updated:** 28/04/2026
-
-[View](/pl/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_pl.docx)
-
-português (PT) (3.12 MB - DOCX)
-
-**First published:** 06/08/2025 **Last updated:** 28/04/2026
-
-[View](/pt/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_pt.docx)
-
-română (RO) (1.56 MB - DOCX)
-
-**First published:** 06/08/2025 **Last updated:** 28/04/2026
-
-[View](/ro/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_ro.docx)
-
-slovenčina (SK) (1.69 MB - DOCX)
-
-**First published:** 06/08/2025 **Last updated:** 28/04/2026
-
-[View](/sk/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_sk.docx)
-
-slovenščina (SL) (1.49 MB - DOCX)
-
-**First published:** 06/08/2025 **Last updated:** 28/04/2026
-
-[View](/sl/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_sl.docx)
-
-suomi (FI) (1.15 MB - DOCX)
-
-**First published:** 06/08/2025 **Last updated:** 28/04/2026
-
-[View](/fi/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_fi.docx)
-
-svenska (SV) (1.59 MB - DOCX)
-
-**First published:** 06/08/2025 **Last updated:** 28/04/2026
-
-[View](/sv/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_sv.docx)
-
-Íslenska (IS) (1.79 MB - DOCX)
-
-**First published:** 06/08/2025 **Last updated:** 28/04/2026
-
-[View](/is/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_is.docx)
-
-norsk (NO) (1.83 MB - DOCX)
-
-**First published:** 06/08/2025 **Last updated:** 28/04/2026
-
-[View](/no/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_no.docx)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_bg.docx) (bg) (DOCX - 2.07 MB) **First published:** 06/08/2025 **Last updated:** 28/04/2026
+- [español Opens in a new window](/es/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_es.docx) (es) (DOCX - 1.55 MB) **First published:** 06/08/2025 **Last updated:** 28/04/2026
+- [čeština Opens in a new window](/cs/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_cs.docx) (cs) (DOCX - 1.86 MB) **First published:** 06/08/2025 **Last updated:** 28/04/2026
+- [dansk Opens in a new window](/da/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_da.docx) (da) (DOCX - 1.56 MB) **First published:** 06/08/2025 **Last updated:** 28/04/2026
+- [Deutsch Opens in a new window](/de/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_de.docx) (de) (DOCX - 3.05 MB) **First published:** 06/08/2025 **Last updated:** 28/04/2026
+- [eesti Opens in a new window](/et/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_et.docx) (et) (DOCX - 1.51 MB) **First published:** 06/08/2025 **Last updated:** 28/04/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_el.docx) (el) (DOCX - 2.11 MB) **First published:** 06/08/2025 **Last updated:** 28/04/2026
+- [français Opens in a new window](/fr/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_fr.docx) (fr) (DOCX - 1.9 MB) **First published:** 06/08/2025 **Last updated:** 28/04/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_hr.docx) (hr) (DOCX - 2.11 MB) **First published:** 06/08/2025 **Last updated:** 28/04/2026
+- [italiano Opens in a new window](/it/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_it.docx) (it) (DOCX - 1.34 MB) **First published:** 06/08/2025 **Last updated:** 28/04/2026
+- [latviešu Opens in a new window](/lv/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_lv.docx) (lv) (DOCX - 1.95 MB) **First published:** 06/08/2025 **Last updated:** 28/04/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_lt.docx) (lt) (DOCX - 2.5 MB) **First published:** 06/08/2025 **Last updated:** 28/04/2026
+- [magyar Opens in a new window](/hu/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_hu.docx) (hu) (DOCX - 2.44 MB) **First published:** 06/08/2025 **Last updated:** 28/04/2026
+- [Malti Opens in a new window](/mt/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_mt.docx) (mt) (DOCX - 2.36 MB) **First published:** 06/08/2025 **Last updated:** 28/04/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_nl.docx) (nl) (DOCX - 1.63 MB) **First published:** 06/08/2025 **Last updated:** 28/04/2026
+- [polski Opens in a new window](/pl/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_pl.docx) (pl) (DOCX - 2 MB) **First published:** 06/08/2025 **Last updated:** 28/04/2026
+- [português Opens in a new window](/pt/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_pt.docx) (pt) (DOCX - 3.12 MB) **First published:** 06/08/2025 **Last updated:** 28/04/2026
+- [română Opens in a new window](/ro/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_ro.docx) (ro) (DOCX - 1.56 MB) **First published:** 06/08/2025 **Last updated:** 28/04/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_sk.docx) (sk) (DOCX - 1.69 MB) **First published:** 06/08/2025 **Last updated:** 28/04/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_sl.docx) (sl) (DOCX - 1.49 MB) **First published:** 06/08/2025 **Last updated:** 28/04/2026
+- [suomi Opens in a new window](/fi/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_fi.docx) (fi) (DOCX - 1.15 MB) **First published:** 06/08/2025 **Last updated:** 28/04/2026
+- [svenska Opens in a new window](/sv/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_sv.docx) (sv) (DOCX - 1.59 MB) **First published:** 06/08/2025 **Last updated:** 28/04/2026
+- [Íslenska Opens in a new window](/is/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_is.docx) (is) (DOCX - 1.79 MB) **First published:** 06/08/2025 **Last updated:** 28/04/2026
+- [norsk Opens in a new window](/no/documents/product-information-tracked-changes/tecentriq-epar-product-information-tracked-changes_no.docx) (no) (DOCX - 1.83 MB) **First published:** 06/08/2025 **Last updated:** 28/04/2026
+
+Available translations: (24)
 
 ## More information on Tecentriq
 
@@ -1242,6 +767,6 @@ norsk (NO) (1.83 MB - DOCX)
 
 **This page was last updated on**
 
-21/07/2026
+08/12/2026
 
 ## Share this page

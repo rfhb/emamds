@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-11-04 15:15:00
+document_datetime: 2026-12-09 15:09:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/brukinsa.html
 document_name: brukinsa.html
 version: success
-processing_time: 0.2658712
-conversion_datetime: 2026-11-09 12:59:54.781814
+processing_time: 0.2200097
+conversion_datetime: 2026-12-12 08:33:13.124219
 docling_version:
-  docling-serve: 1.38.2
-  docling-jobkit: 3.9.1
-  docling: 2.149.0
-  docling-core: 2.106.0
-  docling-ibm-models: 4.0.4
-  docling-parse: 7.25.0
+  docling-serve: 1.42.0
+  docling-jobkit: 3.10.1
+  docling: 2.158.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Brukinsa
 
@@ -123,317 +123,87 @@ As for all medicines, data on the use of Brukinsa are continuously monitored. Su
 
 Brukinsa received a marketing authorisation valid throughout the EU on 22 November 2021.
 
-Brukinsa : EPAR - Medicine overview
+##### Brukinsa : EPAR - Medicine overview
 
-Reference Number: EMA/490387/2023
+**Reference number:**EMA/490387/2023
 
-English (EN) (150.83 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 15/05/2024
-
-[View](/en/documents/overview/brukinsa-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-965)
-
-български (BG) (177.08 KB - PDF)
+[English Opens in a new window](/en/documents/overview/brukinsa-epar-medicine-overview_en.pdf) (en) (PDF - 150.83 KB)
 
 **First published:** 15/12/2021 **Last updated:** 15/05/2024
 
-[View](/bg/documents/overview/brukinsa-epar-medicine-overview_bg.pdf)
-
-español (ES) (151.29 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 15/05/2024
-
-[View](/es/documents/overview/brukinsa-epar-medicine-overview_es.pdf)
-
-čeština (CS) (175.09 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 15/05/2024
-
-[View](/cs/documents/overview/brukinsa-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (149.91 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 15/05/2024
-
-[View](/da/documents/overview/brukinsa-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (153.26 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 15/05/2024
-
-[View](/de/documents/overview/brukinsa-epar-medicine-overview_de.pdf)
-
-eesti (ET) (146.79 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 15/05/2024
-
-[View](/et/documents/overview/brukinsa-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (177.79 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 15/05/2024
-
-[View](/el/documents/overview/brukinsa-epar-medicine-overview_el.pdf)
-
-français (FR) (152.61 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 15/05/2024
-
-[View](/fr/documents/overview/brukinsa-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (174.64 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 15/05/2024
-
-[View](/hr/documents/overview/brukinsa-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (149.75 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 15/05/2024
-
-[View](/it/documents/overview/brukinsa-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (182.18 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 15/05/2024
-
-[View](/lv/documents/overview/brukinsa-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (174.46 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 15/05/2024
-
-[View](/lt/documents/overview/brukinsa-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (175.79 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 15/05/2024
-
-[View](/hu/documents/overview/brukinsa-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (175.84 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 15/05/2024
-
-[View](/mt/documents/overview/brukinsa-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (150.06 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 15/05/2024
-
-[View](/nl/documents/overview/brukinsa-epar-medicine-overview_nl.pdf)
-
-polski (PL) (178.44 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 15/05/2024
-
-[View](/pl/documents/overview/brukinsa-epar-medicine-overview_pl.pdf)
-
-português (PT) (151.45 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 15/05/2024
-
-[View](/pt/documents/overview/brukinsa-epar-medicine-overview_pt.pdf)
-
-română (RO) (173.39 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 15/05/2024
-
-[View](/ro/documents/overview/brukinsa-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (174.58 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 15/05/2024
-
-[View](/sk/documents/overview/brukinsa-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (172.87 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 15/05/2024
-
-[View](/sl/documents/overview/brukinsa-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (148.53 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 15/05/2024
-
-[View](/fi/documents/overview/brukinsa-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (148.64 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 15/05/2024
-
-[View](/sv/documents/overview/brukinsa-epar-medicine-overview_sv.pdf)
-
-Brukinsa : EPAR - Risk management plan
-
-English (EN) (1.29 MB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/brukinsa-epar-medicine-overview_bg.pdf) (bg) (PDF - 177.08 KB) **First published:** 15/12/2021 **Last updated:** 15/05/2024
+- [español Opens in a new window](/es/documents/overview/brukinsa-epar-medicine-overview_es.pdf) (es) (PDF - 151.29 KB) **First published:** 15/12/2021 **Last updated:** 15/05/2024
+- [čeština Opens in a new window](/cs/documents/overview/brukinsa-epar-medicine-overview_cs.pdf) (cs) (PDF - 175.09 KB) **First published:** 15/12/2021 **Last updated:** 15/05/2024
+- [dansk Opens in a new window](/da/documents/overview/brukinsa-epar-medicine-overview_da.pdf) (da) (PDF - 149.91 KB) **First published:** 15/12/2021 **Last updated:** 15/05/2024
+- [Deutsch Opens in a new window](/de/documents/overview/brukinsa-epar-medicine-overview_de.pdf) (de) (PDF - 153.26 KB) **First published:** 15/12/2021 **Last updated:** 15/05/2024
+- [eesti Opens in a new window](/et/documents/overview/brukinsa-epar-medicine-overview_et.pdf) (et) (PDF - 146.79 KB) **First published:** 15/12/2021 **Last updated:** 15/05/2024
+- [ελληνικά Opens in a new window](/el/documents/overview/brukinsa-epar-medicine-overview_el.pdf) (el) (PDF - 177.79 KB) **First published:** 15/12/2021 **Last updated:** 15/05/2024
+- [français Opens in a new window](/fr/documents/overview/brukinsa-epar-medicine-overview_fr.pdf) (fr) (PDF - 152.61 KB) **First published:** 15/12/2021 **Last updated:** 15/05/2024
+- [hrvatski Opens in a new window](/hr/documents/overview/brukinsa-epar-medicine-overview_hr.pdf) (hr) (PDF - 174.64 KB) **First published:** 15/12/2021 **Last updated:** 15/05/2024
+- [italiano Opens in a new window](/it/documents/overview/brukinsa-epar-medicine-overview_it.pdf) (it) (PDF - 149.75 KB) **First published:** 15/12/2021 **Last updated:** 15/05/2024
+- [latviešu Opens in a new window](/lv/documents/overview/brukinsa-epar-medicine-overview_lv.pdf) (lv) (PDF - 182.18 KB) **First published:** 15/12/2021 **Last updated:** 15/05/2024
+- [lietuvių Opens in a new window](/lt/documents/overview/brukinsa-epar-medicine-overview_lt.pdf) (lt) (PDF - 174.46 KB) **First published:** 15/12/2021 **Last updated:** 15/05/2024
+- [magyar Opens in a new window](/hu/documents/overview/brukinsa-epar-medicine-overview_hu.pdf) (hu) (PDF - 175.79 KB) **First published:** 15/12/2021 **Last updated:** 15/05/2024
+- [Malti Opens in a new window](/mt/documents/overview/brukinsa-epar-medicine-overview_mt.pdf) (mt) (PDF - 175.84 KB) **First published:** 15/12/2021 **Last updated:** 15/05/2024
+- [Nederlands Opens in a new window](/nl/documents/overview/brukinsa-epar-medicine-overview_nl.pdf) (nl) (PDF - 150.06 KB) **First published:** 15/12/2021 **Last updated:** 15/05/2024
+- [polski Opens in a new window](/pl/documents/overview/brukinsa-epar-medicine-overview_pl.pdf) (pl) (PDF - 178.44 KB) **First published:** 15/12/2021 **Last updated:** 15/05/2024
+- [português Opens in a new window](/pt/documents/overview/brukinsa-epar-medicine-overview_pt.pdf) (pt) (PDF - 151.45 KB) **First published:** 15/12/2021 **Last updated:** 15/05/2024
+- [română Opens in a new window](/ro/documents/overview/brukinsa-epar-medicine-overview_ro.pdf) (ro) (PDF - 173.39 KB) **First published:** 15/12/2021 **Last updated:** 15/05/2024
+- [slovenčina Opens in a new window](/sk/documents/overview/brukinsa-epar-medicine-overview_sk.pdf) (sk) (PDF - 174.58 KB) **First published:** 15/12/2021 **Last updated:** 15/05/2024
+- [slovenščina Opens in a new window](/sl/documents/overview/brukinsa-epar-medicine-overview_sl.pdf) (sl) (PDF - 172.87 KB) **First published:** 15/12/2021 **Last updated:** 15/05/2024
+- [suomi Opens in a new window](/fi/documents/overview/brukinsa-epar-medicine-overview_fi.pdf) (fi) (PDF - 148.53 KB) **First published:** 15/12/2021 **Last updated:** 15/05/2024
+- [svenska Opens in a new window](/sv/documents/overview/brukinsa-epar-medicine-overview_sv.pdf) (sv) (PDF - 148.64 KB) **First published:** 15/12/2021 **Last updated:** 15/05/2024
+
+Available translations: (22)
+
+##### Brukinsa : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/brukinsa-epar-risk-management-plan_en.pdf) (en) (PDF - 1.29 MB)
 
 **First published:** 15/12/2021 **Last updated:** 02/10/2025
 
-[View](/en/documents/rmp/brukinsa-epar-risk-management-plan_en.pdf)
-
 ## Product information
 
-Brukinsa : EPAR - Product information
-
-English (EN) (1.1 MB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 04/11/2026
-
-[View](/en/documents/product-information/brukinsa-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-478)
-
-български (BG) (1.34 MB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 04/11/2026
-
-[View](/bg/documents/product-information/brukinsa-epar-product-information_bg.pdf)
-
-español (ES) (1.31 MB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 04/11/2026
-
-[View](/es/documents/product-information/brukinsa-epar-product-information_es.pdf)
-
-čeština (CS) (1.29 MB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 04/11/2026
-
-[View](/cs/documents/product-information/brukinsa-epar-product-information_cs.pdf)
-
-dansk (DA) (1.26 MB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 04/11/2026
-
-[View](/da/documents/product-information/brukinsa-epar-product-information_da.pdf)
-
-Deutsch (DE) (1.37 MB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 04/11/2026
-
-[View](/de/documents/product-information/brukinsa-epar-product-information_de.pdf)
-
-eesti (ET) (1.22 MB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 04/11/2026
-
-[View](/et/documents/product-information/brukinsa-epar-product-information_et.pdf)
-
-ελληνικά (EL) (2.07 MB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 04/11/2026
-
-[View](/el/documents/product-information/brukinsa-epar-product-information_el.pdf)
-
-français (FR) (1.53 MB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 04/11/2026
-
-[View](/fr/documents/product-information/brukinsa-epar-product-information_fr.pdf)
-
-hrvatski (HR) (1.24 MB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 04/11/2026
-
-[View](/hr/documents/product-information/brukinsa-epar-product-information_hr.pdf)
-
-italiano (IT) (1.22 MB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 04/11/2026
-
-[View](/it/documents/product-information/brukinsa-epar-product-information_it.pdf)
-
-latviešu (LV) (1.24 MB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 04/11/2026
-
-[View](/lv/documents/product-information/brukinsa-epar-product-information_lv.pdf)
-
-lietuvių (LT) (1.28 MB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 04/11/2026
-
-[View](/lt/documents/product-information/brukinsa-epar-product-information_lt.pdf)
-
-magyar (HU) (1.4 MB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 04/11/2026
-
-[View](/hu/documents/product-information/brukinsa-epar-product-information_hu.pdf)
-
-Malti (MT) (1.58 MB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 04/11/2026
-
-[View](/mt/documents/product-information/brukinsa-epar-product-information_mt.pdf)
-
-Nederlands (NL) (1.21 MB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 04/11/2026
-
-[View](/nl/documents/product-information/brukinsa-epar-product-information_nl.pdf)
-
-polski (PL) (1.31 MB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 04/11/2026
-
-[View](/pl/documents/product-information/brukinsa-epar-product-information_pl.pdf)
-
-português (PT) (1.27 MB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 04/11/2026
-
-[View](/pt/documents/product-information/brukinsa-epar-product-information_pt.pdf)
-
-română (RO) (1.27 MB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 04/11/2026
-
-[View](/ro/documents/product-information/brukinsa-epar-product-information_ro.pdf)
-
-slovenčina (SK) (1.31 MB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 04/11/2026
-
-[View](/sk/documents/product-information/brukinsa-epar-product-information_sk.pdf)
-
-slovenščina (SL) (1.28 MB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 04/11/2026
-
-[View](/sl/documents/product-information/brukinsa-epar-product-information_sl.pdf)
-
-suomi (FI) (1.28 MB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 04/11/2026
-
-[View](/fi/documents/product-information/brukinsa-epar-product-information_fi.pdf)
-
-svenska (SV) (1.18 MB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 04/11/2026
-
-[View](/sv/documents/product-information/brukinsa-epar-product-information_sv.pdf)
-
-Íslenska (IS) (1.24 MB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 04/11/2026
-
-[View](/is/documents/product-information/brukinsa-epar-product-information_is.pdf)
-
-norsk (NO) (1.24 MB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 04/11/2026
-
-[View](/no/documents/product-information/brukinsa-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:**T/0000372243
-
-22/10/2026
+##### Brukinsa : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/brukinsa-epar-product-information_en.pdf) (en) (PDF - 1 MB)
+
+**First published:** 15/12/2021 **Last updated:** 09/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/brukinsa-epar-product-information_bg.pdf) (bg) (PDF - 1.3 MB) **First published:** 15/12/2021 **Last updated:** 09/12/2026
+- [español Opens in a new window](/es/documents/product-information/brukinsa-epar-product-information_es.pdf) (es) (PDF - 1.25 MB) **First published:** 15/12/2021 **Last updated:** 09/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/brukinsa-epar-product-information_cs.pdf) (cs) (PDF - 1.22 MB) **First published:** 15/12/2021 **Last updated:** 09/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/brukinsa-epar-product-information_da.pdf) (da) (PDF - 1.21 MB) **First published:** 15/12/2021 **Last updated:** 09/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/brukinsa-epar-product-information_de.pdf) (de) (PDF - 1.26 MB) **First published:** 15/12/2021 **Last updated:** 09/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/brukinsa-epar-product-information_et.pdf) (et) (PDF - 1.25 MB) **First published:** 15/12/2021 **Last updated:** 09/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/brukinsa-epar-product-information_el.pdf) (el) (PDF - 1.65 MB) **First published:** 15/12/2021 **Last updated:** 09/12/2026
+- [français Opens in a new window](/fr/documents/product-information/brukinsa-epar-product-information_fr.pdf) (fr) (PDF - 1.45 MB) **First published:** 15/12/2021 **Last updated:** 09/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/brukinsa-epar-product-information_hr.pdf) (hr) (PDF - 1.23 MB) **First published:** 15/12/2021 **Last updated:** 09/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/brukinsa-epar-product-information_it.pdf) (it) (PDF - 1.22 MB) **First published:** 15/12/2021 **Last updated:** 09/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/brukinsa-epar-product-information_lv.pdf) (lv) (PDF - 1.18 MB) **First published:** 15/12/2021 **Last updated:** 09/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/brukinsa-epar-product-information_lt.pdf) (lt) (PDF - 1.27 MB) **First published:** 15/12/2021 **Last updated:** 09/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/brukinsa-epar-product-information_hu.pdf) (hu) (PDF - 1.34 MB) **First published:** 15/12/2021 **Last updated:** 09/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/brukinsa-epar-product-information_mt.pdf) (mt) (PDF - 1.5 MB) **First published:** 15/12/2021 **Last updated:** 09/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/brukinsa-epar-product-information_nl.pdf) (nl) (PDF - 1.22 MB) **First published:** 15/12/2021 **Last updated:** 09/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/brukinsa-epar-product-information_pl.pdf) (pl) (PDF - 1.3 MB) **First published:** 15/12/2021 **Last updated:** 09/12/2026
+- [português Opens in a new window](/pt/documents/product-information/brukinsa-epar-product-information_pt.pdf) (pt) (PDF - 1.21 MB) **First published:** 15/12/2021 **Last updated:** 09/12/2026
+- [română Opens in a new window](/ro/documents/product-information/brukinsa-epar-product-information_ro.pdf) (ro) (PDF - 1.28 MB) **First published:** 15/12/2021 **Last updated:** 09/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/brukinsa-epar-product-information_sk.pdf) (sk) (PDF - 1.29 MB) **First published:** 15/12/2021 **Last updated:** 09/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/brukinsa-epar-product-information_sl.pdf) (sl) (PDF - 1.2 MB) **First published:** 15/12/2021 **Last updated:** 09/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/brukinsa-epar-product-information_fi.pdf) (fi) (PDF - 1.22 MB) **First published:** 15/12/2021 **Last updated:** 09/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/brukinsa-epar-product-information_sv.pdf) (sv) (PDF - 1.32 MB) **First published:** 15/12/2021 **Last updated:** 09/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/brukinsa-epar-product-information_is.pdf) (is) (PDF - 1.17 MB) **First published:** 15/12/2021 **Last updated:** 09/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/brukinsa-epar-product-information_no.pdf) (no) (PDF - 1.18 MB) **First published:** 15/12/2021 **Last updated:** 09/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000393271
+
+08/12/2026
 
 icon globe
 
@@ -450,159 +220,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Brukinsa : EPAR - All authorised presentations
+##### Brukinsa : EPAR - All authorised presentations
 
-English (EN) (38.03 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 02/10/2025
-
-[View](/en/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-924)
-
-български (BG) (47.19 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_en.pdf) (en) (PDF - 38.03 KB)
 
 **First published:** 15/12/2021 **Last updated:** 02/10/2025
 
-[View](/bg/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (37.86 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 02/10/2025
-
-[View](/es/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (43.91 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 02/10/2025
-
-[View](/cs/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (37 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 02/10/2025
-
-[View](/da/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (38.19 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 02/10/2025
-
-[View](/de/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (38.62 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 02/10/2025
-
-[View](/et/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (53.89 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 02/10/2025
-
-[View](/el/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (37.98 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 02/10/2025
-
-[View](/fr/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (55.13 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 02/10/2025
-
-[View](/hr/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (37.24 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 02/10/2025
-
-[View](/it/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (54.92 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 02/10/2025
-
-[View](/lv/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (56.03 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 02/10/2025
-
-[View](/lt/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (45.52 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 02/10/2025
-
-[View](/hu/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (54.7 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 02/10/2025
-
-[View](/mt/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (35.56 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 02/10/2025
-
-[View](/nl/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (55.5 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 02/10/2025
-
-[View](/pl/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (37.99 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 02/10/2025
-
-[View](/pt/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (54.58 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 02/10/2025
-
-[View](/ro/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (54.24 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 02/10/2025
-
-[View](/sk/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (54.04 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 02/10/2025
-
-[View](/sl/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (35.54 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 02/10/2025
-
-[View](/fi/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (35.8 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 02/10/2025
-
-[View](/sv/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (35.64 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 02/10/2025
-
-[View](/is/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (36.52 KB - PDF)
-
-**First published:** 15/12/2021 **Last updated:** 02/10/2025
-
-[View](/no/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 47.19 KB) **First published:** 15/12/2021 **Last updated:** 02/10/2025
+- [español Opens in a new window](/es/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_es.pdf) (es) (PDF - 37.86 KB) **First published:** 15/12/2021 **Last updated:** 02/10/2025
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 43.91 KB) **First published:** 15/12/2021 **Last updated:** 02/10/2025
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_da.pdf) (da) (PDF - 37 KB) **First published:** 15/12/2021 **Last updated:** 02/10/2025
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_de.pdf) (de) (PDF - 38.19 KB) **First published:** 15/12/2021 **Last updated:** 02/10/2025
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_et.pdf) (et) (PDF - 38.62 KB) **First published:** 15/12/2021 **Last updated:** 02/10/2025
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_el.pdf) (el) (PDF - 53.89 KB) **First published:** 15/12/2021 **Last updated:** 02/10/2025
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 37.98 KB) **First published:** 15/12/2021 **Last updated:** 02/10/2025
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 55.13 KB) **First published:** 15/12/2021 **Last updated:** 02/10/2025
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_it.pdf) (it) (PDF - 37.24 KB) **First published:** 15/12/2021 **Last updated:** 02/10/2025
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 54.92 KB) **First published:** 15/12/2021 **Last updated:** 02/10/2025
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 56.03 KB) **First published:** 15/12/2021 **Last updated:** 02/10/2025
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 45.52 KB) **First published:** 15/12/2021 **Last updated:** 02/10/2025
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 54.7 KB) **First published:** 15/12/2021 **Last updated:** 02/10/2025
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 35.56 KB) **First published:** 15/12/2021 **Last updated:** 02/10/2025
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 55.5 KB) **First published:** 15/12/2021 **Last updated:** 02/10/2025
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 37.99 KB) **First published:** 15/12/2021 **Last updated:** 02/10/2025
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 54.58 KB) **First published:** 15/12/2021 **Last updated:** 02/10/2025
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 54.24 KB) **First published:** 15/12/2021 **Last updated:** 02/10/2025
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 54.04 KB) **First published:** 15/12/2021 **Last updated:** 02/10/2025
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 35.54 KB) **First published:** 15/12/2021 **Last updated:** 02/10/2025
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 35.8 KB) **First published:** 15/12/2021 **Last updated:** 02/10/2025
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_is.pdf) (is) (PDF - 35.64 KB) **First published:** 15/12/2021 **Last updated:** 02/10/2025
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/brukinsa-epar-all-authorised-presentations_no.pdf) (no) (PDF - 36.52 KB) **First published:** 15/12/2021 **Last updated:** 02/10/2025
+
+Available translations: (24)
 
 ## Product details
 
@@ -639,14 +290,14 @@ Brukinsa in combination with obinutuzumab is indicated for the treatment of adul
     - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
 - **Marketing authorisation holder**
     - BeOne Medicines Netherlands B. V. Evert Van de Beekstraat 1/104  
-1118 CL Schipol  
-Netherlands
+    1118 CL Schipol  
+    Netherlands
 - **Opinion adopted**
     - 22/07/2021
 - **Marketing authorisation issued**
     - 22/11/2021
 - **Revision**
-    - 17
+    - 18
 
 ## Assessment history
 
@@ -656,143 +307,135 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Brukinsa : EPAR - Procedural steps taken and scientific information after authorisation
+##### Brukinsa : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (170.26 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/brukinsa-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 179.51 KB)
 
-**First published:** 27/03/2025 **Last updated:** 04/11/2026
+**First published:** 27/03/2025 **Last updated:** 09/12/2026
 
-[View](/en/documents/procedural-steps-after/brukinsa-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Brukinsa : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Brukinsa : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (199.7 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/brukinsa-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 199.7 KB)
 
 **First published:** 06/01/2022 **Last updated:** 02/10/2025
 
-[View](/en/documents/procedural-steps-after/brukinsa-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### Brukinsa-PSUSA-00010960-202511 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Brukinsa-PSUSA-00010960-202511 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMADOC-1700519818-3490642
 
-Reference Number: EMADOC-1700519818-3490642
-
-English (EN) (178.06 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/brukinsa-psusa-00010960-202511-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 178.06 KB)
 
 **First published:** 07/10/2026
 
-[View](/en/documents/scientific-conclusion/brukinsa-psusa-00010960-202511-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Brukinsa-H-C-004978-X-0023 : EPAR - Assessment report - Variation
 
-Brukinsa-H-C-004978-X-0023 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/CHMP/130759/2025
+**Reference number:**EMA/CHMP/130759/2025
 
-English (EN) (399.4 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/brukinsa-h-c-004978-x-0023-epar-assessment-report-variation_en.pdf) (en) (PDF - 399.4 KB)
 
 **First published:** 07/10/2025
 
-[View](/en/documents/variation-report/brukinsa-h-c-004978-x-0023-epar-assessment-report-variation_en.pdf)
+##### Brukinsa-H-C-004978-II-0014 : EPAR - Assessment report - Variation
 
-Brukinsa-H-C-004978-II-0014 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/CHMP/510757/2023
+**Reference number:**EMA/CHMP/510757/2023
 
-English (EN) (7.44 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/brukinsa-h-c-004978-ii-0014-epar-assessment-report-variation_en.pdf) (en) (PDF - 7.44 MB)
 
 **First published:** 30/01/2024
 
-[View](/en/documents/variation-report/brukinsa-h-c-004978-ii-0014-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation positive summary of opinion on Brukinsa
 
-CHMP post-authorisation positive summary of opinion on Brukinsa
+Adopted
 
-Adopted Reference Number: EMA/CHMP/440550/2023
+**Reference number:**EMA/CHMP/440550/2023
 
-English (EN) (131.92 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-positive-summary-opinion-brukinsa_en.pdf) (en) (PDF - 131.92 KB)
 
 **First published:** 13/10/2023
 
-[View](/en/documents/smop/chmp-post-authorisation-positive-summary-opinion-brukinsa_en.pdf)
+##### Brukinsa-H-C-PSUSA-00010960-202205 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Brukinsa-H-C-PSUSA-00010960-202205 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/140012/2023
 
-Reference Number: EMA/140012/2023
-
-English (EN) (100.15 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/brukinsa-h-c-psusa-00010960-202205-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 100.15 KB)
 
 **First published:** 24/03/2023
 
-[View](/en/documents/scientific-conclusion/brukinsa-h-c-psusa-00010960-202205-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Brukinsa-H-C-004978-II-0002 : EPAR - Assessment report - Variation
 
-Brukinsa-H-C-004978-II-0002 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/CHMP/232661/2022
+**Reference number:**EMA/CHMP/232661/2022
 
-English (EN) (8.11 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/brukinsa-h-c-004978-ii-0002-epar-assessment-report-variation_en.pdf) (en) (PDF - 8.11 MB)
 
 **First published:** 13/02/2023
 
-[View](/en/documents/variation-report/brukinsa-h-c-004978-ii-0002-epar-assessment-report-variation_en.pdf)
+##### Brukinsa-H-C-004978-II-0003 : EPAR - Assessment report - Variation
 
-Brukinsa-H-C-004978-II-0003 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/CHMP/896488/2022
+**Reference number:**EMA/CHMP/896488/2022
 
-English (EN) (11.76 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/brukinsa-h-c-004978-ii-0003-epar-assessment-report-variation_en.pdf) (en) (PDF - 11.76 MB)
 
 **First published:** 16/12/2022
 
-[View](/en/documents/variation-report/brukinsa-h-c-004978-ii-0003-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Brukinsa (II-03)
 
-CHMP post-authorisation summary of positive opinion for Brukinsa (II-03)
+Adopted
 
-Adopted Reference Number: EMA/815806/2022
+**Reference number:**EMA/815806/2022
 
-English (EN) (128.03 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-brukinsa-ii-03_en.pdf) (en) (PDF - 128.03 KB)
 
 **First published:** 14/10/2022
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-brukinsa-ii-03_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Brukinsa (II-02)
 
-CHMP post-authorisation summary of positive opinion for Brukinsa (II-02)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/767634/2022
+**Reference number:**EMA/CHMP/767634/2022
 
-English (EN) (102.07 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-brukinsa-ii-02_en.pdf) (en) (PDF - 102.07 KB)
 
 **First published:** 16/09/2022
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-brukinsa-ii-02_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Brukinsa : Orphan designation withdrawal assessment report (initial authorisation)
+##### Brukinsa : Orphan designation withdrawal assessment report (initial authorisation)
 
-Adopted Reference Number: EMA/OD/0000058248
+Adopted
 
-English (EN) (361.65 KB - PDF)
+**Reference number:**EMA/OD/0000058248
 
-**First published:** 15/12/2021
-
-[View](/en/documents/orphan-maintenance-report/brukinsa-orphan-designation-withdrawal-assessment-report-initial-authorisation_en.pdf)
-
-Brukinsa : EPAR - Public assessment report
-
-Adopted Reference Number: EMA/627600/2021
-
-English (EN) (7.43 MB - PDF)
+[English Opens in a new window](/en/documents/orphan-maintenance-report/brukinsa-orphan-designation-withdrawal-assessment-report-initial-authorisation_en.pdf) (en) (PDF - 361.65 KB)
 
 **First published:** 15/12/2021
 
-[View](/en/documents/assessment-report/brukinsa-epar-public-assessment-report_en.pdf)
+##### Brukinsa : EPAR - Public assessment report
 
-CHMP summary of positive opinion for Brukinsa
+Adopted
 
-Adopted Reference Number: EMA/CHMP/352390/2021
+**Reference number:**EMA/627600/2021
 
-English (EN) (146.65 KB - PDF)
+[English Opens in a new window](/en/documents/assessment-report/brukinsa-epar-public-assessment-report_en.pdf) (en) (PDF - 7.43 MB)
+
+**First published:** 15/12/2021
+
+##### CHMP summary of positive opinion for Brukinsa
+
+Adopted
+
+**Reference number:**EMA/CHMP/352390/2021
+
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-brukinsa_en.pdf) (en) (PDF - 146.65 KB)
 
 **First published:** 17/09/2021
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-brukinsa_en.pdf)
 
 ## News on Brukinsa
 
@@ -816,159 +459,40 @@ English (EN) (146.65 KB - PDF)
 
 The approved product information for this medicine is available below showing the changes since the previous procedure affecting the product information. The same document without tracked changes is above under 'Product information'.
 
-Brukinsa : EPAR - Product information - tracked changes
-
-English (EN) (531.1 KB - DOCX)
-
-**First published:** 08/05/2025 **Last updated:** 07/10/2026
-
-[View](/en/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_en.docx)
-
-[Other languages (24)](#file-language-dropdown-60)
-
-български (BG) (2.51 MB - DOCX)
-
-**First published:** 08/05/2025 **Last updated:** 07/10/2026
-
-[View](/bg/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_bg.docx)
-
-español (ES) (1.96 MB - DOCX)
-
-**First published:** 08/05/2025 **Last updated:** 07/10/2026
-
-[View](/es/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_es.docx)
-
-čeština (CS) (2.26 MB - DOCX)
-
-**First published:** 08/05/2025 **Last updated:** 07/10/2026
-
-[View](/cs/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_cs.docx)
-
-dansk (DA) (1.69 MB - DOCX)
-
-**First published:** 08/05/2025 **Last updated:** 07/10/2026
-
-[View](/da/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_da.docx)
-
-Deutsch (DE) (1.63 MB - DOCX)
-
-**First published:** 08/05/2025 **Last updated:** 07/10/2026
-
-[View](/de/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_de.docx)
-
-eesti (ET) (1.97 MB - DOCX)
-
-**First published:** 08/05/2025 **Last updated:** 07/10/2026
-
-[View](/et/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_et.docx)
-
-ελληνικά (EL) (3.12 MB - DOCX)
-
-**First published:** 08/05/2025 **Last updated:** 07/10/2026
-
-[View](/el/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_el.docx)
-
-français (FR) (2.17 MB - DOCX)
-
-**First published:** 08/05/2025 **Last updated:** 07/10/2026
-
-[View](/fr/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_fr.docx)
-
-hrvatski (HR) (1.42 MB - DOCX)
-
-**First published:** 08/05/2025 **Last updated:** 07/10/2026
-
-[View](/hr/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_hr.docx)
-
-italiano (IT) (1.87 MB - DOCX)
-
-**First published:** 08/05/2025 **Last updated:** 07/10/2026
-
-[View](/it/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_it.docx)
-
-latviešu (LV) (2.02 MB - DOCX)
-
-**First published:** 08/05/2025 **Last updated:** 07/10/2026
-
-[View](/lv/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_lv.docx)
-
-lietuvių (LT) (1.11 MB - DOCX)
-
-**First published:** 08/05/2025 **Last updated:** 07/10/2026
-
-[View](/lt/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_lt.docx)
-
-magyar (HU) (2.26 MB - DOCX)
-
-**First published:** 08/05/2025 **Last updated:** 07/10/2026
-
-[View](/hu/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_hu.docx)
-
-Malti (MT) (2.45 MB - DOCX)
-
-**First published:** 08/05/2025 **Last updated:** 07/10/2026
-
-[View](/mt/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_mt.docx)
-
-Nederlands (NL) (2.03 MB - DOCX)
-
-**First published:** 08/05/2025 **Last updated:** 07/10/2026
-
-[View](/nl/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_nl.docx)
-
-polski (PL) (1.46 MB - DOCX)
-
-**First published:** 08/05/2025 **Last updated:** 07/10/2026
-
-[View](/pl/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_pl.docx)
-
-português (PT) (1.41 MB - DOCX)
-
-**First published:** 08/05/2025 **Last updated:** 07/10/2026
-
-[View](/pt/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_pt.docx)
-
-română (RO) (1.96 MB - DOCX)
-
-**First published:** 08/05/2025 **Last updated:** 07/10/2026
-
-[View](/ro/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_ro.docx)
-
-slovenčina (SK) (2.14 MB - DOCX)
-
-**First published:** 08/05/2025 **Last updated:** 07/10/2026
-
-[View](/sk/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_sk.docx)
-
-slovenščina (SL) (2.01 MB - DOCX)
-
-**First published:** 08/05/2025 **Last updated:** 07/10/2026
-
-[View](/sl/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_sl.docx)
-
-suomi (FI) (1.96 MB - DOCX)
-
-**First published:** 08/05/2025 **Last updated:** 07/10/2026
-
-[View](/fi/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_fi.docx)
-
-svenska (SV) (1.9 MB - DOCX)
-
-**First published:** 08/05/2025 **Last updated:** 07/10/2026
-
-[View](/sv/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_sv.docx)
-
-Íslenska (IS) (1.81 MB - DOCX)
-
-**First published:** 08/05/2025 **Last updated:** 07/10/2026
-
-[View](/is/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_is.docx)
-
-norsk (NO) (1.92 MB - DOCX)
-
-**First published:** 08/05/2025 **Last updated:** 07/10/2026
-
-[View](/no/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_no.docx)
+##### Brukinsa : EPAR - Product information - tracked changes
+
+[English Opens in a new window](/en/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_en.docx) (en) (DOCX - 545.19 KB)
+
+**First published:** 08/05/2025 **Last updated:** 09/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_bg.docx) (bg) (DOCX - 2.52 MB) **First published:** 08/05/2025 **Last updated:** 09/12/2026
+- [español Opens in a new window](/es/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_es.docx) (es) (DOCX - 1.97 MB) **First published:** 08/05/2025 **Last updated:** 09/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_cs.docx) (cs) (DOCX - 2.28 MB) **First published:** 08/05/2025 **Last updated:** 09/12/2026
+- [dansk Opens in a new window](/da/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_da.docx) (da) (DOCX - 1.7 MB) **First published:** 08/05/2025 **Last updated:** 09/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_de.docx) (de) (DOCX - 1.65 MB) **First published:** 08/05/2025 **Last updated:** 09/12/2026
+- [eesti Opens in a new window](/et/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_et.docx) (et) (DOCX - 1.99 MB) **First published:** 08/05/2025 **Last updated:** 09/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_el.docx) (el) (DOCX - 3.14 MB) **First published:** 08/05/2025 **Last updated:** 09/12/2026
+- [français Opens in a new window](/fr/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_fr.docx) (fr) (DOCX - 2.18 MB) **First published:** 08/05/2025 **Last updated:** 09/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_hr.docx) (hr) (DOCX - 1.43 MB) **First published:** 08/05/2025 **Last updated:** 09/12/2026
+- [italiano Opens in a new window](/it/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_it.docx) (it) (DOCX - 1.88 MB) **First published:** 08/05/2025 **Last updated:** 09/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_lv.docx) (lv) (DOCX - 2.03 MB) **First published:** 08/05/2025 **Last updated:** 09/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_lt.docx) (lt) (DOCX - 1.12 MB) **First published:** 08/05/2025 **Last updated:** 09/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_hu.docx) (hu) (DOCX - 2.27 MB) **First published:** 08/05/2025 **Last updated:** 09/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_mt.docx) (mt) (DOCX - 2.46 MB) **First published:** 08/05/2025 **Last updated:** 09/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_nl.docx) (nl) (DOCX - 2.04 MB) **First published:** 08/05/2025 **Last updated:** 09/12/2026
+- [polski Opens in a new window](/pl/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_pl.docx) (pl) (DOCX - 1.44 MB) **First published:** 08/05/2025 **Last updated:** 09/12/2026
+- [português Opens in a new window](/pt/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_pt.docx) (pt) (DOCX - 1.43 MB) **First published:** 08/05/2025 **Last updated:** 09/12/2026
+- [română Opens in a new window](/ro/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_ro.docx) (ro) (DOCX - 1.98 MB) **First published:** 08/05/2025 **Last updated:** 09/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_sk.docx) (sk) (DOCX - 2.15 MB) **First published:** 08/05/2025 **Last updated:** 09/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_sl.docx) (sl) (DOCX - 2.02 MB) **First published:** 08/05/2025 **Last updated:** 09/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_fi.docx) (fi) (DOCX - 1.99 MB) **First published:** 08/05/2025 **Last updated:** 09/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_sv.docx) (sv) (DOCX - 1.92 MB) **First published:** 08/05/2025 **Last updated:** 09/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_is.docx) (is) (DOCX - 1.78 MB) **First published:** 08/05/2025 **Last updated:** 09/12/2026
+- [norsk Opens in a new window](/no/documents/product-information-tracked-changes/brukinsa-epar-product-information-tracked-changes_no.docx) (no) (DOCX - 1.93 MB) **First published:** 08/05/2025 **Last updated:** 09/12/2026
+
+Available translations: (24)
 
 ## More information on Brukinsa
 
@@ -982,6 +506,6 @@ This product is no longer an orphan medicine. It was originally [designated an o
 
 **This page was last updated on**
 
-04/11/2026
+09/12/2026
 
 ## Share this page

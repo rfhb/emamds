@@ -1,18 +1,18 @@
 ---
-document_datetime: 2026-11-26 11:16:00
+document_datetime: 2026-12-09 15:54:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/steqeyma.html
 document_name: steqeyma.html
 version: success
-processing_time: 0.1468638
-conversion_datetime: 2026-12-08 00:05:09.514187
+processing_time: 0.5367699
+conversion_datetime: 2026-12-12 08:36:03.694092
 docling_version:
-  docling-serve: 1.41.0
-  docling-jobkit: 3.10.0
-  docling: 2.156.0
+  docling-serve: 1.42.0
+  docling-jobkit: 3.10.1
+  docling: 2.158.0
   docling-core: 2.110.0
   docling-ibm-models: 4.0.5
-  docling-parse: 7.28.0
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
   platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
@@ -155,42 +155,42 @@ Available translations: (22)
 
 ##### Steqeyma : EPAR - Product information
 
-[English Opens in a new window](/en/documents/product-information/steqeyma-epar-product-information_en.pdf) (en) (PDF - 4.4 MB)
+[English Opens in a new window](/en/documents/product-information/steqeyma-epar-product-information_en.pdf) (en) (PDF - 2.85 MB)
 
-**First published:** 11/09/2024 **Last updated:** 26/11/2026
-
-Available translations: (24)
-
-- [български Opens in a new window](/bg/documents/product-information/steqeyma-epar-product-information_bg.pdf) (bg) (PDF - 4.53 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
-- [español Opens in a new window](/es/documents/product-information/steqeyma-epar-product-information_es.pdf) (es) (PDF - 4.34 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
-- [čeština Opens in a new window](/cs/documents/product-information/steqeyma-epar-product-information_cs.pdf) (cs) (PDF - 4.61 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
-- [dansk Opens in a new window](/da/documents/product-information/steqeyma-epar-product-information_da.pdf) (da) (PDF - 4.24 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
-- [Deutsch Opens in a new window](/de/documents/product-information/steqeyma-epar-product-information_de.pdf) (de) (PDF - 4.3 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
-- [eesti Opens in a new window](/et/documents/product-information/steqeyma-epar-product-information_et.pdf) (et) (PDF - 4.22 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
-- [ελληνικά Opens in a new window](/el/documents/product-information/steqeyma-epar-product-information_el.pdf) (el) (PDF - 4.54 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
-- [français Opens in a new window](/fr/documents/product-information/steqeyma-epar-product-information_fr.pdf) (fr) (PDF - 3.79 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
-- [hrvatski Opens in a new window](/hr/documents/product-information/steqeyma-epar-product-information_hr.pdf) (hr) (PDF - 4.57 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
-- [italiano Opens in a new window](/it/documents/product-information/steqeyma-epar-product-information_it.pdf) (it) (PDF - 4.34 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
-- [latviešu Opens in a new window](/lv/documents/product-information/steqeyma-epar-product-information_lv.pdf) (lv) (PDF - 4.3 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
-- [lietuvių Opens in a new window](/lt/documents/product-information/steqeyma-epar-product-information_lt.pdf) (lt) (PDF - 4.39 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
-- [magyar Opens in a new window](/hu/documents/product-information/steqeyma-epar-product-information_hu.pdf) (hu) (PDF - 4.6 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
-- [Malti Opens in a new window](/mt/documents/product-information/steqeyma-epar-product-information_mt.pdf) (mt) (PDF - 4.57 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
-- [Nederlands Opens in a new window](/nl/documents/product-information/steqeyma-epar-product-information_nl.pdf) (nl) (PDF - 4.4 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
-- [polski Opens in a new window](/pl/documents/product-information/steqeyma-epar-product-information_pl.pdf) (pl) (PDF - 4.49 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
-- [português Opens in a new window](/pt/documents/product-information/steqeyma-epar-product-information_pt.pdf) (pt) (PDF - 4.2 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
-- [română Opens in a new window](/ro/documents/product-information/steqeyma-epar-product-information_ro.pdf) (ro) (PDF - 4.46 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
-- [slovenčina Opens in a new window](/sk/documents/product-information/steqeyma-epar-product-information_sk.pdf) (sk) (PDF - 4.5 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
-- [slovenščina Opens in a new window](/sl/documents/product-information/steqeyma-epar-product-information_sl.pdf) (sl) (PDF - 4.44 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
-- [suomi Opens in a new window](/fi/documents/product-information/steqeyma-epar-product-information_fi.pdf) (fi) (PDF - 4.41 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
-- [svenska Opens in a new window](/sv/documents/product-information/steqeyma-epar-product-information_sv.pdf) (sv) (PDF - 4.28 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
-- [Íslenska Opens in a new window](/is/documents/product-information/steqeyma-epar-product-information_is.pdf) (is) (PDF - 4.5 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
-- [norsk Opens in a new window](/no/documents/product-information/steqeyma-epar-product-information_no.pdf) (no) (PDF - 4.26 MB) **First published:** 11/09/2024 **Last updated:** 26/11/2026
+**First published:** 11/09/2024 **Last updated:** 09/12/2026
 
 Available translations: (24)
 
-**Latest procedure affecting product information:**VR/0000377027
+- [български Opens in a new window](/bg/documents/product-information/steqeyma-epar-product-information_bg.pdf) (bg) (PDF - 2.91 MB) **First published:** 11/09/2024 **Last updated:** 09/12/2026
+- [español Opens in a new window](/es/documents/product-information/steqeyma-epar-product-information_es.pdf) (es) (PDF - 2.74 MB) **First published:** 11/09/2024 **Last updated:** 09/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/steqeyma-epar-product-information_cs.pdf) (cs) (PDF - 3.11 MB) **First published:** 11/09/2024 **Last updated:** 09/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/steqeyma-epar-product-information_da.pdf) (da) (PDF - 2.71 MB) **First published:** 11/09/2024 **Last updated:** 09/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/steqeyma-epar-product-information_de.pdf) (de) (PDF - 4.27 MB) **First published:** 11/09/2024 **Last updated:** 09/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/steqeyma-epar-product-information_et.pdf) (et) (PDF - 2.73 MB) **First published:** 11/09/2024 **Last updated:** 09/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/steqeyma-epar-product-information_el.pdf) (el) (PDF - 3.03 MB) **First published:** 11/09/2024 **Last updated:** 09/12/2026
+- [français Opens in a new window](/fr/documents/product-information/steqeyma-epar-product-information_fr.pdf) (fr) (PDF - 2.93 MB) **First published:** 11/09/2024 **Last updated:** 09/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/steqeyma-epar-product-information_hr.pdf) (hr) (PDF - 3.02 MB) **First published:** 11/09/2024 **Last updated:** 09/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/steqeyma-epar-product-information_it.pdf) (it) (PDF - 2.8 MB) **First published:** 11/09/2024 **Last updated:** 09/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/steqeyma-epar-product-information_lv.pdf) (lv) (PDF - 2.8 MB) **First published:** 11/09/2024 **Last updated:** 09/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/steqeyma-epar-product-information_lt.pdf) (lt) (PDF - 2.93 MB) **First published:** 11/09/2024 **Last updated:** 09/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/steqeyma-epar-product-information_hu.pdf) (hu) (PDF - 3.08 MB) **First published:** 11/09/2024 **Last updated:** 09/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/steqeyma-epar-product-information_mt.pdf) (mt) (PDF - 3.08 MB) **First published:** 11/09/2024 **Last updated:** 09/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/steqeyma-epar-product-information_nl.pdf) (nl) (PDF - 3.2 MB) **First published:** 11/09/2024 **Last updated:** 09/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/steqeyma-epar-product-information_pl.pdf) (pl) (PDF - 4.5 MB) **First published:** 11/09/2024 **Last updated:** 09/12/2026
+- [português Opens in a new window](/pt/documents/product-information/steqeyma-epar-product-information_pt.pdf) (pt) (PDF - 2.76 MB) **First published:** 11/09/2024 **Last updated:** 09/12/2026
+- [română Opens in a new window](/ro/documents/product-information/steqeyma-epar-product-information_ro.pdf) (ro) (PDF - 3.03 MB) **First published:** 11/09/2024 **Last updated:** 09/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/steqeyma-epar-product-information_sk.pdf) (sk) (PDF - 2.9 MB) **First published:** 11/09/2024 **Last updated:** 09/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/steqeyma-epar-product-information_sl.pdf) (sl) (PDF - 2.88 MB) **First published:** 11/09/2024 **Last updated:** 09/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/steqeyma-epar-product-information_fi.pdf) (fi) (PDF - 3.03 MB) **First published:** 11/09/2024 **Last updated:** 09/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/steqeyma-epar-product-information_sv.pdf) (sv) (PDF - 2.78 MB) **First published:** 11/09/2024 **Last updated:** 09/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/steqeyma-epar-product-information_is.pdf) (is) (PDF - 3.23 MB) **First published:** 11/09/2024 **Last updated:** 09/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/steqeyma-epar-product-information_no.pdf) (no) (PDF - 2.71 MB) **First published:** 11/09/2024 **Last updated:** 09/12/2026
 
-19/11/2026
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000387777
+
+08/12/2026
 
 icon globe
 
@@ -263,26 +263,33 @@ Immunosuppressants
 
 ### Therapeutic indication
 
-Plaque psoriasis  
-Steqeyma is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A).
+Plaque psoriasis
 
-Paediatric plaque psoriasis  
-Steqeyma is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies.
+- Steqeyma is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A).
 
-Psoriatic arthritis (PsA)  
-Steqeyma alone or in combination with MTX, is indicated for the treatment of active psoriatic arthritis in adult patients when the response to previous non-biological disease-modifying anti-rheumatic drug (DMARD) therapy has been inadequate.
+Paediatric plaque psoriasis
 
-Adult Crohn's Disease  
-Steqeyma is indicated for the treatment of adult patients with moderately to severely active Crohn's disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist.
+- Steqeyma is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies.
 
-Paediatric Crohn's Disease  
-Steqeyma is indicated for the treatment of moderately to severely active Crohn's disease in paediatric patients from the age of 2 years and older, who have had an inadequate response to, or were intolerant to either conventional or biologic therapy.
+Psoriatic arthritis (PsA)
 
-Adult ulcerative colitis  
-Steqeyma is indicated for the treatment of adult patients with moderately to severely active ulcerative colitis who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a biologic.
+- Steqeyma alone or in combination with MTX, is indicated for the treatment of active psoriatic arthritis in adult patients when the response to previous non-biological disease-modifying anti-rheumatic drug (DMARD) therapy has been inadequate.
 
-Paediatric ulcerative colitis  
-Steqeyma is indicated for the treatment of moderately to severely active ulcerative colitis in paediatric patients from the age of 2 years and older, who have had an inadequate response to, or were intolerant to either conventional therapy or a biologic.
+Adult Crohn's Disease
+
+- Steqeyma is indicated for the treatment of adult patients with moderately to severely active Crohn's disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist.
+
+Paediatric Crohn's Disease
+
+- Steqeyma is indicated for the treatment of moderately to severely active Crohn's disease in paediatric patients from the age of 2 years and older, who have had an inadequate response to, or were intolerant to either conventional or biologic therapy.
+
+Adult ulcerative colitis
+
+- Steqeyma is indicated for the treatment of adult patients with moderately to severely active ulcerative colitis who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a biologic.
+
+Paediatric ulcerative colitis
+
+- Steqeyma is indicated for the treatment of moderately to severely active ulcerative colitis in paediatric patients from the age of 2 years and older, who have had an inadequate response to, or were intolerant to either conventional therapy or a biologic.
 
 ## Authorisation details
 
@@ -301,7 +308,7 @@ Steqeyma is indicated for the treatment of moderately to severely active ulcerat
 - **Marketing authorisation issued**
     - 22/08/2024
 - **Revision**
-    - 11
+    - 12
 
 ## Assessment history
 
@@ -313,9 +320,9 @@ Collapse section
 
 ##### Steqeyma : EPAR - Procedural steps taken and scientific information after authorisation
 
-[English Opens in a new window](/en/documents/procedural-steps-after/steqeyma-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 222.55 KB)
+[English Opens in a new window](/en/documents/procedural-steps-after/steqeyma-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 227.46 KB)
 
-**First published:** 12/06/2025 **Last updated:** 26/11/2026
+**First published:** 12/06/2025 **Last updated:** 09/12/2026
 
 ##### Steqeyma : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
@@ -353,6 +360,6 @@ Adopted
 
 **This page was last updated on**
 
-26/11/2026
+09/12/2026
 
 ## Share this page

@@ -1,32 +1,32 @@
 ---
-document_datetime: 2025-12-29 13:01:32
+document_datetime: 2026-12-09 11:23:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/oxervate.html
 document_name: oxervate.html
 version: success
-processing_time: 0.1073099
-conversion_datetime: 2025-12-31 03:26:50.774758
+processing_time: 0.1600881
+conversion_datetime: 2026-12-12 08:35:17.197116
 docling_version:
-  docling-serve: 1.9.0
-  docling-jobkit: 1.8.0
-  docling: 2.66.0
-  docling-core: 2.57.0
-  docling-ibm-models: 3.10.3
-  docling-parse: 4.7.2
+  docling-serve: 1.42.0
+  docling-jobkit: 3.10.1
+  docling: 2.158.0
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.5
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
 ---
 # Oxervate
 
 [RSS](/en/individual-human-medicine.xml/66090)
 
-##### Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
-cenegermin Medicine Human Authorised
+cenegermin
 
-On Monday, 12 January 2026, between 07:00 and 10:00 CET (Amsterdam time), this website will be unavailable due to scheduled maintenance.
+MedicineHumanAuthorised
 
 Page contents
 
@@ -39,7 +39,6 @@ Page contents
 - [Assessment history](#assessment-history)
 - [News on Oxervate](#news-on)
 - [More information on Oxervate](#related-medicines)
-- [Topics](#topics)
 
 - Application under evaluation
 - CHMP opinion
@@ -55,7 +54,7 @@ Expand section
 
 Collapse section
 
-## What is Oxervate and what is it used for?
+### What is Oxervate and what is it used for?
 
 Oxervate is a medicine used to treat neurotrophic keratitis, an eye condition in which damage to the trigeminal nerve supplying the surface of the eye causes loss of sensation and defects that do not heal naturally.
 
@@ -65,7 +64,7 @@ Because the number of patients with neurotrophic keratitis is low, the disease i
 
 Oxervate contains the active substance cenegermin.
 
-## How is Oxervate used?
+### How is Oxervate used?
 
 Oxervate is available as eye drops. The recommended dose is 1 drop in the affected eye every 2 hours, 6 times per day. Treatment should continue for 8 weeks.
 
@@ -73,627 +72,120 @@ Oxervate can only be obtained with a prescription and treatment should be starte
 
 For further information, see the package leaflet.
 
-## How does Oxervate work?
+### How does Oxervate work?
 
 Patients with neurotrophic keratitis have lower than normal levels of substances including growth factors that are normally supplied by the trigeminal nerve and which play an important role in the growth and survival of the cells of the eye's surface. The active substance in Oxervate, cenegermin, is a copy of a human growth factor called nerve growth factor. When given as eye drops to patients with neurotrophic keratitis, cenegermin helps restore some of the normal healing processes in the eye and repair damage to the eye's surface associated with the condition.
 
-## What benefits of Oxervate have been shown in studies?
+### What benefits of Oxervate have been shown in studies?
 
 Oxervate has been shown to help heal damage to the eye's surface in 2 main studies involving a total of 204 adults with moderate or severe neurotrophic keratitis. In the first study, 74% (37 out of 50) of patients treated with Oxervate for 8 weeks achieved complete healing of the eye's surface compared with 43% (22 out of 51) of patients treated with a dummy treatment containing the same eye drop formula but no active substance. In the second study, figures were 70% (16 out of 23) with Oxervate and 29% (7 out of 24) with the dummy treatment.
 
-## What are the risks associated with Oxervate?
+### What are the risks associated with Oxervate?
 
 The most common side effects with Oxervate (which may affect more than 1 in 100 people) are eye pain and inflammation, increased lacrimation (watery eyes), pain in the eyelid and sensation of a foreign body in the eye.
 
 For the full list of all side effects and restrictions with Oxervate, see the package leaflet.
 
-## Why is Oxervate approved?
+### Why is Oxervate approved?
 
 Oxervate has been shown to increase by around 30-40% the number of patients who achieve complete healing of the eye's surface when compared with eye drops containing no active substance. Side effects with Oxervate are mainly related to the eye, are mild or moderate in severity and resolve over time.
 
 The European Medicines Agency therefore decided that Oxervate's benefits are greater than its risks and recommended that it be approved for use in the EU.
 
-## What measures are being taken to ensure the safe and effective use of Oxervate?
+### What measures are being taken to ensure the safe and effective use of Oxervate?
 
 Recommendations and precautions to be followed by healthcare professionals and patients for the safe and effective use of Oxervate have been included in the summary of product characteristics and the package leaflet.
 
-## Other information
+### Other information
 
 The European Commission granted a marketing authorisation valid throughout the European Union for Oxervate on 06 July 2017. For more information about treatment with Oxervate, read the package leaflet (also part of the EPAR) or contact your doctor or pharmacist.
 
-Oxervate : EPAR - Summary for the public
-
-English (EN) (75.24 KB - PDF)
-
-**First published:** 25/07/2017
-
-**Last updated:** 25/07/2017
-
-[View](/en/documents/overview/oxervate-epar-summary-public_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-203)
-
-български (BG) (99.79 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/bg/documents/overview/oxervate-epar-summary-public_bg.pdf)
-
-español (ES) (74.52 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/es/documents/overview/oxervate-epar-summary-public_es.pdf)
-
-čeština (CS) (99.27 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/cs/documents/overview/oxervate-epar-summary-public_cs.pdf)
-
-dansk (DA) (74.03 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/da/documents/overview/oxervate-epar-summary-public_da.pdf)
-
-Deutsch (DE) (75.14 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/de/documents/overview/oxervate-epar-summary-public_de.pdf)
-
-eesti keel (ET) (72.38 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/et/documents/overview/oxervate-epar-summary-public_et.pdf)
-
-ελληνικά (EL) (100.73 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/el/documents/overview/oxervate-epar-summary-public_el.pdf)
-
-français (FR) (74.96 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/fr/documents/overview/oxervate-epar-summary-public_fr.pdf)
-
-hrvatski (HR) (93.13 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/hr/documents/overview/oxervate-epar-summary-public_hr.pdf)
-
-italiano (IT) (73.88 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/it/documents/overview/oxervate-epar-summary-public_it.pdf)
-
-latviešu valoda (LV) (95.52 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/lv/documents/overview/oxervate-epar-summary-public_lv.pdf)
-
-lietuvių kalba (LT) (97.21 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/lt/documents/overview/oxervate-epar-summary-public_lt.pdf)
-
-magyar (HU) (94.54 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/hu/documents/overview/oxervate-epar-summary-public_hu.pdf)
-
-Malti (MT) (140.66 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/mt/documents/overview/oxervate-epar-summary-public_mt.pdf)
-
-Nederlands (NL) (74.28 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/nl/documents/overview/oxervate-epar-summary-public_nl.pdf)
-
-polski (PL) (100.05 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/pl/documents/overview/oxervate-epar-summary-public_pl.pdf)
-
-português (PT) (74.47 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/pt/documents/overview/oxervate-epar-summary-public_pt.pdf)
-
-română (RO) (96.09 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/ro/documents/overview/oxervate-epar-summary-public_ro.pdf)
-
-slovenčina (SK) (96.88 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/sk/documents/overview/oxervate-epar-summary-public_sk.pdf)
-
-slovenščina (SL) (91.88 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/sl/documents/overview/oxervate-epar-summary-public_sl.pdf)
-
-Suomi (FI) (72.73 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/fi/documents/overview/oxervate-epar-summary-public_fi.pdf)
-
-svenska (SV) (73.05 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/sv/documents/overview/oxervate-epar-summary-public_sv.pdf)
-
-Oxervate : EPAR - Risk management plan summary
-
-English (EN) (107.79 KB - PDF)
+##### Oxervate : EPAR - Summary for the public
+
+[English Opens in a new window](/en/documents/overview/oxervate-epar-summary-public_en.pdf) (en) (PDF - 75.24 KB)
+
+**First published:** 25/07/2017 **Last updated:** 25/07/2017
+
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/oxervate-epar-summary-public_bg.pdf) (bg) (PDF - 99.79 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [español Opens in a new window](/es/documents/overview/oxervate-epar-summary-public_es.pdf) (es) (PDF - 74.52 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [čeština Opens in a new window](/cs/documents/overview/oxervate-epar-summary-public_cs.pdf) (cs) (PDF - 99.27 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [dansk Opens in a new window](/da/documents/overview/oxervate-epar-summary-public_da.pdf) (da) (PDF - 74.03 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [Deutsch Opens in a new window](/de/documents/overview/oxervate-epar-summary-public_de.pdf) (de) (PDF - 75.14 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [eesti Opens in a new window](/et/documents/overview/oxervate-epar-summary-public_et.pdf) (et) (PDF - 72.38 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [ελληνικά Opens in a new window](/el/documents/overview/oxervate-epar-summary-public_el.pdf) (el) (PDF - 100.73 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [français Opens in a new window](/fr/documents/overview/oxervate-epar-summary-public_fr.pdf) (fr) (PDF - 74.96 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [hrvatski Opens in a new window](/hr/documents/overview/oxervate-epar-summary-public_hr.pdf) (hr) (PDF - 93.13 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [italiano Opens in a new window](/it/documents/overview/oxervate-epar-summary-public_it.pdf) (it) (PDF - 73.88 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [latviešu Opens in a new window](/lv/documents/overview/oxervate-epar-summary-public_lv.pdf) (lv) (PDF - 95.52 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [lietuvių Opens in a new window](/lt/documents/overview/oxervate-epar-summary-public_lt.pdf) (lt) (PDF - 97.21 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [magyar Opens in a new window](/hu/documents/overview/oxervate-epar-summary-public_hu.pdf) (hu) (PDF - 94.54 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [Malti Opens in a new window](/mt/documents/overview/oxervate-epar-summary-public_mt.pdf) (mt) (PDF - 140.66 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [Nederlands Opens in a new window](/nl/documents/overview/oxervate-epar-summary-public_nl.pdf) (nl) (PDF - 74.28 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [polski Opens in a new window](/pl/documents/overview/oxervate-epar-summary-public_pl.pdf) (pl) (PDF - 100.05 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [português Opens in a new window](/pt/documents/overview/oxervate-epar-summary-public_pt.pdf) (pt) (PDF - 74.47 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [română Opens in a new window](/ro/documents/overview/oxervate-epar-summary-public_ro.pdf) (ro) (PDF - 96.09 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [slovenčina Opens in a new window](/sk/documents/overview/oxervate-epar-summary-public_sk.pdf) (sk) (PDF - 96.88 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [slovenščina Opens in a new window](/sl/documents/overview/oxervate-epar-summary-public_sl.pdf) (sl) (PDF - 91.88 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [suomi Opens in a new window](/fi/documents/overview/oxervate-epar-summary-public_fi.pdf) (fi) (PDF - 72.73 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [svenska Opens in a new window](/sv/documents/overview/oxervate-epar-summary-public_sv.pdf) (sv) (PDF - 73.05 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+
+Available translations: (22)
+
+##### Oxervate : EPAR - Risk management plan summary
+
+[English Opens in a new window](/en/documents/rmp-summary/oxervate-epar-risk-management-plan-summary_en.pdf) (en) (PDF - 107.79 KB)
 
 **First published:** 04/04/2022
 
-[View](/en/documents/rmp-summary/oxervate-epar-risk-management-plan-summary_en.pdf)
-
 ## Product information
 
-Oxervate : EPAR - Product Information
-
-English (EN) (346.89 KB - PDF)
-
-**First published:** 25/07/2017
-
-**Last updated:** 25/10/2024
-
-[View](/en/documents/product-information/oxervate-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-40)
-
-български (BG) (582.78 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/10/2024
-
-[View](/bg/documents/product-information/oxervate-epar-product-information_bg.pdf)
-
-español (ES) (553.53 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/10/2024
-
-[View](/es/documents/product-information/oxervate-epar-product-information_es.pdf)
-
-čeština (CS) (728.61 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/10/2024
-
-[View](/cs/documents/product-information/oxervate-epar-product-information_cs.pdf)
-
-dansk (DA) (540.75 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/10/2024
-
-[View](/da/documents/product-information/oxervate-epar-product-information_da.pdf)
-
-Deutsch (DE) (531.66 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/10/2024
-
-[View](/de/documents/product-information/oxervate-epar-product-information_de.pdf)
-
-eesti keel (ET) (402.76 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/10/2024
-
-[View](/et/documents/product-information/oxervate-epar-product-information_et.pdf)
-
-ελληνικά (EL) (572.84 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/10/2024
-
-[View](/el/documents/product-information/oxervate-epar-product-information_el.pdf)
-
-français (FR) (667.07 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/10/2024
-
-[View](/fr/documents/product-information/oxervate-epar-product-information_fr.pdf)
-
-hrvatski (HR) (609.56 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/10/2024
-
-[View](/hr/documents/product-information/oxervate-epar-product-information_hr.pdf)
-
-íslenska (IS) (632.7 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/10/2024
-
-[View](/is/documents/product-information/oxervate-epar-product-information_is.pdf)
-
-italiano (IT) (916.48 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/10/2024
-
-[View](/it/documents/product-information/oxervate-epar-product-information_it.pdf)
-
-latviešu valoda (LV) (642.45 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/10/2024
-
-[View](/lv/documents/product-information/oxervate-epar-product-information_lv.pdf)
-
-lietuvių kalba (LT) (533.14 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/10/2024
-
-[View](/lt/documents/product-information/oxervate-epar-product-information_lt.pdf)
-
-magyar (HU) (597.62 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/10/2024
-
-[View](/hu/documents/product-information/oxervate-epar-product-information_hu.pdf)
-
-Malti (MT) (774.43 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/10/2024
-
-[View](/mt/documents/product-information/oxervate-epar-product-information_mt.pdf)
-
-Nederlands (NL) (485.83 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/10/2024
-
-[View](/nl/documents/product-information/oxervate-epar-product-information_nl.pdf)
-
-norsk (NO) (570.18 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/10/2024
-
-[View](/no/documents/product-information/oxervate-epar-product-information_no.pdf)
-
-polski (PL) (588.86 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/10/2024
-
-[View](/pl/documents/product-information/oxervate-epar-product-information_pl.pdf)
-
-português (PT) (590.07 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/10/2024
-
-[View](/pt/documents/product-information/oxervate-epar-product-information_pt.pdf)
-
-română (RO) (721.49 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/10/2024
-
-[View](/ro/documents/product-information/oxervate-epar-product-information_ro.pdf)
-
-slovenčina (SK) (619.72 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/10/2024
-
-[View](/sk/documents/product-information/oxervate-epar-product-information_sk.pdf)
-
-slovenščina (SL) (552.36 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/10/2024
-
-[View](/sl/documents/product-information/oxervate-epar-product-information_sl.pdf)
-
-Suomi (FI) (620.16 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/10/2024
-
-[View](/fi/documents/product-information/oxervate-epar-product-information_fi.pdf)
-
-svenska (SV) (524.07 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/10/2024
-
-[View](/sv/documents/product-information/oxervate-epar-product-information_sv.pdf)
-
-**Latest procedure affecting product information:** IAIN/0064 23/10/2024
+##### Oxervate : EPAR - Product Information
+
+[English Opens in a new window](/en/documents/product-information/oxervate-epar-product-information_en.pdf) (en) (PDF - 461.76 KB)
+
+**First published:** 25/07/2017 **Last updated:** 09/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/oxervate-epar-product-information_bg.pdf) (bg) (PDF - 562.04 KB) **First published:** 25/07/2017 **Last updated:** 09/12/2026
+- [español Opens in a new window](/es/documents/product-information/oxervate-epar-product-information_es.pdf) (es) (PDF - 479.24 KB) **First published:** 25/07/2017 **Last updated:** 09/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/oxervate-epar-product-information_cs.pdf) (cs) (PDF - 619.49 KB) **First published:** 25/07/2017 **Last updated:** 09/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/oxervate-epar-product-information_da.pdf) (da) (PDF - 471.11 KB) **First published:** 25/07/2017 **Last updated:** 09/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/oxervate-epar-product-information_de.pdf) (de) (PDF - 1.49 MB) **First published:** 25/07/2017 **Last updated:** 09/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/oxervate-epar-product-information_et.pdf) (et) (PDF - 460.7 KB) **First published:** 25/07/2017 **Last updated:** 09/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/oxervate-epar-product-information_el.pdf) (el) (PDF - 550.94 KB) **First published:** 25/07/2017 **Last updated:** 09/12/2026
+- [français Opens in a new window](/fr/documents/product-information/oxervate-epar-product-information_fr.pdf) (fr) (PDF - 488.84 KB) **First published:** 25/07/2017 **Last updated:** 09/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/oxervate-epar-product-information_hr.pdf) (hr) (PDF - 561.7 KB) **First published:** 25/07/2017 **Last updated:** 09/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/oxervate-epar-product-information_it.pdf) (it) (PDF - 480.69 KB) **First published:** 25/07/2017 **Last updated:** 09/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/oxervate-epar-product-information_lv.pdf) (lv) (PDF - 576.93 KB) **First published:** 25/07/2017 **Last updated:** 09/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/oxervate-epar-product-information_lt.pdf) (lt) (PDF - 524.95 KB) **First published:** 25/07/2017 **Last updated:** 09/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/oxervate-epar-product-information_hu.pdf) (hu) (PDF - 606.05 KB) **First published:** 25/07/2017 **Last updated:** 09/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/oxervate-epar-product-information_mt.pdf) (mt) (PDF - 607.2 KB) **First published:** 25/07/2017 **Last updated:** 09/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/oxervate-epar-product-information_nl.pdf) (nl) (PDF - 488.52 KB) **First published:** 25/07/2017 **Last updated:** 09/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/oxervate-epar-product-information_pl.pdf) (pl) (PDF - 559.21 KB) **First published:** 25/07/2017 **Last updated:** 09/12/2026
+- [português Opens in a new window](/pt/documents/product-information/oxervate-epar-product-information_pt.pdf) (pt) (PDF - 508.32 KB) **First published:** 25/07/2017 **Last updated:** 09/12/2026
+- [română Opens in a new window](/ro/documents/product-information/oxervate-epar-product-information_ro.pdf) (ro) (PDF - 575.89 KB) **First published:** 25/07/2017 **Last updated:** 09/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/oxervate-epar-product-information_sk.pdf) (sk) (PDF - 569.95 KB) **First published:** 25/07/2017 **Last updated:** 09/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/oxervate-epar-product-information_sl.pdf) (sl) (PDF - 666.15 KB) **First published:** 25/07/2017 **Last updated:** 09/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/oxervate-epar-product-information_fi.pdf) (fi) (PDF - 465.27 KB) **First published:** 25/07/2017 **Last updated:** 09/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/oxervate-epar-product-information_sv.pdf) (sv) (PDF - 469.71 KB) **First published:** 25/07/2017 **Last updated:** 09/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/oxervate-epar-product-information_is.pdf) (is) (PDF - 487.8 KB) **First published:** 25/07/2017 **Last updated:** 09/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/oxervate-epar-product-information_no.pdf) (no) (PDF - 481.12 KB) **First published:** 25/07/2017 **Last updated:** 09/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000383867
+
+08/12/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** . Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available languages' to access the language you need.
 
 Product information documents contain:
 
@@ -703,309 +195,53 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Oxervate : EPAR - All Authorised presentations
-
-English (EN) (12.57 KB - PDF)
-
-**First published:** 25/07/2017
-
-**Last updated:** 25/07/2017
-
-[View](/en/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-756)
-
-български (BG) (34.91 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/bg/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (11.51 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/es/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (23.22 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/cs/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (34 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/da/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (34.35 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/de/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_de.pdf)
-
-eesti keel (ET) (9.88 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/et/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (41.21 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/el/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (10.65 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/fr/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (40.25 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/hr/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_hr.pdf)
-
-íslenska (IS) (33.02 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/is/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_is.pdf)
-
-italiano (IT) (9.97 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/it/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_it.pdf)
-
-latviešu valoda (LV) (24.23 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/lv/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių kalba (LT) (39.17 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/lt/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (29.26 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/hu/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (24.45 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/mt/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (11.7 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/nl/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_nl.pdf)
-
-norsk (NO) (33.97 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/no/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_no.pdf)
-
-polski (PL) (23.3 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/pl/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (12.08 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/pt/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (38.88 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/ro/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (23.09 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/sk/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (22.73 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/sl/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_sl.pdf)
-
-Suomi (FI) (9.62 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/fi/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (32.23 KB - PDF)
-
-**First published:**
-
-25/07/2017
-
-**Last updated:**
-
-25/07/2017
-
-[View](/sv/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_sv.pdf)
+##### Oxervate : EPAR - All Authorised presentations
+
+[English Opens in a new window](/en/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_en.pdf) (en) (PDF - 12.57 KB)
+
+**First published:** 25/07/2017 **Last updated:** 25/07/2017
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 34.91 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [español Opens in a new window](/es/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_es.pdf) (es) (PDF - 11.51 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 23.22 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_da.pdf) (da) (PDF - 34 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_de.pdf) (de) (PDF - 34.35 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_et.pdf) (et) (PDF - 9.88 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_el.pdf) (el) (PDF - 41.21 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 10.65 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 40.25 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_it.pdf) (it) (PDF - 9.97 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 24.23 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 39.17 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 29.26 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 24.45 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 11.7 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 23.3 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 12.08 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 38.88 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 23.09 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 22.73 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 9.62 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 32.23 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_is.pdf) (is) (PDF - 33.02 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/oxervate-epar-all-authorised-presentations_no.pdf) (no) (PDF - 33.97 KB) **First published:** 25/07/2017 **Last updated:** 25/07/2017
+
+Available translations: (24)
 
 ## Product details
 
-Name of medicine Oxervate Active substance recombinant human nerve growth factor International non-proprietary name (INN) or common name cenegermin Therapeutic area (MeSH) Keratitis Anatomical therapeutic chemical (ATC) code S01
+- **Name of medicine**
+    - Oxervate
+- **Active substance**
+    - recombinant human nerve growth factor
+- **International non-proprietary name (INN) or common name**
+    - cenegermin
+- **Therapeutic area (MeSH)**
+    - Keratitis
+- **Anatomical therapeutic chemical (ATC) code**
+    - S01
 
 ### Pharmacotherapeutic group
 
@@ -1017,23 +253,22 @@ Treatment of moderate (persistent epithelial defect) or severe (corneal ulcer) n
 
 ## Authorisation details
 
-EMA product number EMEA/H/C/004209
-
-Accelerated assessment
-
-This medicine had an accelerated assessment. This means that it is a medicine of major interest for public health, so its timeframe for review was 150 evaluation days rather than 210. For more information, see [Accelerated assessment](/node/69621) .
-
-Orphan
-
-This medicine was designated an orphan medicine. This means that it was developed for use against a rare, life-threatening or chronically debilitating condition or, for economic reasons, it would be unlikely to have been developed without incentives. For more information, see [Orphan designation](/node/69983) .
-
-Marketing authorisation holder
-
-Dompe' Farmaceutici S.p.A.
-
-Via San Martino 12 20122 Milano Italy
-
-Opinion adopted 18/05/2017 Marketing authorisation issued 06/07/2017 Revision 3
+- **EMA product number**
+    - EMEA/H/C/004209
+- **Accelerated assessment**
+    - This medicine had an accelerated assessment. This means that it is a medicine of major interest for public health, so its timeframe for review was 150 evaluation days rather than 210. For more information, see [Accelerated assessment](/node/69621).
+- **Orphan**
+    - This medicine was designated an orphan medicine. This means that it was developed for use against a rare, life-threatening or chronically debilitating condition or, for economic reasons, it would be unlikely to have been developed without incentives. For more information, see [Orphan designation](/node/69983).
+- **Marketing authorisation holder**
+    - Dompe' Farmaceutici S.p.A. Via San Martino 12  
+    20122 Milano  
+    Italy
+- **Opinion adopted**
+    - 18/05/2017
+- **Marketing authorisation issued**
+    - 06/07/2017
+- **Revision**
+    - 4
 
 ## Assessment history
 
@@ -1041,73 +276,65 @@ Expand section
 
 Collapse section
 
-## Changes since initial authorisation of medicine
+### Changes since initial authorisation of medicine
 
-Oxervate : EPAR - Procedural steps taken and scientific information after authorisation
+##### Oxervate : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (162.38 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/oxervate-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 178.79 KB)
 
-**First published:** 04/04/2022
+**First published:** 09/12/2026
 
-**Last updated:** 25/10/2024
+##### Oxervate : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-[View](/en/documents/procedural-steps-after/oxervate-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+[English Opens in a new window](/en/documents/procedural-steps-after/oxervate-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 181.99 KB)
 
-Oxervate-H-C-PSUSA-00010624-202207 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**First published:** 04/04/2022 **Last updated:** 25/10/2024
 
-Reference Number: EMA/146953/2023
+##### Oxervate-H-C-PSUSA-00010624-202207 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-English (EN) (161.74 KB - PDF)
+**Reference number:**EMA/146953/2023
+
+[English Opens in a new window](/en/documents/scientific-conclusion/oxervate-h-c-psusa-00010624-202207-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 161.74 KB)
 
 **First published:** 02/06/2023
 
-[View](/en/documents/scientific-conclusion/oxervate-h-c-psusa-00010624-202207-epar-scientific-conclusions-and-grounds-variation-terms-marketing-authorisation_en.pdf)
+### Initial marketing authorisation documents
 
-## Initial marketing authorisation documents
+##### Oxervate : EPAR - Public assessment report
 
-Oxervate : EPAR - Public assessment report
+**Reference number:**EMA/351805/2017
 
-Reference Number: EMA/351805/2017
+[English Opens in a new window](/en/documents/assessment-report/oxervate-epar-public-assessment-report_en.pdf) (en) (PDF - 1.87 MB)
 
-English (EN) (1.87 MB - PDF)
+**First published:** 25/07/2017 **Last updated:** 25/07/2017
 
-**First published:** 25/07/2017
-
-**Last updated:** 25/07/2017
-
-[View](/en/documents/assessment-report/oxervate-epar-public-assessment-report_en.pdf)
-
-CHMP summary of positive opinion for Oxervate
+##### CHMP summary of positive opinion for Oxervate
 
 Adopted
 
-Reference Number: EMA/CHMP/297602/2017
+**Reference number:**EMA/CHMP/297602/2017
 
-English (EN) (105.37 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-oxervate_en.pdf) (en) (PDF - 105.37 KB)
 
-**First published:** 19/05/2017
+**First published:** 19/05/2017 **Last updated:** 19/05/2017
 
-**Last updated:** 19/05/2017
+## News on Oxervate
 
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-oxervate_en.pdf)
+[New medicine for rare eye disease](/en/news/new-medicine-rare-eye-disease)
 
-#### News on Oxervate
+19/05/2017
 
-[New medicine for rare eye disease](/en/news/new-medicine-rare-eye-disease) 19/05/2017
+[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 15-18 May 2017](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-15-18-may-2017)
 
-[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 15-18 May 2017](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-15-18-may-2017) 19/05/2017
+19/05/2017
 
-#### More information on Oxervate
+## More information on Oxervate
 
 - [EU/3/15/1586 - orphan designation for treatment of neurotrophic keratitis](/en/medicines/human/orphan-designations/eu-3-15-1586)
 - [EMEA-001729-PIP02-18 - paediatric investigation plan](/en/medicines/human/paediatric-investigation-plans/emea-001729-pip02-18)
 
-#### Topics
+**This page was last updated on**
 
-- [Medicines](https://www.ema.europa.eu/en/search?f%5B0%5D=ema_search_topics%3A61)
-
-**This page was last updated on** 25/10/2024
+09/12/2026
 
 ## Share this page
-
-[Back to top](#main-content)

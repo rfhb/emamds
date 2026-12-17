@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-09-15 16:30:00
+document_datetime: 2026-12-15 17:40:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/trodelvy.html
 document_name: trodelvy.html
 version: success
-processing_time: 0.1497708
-conversion_datetime: 2026-09-17 20:51:02.800228
+processing_time: 0.1534234
+conversion_datetime: 2026-12-17 09:21:59.374296
 docling_version:
-  docling-serve: 1.34.0
-  docling-jobkit: 3.7.0
-  docling: 2.128.0
-  docling-core: 2.97.0
-  docling-ibm-models: 4.0.2
-  docling-parse: 7.20.0
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Trodelvy
 
 [RSS](/en/individual-human-medicine.xml/67494)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 sacituzumab govitecan
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -123,315 +123,85 @@ As for all medicines, data on the use of Trodelvy are continuously monitored. Su
 
 Trodelvy received a marketing authorisation valid throughout the EU on 22 November 2021.
 
-Trodelvy : EPAR - Medicine overview
+##### Trodelvy : EPAR - Medicine overview
 
-Reference Number: EMADOC-1829012207-54811
+**Reference number:**EMADOC-1829012207-54811
 
-English (EN) (163.99 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 16/07/2026
-
-[View](/en/documents/overview/trodelvy-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-207)
-
-български (BG) (183.12 KB - PDF)
+[English Opens in a new window](/en/documents/overview/trodelvy-epar-medicine-overview_en.pdf) (en) (PDF - 163.99 KB)
 
 **First published:** 24/11/2021 **Last updated:** 16/07/2026
 
-[View](/bg/documents/overview/trodelvy-epar-medicine-overview_bg.pdf)
-
-español (ES) (158.59 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 16/07/2026
-
-[View](/es/documents/overview/trodelvy-epar-medicine-overview_es.pdf)
-
-čeština (CS) (180.7 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 16/07/2026
-
-[View](/cs/documents/overview/trodelvy-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (160.01 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 16/07/2026
-
-[View](/da/documents/overview/trodelvy-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (164.38 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 16/07/2026
-
-[View](/de/documents/overview/trodelvy-epar-medicine-overview_de.pdf)
-
-eesti (ET) (154.93 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 16/07/2026
-
-[View](/et/documents/overview/trodelvy-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (184.4 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 16/07/2026
-
-[View](/el/documents/overview/trodelvy-epar-medicine-overview_el.pdf)
-
-français (FR) (160.51 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 16/07/2026
-
-[View](/fr/documents/overview/trodelvy-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (176.94 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 16/07/2026
-
-[View](/hr/documents/overview/trodelvy-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (158.09 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 16/07/2026
-
-[View](/it/documents/overview/trodelvy-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (191.66 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 16/07/2026
-
-[View](/lv/documents/overview/trodelvy-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (176.37 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 16/07/2026
-
-[View](/lt/documents/overview/trodelvy-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (177.65 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 16/07/2026
-
-[View](/hu/documents/overview/trodelvy-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (180.5 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 16/07/2026
-
-[View](/mt/documents/overview/trodelvy-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (161.88 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 16/07/2026
-
-[View](/nl/documents/overview/trodelvy-epar-medicine-overview_nl.pdf)
-
-polski (PL) (180.85 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 16/07/2026
-
-[View](/pl/documents/overview/trodelvy-epar-medicine-overview_pl.pdf)
-
-português (PT) (159.92 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 16/07/2026
-
-[View](/pt/documents/overview/trodelvy-epar-medicine-overview_pt.pdf)
-
-română (RO) (174.96 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 16/07/2026
-
-[View](/ro/documents/overview/trodelvy-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (177.99 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 16/07/2026
-
-[View](/sk/documents/overview/trodelvy-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (175.88 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 16/07/2026
-
-[View](/sl/documents/overview/trodelvy-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (156.42 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 16/07/2026
-
-[View](/fi/documents/overview/trodelvy-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (158.22 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 16/07/2026
-
-[View](/sv/documents/overview/trodelvy-epar-medicine-overview_sv.pdf)
-
-Trodelvy : EPAR - Risk management plan
-
-English (EN) (947.49 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 15/09/2026
-
-[View](/en/documents/rmp/trodelvy-epar-risk-management-plan_en.pdf)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/trodelvy-epar-medicine-overview_bg.pdf) (bg) (PDF - 183.12 KB) **First published:** 24/11/2021 **Last updated:** 16/07/2026
+- [español Opens in a new window](/es/documents/overview/trodelvy-epar-medicine-overview_es.pdf) (es) (PDF - 158.59 KB) **First published:** 24/11/2021 **Last updated:** 16/07/2026
+- [čeština Opens in a new window](/cs/documents/overview/trodelvy-epar-medicine-overview_cs.pdf) (cs) (PDF - 180.7 KB) **First published:** 24/11/2021 **Last updated:** 16/07/2026
+- [dansk Opens in a new window](/da/documents/overview/trodelvy-epar-medicine-overview_da.pdf) (da) (PDF - 160.01 KB) **First published:** 24/11/2021 **Last updated:** 16/07/2026
+- [Deutsch Opens in a new window](/de/documents/overview/trodelvy-epar-medicine-overview_de.pdf) (de) (PDF - 164.38 KB) **First published:** 24/11/2021 **Last updated:** 16/07/2026
+- [eesti Opens in a new window](/et/documents/overview/trodelvy-epar-medicine-overview_et.pdf) (et) (PDF - 154.93 KB) **First published:** 24/11/2021 **Last updated:** 16/07/2026
+- [ελληνικά Opens in a new window](/el/documents/overview/trodelvy-epar-medicine-overview_el.pdf) (el) (PDF - 184.4 KB) **First published:** 24/11/2021 **Last updated:** 16/07/2026
+- [français Opens in a new window](/fr/documents/overview/trodelvy-epar-medicine-overview_fr.pdf) (fr) (PDF - 160.51 KB) **First published:** 24/11/2021 **Last updated:** 16/07/2026
+- [hrvatski Opens in a new window](/hr/documents/overview/trodelvy-epar-medicine-overview_hr.pdf) (hr) (PDF - 176.94 KB) **First published:** 24/11/2021 **Last updated:** 16/07/2026
+- [italiano Opens in a new window](/it/documents/overview/trodelvy-epar-medicine-overview_it.pdf) (it) (PDF - 158.09 KB) **First published:** 24/11/2021 **Last updated:** 16/07/2026
+- [latviešu Opens in a new window](/lv/documents/overview/trodelvy-epar-medicine-overview_lv.pdf) (lv) (PDF - 191.66 KB) **First published:** 24/11/2021 **Last updated:** 16/07/2026
+- [lietuvių Opens in a new window](/lt/documents/overview/trodelvy-epar-medicine-overview_lt.pdf) (lt) (PDF - 176.37 KB) **First published:** 24/11/2021 **Last updated:** 16/07/2026
+- [magyar Opens in a new window](/hu/documents/overview/trodelvy-epar-medicine-overview_hu.pdf) (hu) (PDF - 177.65 KB) **First published:** 24/11/2021 **Last updated:** 16/07/2026
+- [Malti Opens in a new window](/mt/documents/overview/trodelvy-epar-medicine-overview_mt.pdf) (mt) (PDF - 180.5 KB) **First published:** 24/11/2021 **Last updated:** 16/07/2026
+- [Nederlands Opens in a new window](/nl/documents/overview/trodelvy-epar-medicine-overview_nl.pdf) (nl) (PDF - 161.88 KB) **First published:** 24/11/2021 **Last updated:** 16/07/2026
+- [polski Opens in a new window](/pl/documents/overview/trodelvy-epar-medicine-overview_pl.pdf) (pl) (PDF - 180.85 KB) **First published:** 24/11/2021 **Last updated:** 16/07/2026
+- [português Opens in a new window](/pt/documents/overview/trodelvy-epar-medicine-overview_pt.pdf) (pt) (PDF - 159.92 KB) **First published:** 24/11/2021 **Last updated:** 16/07/2026
+- [română Opens in a new window](/ro/documents/overview/trodelvy-epar-medicine-overview_ro.pdf) (ro) (PDF - 174.96 KB) **First published:** 24/11/2021 **Last updated:** 16/07/2026
+- [slovenčina Opens in a new window](/sk/documents/overview/trodelvy-epar-medicine-overview_sk.pdf) (sk) (PDF - 177.99 KB) **First published:** 24/11/2021 **Last updated:** 16/07/2026
+- [slovenščina Opens in a new window](/sl/documents/overview/trodelvy-epar-medicine-overview_sl.pdf) (sl) (PDF - 175.88 KB) **First published:** 24/11/2021 **Last updated:** 16/07/2026
+- [suomi Opens in a new window](/fi/documents/overview/trodelvy-epar-medicine-overview_fi.pdf) (fi) (PDF - 156.42 KB) **First published:** 24/11/2021 **Last updated:** 16/07/2026
+- [svenska Opens in a new window](/sv/documents/overview/trodelvy-epar-medicine-overview_sv.pdf) (sv) (PDF - 158.22 KB) **First published:** 24/11/2021 **Last updated:** 16/07/2026
+
+Available translations: (22)
+
+##### Trodelvy : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/trodelvy-epar-risk-management-plan_en.pdf) (en) (PDF - 927.21 KB)
+
+**First published:** 24/11/2021 **Last updated:** 15/12/2026
 
 ## Product information
 
-Trodelvy : EPAR - Product information
+##### Trodelvy : EPAR - Product information
 
-English (EN) (817.49 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 15/09/2026
-
-[View](/en/documents/product-information/trodelvy-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-33)
-
-български (BG) (880.01 KB - PDF)
+[English Opens in a new window](/en/documents/product-information/trodelvy-epar-product-information_en.pdf) (en) (PDF - 817.49 KB)
 
 **First published:** 24/11/2021 **Last updated:** 15/09/2026
 
-[View](/bg/documents/product-information/trodelvy-epar-product-information_bg.pdf)
-
-español (ES) (800.77 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 15/09/2026
-
-[View](/es/documents/product-information/trodelvy-epar-product-information_es.pdf)
-
-čeština (CS) (924 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 15/09/2026
-
-[View](/cs/documents/product-information/trodelvy-epar-product-information_cs.pdf)
-
-dansk (DA) (728.1 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 15/09/2026
-
-[View](/da/documents/product-information/trodelvy-epar-product-information_da.pdf)
-
-Deutsch (DE) (892.64 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 15/09/2026
-
-[View](/de/documents/product-information/trodelvy-epar-product-information_de.pdf)
-
-eesti (ET) (857.01 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 15/09/2026
-
-[View](/et/documents/product-information/trodelvy-epar-product-information_et.pdf)
-
-ελληνικά (EL) (924.78 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 15/09/2026
-
-[View](/el/documents/product-information/trodelvy-epar-product-information_el.pdf)
-
-français (FR) (808.03 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 15/09/2026
-
-[View](/fr/documents/product-information/trodelvy-epar-product-information_fr.pdf)
-
-hrvatski (HR) (931.19 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 15/09/2026
-
-[View](/hr/documents/product-information/trodelvy-epar-product-information_hr.pdf)
-
-italiano (IT) (783.37 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 15/09/2026
-
-[View](/it/documents/product-information/trodelvy-epar-product-information_it.pdf)
-
-latviešu (LV) (816.89 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 15/09/2026
-
-[View](/lv/documents/product-information/trodelvy-epar-product-information_lv.pdf)
-
-lietuvių (LT) (879.55 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 15/09/2026
-
-[View](/lt/documents/product-information/trodelvy-epar-product-information_lt.pdf)
-
-magyar (HU) (934.86 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 15/09/2026
-
-[View](/hu/documents/product-information/trodelvy-epar-product-information_hu.pdf)
-
-Malti (MT) (884.7 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 15/09/2026
-
-[View](/mt/documents/product-information/trodelvy-epar-product-information_mt.pdf)
-
-Nederlands (NL) (848.15 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 15/09/2026
-
-[View](/nl/documents/product-information/trodelvy-epar-product-information_nl.pdf)
-
-polski (PL) (955.67 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 15/09/2026
-
-[View](/pl/documents/product-information/trodelvy-epar-product-information_pl.pdf)
-
-português (PT) (825.28 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 15/09/2026
-
-[View](/pt/documents/product-information/trodelvy-epar-product-information_pt.pdf)
-
-română (RO) (889.67 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 15/09/2026
-
-[View](/ro/documents/product-information/trodelvy-epar-product-information_ro.pdf)
-
-slovenčina (SK) (896.33 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 15/09/2026
-
-[View](/sk/documents/product-information/trodelvy-epar-product-information_sk.pdf)
-
-slovenščina (SL) (907.14 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 15/09/2026
-
-[View](/sl/documents/product-information/trodelvy-epar-product-information_sl.pdf)
-
-suomi (FI) (772.23 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 15/09/2026
-
-[View](/fi/documents/product-information/trodelvy-epar-product-information_fi.pdf)
-
-svenska (SV) (814.55 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 15/09/2026
-
-[View](/sv/documents/product-information/trodelvy-epar-product-information_sv.pdf)
-
-Íslenska (IS) (819.36 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 15/09/2026
-
-[View](/is/documents/product-information/trodelvy-epar-product-information_is.pdf)
-
-norsk (NO) (719.79 KB - PDF)
-
-**First published:** 24/11/2021 **Last updated:** 15/09/2026
-
-[View](/no/documents/product-information/trodelvy-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000320818
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/trodelvy-epar-product-information_bg.pdf) (bg) (PDF - 880.01 KB) **First published:** 24/11/2021 **Last updated:** 15/09/2026
+- [español Opens in a new window](/es/documents/product-information/trodelvy-epar-product-information_es.pdf) (es) (PDF - 800.77 KB) **First published:** 24/11/2021 **Last updated:** 15/09/2026
+- [čeština Opens in a new window](/cs/documents/product-information/trodelvy-epar-product-information_cs.pdf) (cs) (PDF - 924 KB) **First published:** 24/11/2021 **Last updated:** 15/09/2026
+- [dansk Opens in a new window](/da/documents/product-information/trodelvy-epar-product-information_da.pdf) (da) (PDF - 728.1 KB) **First published:** 24/11/2021 **Last updated:** 15/09/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/trodelvy-epar-product-information_de.pdf) (de) (PDF - 892.64 KB) **First published:** 24/11/2021 **Last updated:** 15/09/2026
+- [eesti Opens in a new window](/et/documents/product-information/trodelvy-epar-product-information_et.pdf) (et) (PDF - 857.01 KB) **First published:** 24/11/2021 **Last updated:** 15/09/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/trodelvy-epar-product-information_el.pdf) (el) (PDF - 924.78 KB) **First published:** 24/11/2021 **Last updated:** 15/09/2026
+- [français Opens in a new window](/fr/documents/product-information/trodelvy-epar-product-information_fr.pdf) (fr) (PDF - 808.03 KB) **First published:** 24/11/2021 **Last updated:** 15/09/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/trodelvy-epar-product-information_hr.pdf) (hr) (PDF - 931.19 KB) **First published:** 24/11/2021 **Last updated:** 15/09/2026
+- [italiano Opens in a new window](/it/documents/product-information/trodelvy-epar-product-information_it.pdf) (it) (PDF - 783.37 KB) **First published:** 24/11/2021 **Last updated:** 15/09/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/trodelvy-epar-product-information_lv.pdf) (lv) (PDF - 816.89 KB) **First published:** 24/11/2021 **Last updated:** 15/09/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/trodelvy-epar-product-information_lt.pdf) (lt) (PDF - 879.55 KB) **First published:** 24/11/2021 **Last updated:** 15/09/2026
+- [magyar Opens in a new window](/hu/documents/product-information/trodelvy-epar-product-information_hu.pdf) (hu) (PDF - 934.86 KB) **First published:** 24/11/2021 **Last updated:** 15/09/2026
+- [Malti Opens in a new window](/mt/documents/product-information/trodelvy-epar-product-information_mt.pdf) (mt) (PDF - 884.7 KB) **First published:** 24/11/2021 **Last updated:** 15/09/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/trodelvy-epar-product-information_nl.pdf) (nl) (PDF - 848.15 KB) **First published:** 24/11/2021 **Last updated:** 15/09/2026
+- [polski Opens in a new window](/pl/documents/product-information/trodelvy-epar-product-information_pl.pdf) (pl) (PDF - 955.67 KB) **First published:** 24/11/2021 **Last updated:** 15/09/2026
+- [português Opens in a new window](/pt/documents/product-information/trodelvy-epar-product-information_pt.pdf) (pt) (PDF - 825.28 KB) **First published:** 24/11/2021 **Last updated:** 15/09/2026
+- [română Opens in a new window](/ro/documents/product-information/trodelvy-epar-product-information_ro.pdf) (ro) (PDF - 889.67 KB) **First published:** 24/11/2021 **Last updated:** 15/09/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/trodelvy-epar-product-information_sk.pdf) (sk) (PDF - 896.33 KB) **First published:** 24/11/2021 **Last updated:** 15/09/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/trodelvy-epar-product-information_sl.pdf) (sl) (PDF - 907.14 KB) **First published:** 24/11/2021 **Last updated:** 15/09/2026
+- [suomi Opens in a new window](/fi/documents/product-information/trodelvy-epar-product-information_fi.pdf) (fi) (PDF - 772.23 KB) **First published:** 24/11/2021 **Last updated:** 15/09/2026
+- [svenska Opens in a new window](/sv/documents/product-information/trodelvy-epar-product-information_sv.pdf) (sv) (PDF - 814.55 KB) **First published:** 24/11/2021 **Last updated:** 15/09/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/trodelvy-epar-product-information_is.pdf) (is) (PDF - 819.36 KB) **First published:** 24/11/2021 **Last updated:** 15/09/2026
+- [norsk Opens in a new window](/no/documents/product-information/trodelvy-epar-product-information_no.pdf) (no) (PDF - 719.79 KB) **First published:** 24/11/2021 **Last updated:** 15/09/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000320818
 
 21/08/2026
 
@@ -439,8 +209,8 @@ icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
-Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -450,159 +220,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Trodelvy : EPAR - All authorised presentations
+##### Trodelvy : EPAR - All authorised presentations
 
-English (EN) (36.43 KB - PDF)
-
-**First published:** 24/11/2021
-
-[View](/en/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-899)
-
-български (BG) (53.04 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_en.pdf) (en) (PDF - 36.43 KB)
 
 **First published:** 24/11/2021
 
-[View](/bg/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (41.66 KB - PDF)
-
-**First published:** 24/11/2021
-
-[View](/es/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (47.69 KB - PDF)
-
-**First published:** 24/11/2021
-
-[View](/cs/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (39.73 KB - PDF)
-
-**First published:** 24/11/2021
-
-[View](/da/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (40.31 KB - PDF)
-
-**First published:** 24/11/2021
-
-[View](/de/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (47.77 KB - PDF)
-
-**First published:** 24/11/2021
-
-[View](/et/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (55.53 KB - PDF)
-
-**First published:** 24/11/2021
-
-[View](/el/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (38.28 KB - PDF)
-
-**First published:** 24/11/2021
-
-[View](/fr/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (54.41 KB - PDF)
-
-**First published:** 24/11/2021
-
-[View](/hr/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (38.19 KB - PDF)
-
-**First published:** 24/11/2021
-
-[View](/it/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (45.19 KB - PDF)
-
-**First published:** 24/11/2021
-
-[View](/lv/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (65.01 KB - PDF)
-
-**First published:** 24/11/2021
-
-[View](/lt/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (46.3 KB - PDF)
-
-**First published:** 24/11/2021
-
-[View](/hu/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (54.98 KB - PDF)
-
-**First published:** 24/11/2021
-
-[View](/mt/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (38.67 KB - PDF)
-
-**First published:** 24/11/2021
-
-[View](/nl/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (55.3 KB - PDF)
-
-**First published:** 24/11/2021
-
-[View](/pl/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (42.67 KB - PDF)
-
-**First published:** 24/11/2021
-
-[View](/pt/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (56.71 KB - PDF)
-
-**First published:** 24/11/2021
-
-[View](/ro/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (55.95 KB - PDF)
-
-**First published:** 24/11/2021
-
-[View](/sk/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (46.63 KB - PDF)
-
-**First published:** 24/11/2021
-
-[View](/sl/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (37.77 KB - PDF)
-
-**First published:** 24/11/2021
-
-[View](/fi/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (38.29 KB - PDF)
-
-**First published:** 24/11/2021
-
-[View](/sv/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (42.46 KB - PDF)
-
-**First published:** 24/11/2021
-
-[View](/is/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (39.82 KB - PDF)
-
-**First published:** 24/11/2021
-
-[View](/no/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 53.04 KB) **First published:** 24/11/2021
+- [español Opens in a new window](/es/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_es.pdf) (es) (PDF - 41.66 KB) **First published:** 24/11/2021
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 47.69 KB) **First published:** 24/11/2021
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_da.pdf) (da) (PDF - 39.73 KB) **First published:** 24/11/2021
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_de.pdf) (de) (PDF - 40.31 KB) **First published:** 24/11/2021
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_et.pdf) (et) (PDF - 47.77 KB) **First published:** 24/11/2021
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_el.pdf) (el) (PDF - 55.53 KB) **First published:** 24/11/2021
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 38.28 KB) **First published:** 24/11/2021
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 54.41 KB) **First published:** 24/11/2021
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_it.pdf) (it) (PDF - 38.19 KB) **First published:** 24/11/2021
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 45.19 KB) **First published:** 24/11/2021
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 65.01 KB) **First published:** 24/11/2021
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 46.3 KB) **First published:** 24/11/2021
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 54.98 KB) **First published:** 24/11/2021
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 38.67 KB) **First published:** 24/11/2021
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 55.3 KB) **First published:** 24/11/2021
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 42.67 KB) **First published:** 24/11/2021
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 56.71 KB) **First published:** 24/11/2021
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 55.95 KB) **First published:** 24/11/2021
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 46.63 KB) **First published:** 24/11/2021
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 37.77 KB) **First published:** 24/11/2021
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 38.29 KB) **First published:** 24/11/2021
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_is.pdf) (is) (PDF - 42.46 KB) **First published:** 24/11/2021
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/trodelvy-epar-all-authorised-presentations_no.pdf) (no) (PDF - 39.82 KB) **First published:** 24/11/2021
+
+Available translations: (24)
 
 ## Product details
 
@@ -613,7 +264,7 @@ norsk (NO) (39.82 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - sacituzumab govitecan
 - **Therapeutic area (MeSH)**
-        - Breast Neoplasms
+    -   - Breast Neoplasms
         - Triple Negative Breast Neoplasms
 - **Anatomical therapeutic chemical (ATC) code**
     - L01FX06
@@ -640,15 +291,17 @@ Trodelvy as monotherapy is indicated for the treatment of adult patients with un
 - **EMA product number**
     - EMEA/H/C/005182
 - **Additional monitoring**
-    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821) .
+    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
 - **Marketing authorisation holder**
-    - Gilead Sciences Ireland UC Carrigtohill  County Cork T45 DP77  Ireland
+    - Gilead Sciences Ireland UC Carrigtohill  
+    County Cork T45 DP77  
+    Ireland
 - **Opinion adopted**
     - 16/09/2021
 - **Marketing authorisation issued**
     - 22/11/2021
 - **Revision**
-    - 8
+    - 9
 
 ## Assessment history
 
@@ -658,93 +311,89 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Trodelvy : EPAR - Procedural steps taken and scientific information after authorisation
+##### Trodelvy : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (164.42 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/trodelvy-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 188.81 KB)
 
-**First published:** 16/07/2026 **Last updated:** 15/09/2026
+**First published:** 16/07/2026 **Last updated:** 15/12/2026
 
-[View](/en/documents/procedural-steps-after/trodelvy-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Trodelvy : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Trodelvy : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (231.23 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/trodelvy-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 231.23 KB)
 
 **First published:** 12/07/2022 **Last updated:** 21/08/2025
 
-[View](/en/documents/procedural-steps-after/trodelvy-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### Trodelvy-VR-0000320818 : EPAR - Assessment report - Variation
 
-Trodelvy-VR-0000320818 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-3394168
+**Reference number:**EMADOC-1700519818-3394168
 
-English (EN) (7.93 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/trodelvy-vr-0000320818-epar-assessment-report-variation_en.pdf) (en) (PDF - 7.93 MB)
 
 **First published:** 15/09/2026
 
-[View](/en/documents/variation-report/trodelvy-vr-0000320818-epar-assessment-report-variation_en.pdf)
+##### Trodelvy-VR-0000312649 : EPAR - Assessment report - Variation
 
-Trodelvy-VR-0000312649 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-3239527
+**Reference number:**EMADOC-1700519818-3239527
 
-English (EN) (6.95 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/trodelvy-vr-0000312649-epar-assessment-report-variation_en.pdf) (en) (PDF - 6.95 MB)
 
 **First published:** 16/07/2026 **Last updated:** 15/09/2026
 
-[View](/en/documents/variation-report/trodelvy-vr-0000312649-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Trodelvy (VR-0000312649)
 
-CHMP post-authorisation summary of positive opinion for Trodelvy (VR-0000312649)
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-3129523
+**Reference number:**EMADOC-1700519818-3129523
 
-English (EN) (127.9 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-trodelvy-vr-0000312649_en.pdf) (en) (PDF - 127.9 KB)
 
 **First published:** 22/05/2026
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-trodelvy-vr-0000312649_en.pdf)
+##### Trodelvy-H-C-005182-II-0020 : EPAR - Assessment report - variation
 
-Trodelvy-H-C-005182-II-0020 : EPAR - Assessment report - variation
+Adopted
 
-Adopted Reference Number: EMA/319185/2023
+**Reference number:**EMA/319185/2023
 
-English (EN) (6.18 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/trodelvy-h-c-005182-ii-0020-epar-assessment-report-variation_en.pdf) (en) (PDF - 6.18 MB)
 
 **First published:** 11/08/2023
 
-[View](/en/documents/variation-report/trodelvy-h-c-005182-ii-0020-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Trodelvy (II-20)
 
-CHMP post-authorisation summary of positive opinion for Trodelvy (II-20)
+Adopted
 
-Adopted Reference Number: EMA/279923/2023
+**Reference number:**EMA/279923/2023
 
-English (EN) (120.78 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-trodelvy-ii-20_en.pdf) (en) (PDF - 120.78 KB)
 
 **First published:** 23/06/2023
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-trodelvy-ii-20_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Trodelvy : EPAR - Public assessment report
+##### Trodelvy : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/623887/2021
+Adopted
 
-English (EN) (9.67 MB - PDF)
+**Reference number:**EMA/623887/2021
+
+[English Opens in a new window](/en/documents/assessment-report/trodelvy-epar-public-assessment-report_en.pdf) (en) (PDF - 9.67 MB)
 
 **First published:** 24/11/2021
 
-[View](/en/documents/assessment-report/trodelvy-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Trodelvy
 
-CHMP summary of positive opinion for Trodelvy
+Adopted
 
-Adopted Reference Number: EMA/411659/2021
+**Reference number:**EMA/411659/2021
 
-English (EN) (140.81 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-trodelvy_en.pdf) (en) (PDF - 140.81 KB)
 
 **First published:** 15/10/2021
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-trodelvy_en.pdf)
 
 ## News on Trodelvy
 
@@ -776,6 +425,6 @@ English (EN) (140.81 KB - PDF)
 
 **This page was last updated on**
 
-15/09/2026
+15/12/2026
 
 ## Share this page

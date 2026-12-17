@@ -1,0 +1,72 @@
+---
+document_datetime: 2026-12-14 09:54:54
+document_pages: 6
+document_pathfilename: www.ema.europa.eu/en/documents/procedural-steps-after/stimufend-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf
+document_name: stimufend-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf
+version: success
+processing_time: 7.2363968
+conversion_datetime: 2026-12-17 08:52:19.411977
+docling_version:
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
+  python: cpython-313 (3.13.11)
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
+---
+## Stimufend
+
+Procedural steps taken and scientific information after the authorisation*
+
+*Due to the Agency`s update of its procedure management systems, an additional document, reflecting the historical lifecycle may be available in the 'Assessment history' section. For the complete product lifecycle procedures, you may need to also refer to EPAR - Procedural steps taken and scientific information after authorisation (archive).
+
+| Application number     | Scope    | Opinion/ Notification 1 issued on   | Commission Decision Issued 2 / amended on   | Product Information affected 3   | Summary   |
+|------------------------|----------|-------------------------------------|---------------------------------------------|----------------------------------|-----------|
+| Variation type IA_IN / | Outcome: | 08/12/2026                          |                                             | SmPC,                            |           |
+
+1 Notifications are issued for type I variations and Article 61(3) notifications (unless part of a group including a type II variation or extension application or a worksharing application). Opinions are issued for all other procedures.
+
+2 A Commission decision (CD) is issued for procedures that affect the terms of the marketing authorisation (e.g. summary of product characteristics, annex II, labelling, package leaflet). The CD is issued within two months of the opinion for variations falling under the scope of Article 23.1a(a) of Regulation (EU) No. 712/2012, or within one year for other procedures.
+
+3 SmPC (Summary of Product Characteristics), Annex II, Labelling, PL (Package Leaflet).
+
+<!-- image -->
+
+<!-- image -->
+
+<div style=\"page-break-after: always\"></div>
+
+| EMA/VR/0000394073                     | Q.II.e.3 Change in any part of the (primary) packaging material not in contact with the finished product formulation (such as colour of flip-off caps, colour code rings on ampoules) - Q.II.e.3.a Change that affects the product information - Accepted                                                                                                                                                                                                                                                                                                                                                                                                                                                          |            | Labelling and PL   |                   |
+|---------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|--------------------|-------------------|
+| Variation type IA /                   | Outcome: E.4 Change in the name and/or address of the marketing authorisation holder, ASMF holder, storage site of the master and/or working cell bank, manufacturing site for an active substance, intermediate or finished product, primary and/or secondary packaging site, manufacturer responsible for batch release, site where quality control takes place, and/or supplier of a packaging component, medical device (part), starting material, reagent and/or excipient (when mentioned in the dossier) - E.4.c) The change in the name and/or address does not concern a manufacturer(s) whose activities include batch release of the finished product nor the marketing authorisation holder - Accepted | 26/11/2026 |                    | EMA/VR/0000388343 |
+| Variation type IA / EMA/VR/0000314735 | Outcome: This was an application for a group of variations. A. ADMINISTRATIVE CHANGES - A.4 Change in the name and/or address of: a                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                | 11/12/2025 |                    |                   |
+
+<div style=\"page-break-after: always\"></div>
+
+|                                       | manufacturer (including where relevant quality control testing sites); or an ASMF holder; or a supplier of the active substance, starting material, reagent or intermediate used in the manufacture of the active substance (where specified in the technical dossier) where no Ph. Eur. Certificate of Suitability is part of the approved dossier; or a manufacturer of a novel excipient (where specified in the technical dossier) - Accepted B.II.d.2 Change in test procedure for the finished product - B.II.d.2.a Minor changes to an approved test procedure - Accepted   |            |
+|---------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
+| Variation type IB / EMA/VR/0000295837 | Outcome: B.I.b.2 Change in test procedure for active substance or starting material/reagent/intermediate used in the manufacturing process of the active substance - B.I.b.2.e Other changes to a test procedure (including replacement or addition) for the active substance or a starting material/intermediate - Accepted                                                                                                                                                                                                                                                       | 30/09/2025 |
+| Variation type II / EMA/VR/0000269587 | Outcome: This was an application for a group of variations. B.II.d.1 Change in the specification parameters and/or limits of the finished product - B.II.d.1.e Change outside the                                                                                                                                                                                                                                                                                                                                                                                                  | 18/09/2025 |
+
+<div style=\"page-break-after: always\"></div>
+
+|                                       | approved specifications limits range - Accepted B.I.b.1 Change in the specification parameters and/or limits of an active substance, starting material / intermediate / reagent used in the manufacturing process of the active substance - B.I.b.1.g Widening of the approved specifications limits for starting materials/intermediates, which may have a significant effect on the overall quality of the active substance and/or the finished product - Accepted   |            |
+|---------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
+| Variation type IB / EMA/VR/0000275051 | Outcome: B.I.a.2 Changes in the manufacturing process of the active substance - B.I.a.2.a Minor change in the manufacturing process of the active substance - Accepted                                                                                                                                                                                                                                                                                                 | 20/06/2025 |
+| Variation type II / EMA/VR/0000256227 | Outcome: B.I.a.4 Change to in-process tests or limits applied during the manufacture of the active substance - B.I.a.4.d Widening of the approved in-process test limits, which may have a significant effect on the overall quality of the active substance - Accepted                                                                                                                                                                                                | 15/05/2025 |
+| Variation type IB / EMA/VR/0000259227 | Outcome: B.II.d.2 Change in test procedure for the                                                                                                                                                                                                                                                                                                                                                                                                                     | 07/04/2025 |
+
+<div style=\"page-break-after: always\"></div>
+
+|                                       | finished product - B.II.d.2.d Other changes to a test procedure (including replacement or addition) - Accepted                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |            |
+|---------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
+| Variation type IB / EMA/VR/0000253530 | Outcome: B.I.a.2 Changes in the manufacturing process of the active substance - B.I.a.2.a Minor change in the manufacturing process of the active substance - Accepted                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | 06/03/2025 |
+| Variation type IA / EMA/VR/0000248892 | Outcome: This was an application for a group of variations. B.II.d.2 Change in test procedure for the finished product - B.II.d.2.a Minor changes to an approved test procedure - Refused B.I.a.2 Changes in the manufacturing process of the active substance - B.I.a.2.a Minor change in the manufacturing process of the active substance - Accepted A. ADMINISTRATIVE CHANGES - A.7 Deletion of manufacturing sites for an active substance, intermediate or finished product, packaging site, manufacturer responsible for batch release, site where batch control takes place, or supplier of a starting material, reagent or excipient (when mentioned in the dossier)* - Accepted | 24/02/2025 |
+
+<div style=\"page-break-after: always\"></div>
+
+| Variation type IB / EMA/VR/0000244887   | Outcome: B.I.a.2 Changes in the manufacturing process of the active substance - B.I.a.2.a Minor change in the manufacturing process of the active substance - Accepted   | 03/02/2025   |
+|-----------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------|
+| PSUR / EMA/PSUR/0000274399              | EURD: PSUSA/00002326/202501 Active substance: pegfilgrastim Outcome: Maintenance                                                                                         | 02/10/2025   |

@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-11-03 17:18:00
+document_datetime: 2026-12-15 11:50:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/bildyos.html
 document_name: bildyos.html
 version: success
-processing_time: 0.1826115
-conversion_datetime: 2026-11-09 12:59:39.658753
+processing_time: 0.1529111
+conversion_datetime: 2026-12-17 09:07:53.031476
 docling_version:
-  docling-serve: 1.38.2
-  docling-jobkit: 3.9.1
-  docling: 2.149.0
-  docling-core: 2.106.0
-  docling-ibm-models: 4.0.4
-  docling-parse: 7.25.0
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Bildyos
 
@@ -105,324 +105,94 @@ As for all medicines, data on the use of Bildyos are continuously monitored. Sus
 
 Bildyos received a marketing authorisation valid throughout the EU on 17 September 2025.
 
-Bildyos : EPAR - Medicine overview
+##### Bildyos : EPAR - Medicine overview
 
-Reference Number: EMA/258750/2025
+**Reference number:**EMA/258750/2025
 
-English (EN) (171.04 KB - PDF)
-
-**First published:** 27/10/2025
-
-[View](/en/documents/overview/bildyos-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-349)
-
-български (BG) (175.7 KB - PDF)
+[English Opens in a new window](/en/documents/overview/bildyos-epar-medicine-overview_en.pdf) (en) (PDF - 171.04 KB)
 
 **First published:** 27/10/2025
 
-[View](/bg/documents/overview/bildyos-epar-medicine-overview_bg.pdf)
+Available translations: (22)
 
-español (ES) (149.23 KB - PDF)
+- [български Opens in a new window](/bg/documents/overview/bildyos-epar-medicine-overview_bg.pdf) (bg) (PDF - 175.7 KB) **First published:** 27/10/2025
+- [español Opens in a new window](/es/documents/overview/bildyos-epar-medicine-overview_es.pdf) (es) (PDF - 149.23 KB) **First published:** 27/10/2025
+- [čeština Opens in a new window](/cs/documents/overview/bildyos-epar-medicine-overview_cs.pdf) (cs) (PDF - 183.68 KB) **First published:** 27/10/2025
+- [dansk Opens in a new window](/da/documents/overview/bildyos-epar-medicine-overview_da.pdf) (da) (PDF - 149.21 KB) **First published:** 27/10/2025
+- [Deutsch Opens in a new window](/de/documents/overview/bildyos-epar-medicine-overview_de.pdf) (de) (PDF - 152.82 KB) **First published:** 27/10/2025
+- [eesti Opens in a new window](/et/documents/overview/bildyos-epar-medicine-overview_et.pdf) (et) (PDF - 146.02 KB) **First published:** 27/10/2025
+- [ελληνικά Opens in a new window](/el/documents/overview/bildyos-epar-medicine-overview_el.pdf) (el) (PDF - 175.77 KB) **First published:** 27/10/2025
+- [français Opens in a new window](/fr/documents/overview/bildyos-epar-medicine-overview_fr.pdf) (fr) (PDF - 150.82 KB) **First published:** 27/10/2025
+- [hrvatski Opens in a new window](/hr/documents/overview/bildyos-epar-medicine-overview_hr.pdf) (hr) (PDF - 170.63 KB) **First published:** 27/10/2025
+- [italiano Opens in a new window](/it/documents/overview/bildyos-epar-medicine-overview_it.pdf) (it) (PDF - 148.27 KB) **First published:** 27/10/2025
+- [latviešu Opens in a new window](/lv/documents/overview/bildyos-epar-medicine-overview_lv.pdf) (lv) (PDF - 179.35 KB) **First published:** 27/10/2025
+- [lietuvių Opens in a new window](/lt/documents/overview/bildyos-epar-medicine-overview_lt.pdf) (lt) (PDF - 170.43 KB) **First published:** 27/10/2025
+- [magyar Opens in a new window](/hu/documents/overview/bildyos-epar-medicine-overview_hu.pdf) (hu) (PDF - 172.07 KB) **First published:** 27/10/2025
+- [Malti Opens in a new window](/mt/documents/overview/bildyos-epar-medicine-overview_mt.pdf) (mt) (PDF - 173.85 KB) **First published:** 27/10/2025
+- [Nederlands Opens in a new window](/nl/documents/overview/bildyos-epar-medicine-overview_nl.pdf) (nl) (PDF - 150.63 KB) **First published:** 27/10/2025
+- [polski Opens in a new window](/pl/documents/overview/bildyos-epar-medicine-overview_pl.pdf) (pl) (PDF - 176.53 KB) **First published:** 27/10/2025
+- [português Opens in a new window](/pt/documents/overview/bildyos-epar-medicine-overview_pt.pdf) (pt) (PDF - 150.02 KB) **First published:** 27/10/2025
+- [română Opens in a new window](/ro/documents/overview/bildyos-epar-medicine-overview_ro.pdf) (ro) (PDF - 168.53 KB) **First published:** 27/10/2025
+- [slovenčina Opens in a new window](/sk/documents/overview/bildyos-epar-medicine-overview_sk.pdf) (sk) (PDF - 173.69 KB) **First published:** 27/10/2025
+- [slovenščina Opens in a new window](/sl/documents/overview/bildyos-epar-medicine-overview_sl.pdf) (sl) (PDF - 171.02 KB) **First published:** 27/10/2025
+- [suomi Opens in a new window](/fi/documents/overview/bildyos-epar-medicine-overview_fi.pdf) (fi) (PDF - 145.9 KB) **First published:** 27/10/2025
+- [svenska Opens in a new window](/sv/documents/overview/bildyos-epar-medicine-overview_sv.pdf) (sv) (PDF - 147.67 KB) **First published:** 27/10/2025
 
-**First published:** 27/10/2025
+Available translations: (22)
 
-[View](/es/documents/overview/bildyos-epar-medicine-overview_es.pdf)
+##### Bildyos : EPAR - Risk management plan
 
-čeština (CS) (183.68 KB - PDF)
-
-**First published:** 27/10/2025
-
-[View](/cs/documents/overview/bildyos-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (149.21 KB - PDF)
-
-**First published:** 27/10/2025
-
-[View](/da/documents/overview/bildyos-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (152.82 KB - PDF)
-
-**First published:** 27/10/2025
-
-[View](/de/documents/overview/bildyos-epar-medicine-overview_de.pdf)
-
-eesti (ET) (146.02 KB - PDF)
-
-**First published:** 27/10/2025
-
-[View](/et/documents/overview/bildyos-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (175.77 KB - PDF)
+[English Opens in a new window](/en/documents/rmp/bildyos-epar-risk-management-plan_en.pdf) (en) (PDF - 838.42 KB)
 
 **First published:** 27/10/2025
-
-[View](/el/documents/overview/bildyos-epar-medicine-overview_el.pdf)
-
-français (FR) (150.82 KB - PDF)
-
-**First published:** 27/10/2025
-
-[View](/fr/documents/overview/bildyos-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (170.63 KB - PDF)
-
-**First published:** 27/10/2025
-
-[View](/hr/documents/overview/bildyos-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (148.27 KB - PDF)
-
-**First published:** 27/10/2025
-
-[View](/it/documents/overview/bildyos-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (179.35 KB - PDF)
-
-**First published:** 27/10/2025
-
-[View](/lv/documents/overview/bildyos-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (170.43 KB - PDF)
-
-**First published:** 27/10/2025
-
-[View](/lt/documents/overview/bildyos-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (172.07 KB - PDF)
-
-**First published:** 27/10/2025
-
-[View](/hu/documents/overview/bildyos-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (173.85 KB - PDF)
-
-**First published:** 27/10/2025
-
-[View](/mt/documents/overview/bildyos-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (150.63 KB - PDF)
-
-**First published:** 27/10/2025
-
-[View](/nl/documents/overview/bildyos-epar-medicine-overview_nl.pdf)
-
-polski (PL) (176.53 KB - PDF)
-
-**First published:** 27/10/2025
-
-[View](/pl/documents/overview/bildyos-epar-medicine-overview_pl.pdf)
-
-português (PT) (150.02 KB - PDF)
-
-**First published:** 27/10/2025
-
-[View](/pt/documents/overview/bildyos-epar-medicine-overview_pt.pdf)
-
-română (RO) (168.53 KB - PDF)
-
-**First published:** 27/10/2025
-
-[View](/ro/documents/overview/bildyos-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (173.69 KB - PDF)
-
-**First published:** 27/10/2025
-
-[View](/sk/documents/overview/bildyos-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (171.02 KB - PDF)
-
-**First published:** 27/10/2025
-
-[View](/sl/documents/overview/bildyos-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (145.9 KB - PDF)
-
-**First published:** 27/10/2025
-
-[View](/fi/documents/overview/bildyos-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (147.67 KB - PDF)
-
-**First published:** 27/10/2025
-
-[View](/sv/documents/overview/bildyos-epar-medicine-overview_sv.pdf)
-
-Bildyos : EPAR - Risk management plan
-
-English (EN) (838.42 KB - PDF)
-
-**First published:** 27/10/2025
-
-[View](/en/documents/rmp/bildyos-epar-risk-management-plan_en.pdf)
 
 ## Product information
 
-Bildyos : EPAR - Product information
-
-English (EN) (857.31 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 03/11/2026
-
-[View](/en/documents/product-information/bildyos-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-313)
-
-български (BG) (956.78 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 03/11/2026
-
-[View](/bg/documents/product-information/bildyos-epar-product-information_bg.pdf)
-
-español (ES) (888.34 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 03/11/2026
-
-[View](/es/documents/product-information/bildyos-epar-product-information_es.pdf)
-
-čeština (CS) (905.86 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 03/11/2026
-
-[View](/cs/documents/product-information/bildyos-epar-product-information_cs.pdf)
-
-dansk (DA) (859.98 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 03/11/2026
-
-[View](/da/documents/product-information/bildyos-epar-product-information_da.pdf)
-
-Deutsch (DE) (883.58 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 03/11/2026
-
-[View](/de/documents/product-information/bildyos-epar-product-information_de.pdf)
-
-eesti (ET) (818.35 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 03/11/2026
-
-[View](/et/documents/product-information/bildyos-epar-product-information_et.pdf)
-
-ελληνικά (EL) (985.39 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 03/11/2026
-
-[View](/el/documents/product-information/bildyos-epar-product-information_el.pdf)
-
-français (FR) (930.89 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 03/11/2026
-
-[View](/fr/documents/product-information/bildyos-epar-product-information_fr.pdf)
-
-hrvatski (HR) (913.96 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 03/11/2026
-
-[View](/hr/documents/product-information/bildyos-epar-product-information_hr.pdf)
-
-italiano (IT) (889.27 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 03/11/2026
-
-[View](/it/documents/product-information/bildyos-epar-product-information_it.pdf)
-
-latviešu (LV) (870.84 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 03/11/2026
-
-[View](/lv/documents/product-information/bildyos-epar-product-information_lv.pdf)
-
-lietuvių (LT) (897.23 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 03/11/2026
-
-[View](/lt/documents/product-information/bildyos-epar-product-information_lt.pdf)
-
-magyar (HU) (899.42 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 03/11/2026
-
-[View](/hu/documents/product-information/bildyos-epar-product-information_hu.pdf)
-
-Malti (MT) (1000.79 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 03/11/2026
-
-[View](/mt/documents/product-information/bildyos-epar-product-information_mt.pdf)
-
-Nederlands (NL) (882.89 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 03/11/2026
-
-[View](/nl/documents/product-information/bildyos-epar-product-information_nl.pdf)
-
-polski (PL) (779.59 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 03/11/2026
-
-[View](/pl/documents/product-information/bildyos-epar-product-information_pl.pdf)
-
-português (PT) (886.51 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 03/11/2026
-
-[View](/pt/documents/product-information/bildyos-epar-product-information_pt.pdf)
-
-română (RO) (970.92 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 03/11/2026
-
-[View](/ro/documents/product-information/bildyos-epar-product-information_ro.pdf)
-
-slovenčina (SK) (915.44 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 03/11/2026
-
-[View](/sk/documents/product-information/bildyos-epar-product-information_sk.pdf)
-
-slovenščina (SL) (892.56 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 03/11/2026
-
-[View](/sl/documents/product-information/bildyos-epar-product-information_sl.pdf)
-
-suomi (FI) (819.93 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 03/11/2026
-
-[View](/fi/documents/product-information/bildyos-epar-product-information_fi.pdf)
-
-svenska (SV) (846.55 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 03/11/2026
-
-[View](/sv/documents/product-information/bildyos-epar-product-information_sv.pdf)
-
-Íslenska (IS) (861.6 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 03/11/2026
-
-[View](/is/documents/product-information/bildyos-epar-product-information_is.pdf)
-
-norsk (NO) (857.3 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 03/11/2026
-
-[View](/no/documents/product-information/bildyos-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:**VR/0000382955
-
-03/11/2026
+##### Bildyos : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/bildyos-epar-product-information_en.pdf) (en) (PDF - 921.41 KB)
+
+**First published:** 27/10/2025 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/bildyos-epar-product-information_bg.pdf) (bg) (PDF - 839.46 KB) **First published:** 27/10/2025 **Last updated:** 15/12/2026
+- [español Opens in a new window](/es/documents/product-information/bildyos-epar-product-information_es.pdf) (es) (PDF - 955.37 KB) **First published:** 27/10/2025 **Last updated:** 15/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/bildyos-epar-product-information_cs.pdf) (cs) (PDF - 825.71 KB) **First published:** 27/10/2025 **Last updated:** 15/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/bildyos-epar-product-information_da.pdf) (da) (PDF - 745.92 KB) **First published:** 27/10/2025 **Last updated:** 15/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/bildyos-epar-product-information_de.pdf) (de) (PDF - 914.91 KB) **First published:** 27/10/2025 **Last updated:** 15/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/bildyos-epar-product-information_et.pdf) (et) (PDF - 885.04 KB) **First published:** 27/10/2025 **Last updated:** 15/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/bildyos-epar-product-information_el.pdf) (el) (PDF - 866.82 KB) **First published:** 27/10/2025 **Last updated:** 15/12/2026
+- [français Opens in a new window](/fr/documents/product-information/bildyos-epar-product-information_fr.pdf) (fr) (PDF - 1000.34 KB) **First published:** 27/10/2025 **Last updated:** 15/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/bildyos-epar-product-information_hr.pdf) (hr) (PDF - 987.88 KB) **First published:** 27/10/2025 **Last updated:** 15/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/bildyos-epar-product-information_it.pdf) (it) (PDF - 961 KB) **First published:** 27/10/2025 **Last updated:** 15/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/bildyos-epar-product-information_lv.pdf) (lv) (PDF - 938.82 KB) **First published:** 27/10/2025 **Last updated:** 15/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/bildyos-epar-product-information_lt.pdf) (lt) (PDF - 964.32 KB) **First published:** 27/10/2025 **Last updated:** 15/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/bildyos-epar-product-information_hu.pdf) (hu) (PDF - 934.12 KB) **First published:** 27/10/2025 **Last updated:** 15/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/bildyos-epar-product-information_mt.pdf) (mt) (PDF - 1.01 MB) **First published:** 27/10/2025 **Last updated:** 15/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/bildyos-epar-product-information_nl.pdf) (nl) (PDF - 912 KB) **First published:** 27/10/2025 **Last updated:** 15/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/bildyos-epar-product-information_pl.pdf) (pl) (PDF - 848.48 KB) **First published:** 27/10/2025 **Last updated:** 15/12/2026
+- [português Opens in a new window](/pt/documents/product-information/bildyos-epar-product-information_pt.pdf) (pt) (PDF - 988.69 KB) **First published:** 27/10/2025 **Last updated:** 15/12/2026
+- [română Opens in a new window](/ro/documents/product-information/bildyos-epar-product-information_ro.pdf) (ro) (PDF - 1.02 MB) **First published:** 27/10/2025 **Last updated:** 15/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/bildyos-epar-product-information_sk.pdf) (sk) (PDF - 982.24 KB) **First published:** 27/10/2025 **Last updated:** 15/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/bildyos-epar-product-information_sl.pdf) (sl) (PDF - 957.3 KB) **First published:** 27/10/2025 **Last updated:** 15/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/bildyos-epar-product-information_fi.pdf) (fi) (PDF - 882.82 KB) **First published:** 27/10/2025 **Last updated:** 15/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/bildyos-epar-product-information_sv.pdf) (sv) (PDF - 875.23 KB) **First published:** 27/10/2025 **Last updated:** 15/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/bildyos-epar-product-information_is.pdf) (is) (PDF - 928.84 KB) **First published:** 27/10/2025 **Last updated:** 15/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/bildyos-epar-product-information_no.pdf) (no) (PDF - 919.81 KB) **First published:** 27/10/2025 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000388045
+
+10/12/2026
 
 icon globe
 
 <!-- image -->
 
 This medicine's product information is available in all **official EU languages**.  
-Select 'available languages' to access the language you need.
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -432,159 +202,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Bildyos : EPAR - All authorised presentations
+##### Bildyos : EPAR - All authorised presentations
 
-English (EN) (66.97 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 05/11/2025
-
-[View](/en/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-404)
-
-български (BG) (56.09 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_en.pdf) (en) (PDF - 66.97 KB)
 
 **First published:** 27/10/2025 **Last updated:** 05/11/2025
 
-[View](/bg/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (47.47 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 05/11/2025
-
-[View](/es/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (52.57 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 05/11/2025
-
-[View](/cs/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (50.75 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 05/11/2025
-
-[View](/da/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (50.59 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 05/11/2025
-
-[View](/de/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (45.38 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 05/11/2025
-
-[View](/et/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (51.2 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 05/11/2025
-
-[View](/el/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (49.5 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 05/11/2025
-
-[View](/fr/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (51.55 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 05/11/2025
-
-[View](/hr/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (47.3 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 05/11/2025
-
-[View](/it/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (52.42 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 05/11/2025
-
-[View](/lv/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (51.72 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 05/11/2025
-
-[View](/lt/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (52.64 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 05/11/2025
-
-[View](/hu/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (51.46 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 05/11/2025
-
-[View](/mt/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (47.46 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 05/11/2025
-
-[View](/nl/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (52.75 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 05/11/2025
-
-[View](/pl/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (49.58 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 05/11/2025
-
-[View](/pt/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (50.88 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 05/11/2025
-
-[View](/ro/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (52.58 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 05/11/2025
-
-[View](/sk/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (47.41 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 05/11/2025
-
-[View](/sl/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (45.04 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 05/11/2025
-
-[View](/fi/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (48.45 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 05/11/2025
-
-[View](/sv/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (49.44 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 05/11/2025
-
-[View](/is/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (50.38 KB - PDF)
-
-**First published:** 27/10/2025 **Last updated:** 05/11/2025
-
-[View](/no/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 56.09 KB) **First published:** 27/10/2025 **Last updated:** 05/11/2025
+- [español Opens in a new window](/es/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_es.pdf) (es) (PDF - 47.47 KB) **First published:** 27/10/2025 **Last updated:** 05/11/2025
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 52.57 KB) **First published:** 27/10/2025 **Last updated:** 05/11/2025
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_da.pdf) (da) (PDF - 50.75 KB) **First published:** 27/10/2025 **Last updated:** 05/11/2025
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_de.pdf) (de) (PDF - 50.59 KB) **First published:** 27/10/2025 **Last updated:** 05/11/2025
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_et.pdf) (et) (PDF - 45.38 KB) **First published:** 27/10/2025 **Last updated:** 05/11/2025
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_el.pdf) (el) (PDF - 51.2 KB) **First published:** 27/10/2025 **Last updated:** 05/11/2025
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 49.5 KB) **First published:** 27/10/2025 **Last updated:** 05/11/2025
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 51.55 KB) **First published:** 27/10/2025 **Last updated:** 05/11/2025
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_it.pdf) (it) (PDF - 47.3 KB) **First published:** 27/10/2025 **Last updated:** 05/11/2025
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 52.42 KB) **First published:** 27/10/2025 **Last updated:** 05/11/2025
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 51.72 KB) **First published:** 27/10/2025 **Last updated:** 05/11/2025
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 52.64 KB) **First published:** 27/10/2025 **Last updated:** 05/11/2025
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 51.46 KB) **First published:** 27/10/2025 **Last updated:** 05/11/2025
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 47.46 KB) **First published:** 27/10/2025 **Last updated:** 05/11/2025
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 52.75 KB) **First published:** 27/10/2025 **Last updated:** 05/11/2025
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 49.58 KB) **First published:** 27/10/2025 **Last updated:** 05/11/2025
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 50.88 KB) **First published:** 27/10/2025 **Last updated:** 05/11/2025
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 52.58 KB) **First published:** 27/10/2025 **Last updated:** 05/11/2025
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 47.41 KB) **First published:** 27/10/2025 **Last updated:** 05/11/2025
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 45.04 KB) **First published:** 27/10/2025 **Last updated:** 05/11/2025
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 48.45 KB) **First published:** 27/10/2025 **Last updated:** 05/11/2025
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_is.pdf) (is) (PDF - 49.44 KB) **First published:** 27/10/2025 **Last updated:** 05/11/2025
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/bildyos-epar-all-authorised-presentations_no.pdf) (no) (PDF - 50.38 KB) **First published:** 27/10/2025 **Last updated:** 05/11/2025
+
+Available translations: (24)
 
 ## Product details
 
@@ -595,7 +246,7 @@ norsk (NO) (50.38 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - denosumab
 - **Therapeutic area (MeSH)**
-        - Bone Resorption
+    -   - Bone Resorption
         - Osteoporosis, Postmenopausal
         - Osteoporosis
 - **Anatomical therapeutic chemical (ATC) code**
@@ -628,14 +279,14 @@ increased risk of fracture.
     - This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323).
 - **Marketing authorisation holder**
     - Sciencepharma Sp. z o.o Ul. Chelmska 30/34  
-00-725 Warsaw  
-Poland
+    00-725 Warsaw  
+    Poland
 - **Opinion adopted**
     - 24/07/2025
 - **Marketing authorisation issued**
     - 17/09/2025
 - **Revision**
-    - 5
+    - 6
 
 ## Assessment history
 
@@ -645,35 +296,33 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Bildyos : EPAR - Procedural steps taken and scientific information after the authorisation
+##### Bildyos : EPAR - Procedural steps taken and scientific information after the authorisation
 
-English (EN) (154.29 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/bildyos-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 162.58 KB)
 
-**First published:** 27/11/2025 **Last updated:** 03/11/2026
-
-[View](/en/documents/procedural-steps-after/bildyos-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+**First published:** 27/11/2025 **Last updated:** 15/12/2026
 
 ### Initial marketing authorisation documents
 
-Bildyos : EPAR - Public assessment report
+##### Bildyos : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/CHMP/228090/2025
+Adopted
 
-English (EN) (7.12 MB - PDF)
+**Reference number:**EMA/CHMP/228090/2025
+
+[English Opens in a new window](/en/documents/assessment-report/bildyos-epar-public-assessment-report_en.pdf) (en) (PDF - 7.12 MB)
 
 **First published:** 27/10/2025
 
-[View](/en/documents/assessment-report/bildyos-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Bildyos
 
-CHMP summary of positive opinion for Bildyos
+Adopted
 
-Adopted Reference Number: EMA/CHMP/228095/2025
+**Reference number:**EMA/CHMP/228095/2025
 
-English (EN) (128.22 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-bildyos_en.pdf) (en) (PDF - 128.22 KB)
 
 **First published:** 25/07/2025
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-bildyos_en.pdf)
 
 ## News on Bildyos
 
@@ -683,6 +332,6 @@ English (EN) (128.22 KB - PDF)
 
 **This page was last updated on**
 
-03/11/2026
+15/12/2026
 
 ## Share this page

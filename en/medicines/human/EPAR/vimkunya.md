@@ -1,32 +1,32 @@
 ---
-document_datetime: 2025-12-29 08:06:20
+document_datetime: 2026-12-14 17:20:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/vimkunya.html
 document_name: vimkunya.html
 version: success
-processing_time: 0.0964776
-conversion_datetime: 2025-12-29 23:52:45.152139
+processing_time: 0.1425081
+conversion_datetime: 2026-12-17 09:23:39.896234
 docling_version:
-  docling-serve: 1.9.0
-  docling-jobkit: 1.8.0
-  docling: 2.66.0
-  docling-core: 2.57.0
-  docling-ibm-models: 3.10.3
-  docling-parse: 4.7.2
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Vimkunya
 
 [RSS](/en/individual-human-medicine.xml/254540)
 
-##### Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
-Chikungunya vaccine (recombinant, adsorbed) Medicine Human Authorised
+Chikungunya vaccine (recombinant, adsorbed)
 
-On Monday, 12 January 2026, between 07:00 and 10:00 CET (Amsterdam time), this website will be unavailable due to scheduled maintenance.
+MedicineHumanAuthorised
 
 Page contents
 
@@ -38,6 +38,7 @@ Page contents
 - [Authorisation details](#authorisation-details)
 - [Assessment history](#assessment-history)
 - [News on Vimkunya](#news-on)
+- [More information on Vimkunya](#related-medicines)
 
 - Application under evaluation
 - CHMP opinion
@@ -53,7 +54,7 @@ Expand section
 
 Collapse section
 
-## How is Vimkunya used?
+### How is Vimkunya used?
 
 Vimkunya is given as a single injection into the muscle of the upper arm.
 
@@ -63,7 +64,7 @@ Vimkunya can only be obtained with a prescription and should be used according t
 
 For more information about using Vimkunya, see the package leaflet or contact your doctor or pharmacist.
 
-## How does Vimkunya work?
+### How does Vimkunya work?
 
 Vimkunya is a vaccine. Vaccines work by preparing the immune system (the body's natural defences) to defend the body against a specific disease.
 
@@ -71,7 +72,7 @@ When a person is given the vaccine, the immune system recognises the virus-like 
 
 The virus-like particles in Vimkunya are fixed (adsorbed) onto an aluminium compound, called an adjuvant, which increases the effect of the vaccine.
 
-## What benefits of Vimkunya have been shown in studies?
+### What benefits of Vimkunya have been shown in studies?
 
 Two main studies showed that Vimkunya was effective at triggering the production of antibodies against the chikungunya virus in adults and adolescents.
 
@@ -81,13 +82,13 @@ The second study, involving 413 adults aged 65 years and older, showed that, 22 
 
 In both studies, most people given Vimkunya maintained their immune response for at least 6 months.
 
-## What are the risks associated with Vimkunya?
+### What are the risks associated with Vimkunya?
 
 For the full list of side effects and restrictions with Vimkunya, see the package leaflet.
 
 The most common side effects with Vimkunya (which may affect more than 1 in 10 people) include pain at the injection site, tiredness, headache and myalgia (muscle pain).
 
-## Why is Vimkunya authorised in the EU?
+### Why is Vimkunya authorised in the EU?
 
 Vimkunya triggers an immune response against chikungunya virus in adults and adolescents from 12 years of age. This immune response is expected to protect against chikungunya disease.
 
@@ -97,7 +98,7 @@ Vimkunya's safety profile is acceptable, with most side effects being mild to mo
 
 The European Medicines Agency therefore decided that Vimkunya's benefits are greater than its risks and that it can be authorised for use in the EU.
 
-## What measures are being taken to ensure the safe and effective use of Vimkunya?
+### What measures are being taken to ensure the safe and effective use of Vimkunya?
 
 The company that markets Vimkunya must submit results from a study looking at the safety and effectiveness of Vimkunya in adults and adolescents in areas where the chikungunya virus is present.
 
@@ -105,415 +106,96 @@ Recommendations and precautions to be followed by healthcare professionals and p
 
 As for all medicines, data on the use of Vimkunya are continuously monitored. Suspected side effects reported with Vimkunya are carefully evaluated and any necessary action taken to protect patients.
 
-## Other information about Vimkunya
+### Other information about Vimkunya
 
 Vimkunya received a marketing authorisation valid throughout the EU on 28 February 2025.
 
-Vimkunya : EPAR - Medicine overview
+##### Vimkunya : EPAR - Medicine overview
 
-English (EN) (124.58 KB - PDF)
+[English Opens in a new window](/en/documents/overview/vimkunya-epar-medicine-overview_en.pdf) (en) (PDF - 124.58 KB)
 
 **First published:** 24/03/2025
 
-[View](/en/documents/overview/vimkunya-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-891)
-
-български (BG) (144.7 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/bg/documents/overview/vimkunya-epar-medicine-overview_bg.pdf)
-
-español (ES) (123.4 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/es/documents/overview/vimkunya-epar-medicine-overview_es.pdf)
-
-čeština (CS) (153.8 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/cs/documents/overview/vimkunya-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (122.71 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/da/documents/overview/vimkunya-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (127.04 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/de/documents/overview/vimkunya-epar-medicine-overview_de.pdf)
-
-eesti keel (ET) (121.16 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/et/documents/overview/vimkunya-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (149.09 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/el/documents/overview/vimkunya-epar-medicine-overview_el.pdf)
-
-français (FR) (124.53 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/fr/documents/overview/vimkunya-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (144.95 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/hr/documents/overview/vimkunya-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (123.18 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/it/documents/overview/vimkunya-epar-medicine-overview_it.pdf)
-
-latviešu valoda (LV) (153.15 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/lv/documents/overview/vimkunya-epar-medicine-overview_lv.pdf)
-
-lietuvių kalba (LT) (152.46 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/lt/documents/overview/vimkunya-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (144.34 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/hu/documents/overview/vimkunya-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (155.9 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/mt/documents/overview/vimkunya-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (124.17 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/nl/documents/overview/vimkunya-epar-medicine-overview_nl.pdf)
-
-polski (PL) (157.88 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/pl/documents/overview/vimkunya-epar-medicine-overview_pl.pdf)
-
-português (PT) (124.94 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/pt/documents/overview/vimkunya-epar-medicine-overview_pt.pdf)
-
-română (RO) (146.52 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/ro/documents/overview/vimkunya-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (144.49 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/sk/documents/overview/vimkunya-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (149.83 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/sl/documents/overview/vimkunya-epar-medicine-overview_sl.pdf)
-
-Suomi (FI) (121.2 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/fi/documents/overview/vimkunya-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (121.66 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/sv/documents/overview/vimkunya-epar-medicine-overview_sv.pdf)
-
-Vimkunya : EPAR - Risk Management Plan
-
-English (EN) (673.39 KB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/vimkunya-epar-medicine-overview_bg.pdf) (bg) (PDF - 144.7 KB) **First published:** 24/03/2025
+- [español Opens in a new window](/es/documents/overview/vimkunya-epar-medicine-overview_es.pdf) (es) (PDF - 123.4 KB) **First published:** 24/03/2025
+- [čeština Opens in a new window](/cs/documents/overview/vimkunya-epar-medicine-overview_cs.pdf) (cs) (PDF - 153.8 KB) **First published:** 24/03/2025
+- [dansk Opens in a new window](/da/documents/overview/vimkunya-epar-medicine-overview_da.pdf) (da) (PDF - 122.71 KB) **First published:** 24/03/2025
+- [Deutsch Opens in a new window](/de/documents/overview/vimkunya-epar-medicine-overview_de.pdf) (de) (PDF - 127.04 KB) **First published:** 24/03/2025
+- [eesti Opens in a new window](/et/documents/overview/vimkunya-epar-medicine-overview_et.pdf) (et) (PDF - 121.16 KB) **First published:** 24/03/2025
+- [ελληνικά Opens in a new window](/el/documents/overview/vimkunya-epar-medicine-overview_el.pdf) (el) (PDF - 149.09 KB) **First published:** 24/03/2025
+- [français Opens in a new window](/fr/documents/overview/vimkunya-epar-medicine-overview_fr.pdf) (fr) (PDF - 124.53 KB) **First published:** 24/03/2025
+- [hrvatski Opens in a new window](/hr/documents/overview/vimkunya-epar-medicine-overview_hr.pdf) (hr) (PDF - 144.95 KB) **First published:** 24/03/2025
+- [italiano Opens in a new window](/it/documents/overview/vimkunya-epar-medicine-overview_it.pdf) (it) (PDF - 123.18 KB) **First published:** 24/03/2025
+- [latviešu Opens in a new window](/lv/documents/overview/vimkunya-epar-medicine-overview_lv.pdf) (lv) (PDF - 153.15 KB) **First published:** 24/03/2025
+- [lietuvių Opens in a new window](/lt/documents/overview/vimkunya-epar-medicine-overview_lt.pdf) (lt) (PDF - 152.46 KB) **First published:** 24/03/2025
+- [magyar Opens in a new window](/hu/documents/overview/vimkunya-epar-medicine-overview_hu.pdf) (hu) (PDF - 144.34 KB) **First published:** 24/03/2025
+- [Malti Opens in a new window](/mt/documents/overview/vimkunya-epar-medicine-overview_mt.pdf) (mt) (PDF - 155.9 KB) **First published:** 24/03/2025
+- [Nederlands Opens in a new window](/nl/documents/overview/vimkunya-epar-medicine-overview_nl.pdf) (nl) (PDF - 124.17 KB) **First published:** 24/03/2025
+- [polski Opens in a new window](/pl/documents/overview/vimkunya-epar-medicine-overview_pl.pdf) (pl) (PDF - 157.88 KB) **First published:** 24/03/2025
+- [português Opens in a new window](/pt/documents/overview/vimkunya-epar-medicine-overview_pt.pdf) (pt) (PDF - 124.94 KB) **First published:** 24/03/2025
+- [română Opens in a new window](/ro/documents/overview/vimkunya-epar-medicine-overview_ro.pdf) (ro) (PDF - 146.52 KB) **First published:** 24/03/2025
+- [slovenčina Opens in a new window](/sk/documents/overview/vimkunya-epar-medicine-overview_sk.pdf) (sk) (PDF - 144.49 KB) **First published:** 24/03/2025
+- [slovenščina Opens in a new window](/sl/documents/overview/vimkunya-epar-medicine-overview_sl.pdf) (sl) (PDF - 149.83 KB) **First published:** 24/03/2025
+- [suomi Opens in a new window](/fi/documents/overview/vimkunya-epar-medicine-overview_fi.pdf) (fi) (PDF - 121.2 KB) **First published:** 24/03/2025
+- [svenska Opens in a new window](/sv/documents/overview/vimkunya-epar-medicine-overview_sv.pdf) (sv) (PDF - 121.66 KB) **First published:** 24/03/2025
+
+Available translations: (22)
+
+##### Vimkunya : EPAR - Risk Management Plan
+
+[English Opens in a new window](/en/documents/rmp/vimkunya-epar-risk-management-plan_en.pdf) (en) (PDF - 673.39 KB)
 
 **First published:** 24/03/2025
-
-[View](/en/documents/rmp/vimkunya-epar-risk-management-plan_en.pdf)
 
 ## Product information
 
-Vimkunya : EPAR - Product information
-
-English (EN) (454.92 KB - PDF)
-
-**First published:** 24/03/2025
-
-[View](/en/documents/product-information/vimkunya-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-575)
-
-български (BG) (471.21 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/bg/documents/product-information/vimkunya-epar-product-information_bg.pdf)
-
-español (ES) (490.36 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/es/documents/product-information/vimkunya-epar-product-information_es.pdf)
-
-čeština (CS) (570.32 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/cs/documents/product-information/vimkunya-epar-product-information_cs.pdf)
-
-dansk (DA) (485.63 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/da/documents/product-information/vimkunya-epar-product-information_da.pdf)
-
-Deutsch (DE) (502.98 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/de/documents/product-information/vimkunya-epar-product-information_de.pdf)
-
-eesti keel (ET) (475.65 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/et/documents/product-information/vimkunya-epar-product-information_et.pdf)
-
-ελληνικά (EL) (569.97 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/el/documents/product-information/vimkunya-epar-product-information_el.pdf)
-
-français (FR) (382.87 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/fr/documents/product-information/vimkunya-epar-product-information_fr.pdf)
-
-hrvatski (HR) (548.47 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/hr/documents/product-information/vimkunya-epar-product-information_hr.pdf)
-
-íslenska (IS) (488.74 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/is/documents/product-information/vimkunya-epar-product-information_is.pdf)
-
-italiano (IT) (516.03 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/it/documents/product-information/vimkunya-epar-product-information_it.pdf)
-
-latviešu valoda (LV) (557.92 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/lv/documents/product-information/vimkunya-epar-product-information_lv.pdf)
-
-lietuvių kalba (LT) (559.66 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/lt/documents/product-information/vimkunya-epar-product-information_lt.pdf)
-
-magyar (HU) (558.19 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/hu/documents/product-information/vimkunya-epar-product-information_hu.pdf)
-
-Malti (MT) (580.01 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/mt/documents/product-information/vimkunya-epar-product-information_mt.pdf)
-
-Nederlands (NL) (491.58 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/nl/documents/product-information/vimkunya-epar-product-information_nl.pdf)
-
-norsk (NO) (486.58 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/no/documents/product-information/vimkunya-epar-product-information_no.pdf)
-
-polski (PL) (572.38 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/pl/documents/product-information/vimkunya-epar-product-information_pl.pdf)
-
-português (PT) (489.79 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/pt/documents/product-information/vimkunya-epar-product-information_pt.pdf)
-
-română (RO) (563.27 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/ro/documents/product-information/vimkunya-epar-product-information_ro.pdf)
-
-slovenčina (SK) (565.13 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/sk/documents/product-information/vimkunya-epar-product-information_sk.pdf)
-
-slovenščina (SL) (546.76 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/sl/documents/product-information/vimkunya-epar-product-information_sl.pdf)
-
-Suomi (FI) (483.79 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/fi/documents/product-information/vimkunya-epar-product-information_fi.pdf)
-
-svenska (SV) (482.08 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/sv/documents/product-information/vimkunya-epar-product-information_sv.pdf)
-
-28/02/2025
+##### Vimkunya : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/vimkunya-epar-product-information_en.pdf) (en) (PDF - 343.71 KB)
+
+**First published:** 24/03/2025 **Last updated:** 14/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/vimkunya-epar-product-information_bg.pdf) (bg) (PDF - 570.5 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [español Opens in a new window](/es/documents/product-information/vimkunya-epar-product-information_es.pdf) (es) (PDF - 508.87 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/vimkunya-epar-product-information_cs.pdf) (cs) (PDF - 588.93 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/vimkunya-epar-product-information_da.pdf) (da) (PDF - 505.05 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/vimkunya-epar-product-information_de.pdf) (de) (PDF - 517.07 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/vimkunya-epar-product-information_et.pdf) (et) (PDF - 489.1 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/vimkunya-epar-product-information_el.pdf) (el) (PDF - 556.76 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [français Opens in a new window](/fr/documents/product-information/vimkunya-epar-product-information_fr.pdf) (fr) (PDF - 537.88 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/vimkunya-epar-product-information_hr.pdf) (hr) (PDF - 570.49 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/vimkunya-epar-product-information_it.pdf) (it) (PDF - 610.7 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/vimkunya-epar-product-information_lv.pdf) (lv) (PDF - 545.93 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/vimkunya-epar-product-information_lt.pdf) (lt) (PDF - 566.55 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/vimkunya-epar-product-information_hu.pdf) (hu) (PDF - 554.91 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/vimkunya-epar-product-information_mt.pdf) (mt) (PDF - 603.51 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/vimkunya-epar-product-information_nl.pdf) (nl) (PDF - 509.05 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/vimkunya-epar-product-information_pl.pdf) (pl) (PDF - 571.48 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [português Opens in a new window](/pt/documents/product-information/vimkunya-epar-product-information_pt.pdf) (pt) (PDF - 496.43 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [română Opens in a new window](/ro/documents/product-information/vimkunya-epar-product-information_ro.pdf) (ro) (PDF - 544.2 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/vimkunya-epar-product-information_sk.pdf) (sk) (PDF - 575.11 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/vimkunya-epar-product-information_sl.pdf) (sl) (PDF - 542.72 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/vimkunya-epar-product-information_fi.pdf) (fi) (PDF - 500.4 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/vimkunya-epar-product-information_sv.pdf) (sv) (PDF - 482.62 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/vimkunya-epar-product-information_is.pdf) (is) (PDF - 486.72 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/vimkunya-epar-product-information_no.pdf) (no) (PDF - 487.47 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000383970
+
+09/12/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** . Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -523,211 +205,51 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Vimkunya : EPAR - All authorised presentations
-
-English (EN) (48.68 KB - PDF)
-
-**First published:** 24/03/2025
-
-[View](/en/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-222)
-
-български (BG) (46.59 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/bg/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (19.57 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/es/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (41.82 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/cs/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (19.07 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/da/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (18.15 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/de/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_de.pdf)
-
-eesti keel (ET) (19.86 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/et/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (45.36 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/el/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (19.41 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/fr/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (39.48 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/hr/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_hr.pdf)
-
-íslenska (IS) (18.76 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/is/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_is.pdf)
-
-italiano (IT) (19.37 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/it/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_it.pdf)
-
-latviešu valoda (LV) (45.95 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/lv/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių kalba (LT) (44.86 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/lt/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (40.47 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/hu/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (42.55 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/mt/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (19.2 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/nl/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_nl.pdf)
-
-norsk (NO) (19.23 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/no/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_no.pdf)
-
-polski (PL) (46.77 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/pl/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (18.96 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/pt/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (42.91 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/ro/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (41.09 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/sk/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (35.96 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/sl/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_sl.pdf)
-
-Suomi (FI) (19.03 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/fi/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (19.13 KB - PDF)
-
-**First published:**
-
-24/03/2025
-
-[View](/sv/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_sv.pdf)
+##### Vimkunya : EPAR - All authorised presentations
+
+[English Opens in a new window](/en/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_en.pdf) (en) (PDF - 43.85 KB)
+
+**First published:** 24/03/2025 **Last updated:** 14/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 53.19 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [español Opens in a new window](/es/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_es.pdf) (es) (PDF - 46.64 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 46.57 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_da.pdf) (da) (PDF - 47.7 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_de.pdf) (de) (PDF - 48.28 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_et.pdf) (et) (PDF - 52.94 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_el.pdf) (el) (PDF - 49.95 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 45.96 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 57.55 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_it.pdf) (it) (PDF - 55.03 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 47.3 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 56.22 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 47.36 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 49.81 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 45.44 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 49.05 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 60 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 46.52 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 50.09 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 44.82 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 44.26 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 45.18 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_is.pdf) (is) (PDF - 46.59 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/vimkunya-epar-all-authorised-presentations_no.pdf) (no) (PDF - 48.24 KB) **First published:** 24/03/2025 **Last updated:** 14/12/2026
+
+Available translations: (24)
 
 ## Product details
 
-Name of medicine Vimkunya Active substance Chikungunya virus (CHIKV) virus-like particle (VLP) proteins (capsid protein (C) and envelope proteins E1 and E2) derived from CHIKV Senegal strain 37997 produced in human embryonic kidney cells by recombinant DNA technology, adsorbed on aluminium hydroxide, hydrated International non-proprietary name (INN) or common name Chikungunya vaccine (recombinant, adsorbed) Therapeutic area (MeSH) Chikungunya virus
+- **Name of medicine**
+    - Vimkunya
+- **Active substance**
+    - Chikungunya virus (CHIKV) virus-like particle (VLP) proteins (capsid protein (C) and envelope proteins E1 and E2) derived from CHIKV Senegal strain 37997 produced in human embryonic kidney cells by recombinant DNA technology, adsorbed on aluminium hydroxide, hydrated
+- **International non-proprietary name (INN) or common name**
+    - Chikungunya vaccine (recombinant, adsorbed)
+- **Therapeutic area (MeSH)**
+    - Chikungunya virus
 
 ### Therapeutic indication
 
@@ -737,60 +259,76 @@ The use of this vaccine should be in accordance with official recommendations.
 
 ## Authorisation details
 
-EMA product number EMEA/H/C/005470
-
-Additional monitoring
-
-This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821) .
-
-PRIME: priority medicine
-
-This medicine was granted entry to the EMA Priority Medicines (PRIME) scheme during its development. PRIME is a scheme launched by EMA to enhance support for the development of medicines that target an unmet medical need. This voluntary scheme is based on enhanced interaction and early dialogue with developers of promising medicines, to optimise development plans and speed up evaluation so these medicines can reach patients earlier. For more information, see [PRIME: priority medicines](/node/69853) .
-
-Marketing authorisation holder
-
-Bavarian Nordic A/S
-
-Philip Heymans Alle 3 2900 Hellerup DENMARK
-
-Opinion adopted 30/01/2025 Marketing authorisation issued 28/02/2025
+- **EMA product number**
+    - EMEA/H/C/005470
+- **Additional monitoring**
+    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
+- **PRIME: priority medicine**
+    - This medicine was granted entry to the EMA Priority Medicines (PRIME) scheme during its development. PRIME is a scheme launched by EMA to enhance support for the development of medicines that target an unmet medical need. This voluntary scheme is based on enhanced interaction and early dialogue with developers of promising medicines, to optimise development plans and speed up evaluation so these medicines can reach patients earlier. For more information, see [PRIME: priority medicines](/node/69853).
+- **Marketing authorisation holder**
+    - Bavarian Nordic A/S Philip Heymans Alle 3  
+    2900 Hellerup  
+    DENMARK
+- **Opinion adopted**
+    - 30/01/2025
+- **Marketing authorisation issued**
+    - 28/02/2025
+- **Revision**
+    - 1
 
 ## Assessment history
 
-## Initial marketing authorisation documents
+Expand section
 
-Vimkunya : EPAR - Public assessment report
+Collapse section
+
+### Changes since initial authorisation of medicine
+
+##### Vimkunya : EPAR - Procedural steps taken and scientific information after authorisation
+
+[English Opens in a new window](/en/documents/procedural-steps-after/vimkunya-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 164.91 KB)
+
+**First published:** 14/12/2026
+
+### Initial marketing authorisation documents
+
+##### Vimkunya : EPAR - Public assessment report
 
 Adopted
 
-Reference Number: EMA/59925/2025
+**Reference number:**EMA/59925/2025
 
-English (EN) (10.33 MB - PDF)
+[English Opens in a new window](/en/documents/assessment-report/vimkunya-epar-public-assessment-report_en.pdf) (en) (PDF - 10.33 MB)
 
 **First published:** 22/08/2025
 
-[View](/en/documents/assessment-report/vimkunya-epar-public-assessment-report_en.pdf)
-
-CHMP summary of positive opinion for Vimkunya
+##### CHMP summary of positive opinion for Vimkunya
 
 Adopted
 
-Reference Number: EMA/CHMP/552510/2024
+**Reference number:**EMA/CHMP/552510/2024
 
-English (EN) (92.75 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-vimkunya_en.pdf) (en) (PDF - 92.75 KB)
 
 **First published:** 31/01/2025
 
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-vimkunya_en.pdf)
+## News on Vimkunya
 
-#### News on Vimkunya
+[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 27-30 January 2025](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-27-30-january-2025)
 
-[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 27-30 January 2025](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-27-30-january-2025) 31/01/2025
+31/01/2025
 
-[New Chikungunya vaccine for adolescents from 12 and adults](/en/news/new-chikungunya-vaccine-adolescents-12-adults) 31/01/2025
+[New Chikungunya vaccine for adolescents from 12 and adults](/en/news/new-chikungunya-vaccine-adolescents-12-adults)
 
-**This page was last updated on** 22/08/2025
+31/01/2025
+
+## More information on Vimkunya
+
+- [EMA/PE/0000233803 - paediatric investigation plan](/en/medicines/human/paediatric-investigation-plans/ema-pe-0000233803)
+- [VIMKUNYA® Pregnancy registry: An Observational Prospective Study of the Safety of VIMKUNYA® Vaccine Exposure in Pregnant Women and their Offspring - post-authorisation study](https://catalogues.ema.europa.eu/study/1000001126)
+
+**This page was last updated on**
+
+14/12/2026
 
 ## Share this page
-
-[Back to top](#main-content)

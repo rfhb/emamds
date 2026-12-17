@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-11-23 16:15:00
+document_datetime: 2026-12-15 17:35:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/nubeqa.html
 document_name: nubeqa.html
 version: success
-processing_time: 0.1510858
-conversion_datetime: 2026-11-27 15:29:58.302086
+processing_time: 0.1321309
+conversion_datetime: 2026-12-17 09:16:09.354196
 docling_version:
-  docling-serve: 1.40.0
-  docling-jobkit: 3.10.0
-  docling: 2.154.0
-  docling-core: 2.108.0
-  docling-ibm-models: 4.0.5
-  docling-parse: 7.28.0
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.3-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Nubeqa
 
@@ -154,45 +154,16 @@ Available translations: (22)
 
 **First published:** 01/04/2020 **Last updated:** 23/11/2026
 
-Available translations: (24)
+**Latest procedure affecting product information:**VR/0000370669
 
-- [български Opens in a new window](/bg/documents/product-information/nubeqa-epar-product-information_bg.pdf) (bg) (PDF - 710.96 KB) **First published:** 01/04/2020 **Last updated:** 23/11/2026
-- [español Opens in a new window](/es/documents/product-information/nubeqa-epar-product-information_es.pdf) (es) (PDF - 625.12 KB) **First published:** 01/04/2020 **Last updated:** 23/11/2026
-- [čeština Opens in a new window](/cs/documents/product-information/nubeqa-epar-product-information_cs.pdf) (cs) (PDF - 724.44 KB) **First published:** 01/04/2020 **Last updated:** 23/11/2026
-- [dansk Opens in a new window](/da/documents/product-information/nubeqa-epar-product-information_da.pdf) (da) (PDF - 643.45 KB) **First published:** 01/04/2020 **Last updated:** 23/11/2026
-- [Deutsch Opens in a new window](/de/documents/product-information/nubeqa-epar-product-information_de.pdf) (de) (PDF - 685.9 KB) **First published:** 01/04/2020 **Last updated:** 23/11/2026
-- [eesti Opens in a new window](/et/documents/product-information/nubeqa-epar-product-information_et.pdf) (et) (PDF - 633.95 KB) **First published:** 01/04/2020 **Last updated:** 23/11/2026
-- [ελληνικά Opens in a new window](/el/documents/product-information/nubeqa-epar-product-information_el.pdf) (el) (PDF - 1.09 MB) **First published:** 01/04/2020 **Last updated:** 23/11/2026
-- [français Opens in a new window](/fr/documents/product-information/nubeqa-epar-product-information_fr.pdf) (fr) (PDF - 863.5 KB) **First published:** 01/04/2020 **Last updated:** 23/11/2026
-- [hrvatski Opens in a new window](/hr/documents/product-information/nubeqa-epar-product-information_hr.pdf) (hr) (PDF - 678.06 KB) **First published:** 01/04/2020 **Last updated:** 23/11/2026
-- [italiano Opens in a new window](/it/documents/product-information/nubeqa-epar-product-information_it.pdf) (it) (PDF - 645 KB) **First published:** 01/04/2020 **Last updated:** 23/11/2026
-- [latviešu Opens in a new window](/lv/documents/product-information/nubeqa-epar-product-information_lv.pdf) (lv) (PDF - 659.02 KB) **First published:** 01/04/2020 **Last updated:** 23/11/2026
-- [lietuvių Opens in a new window](/lt/documents/product-information/nubeqa-epar-product-information_lt.pdf) (lt) (PDF - 668.08 KB) **First published:** 01/04/2020 **Last updated:** 23/11/2026
-- [magyar Opens in a new window](/hu/documents/product-information/nubeqa-epar-product-information_hu.pdf) (hu) (PDF - 722.84 KB) **First published:** 01/04/2020 **Last updated:** 23/11/2026
-- [Malti Opens in a new window](/mt/documents/product-information/nubeqa-epar-product-information_mt.pdf) (mt) (PDF - 761.78 KB) **First published:** 01/04/2020 **Last updated:** 23/11/2026
-- [Nederlands Opens in a new window](/nl/documents/product-information/nubeqa-epar-product-information_nl.pdf) (nl) (PDF - 619.99 KB) **First published:** 01/04/2020 **Last updated:** 23/11/2026
-- [polski Opens in a new window](/pl/documents/product-information/nubeqa-epar-product-information_pl.pdf) (pl) (PDF - 712.23 KB) **First published:** 01/04/2020 **Last updated:** 23/11/2026
-- [português Opens in a new window](/pt/documents/product-information/nubeqa-epar-product-information_pt.pdf) (pt) (PDF - 591.52 KB) **First published:** 01/04/2020 **Last updated:** 23/11/2026
-- [română Opens in a new window](/ro/documents/product-information/nubeqa-epar-product-information_ro.pdf) (ro) (PDF - 691.86 KB) **First published:** 01/04/2020 **Last updated:** 23/11/2026
-- [slovenčina Opens in a new window](/sk/documents/product-information/nubeqa-epar-product-information_sk.pdf) (sk) (PDF - 768.38 KB) **First published:** 01/04/2020 **Last updated:** 23/11/2026
-- [slovenščina Opens in a new window](/sl/documents/product-information/nubeqa-epar-product-information_sl.pdf) (sl) (PDF - 709.69 KB) **First published:** 01/04/2020 **Last updated:** 23/11/2026
-- [suomi Opens in a new window](/fi/documents/product-information/nubeqa-epar-product-information_fi.pdf) (fi) (PDF - 688.49 KB) **First published:** 01/04/2020 **Last updated:** 23/11/2026
-- [svenska Opens in a new window](/sv/documents/product-information/nubeqa-epar-product-information_sv.pdf) (sv) (PDF - 596.75 KB) **First published:** 01/04/2020 **Last updated:** 23/11/2026
-- [Íslenska Opens in a new window](/is/documents/product-information/nubeqa-epar-product-information_is.pdf) (is) (PDF - 601.27 KB) **First published:** 01/04/2020 **Last updated:** 23/11/2026
-- [norsk Opens in a new window](/no/documents/product-information/nubeqa-epar-product-information_no.pdf) (no) (PDF - 620.77 KB) **First published:** 01/04/2020 **Last updated:** 23/11/2026
-
-Available translations: (24)
-
-**Latest procedure affecting product information:**VR/0000371440
-
-23/11/2026
+09/12/2026
 
 icon globe
 
 <!-- image -->
 
 This medicine's product information is available in all **official EU languages**.  
-Select 'available languages' to access the language you need.
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -268,13 +239,13 @@ NUBEQA is indicated for the treatment of adult men with
     - EMEA/H/C/004790
 - **Marketing authorisation holder**
     - Bayer AG 51368 Leverkusen  
-Germany
+    Germany
 - **Opinion adopted**
     - 30/01/2020
 - **Marketing authorisation issued**
     - 27/03/2020
 - **Revision**
-    - 12
+    - 13
 
 ## Assessment history
 
@@ -286,9 +257,9 @@ Collapse section
 
 ##### Nubeqa : EPAR - Procedural steps taken and scientific information after authorisation
 
-[English Opens in a new window](/en/documents/procedural-steps-after/nubeqa-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 172.11 KB)
+[English Opens in a new window](/en/documents/procedural-steps-after/nubeqa-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 175.78 KB)
 
-**First published:** 24/07/2025 **Last updated:** 23/11/2026
+**First published:** 24/07/2025 **Last updated:** 15/12/2026
 
 ##### Nubeqa : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
@@ -382,6 +353,6 @@ Adopted
 
 **This page was last updated on**
 
-23/11/2026
+15/12/2026
 
 ## Share this page

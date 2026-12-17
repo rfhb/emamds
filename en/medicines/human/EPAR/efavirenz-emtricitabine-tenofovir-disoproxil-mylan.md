@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-06-12 15:55:00
+document_datetime: 2026-12-15 12:48:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/efavirenz-emtricitabine-tenofovir-disoproxil-mylan.html
 document_name: efavirenz-emtricitabine-tenofovir-disoproxil-mylan.html
 version: success
-processing_time: 0.1610436
-conversion_datetime: 2026-06-13 19:43:15.119835
+processing_time: 0.1676745
+conversion_datetime: 2026-12-17 09:10:56.983137
 docling_version:
-  docling-serve: 1.23.0
-  docling-jobkit: 1.23.0
-  docling: 2.102.1
-  docling-core: 2.82.0
-  docling-ibm-models: 3.13.3
-  docling-parse: 6.2.0
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.5.1-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan
 
 [RSS](/en/individual-human-medicine.xml/66514)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 efavirenz / emtricitabine / tenofovir disoproxil
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -39,7 +39,6 @@ Page contents
 - [Assessment history](#assessment-history)
 - [News on Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan](#news-on)
 - [Product information - with tracked changes](#product-information-with-tracked-changes-86933)
-- [More information on Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan](#more-information-on-efavirenzemtricitabinetenofovir-disoproxil-mylan-1349)
 
 - Application under evaluation
 - CHMP opinion
@@ -101,161 +100,88 @@ The European Commission granted a marketing authorisation valid throughout the E
 
 For more information about treatment with this medicine, read the package leaflet (also part of the EPAR) or contact your doctor or pharmacist.
 
-Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan : EPAR - Summary for the public
+##### Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan : EPAR - Summary for the public
 
-Reference Number: EMA/407613/2017
+**Reference number:**EMA/407613/2017
 
-English (EN) (94.92 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 21/11/2017
-
-[View](/en/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-250)
-
-български (BG) (119.44 KB - PDF)
+[English Opens in a new window](/en/documents/overview/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-summary-public_en.pdf) (en) (PDF - 94.92 KB)
 
 **First published:** 21/11/2017 **Last updated:** 21/11/2017
 
-[View](/bg/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_bg.pdf)
+Available translations: (22)
 
-español (ES) (93.97 KB - PDF)
+- [български Opens in a new window](/bg/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_bg.pdf) (bg) (PDF - 119.44 KB) **First published:** 21/11/2017 **Last updated:** 21/11/2017
+- [español Opens in a new window](/es/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_es.pdf) (es) (PDF - 93.97 KB) **First published:** 21/11/2017 **Last updated:** 21/11/2017
+- [čeština Opens in a new window](/cs/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_cs.pdf) (cs) (PDF - 119.39 KB) **First published:** 21/11/2017 **Last updated:** 21/11/2017
+- [dansk Opens in a new window](/da/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_da.pdf) (da) (PDF - 94.79 KB) **First published:** 21/11/2017 **Last updated:** 21/11/2017
+- [Deutsch Opens in a new window](/de/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_de.pdf) (de) (PDF - 96.25 KB) **First published:** 21/11/2017 **Last updated:** 21/11/2017
+- [eesti Opens in a new window](/et/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_et.pdf) (et) (PDF - 94.09 KB) **First published:** 21/11/2017 **Last updated:** 21/11/2017
+- [ελληνικά Opens in a new window](/el/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_el.pdf) (el) (PDF - 126.33 KB) **First published:** 21/11/2017 **Last updated:** 21/11/2017
+- [français Opens in a new window](/fr/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_fr.pdf) (fr) (PDF - 95.75 KB) **First published:** 21/11/2017 **Last updated:** 21/11/2017
+- [hrvatski Opens in a new window](/hr/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_hr.pdf) (hr) (PDF - 113.19 KB) **First published:** 21/11/2017 **Last updated:** 21/11/2017
+- [italiano Opens in a new window](/it/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_it.pdf) (it) (PDF - 93.63 KB) **First published:** 21/11/2017 **Last updated:** 21/11/2017
+- [latviešu Opens in a new window](/lv/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_lv.pdf) (lv) (PDF - 115.61 KB) **First published:** 21/11/2017 **Last updated:** 21/11/2017
+- [lietuvių Opens in a new window](/lt/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_lt.pdf) (lt) (PDF - 116.82 KB) **First published:** 21/11/2017 **Last updated:** 21/11/2017
+- [magyar Opens in a new window](/hu/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_hu.pdf) (hu) (PDF - 114.79 KB) **First published:** 21/11/2017 **Last updated:** 21/11/2017
+- [Malti Opens in a new window](/mt/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_mt.pdf) (mt) (PDF - 220.94 KB) **First published:** 21/11/2017 **Last updated:** 21/11/2017
+- [Nederlands Opens in a new window](/nl/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_nl.pdf) (nl) (PDF - 94.78 KB) **First published:** 21/11/2017 **Last updated:** 21/11/2017
+- [polski Opens in a new window](/pl/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_pl.pdf) (pl) (PDF - 119.09 KB) **First published:** 21/11/2017 **Last updated:** 21/11/2017
+- [português Opens in a new window](/pt/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_pt.pdf) (pt) (PDF - 94.94 KB) **First published:** 21/11/2017 **Last updated:** 21/11/2017
+- [română Opens in a new window](/ro/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_ro.pdf) (ro) (PDF - 116.22 KB) **First published:** 21/11/2017 **Last updated:** 21/11/2017
+- [slovenčina Opens in a new window](/sk/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_sk.pdf) (sk) (PDF - 118.92 KB) **First published:** 21/11/2017 **Last updated:** 21/11/2017
+- [slovenščina Opens in a new window](/sl/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_sl.pdf) (sl) (PDF - 112.26 KB) **First published:** 21/11/2017 **Last updated:** 21/11/2017
+- [suomi Opens in a new window](/fi/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_fi.pdf) (fi) (PDF - 94.06 KB) **First published:** 21/11/2017 **Last updated:** 21/11/2017
+- [svenska Opens in a new window](/sv/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_sv.pdf) (sv) (PDF - 94.07 KB) **First published:** 21/11/2017 **Last updated:** 21/11/2017
 
-**First published:** 21/11/2017 **Last updated:** 21/11/2017
-
-[View](/es/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_es.pdf)
-
-čeština (CS) (119.39 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 21/11/2017
-
-[View](/cs/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_cs.pdf)
-
-dansk (DA) (94.79 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 21/11/2017
-
-[View](/da/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_da.pdf)
-
-Deutsch (DE) (96.25 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 21/11/2017
-
-[View](/de/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_de.pdf)
-
-eesti (ET) (94.09 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 21/11/2017
-
-[View](/et/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_et.pdf)
-
-ελληνικά (EL) (126.33 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 21/11/2017
-
-[View](/el/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_el.pdf)
-
-français (FR) (95.75 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 21/11/2017
-
-[View](/fr/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_fr.pdf)
-
-hrvatski (HR) (113.19 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 21/11/2017
-
-[View](/hr/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_hr.pdf)
-
-italiano (IT) (93.63 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 21/11/2017
-
-[View](/it/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_it.pdf)
-
-latviešu (LV) (115.61 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 21/11/2017
-
-[View](/lv/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_lv.pdf)
-
-lietuvių (LT) (116.82 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 21/11/2017
-
-[View](/lt/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_lt.pdf)
-
-magyar (HU) (114.79 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 21/11/2017
-
-[View](/hu/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_hu.pdf)
-
-Malti (MT) (220.94 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 21/11/2017
-
-[View](/mt/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_mt.pdf)
-
-Nederlands (NL) (94.78 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 21/11/2017
-
-[View](/nl/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_nl.pdf)
-
-polski (PL) (119.09 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 21/11/2017
-
-[View](/pl/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_pl.pdf)
-
-português (PT) (94.94 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 21/11/2017
-
-[View](/pt/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_pt.pdf)
-
-română (RO) (116.22 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 21/11/2017
-
-[View](/ro/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_ro.pdf)
-
-slovenčina (SK) (118.92 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 21/11/2017
-
-[View](/sk/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_sk.pdf)
-
-slovenščina (SL) (112.26 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 21/11/2017
-
-[View](/sl/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_sl.pdf)
-
-suomi (FI) (94.06 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 21/11/2017
-
-[View](/fi/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_fi.pdf)
-
-svenska (SV) (94.07 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 21/11/2017
-
-[View](/sv/documents/overview/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-summary-public_sv.pdf)
+Available translations: (22)
 
 ## Product information
 
-**Latest procedure affecting product information:** VR/0000326802
+##### Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan : EPAR - Product information
 
-08/06/2026
+[English Opens in a new window](/en/documents/product-information/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information_en.pdf) (en) (PDF - 666.98 KB)
+
+**First published:** 21/11/2017 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information_bg.pdf) (bg) (PDF - 834.14 KB) **First published:** 21/11/2017 **Last updated:** 15/12/2026
+- [español Opens in a new window](/es/documents/product-information/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information_es.pdf) (es) (PDF - 710.14 KB) **First published:** 21/11/2017 **Last updated:** 15/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information_cs.pdf) (cs) (PDF - 849.13 KB) **First published:** 21/11/2017 **Last updated:** 15/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information_da.pdf) (da) (PDF - 774.11 KB) **First published:** 21/11/2017 **Last updated:** 15/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information_de.pdf) (de) (PDF - 736.16 KB) **First published:** 21/11/2017 **Last updated:** 15/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information_et.pdf) (et) (PDF - 640.28 KB) **First published:** 21/11/2017 **Last updated:** 15/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information_el.pdf) (el) (PDF - 816.57 KB) **First published:** 21/11/2017 **Last updated:** 15/12/2026
+- [français Opens in a new window](/fr/documents/product-information/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information_fr.pdf) (fr) (PDF - 822.33 KB) **First published:** 21/11/2017 **Last updated:** 15/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information_hr.pdf) (hr) (PDF - 726.33 KB) **First published:** 21/11/2017 **Last updated:** 15/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information_it.pdf) (it) (PDF - 809.43 KB) **First published:** 21/11/2017 **Last updated:** 15/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information_lv.pdf) (lv) (PDF - 735.42 KB) **First published:** 21/11/2017 **Last updated:** 15/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information_lt.pdf) (lt) (PDF - 827.86 KB) **First published:** 21/11/2017 **Last updated:** 15/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information_hu.pdf) (hu) (PDF - 852.42 KB) **First published:** 21/11/2017 **Last updated:** 15/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information_mt.pdf) (mt) (PDF - 900.51 KB) **First published:** 21/11/2017 **Last updated:** 15/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information_nl.pdf) (nl) (PDF - 805.95 KB) **First published:** 21/11/2017 **Last updated:** 15/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information_pl.pdf) (pl) (PDF - 824.41 KB) **First published:** 21/11/2017 **Last updated:** 15/12/2026
+- [português Opens in a new window](/pt/documents/product-information/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information_pt.pdf) (pt) (PDF - 567.98 KB) **First published:** 21/11/2017 **Last updated:** 15/12/2026
+- [română Opens in a new window](/ro/documents/product-information/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information_ro.pdf) (ro) (PDF - 994.6 KB) **First published:** 21/11/2017 **Last updated:** 15/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information_sk.pdf) (sk) (PDF - 918.68 KB) **First published:** 21/11/2017 **Last updated:** 15/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information_sl.pdf) (sl) (PDF - 521.49 KB) **First published:** 21/11/2017 **Last updated:** 15/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information_fi.pdf) (fi) (PDF - 755.97 KB) **First published:** 21/11/2017 **Last updated:** 15/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information_sv.pdf) (sv) (PDF - 737.25 KB) **First published:** 21/11/2017 **Last updated:** 15/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information_is.pdf) (is) (PDF - 756.98 KB) **First published:** 21/11/2017 **Last updated:** 15/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information_no.pdf) (no) (PDF - 527.09 KB) **First published:** 21/11/2017 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000370438
+
+20/10/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** . Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -265,179 +191,56 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan : EPAR - All Authorised presentations
+##### Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan : EPAR - All Authorised presentations
 
-English (EN) (31.94 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 24/11/2020
-
-[View](/en/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (23)](#file-language-dropdown-775)
-
-български (BG) (56.29 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_en.pdf) (en) (PDF - 31.94 KB)
 
 **First published:** 21/11/2017 **Last updated:** 24/11/2020
 
-[View](/bg/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (51.77 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 24/11/2020
-
-[View](/es/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (61.46 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 24/11/2020
-
-[View](/cs/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (47.64 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 24/11/2020
-
-[View](/da/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (46.05 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 24/11/2020
-
-[View](/de/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (53.75 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 24/11/2020
-
-[View](/et/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (65.18 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 24/11/2020
-
-[View](/el/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (48.23 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 24/11/2020
-
-[View](/fr/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (66.51 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 24/11/2020
-
-[View](/hr/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (47.23 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 24/11/2020
-
-[View](/it/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (73.23 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 24/11/2020
-
-[View](/lv/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (70.03 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 24/11/2020
-
-[View](/lt/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (67.23 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 24/11/2020
-
-[View](/hu/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (66.87 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 24/11/2020
-
-[View](/mt/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (48.92 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 24/11/2020
-
-[View](/nl/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (56.56 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 24/11/2020
-
-[View](/pl/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (58.84 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 24/11/2020
-
-[View](/pt/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (56.75 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 24/11/2020
-
-[View](/ro/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (63.41 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 24/11/2020
-
-[View](/sk/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_sk.pdf)
-
-suomi (FI) (48.04 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 24/11/2020
-
-[View](/fi/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (47.5 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 24/11/2020
-
-[View](/sv/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (48.21 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 24/11/2020
-
-[View](/is/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (44.52 KB - PDF)
-
-**First published:** 21/11/2017 **Last updated:** 24/11/2020
-
-[View](/no/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_no.pdf)
+Available translations: (23)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 56.29 KB) **First published:** 21/11/2017 **Last updated:** 24/11/2020
+- [español Opens in a new window](/es/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_es.pdf) (es) (PDF - 51.77 KB) **First published:** 21/11/2017 **Last updated:** 24/11/2020
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 61.46 KB) **First published:** 21/11/2017 **Last updated:** 24/11/2020
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_da.pdf) (da) (PDF - 47.64 KB) **First published:** 21/11/2017 **Last updated:** 24/11/2020
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_de.pdf) (de) (PDF - 46.05 KB) **First published:** 21/11/2017 **Last updated:** 24/11/2020
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_et.pdf) (et) (PDF - 53.75 KB) **First published:** 21/11/2017 **Last updated:** 24/11/2020
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_el.pdf) (el) (PDF - 65.18 KB) **First published:** 21/11/2017 **Last updated:** 24/11/2020
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 48.23 KB) **First published:** 21/11/2017 **Last updated:** 24/11/2020
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 66.51 KB) **First published:** 21/11/2017 **Last updated:** 24/11/2020
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_it.pdf) (it) (PDF - 47.23 KB) **First published:** 21/11/2017 **Last updated:** 24/11/2020
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 73.23 KB) **First published:** 21/11/2017 **Last updated:** 24/11/2020
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 70.03 KB) **First published:** 21/11/2017 **Last updated:** 24/11/2020
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 67.23 KB) **First published:** 21/11/2017 **Last updated:** 24/11/2020
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 66.87 KB) **First published:** 21/11/2017 **Last updated:** 24/11/2020
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 48.92 KB) **First published:** 21/11/2017 **Last updated:** 24/11/2020
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 56.56 KB) **First published:** 21/11/2017 **Last updated:** 24/11/2020
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 58.84 KB) **First published:** 21/11/2017 **Last updated:** 24/11/2020
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 56.75 KB) **First published:** 21/11/2017 **Last updated:** 24/11/2020
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 63.41 KB) **First published:** 21/11/2017 **Last updated:** 24/11/2020
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 48.04 KB) **First published:** 21/11/2017 **Last updated:** 24/11/2020
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 47.5 KB) **First published:** 21/11/2017 **Last updated:** 24/11/2020
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_is.pdf) (is) (PDF - 48.21 KB) **First published:** 21/11/2017 **Last updated:** 24/11/2020
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-all-authorised-presentations_no.pdf) (no) (PDF - 44.52 KB) **First published:** 21/11/2017 **Last updated:** 24/11/2020
+
+Available translations: (23)
 
 ## Product details
 
-Name of medicine
-
-Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan
-
-Active substance
-
-- efavirenz
-- emtricitabine
-- tenofovir disoproxil maleate
-
-International non-proprietary name (INN) or common name
-
-- efavirenz
-- emtricitabine
-- tenofovir disoproxil
-
-Therapeutic area (MeSH)
-
-HIV Infections
-
-Anatomical therapeutic chemical (ATC) code
-
-J05AR06
+- **Name of medicine**
+    - Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan
+- **Active substance**
+    -   - efavirenz
+        - emtricitabine
+        - tenofovir disoproxil maleate
+- **International non-proprietary name (INN) or common name**
+    -   - efavirenz
+        - emtricitabine
+        - tenofovir disoproxil
+- **Therapeutic area (MeSH)**
+    - HIV Infections
+- **Anatomical therapeutic chemical (ATC) code**
+    - J05AR06
 
 ### Pharmacotherapeutic group
 
@@ -453,31 +256,21 @@ No data are available to support the combination of efavirenz/emtricitabine/teno
 
 ## Authorisation details
 
-EMA product number
-
-EMEA/H/C/004240
-
-Generic
-
-This is a generic medicine, which is developed to be the same as a medicine that has already been authorised, called the reference medicine. A generic medicine contains the same active substance(s) as the reference medicine, and is used at the same dose(s) to treat the same disease(s). For more information, see [Generic and hybrid medicines](/node/69107) .
-
-Marketing authorisation holder
-
-Mylan Pharmaceuticals Limited
-
-Damastown Industrial Park Mulhuddart Dublin 15 Ireland
-
-Opinion adopted
-
-22/06/2017
-
-Marketing authorisation issued
-
-05/09/2017
-
-Revision
-
-19
+- **EMA product number**
+    - EMEA/H/C/004240
+- **Generic**
+    - This is a generic medicine, which is developed to be the same as a medicine that has already been authorised, called the reference medicine. A generic medicine contains the same active substance(s) as the reference medicine, and is used at the same dose(s) to treat the same disease(s). For more information, see [Generic and hybrid medicines](/node/69107).
+- **Marketing authorisation holder**
+    - Mylan Pharmaceuticals Limited Damastown Industrial Park  
+    Mulhuddart  
+    Dublin 15  
+    Ireland
+- **Opinion adopted**
+    - 22/06/2017
+- **Marketing authorisation issued**
+    - 05/09/2017
+- **Revision**
+    - 20
 
 ## Assessment history
 
@@ -487,43 +280,35 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan : EPAR - Procedural steps taken and scientific information after authorisation
+##### Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (155.41 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 161.14 KB)
 
-**First published:** 28/10/2024 **Last updated:** 12/06/2026
+**First published:** 28/10/2024 **Last updated:** 15/12/2026
 
-[View](/en/documents/procedural-steps-after/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (147.02 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 147.02 KB)
 
 **First published:** 03/07/2018 **Last updated:** 28/10/2024
 
-[View](/en/documents/procedural-steps-after/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan : EPAR - Public assessment report
+##### Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan : EPAR - Public assessment report
 
-Reference Number: EMA/CHMP/630402/2017
+**Reference number:**EMA/CHMP/630402/2017
 
-English (EN) (480.15 KB - PDF)
+[English Opens in a new window](/en/documents/assessment-report/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-public-assessment-report_en.pdf) (en) (PDF - 480.15 KB)
 
 **First published:** 21/11/2017 **Last updated:** 21/11/2017
 
-[View](/en/documents/assessment-report/efavirenzemtricitabinetenofovir-disoproxil-mylan-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan
 
-CHMP summary of positive opinion for Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan
+**Reference number:**EMA/CHMP/387395/2017
 
-Reference Number: EMA/CHMP/387395/2017
-
-English (EN) (63.54 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-efavirenz-emtricitabine-tenofovir-disoproxil-mylan_en.pdf) (en) (PDF - 63.54 KB)
 
 **First published:** 23/06/2017 **Last updated:** 23/06/2017
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-efavirenzemtricitabinetenofovir-disoproxil-mylan_en.pdf)
 
 ## News on Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan
 
@@ -535,302 +320,42 @@ English (EN) (63.54 KB - PDF)
 
 The approved product information for this medicine is available below showing the changes since the previous procedure affecting the product information. The same document without tracked changes is above under 'Product information'.
 
-Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan : EPAR - Product information - tracked changes
+##### Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan : EPAR - Product information - tracked changes
 
-English (EN) (207.29 KB - DOCX)
-
-**First published:** 12/06/2026
-
-[View](/en/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_en.docx)
-
-[Other languages (23)](#file-language-dropdown-124)
-
-български (BG) (243.47 KB - DOCX)
+[English Opens in a new window](/en/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_en.docx) (en) (DOCX - 207.29 KB)
 
 **First published:** 12/06/2026
 
-[View](/bg/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_bg.docx)
-
-español (ES) (187.68 KB - DOCX)
-
-**First published:** 12/06/2026
-
-[View](/es/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_es.docx)
-
-čeština (CS) (185.39 KB - DOCX)
-
-**First published:** 12/06/2026
-
-[View](/cs/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_cs.docx)
-
-dansk (DA) (166.53 KB - DOCX)
-
-**First published:** 12/06/2026
-
-[View](/da/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_da.docx)
-
-Deutsch (DE) (205.78 KB - DOCX)
-
-**First published:** 12/06/2026
-
-[View](/de/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_de.docx)
-
-eesti (ET) (156.24 KB - DOCX)
-
-**First published:** 12/06/2026
-
-[View](/et/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_et.docx)
-
-ελληνικά (EL) (182.72 KB - DOCX)
-
-**First published:** 12/06/2026
-
-[View](/el/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_el.docx)
-
-français (FR) (179.67 KB - DOCX)
-
-**First published:** 12/06/2026
-
-[View](/fr/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_fr.docx)
-
-hrvatski (HR) (173.34 KB - DOCX)
-
-**First published:** 12/06/2026
-
-[View](/hr/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_hr.docx)
-
-italiano (IT) (160.92 KB - DOCX)
-
-**First published:** 12/06/2026
-
-[View](/it/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_it.docx)
-
-latviešu (LV) (167.96 KB - DOCX)
-
-**First published:** 12/06/2026
-
-[View](/lv/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_lv.docx)
-
-lietuvių (LT) (165.67 KB - DOCX)
-
-**First published:** 12/06/2026
-
-[View](/lt/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_lt.docx)
-
-magyar (HU) (168.13 KB - DOCX)
-
-**First published:** 12/06/2026
-
-[View](/hu/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_hu.docx)
-
-Malti (MT) (158.69 KB - DOCX)
-
-**First published:** 12/06/2026
-
-[View](/mt/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_mt.docx)
-
-polski (PL) (213.75 KB - DOCX)
-
-**First published:** 12/06/2026
-
-[View](/pl/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_pl.docx)
-
-português (PT) (164.34 KB - DOCX)
-
-**First published:** 12/06/2026
-
-[View](/pt/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_pt.docx)
-
-română (RO) (160.97 KB - DOCX)
-
-**First published:** 12/06/2026
-
-[View](/ro/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_ro.docx)
-
-slovenčina (SK) (181.46 KB - DOCX)
-
-**First published:** 12/06/2026
-
-[View](/sk/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_sk.docx)
-
-slovenščina (SL) (159.31 KB - DOCX)
-
-**First published:** 12/06/2026
-
-[View](/sl/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_sl.docx)
-
-suomi (FI) (163.37 KB - DOCX)
-
-**First published:** 12/06/2026
-
-[View](/fi/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_fi.docx)
-
-svenska (SV) (157.11 KB - DOCX)
-
-**First published:** 12/06/2026
-
-[View](/sv/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_sv.docx)
-
-Íslenska (IS) (156.25 KB - DOCX)
-
-**First published:** 12/06/2026
-
-[View](/is/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_is.docx)
-
-norsk (NO) (166.16 KB - DOCX)
-
-**First published:** 12/06/2026
-
-[View](/no/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_no.docx)
-
-## More information on Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan
-
-Questions and answers on generic medicines
-
-Reference Number: EMA/393905/2006 Rev. 2
-
-English (EN) (66.45 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/en/documents/other/questions-and-answers-generic-medicines_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-817)
-
-български (BG) (93.16 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/bg/documents/other/questions-and-answers-generic-medicines_bg.pdf)
-
-español (ES) (68.3 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/es/documents/other/questions-and-answers-generic-medicines_es.pdf)
-
-čeština (CS) (87.71 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/cs/documents/other/questions-and-answers-generic-medicines_cs.pdf)
-
-dansk (DA) (66.79 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/da/documents/other/questions-and-answers-generic-medicines_da.pdf)
-
-Deutsch (DE) (67.55 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/de/documents/other/questions-and-answers-generic-medicines_de.pdf)
-
-eesti (ET) (65.21 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/et/documents/other/questions-and-answers-generic-medicines_et.pdf)
-
-ελληνικά (EL) (91.29 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/el/documents/other/questions-and-answers-generic-medicines_el.pdf)
-
-français (FR) (68.35 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/fr/documents/other/questions-and-answers-generic-medicines_fr.pdf)
-
-hrvatski (HR) (87.8 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/hr/documents/other/questions-and-answers-generic-medicines_hr.pdf)
-
-italiano (IT) (67.62 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/it/documents/other/questions-and-answers-generic-medicines_it.pdf)
-
-latviešu (LV) (111.81 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/lv/documents/other/questions-and-answers-generic-medicines_lv.pdf)
-
-lietuvių (LT) (86.76 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/lt/documents/other/questions-and-answers-generic-medicines_lt.pdf)
-
-magyar (HU) (85.76 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/hu/documents/other/questions-and-answers-generic-medicines_hu.pdf)
-
-Malti (MT) (89.35 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/mt/documents/other/questions-and-answers-generic-medicines_mt.pdf)
-
-Nederlands (NL) (66.81 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/nl/documents/other/questions-and-answers-generic-medicines_nl.pdf)
-
-polski (PL) (88.51 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/pl/documents/other/questions-and-answers-generic-medicines_pl.pdf)
-
-português (PT) (68.32 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/pt/documents/other/questions-and-answers-generic-medicines_pt.pdf)
-
-română (RO) (86.9 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/ro/documents/other/questions-and-answers-generic-medicines_ro.pdf)
-
-slovenčina (SK) (87.73 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/sk/documents/other/questions-and-answers-generic-medicines_sk.pdf)
-
-slovenščina (SL) (84.8 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/sl/documents/other/questions-and-answers-generic-medicines_sl.pdf)
-
-suomi (FI) (66.21 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/fi/documents/other/questions-and-answers-generic-medicines_fi.pdf)
-
-svenska (SV) (67.11 KB - PDF)
-
-**First published:** 09/07/2007 **Last updated:** 07/12/2012
-
-[View](/sv/documents/other/questions-and-answers-generic-medicines_sv.pdf)
+Available translations: (23)
+
+- [български Opens in a new window](/bg/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_bg.docx) (bg) (DOCX - 243.47 KB) **First published:** 12/06/2026
+- [español Opens in a new window](/es/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_es.docx) (es) (DOCX - 187.68 KB) **First published:** 12/06/2026
+- [čeština Opens in a new window](/cs/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_cs.docx) (cs) (DOCX - 185.39 KB) **First published:** 12/06/2026
+- [dansk Opens in a new window](/da/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_da.docx) (da) (DOCX - 166.53 KB) **First published:** 12/06/2026
+- [Deutsch Opens in a new window](/de/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_de.docx) (de) (DOCX - 205.78 KB) **First published:** 12/06/2026
+- [eesti Opens in a new window](/et/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_et.docx) (et) (DOCX - 156.24 KB) **First published:** 12/06/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_el.docx) (el) (DOCX - 182.72 KB) **First published:** 12/06/2026
+- [français Opens in a new window](/fr/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_fr.docx) (fr) (DOCX - 179.67 KB) **First published:** 12/06/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_hr.docx) (hr) (DOCX - 173.34 KB) **First published:** 12/06/2026
+- [italiano Opens in a new window](/it/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_it.docx) (it) (DOCX - 160.92 KB) **First published:** 12/06/2026
+- [latviešu Opens in a new window](/lv/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_lv.docx) (lv) (DOCX - 167.96 KB) **First published:** 12/06/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_lt.docx) (lt) (DOCX - 165.67 KB) **First published:** 12/06/2026
+- [magyar Opens in a new window](/hu/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_hu.docx) (hu) (DOCX - 168.13 KB) **First published:** 12/06/2026
+- [Malti Opens in a new window](/mt/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_mt.docx) (mt) (DOCX - 158.69 KB) **First published:** 12/06/2026
+- [polski Opens in a new window](/pl/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_pl.docx) (pl) (DOCX - 213.75 KB) **First published:** 12/06/2026
+- [português Opens in a new window](/pt/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_pt.docx) (pt) (DOCX - 164.34 KB) **First published:** 12/06/2026
+- [română Opens in a new window](/ro/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_ro.docx) (ro) (DOCX - 160.97 KB) **First published:** 12/06/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_sk.docx) (sk) (DOCX - 181.46 KB) **First published:** 12/06/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_sl.docx) (sl) (DOCX - 159.31 KB) **First published:** 12/06/2026
+- [suomi Opens in a new window](/fi/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_fi.docx) (fi) (DOCX - 163.37 KB) **First published:** 12/06/2026
+- [svenska Opens in a new window](/sv/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_sv.docx) (sv) (DOCX - 157.11 KB) **First published:** 12/06/2026
+- [Íslenska Opens in a new window](/is/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_is.docx) (is) (DOCX - 156.25 KB) **First published:** 12/06/2026
+- [norsk Opens in a new window](/no/documents/product-information-tracked-changes/efavirenz-emtricitabine-tenofovir-disoproxil-mylan-epar-product-information-tracked-changes_no.docx) (no) (DOCX - 166.16 KB) **First published:** 12/06/2026
+
+Available translations: (23)
 
 **This page was last updated on**
 
-12/06/2026
+15/12/2026
 
 ## Share this page

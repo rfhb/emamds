@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-09-01 12:30:00
+document_datetime: 2026-12-15 16:45:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/zadenvi.html
 document_name: zadenvi.html
 version: success
-processing_time: 0.1381675
-conversion_datetime: 2026-09-05 10:52:23.002893
+processing_time: 0.1347395
+conversion_datetime: 2026-12-17 09:25:22.685841
 docling_version:
-  docling-serve: 1.32.0
-  docling-jobkit: 3.5.0
-  docling: 2.126.0
-  docling-core: 2.95.0
-  docling-ibm-models: 4.0.2
-  docling-parse: 7.17.0
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.6.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Zadenvi
 
 [RSS](/en/individual-human-medicine.xml/258604)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 denosumab
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -105,324 +105,94 @@ As for all medicines, data on the use of Zadenvi are continuously monitored. Sus
 
 Zadenvi received a marketing authorisation valid throughout the EU on 26 June 2025.
 
-Zadenvi : EPAR : Medicine overview
+##### Zadenvi : EPAR : Medicine overview
 
-Reference Number: EMA/179650/2025
+**Reference number:**EMA/179650/2025
 
-English (EN) (147.13 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/en/documents/overview/zadenvi-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-361)
-
-български (BG) (172.18 KB - PDF)
+[English Opens in a new window](/en/documents/overview/zadenvi-epar-medicine-overview_en.pdf) (en) (PDF - 147.13 KB)
 
 **First published:** 09/10/2025
 
-[View](/bg/documents/overview/zadenvi-epar-medicine-overview_bg.pdf)
-
-español (ES) (147.72 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/es/documents/overview/zadenvi-epar-medicine-overview_es.pdf)
-
-čeština (CS) (169.83 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/cs/documents/overview/zadenvi-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (146.64 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/da/documents/overview/zadenvi-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (150 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/de/documents/overview/zadenvi-epar-medicine-overview_de.pdf)
-
-eesti (ET) (144 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/et/documents/overview/zadenvi-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (171.29 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/el/documents/overview/zadenvi-epar-medicine-overview_el.pdf)
-
-français (FR) (148.66 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/fr/documents/overview/zadenvi-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (168.45 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/hr/documents/overview/zadenvi-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (145.97 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/it/documents/overview/zadenvi-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (176.92 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/lv/documents/overview/zadenvi-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (169.36 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/lt/documents/overview/zadenvi-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (169.93 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/hu/documents/overview/zadenvi-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (171.97 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/mt/documents/overview/zadenvi-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (146.94 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/nl/documents/overview/zadenvi-epar-medicine-overview_nl.pdf)
-
-polski (PL) (173.53 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/pl/documents/overview/zadenvi-epar-medicine-overview_pl.pdf)
-
-português (PT) (148.11 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/pt/documents/overview/zadenvi-epar-medicine-overview_pt.pdf)
-
-română (RO) (167.66 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/ro/documents/overview/zadenvi-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (169.57 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/sk/documents/overview/zadenvi-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (167.14 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/sl/documents/overview/zadenvi-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (144.96 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/fi/documents/overview/zadenvi-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (146.24 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/sv/documents/overview/zadenvi-epar-medicine-overview_sv.pdf)
-
-Zadenvi : EPAR - Risk management plan
-
-English (EN) (2.73 MB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/en/documents/rmp/zadenvi-epar-risk-management-plan_en.pdf)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/zadenvi-epar-medicine-overview_bg.pdf) (bg) (PDF - 172.18 KB) **First published:** 09/10/2025
+- [español Opens in a new window](/es/documents/overview/zadenvi-epar-medicine-overview_es.pdf) (es) (PDF - 147.72 KB) **First published:** 09/10/2025
+- [čeština Opens in a new window](/cs/documents/overview/zadenvi-epar-medicine-overview_cs.pdf) (cs) (PDF - 169.83 KB) **First published:** 09/10/2025
+- [dansk Opens in a new window](/da/documents/overview/zadenvi-epar-medicine-overview_da.pdf) (da) (PDF - 146.64 KB) **First published:** 09/10/2025
+- [Deutsch Opens in a new window](/de/documents/overview/zadenvi-epar-medicine-overview_de.pdf) (de) (PDF - 150 KB) **First published:** 09/10/2025
+- [eesti Opens in a new window](/et/documents/overview/zadenvi-epar-medicine-overview_et.pdf) (et) (PDF - 144 KB) **First published:** 09/10/2025
+- [ελληνικά Opens in a new window](/el/documents/overview/zadenvi-epar-medicine-overview_el.pdf) (el) (PDF - 171.29 KB) **First published:** 09/10/2025
+- [français Opens in a new window](/fr/documents/overview/zadenvi-epar-medicine-overview_fr.pdf) (fr) (PDF - 148.66 KB) **First published:** 09/10/2025
+- [hrvatski Opens in a new window](/hr/documents/overview/zadenvi-epar-medicine-overview_hr.pdf) (hr) (PDF - 168.45 KB) **First published:** 09/10/2025
+- [italiano Opens in a new window](/it/documents/overview/zadenvi-epar-medicine-overview_it.pdf) (it) (PDF - 145.97 KB) **First published:** 09/10/2025
+- [latviešu Opens in a new window](/lv/documents/overview/zadenvi-epar-medicine-overview_lv.pdf) (lv) (PDF - 176.92 KB) **First published:** 09/10/2025
+- [lietuvių Opens in a new window](/lt/documents/overview/zadenvi-epar-medicine-overview_lt.pdf) (lt) (PDF - 169.36 KB) **First published:** 09/10/2025
+- [magyar Opens in a new window](/hu/documents/overview/zadenvi-epar-medicine-overview_hu.pdf) (hu) (PDF - 169.93 KB) **First published:** 09/10/2025
+- [Malti Opens in a new window](/mt/documents/overview/zadenvi-epar-medicine-overview_mt.pdf) (mt) (PDF - 171.97 KB) **First published:** 09/10/2025
+- [Nederlands Opens in a new window](/nl/documents/overview/zadenvi-epar-medicine-overview_nl.pdf) (nl) (PDF - 146.94 KB) **First published:** 09/10/2025
+- [polski Opens in a new window](/pl/documents/overview/zadenvi-epar-medicine-overview_pl.pdf) (pl) (PDF - 173.53 KB) **First published:** 09/10/2025
+- [português Opens in a new window](/pt/documents/overview/zadenvi-epar-medicine-overview_pt.pdf) (pt) (PDF - 148.11 KB) **First published:** 09/10/2025
+- [română Opens in a new window](/ro/documents/overview/zadenvi-epar-medicine-overview_ro.pdf) (ro) (PDF - 167.66 KB) **First published:** 09/10/2025
+- [slovenčina Opens in a new window](/sk/documents/overview/zadenvi-epar-medicine-overview_sk.pdf) (sk) (PDF - 169.57 KB) **First published:** 09/10/2025
+- [slovenščina Opens in a new window](/sl/documents/overview/zadenvi-epar-medicine-overview_sl.pdf) (sl) (PDF - 167.14 KB) **First published:** 09/10/2025
+- [suomi Opens in a new window](/fi/documents/overview/zadenvi-epar-medicine-overview_fi.pdf) (fi) (PDF - 144.96 KB) **First published:** 09/10/2025
+- [svenska Opens in a new window](/sv/documents/overview/zadenvi-epar-medicine-overview_sv.pdf) (sv) (PDF - 146.24 KB) **First published:** 09/10/2025
+
+Available translations: (22)
+
+##### Zadenvi : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/zadenvi-epar-risk-management-plan_en.pdf) (en) (PDF - 1.07 MB)
+
+**First published:** 09/10/2025 **Last updated:** 15/12/2026
 
 ## Product information
 
-Zadenvi : EPAR - Product information
-
-English (EN) (461.83 KB - PDF)
-
-**First published:** 09/10/2025 **Last updated:** 01/09/2026
-
-[View](/en/documents/product-information/zadenvi-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-26)
-
-български (BG) (664.37 KB - PDF)
-
-**First published:** 09/10/2025 **Last updated:** 01/09/2026
-
-[View](/bg/documents/product-information/zadenvi-epar-product-information_bg.pdf)
-
-español (ES) (519.27 KB - PDF)
-
-**First published:** 09/10/2025 **Last updated:** 01/09/2026
-
-[View](/es/documents/product-information/zadenvi-epar-product-information_es.pdf)
-
-čeština (CS) (704.53 KB - PDF)
-
-**First published:** 09/10/2025 **Last updated:** 01/09/2026
-
-[View](/cs/documents/product-information/zadenvi-epar-product-information_cs.pdf)
-
-dansk (DA) (553.71 KB - PDF)
-
-**First published:** 09/10/2025 **Last updated:** 01/09/2026
-
-[View](/da/documents/product-information/zadenvi-epar-product-information_da.pdf)
-
-Deutsch (DE) (540.16 KB - PDF)
-
-**First published:** 09/10/2025 **Last updated:** 01/09/2026
-
-[View](/de/documents/product-information/zadenvi-epar-product-information_de.pdf)
-
-eesti (ET) (477.98 KB - PDF)
-
-**First published:** 09/10/2025 **Last updated:** 01/09/2026
-
-[View](/et/documents/product-information/zadenvi-epar-product-information_et.pdf)
-
-ελληνικά (EL) (570.53 KB - PDF)
-
-**First published:** 09/10/2025 **Last updated:** 01/09/2026
-
-[View](/el/documents/product-information/zadenvi-epar-product-information_el.pdf)
-
-français (FR) (469.36 KB - PDF)
-
-**First published:** 09/10/2025 **Last updated:** 01/09/2026
-
-[View](/fr/documents/product-information/zadenvi-epar-product-information_fr.pdf)
-
-hrvatski (HR) (432.86 KB - PDF)
-
-**First published:** 09/10/2025 **Last updated:** 01/09/2026
-
-[View](/hr/documents/product-information/zadenvi-epar-product-information_hr.pdf)
-
-italiano (IT) (545.9 KB - PDF)
-
-**First published:** 09/10/2025 **Last updated:** 01/09/2026
-
-[View](/it/documents/product-information/zadenvi-epar-product-information_it.pdf)
-
-latviešu (LV) (660.4 KB - PDF)
-
-**First published:** 09/10/2025 **Last updated:** 01/09/2026
-
-[View](/lv/documents/product-information/zadenvi-epar-product-information_lv.pdf)
-
-lietuvių (LT) (743.62 KB - PDF)
-
-**First published:** 09/10/2025 **Last updated:** 01/09/2026
-
-[View](/lt/documents/product-information/zadenvi-epar-product-information_lt.pdf)
-
-magyar (HU) (618.45 KB - PDF)
-
-**First published:** 09/10/2025 **Last updated:** 01/09/2026
-
-[View](/hu/documents/product-information/zadenvi-epar-product-information_hu.pdf)
-
-Malti (MT) (560.96 KB - PDF)
-
-**First published:** 09/10/2025 **Last updated:** 01/09/2026
-
-[View](/mt/documents/product-information/zadenvi-epar-product-information_mt.pdf)
-
-Nederlands (NL) (506.05 KB - PDF)
-
-**First published:** 09/10/2025 **Last updated:** 01/09/2026
-
-[View](/nl/documents/product-information/zadenvi-epar-product-information_nl.pdf)
-
-polski (PL) (634.91 KB - PDF)
-
-**First published:** 09/10/2025 **Last updated:** 01/09/2026
-
-[View](/pl/documents/product-information/zadenvi-epar-product-information_pl.pdf)
-
-português (PT) (642.27 KB - PDF)
-
-**First published:** 09/10/2025 **Last updated:** 01/09/2026
-
-[View](/pt/documents/product-information/zadenvi-epar-product-information_pt.pdf)
-
-română (RO) (549.22 KB - PDF)
-
-**First published:** 09/10/2025 **Last updated:** 01/09/2026
-
-[View](/ro/documents/product-information/zadenvi-epar-product-information_ro.pdf)
-
-slovenčina (SK) (589.81 KB - PDF)
-
-**First published:** 09/10/2025 **Last updated:** 01/09/2026
-
-[View](/sk/documents/product-information/zadenvi-epar-product-information_sk.pdf)
-
-slovenščina (SL) (624.26 KB - PDF)
-
-**First published:** 09/10/2025 **Last updated:** 01/09/2026
-
-[View](/sl/documents/product-information/zadenvi-epar-product-information_sl.pdf)
-
-suomi (FI) (549.34 KB - PDF)
-
-**First published:** 09/10/2025 **Last updated:** 01/09/2026
-
-[View](/fi/documents/product-information/zadenvi-epar-product-information_fi.pdf)
-
-svenska (SV) (644.43 KB - PDF)
-
-**First published:** 09/10/2025 **Last updated:** 01/09/2026
-
-[View](/sv/documents/product-information/zadenvi-epar-product-information_sv.pdf)
-
-Íslenska (IS) (565.82 KB - PDF)
-
-**First published:** 09/10/2025 **Last updated:** 01/09/2026
-
-[View](/is/documents/product-information/zadenvi-epar-product-information_is.pdf)
-
-norsk (NO) (648.79 KB - PDF)
-
-**First published:** 09/10/2025 **Last updated:** 01/09/2026
-
-[View](/no/documents/product-information/zadenvi-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000365567
-
-29/08/2026
+##### Zadenvi : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/zadenvi-epar-product-information_en.pdf) (en) (PDF - 911.63 KB)
+
+**First published:** 09/10/2025 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/zadenvi-epar-product-information_bg.pdf) (bg) (PDF - 676.62 KB) **First published:** 09/10/2025 **Last updated:** 15/12/2026
+- [español Opens in a new window](/es/documents/product-information/zadenvi-epar-product-information_es.pdf) (es) (PDF - 718.15 KB) **First published:** 09/10/2025 **Last updated:** 15/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/zadenvi-epar-product-information_cs.pdf) (cs) (PDF - 960.16 KB) **First published:** 09/10/2025 **Last updated:** 15/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/zadenvi-epar-product-information_da.pdf) (da) (PDF - 841.02 KB) **First published:** 09/10/2025 **Last updated:** 15/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/zadenvi-epar-product-information_de.pdf) (de) (PDF - 833.75 KB) **First published:** 09/10/2025 **Last updated:** 15/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/zadenvi-epar-product-information_et.pdf) (et) (PDF - 508.08 KB) **First published:** 09/10/2025 **Last updated:** 15/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/zadenvi-epar-product-information_el.pdf) (el) (PDF - 864.58 KB) **First published:** 09/10/2025 **Last updated:** 15/12/2026
+- [français Opens in a new window](/fr/documents/product-information/zadenvi-epar-product-information_fr.pdf) (fr) (PDF - 745.52 KB) **First published:** 09/10/2025 **Last updated:** 15/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/zadenvi-epar-product-information_hr.pdf) (hr) (PDF - 834.64 KB) **First published:** 09/10/2025 **Last updated:** 15/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/zadenvi-epar-product-information_it.pdf) (it) (PDF - 770.58 KB) **First published:** 09/10/2025 **Last updated:** 15/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/zadenvi-epar-product-information_lv.pdf) (lv) (PDF - 676.54 KB) **First published:** 09/10/2025 **Last updated:** 15/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/zadenvi-epar-product-information_lt.pdf) (lt) (PDF - 912.41 KB) **First published:** 09/10/2025 **Last updated:** 15/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/zadenvi-epar-product-information_hu.pdf) (hu) (PDF - 689.29 KB) **First published:** 09/10/2025 **Last updated:** 15/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/zadenvi-epar-product-information_mt.pdf) (mt) (PDF - 901.29 KB) **First published:** 09/10/2025 **Last updated:** 15/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/zadenvi-epar-product-information_nl.pdf) (nl) (PDF - 813.82 KB) **First published:** 09/10/2025 **Last updated:** 15/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/zadenvi-epar-product-information_pl.pdf) (pl) (PDF - 650.95 KB) **First published:** 09/10/2025 **Last updated:** 15/12/2026
+- [português Opens in a new window](/pt/documents/product-information/zadenvi-epar-product-information_pt.pdf) (pt) (PDF - 665.39 KB) **First published:** 09/10/2025 **Last updated:** 15/12/2026
+- [română Opens in a new window](/ro/documents/product-information/zadenvi-epar-product-information_ro.pdf) (ro) (PDF - 890.74 KB) **First published:** 09/10/2025 **Last updated:** 15/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/zadenvi-epar-product-information_sk.pdf) (sk) (PDF - 934.82 KB) **First published:** 09/10/2025 **Last updated:** 15/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/zadenvi-epar-product-information_sl.pdf) (sl) (PDF - 637.81 KB) **First published:** 09/10/2025 **Last updated:** 15/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/zadenvi-epar-product-information_fi.pdf) (fi) (PDF - 870 KB) **First published:** 09/10/2025 **Last updated:** 15/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/zadenvi-epar-product-information_sv.pdf) (sv) (PDF - 936.91 KB) **First published:** 09/10/2025 **Last updated:** 15/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/zadenvi-epar-product-information_is.pdf) (is) (PDF - 593.47 KB) **First published:** 09/10/2025 **Last updated:** 15/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/zadenvi-epar-product-information_no.pdf) (no) (PDF - 653.04 KB) **First published:** 09/10/2025 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000383045
+
+15/12/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
-Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -432,159 +202,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Zadenvi : EPAR - All authorised presentations
+##### Zadenvi : EPAR - All authorised presentations
 
-English (EN) (27.25 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/en/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-94)
-
-български (BG) (67.06 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_en.pdf) (en) (PDF - 27.25 KB)
 
 **First published:** 09/10/2025
 
-[View](/bg/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (46.9 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/es/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (63.08 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/cs/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (47.96 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/da/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (34.91 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/de/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (69.02 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/et/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (65.57 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/el/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (44.55 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/fr/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (61.9 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/hr/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (88.08 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/it/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (65.51 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/lv/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (91.67 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/lt/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (60.62 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/hu/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (65.19 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/mt/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (46.98 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/nl/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (64.09 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/pl/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (30.3 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/pt/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (81.16 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/ro/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (59.71 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/sk/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (49.01 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/sl/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (47.96 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/fi/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (47.67 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/sv/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (23.8 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/is/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (48.09 KB - PDF)
-
-**First published:** 09/10/2025
-
-[View](/no/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 67.06 KB) **First published:** 09/10/2025
+- [español Opens in a new window](/es/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_es.pdf) (es) (PDF - 46.9 KB) **First published:** 09/10/2025
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 63.08 KB) **First published:** 09/10/2025
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_da.pdf) (da) (PDF - 47.96 KB) **First published:** 09/10/2025
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_de.pdf) (de) (PDF - 34.91 KB) **First published:** 09/10/2025
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_et.pdf) (et) (PDF - 69.02 KB) **First published:** 09/10/2025
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_el.pdf) (el) (PDF - 65.57 KB) **First published:** 09/10/2025
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 44.55 KB) **First published:** 09/10/2025
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 61.9 KB) **First published:** 09/10/2025
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_it.pdf) (it) (PDF - 88.08 KB) **First published:** 09/10/2025
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 65.51 KB) **First published:** 09/10/2025
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 91.67 KB) **First published:** 09/10/2025
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 60.62 KB) **First published:** 09/10/2025
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 65.19 KB) **First published:** 09/10/2025
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 46.98 KB) **First published:** 09/10/2025
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 64.09 KB) **First published:** 09/10/2025
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 30.3 KB) **First published:** 09/10/2025
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 81.16 KB) **First published:** 09/10/2025
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 59.71 KB) **First published:** 09/10/2025
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 49.01 KB) **First published:** 09/10/2025
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 47.96 KB) **First published:** 09/10/2025
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 47.67 KB) **First published:** 09/10/2025
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_is.pdf) (is) (PDF - 23.8 KB) **First published:** 09/10/2025
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/zadenvi-epar-all-authorised-presentations_no.pdf) (no) (PDF - 48.09 KB) **First published:** 09/10/2025
+
+Available translations: (24)
 
 ## Product details
 
@@ -595,7 +246,7 @@ norsk (NO) (48.09 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - denosumab
 - **Therapeutic area (MeSH)**
-        - Bone Resorption
+    -   - Bone Resorption
         - Osteoporosis
         - Osteoporosis, Postmenopausal
 - **Anatomical therapeutic chemical (ATC) code**
@@ -618,17 +269,20 @@ Treatment of bone loss associated with long-term systemic glucocorticoid therapy
 - **EMA product number**
     - EMEA/H/C/006377
 - **Additional monitoring**
-    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821) .
+    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
 - **Biosimilar**
-    - This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323) .
+    - This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323).
 - **Marketing authorisation holder**
-    - Zentiva k.s. U Kabelovny 130  Dolni Mecholupy  102 00 Prague 10  Czechia
+    - Zentiva k.s. U Kabelovny 130  
+    Dolni Mecholupy  
+    102 00 Prague 10  
+    Czechia
 - **Opinion adopted**
     - 25/04/2025
 - **Marketing authorisation issued**
     - 26/06/2025
 - **Revision**
-    - 2
+    - 3
 
 ## Assessment history
 
@@ -638,35 +292,33 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Zadenvi - EPAR - Procedural steps taken and scientific information after authorisation
+##### Zadenvi - EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (162.17 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/zadenvi-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 163.92 KB)
 
-**First published:** 09/10/2025 **Last updated:** 01/09/2026
-
-[View](/en/documents/procedural-steps-after/zadenvi-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+**First published:** 09/10/2025 **Last updated:** 15/12/2026
 
 ### Initial marketing authorisation documents
 
-Zadenvi : EPAR - Public assessment report
+##### Zadenvi : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/165387/2025
+Adopted
 
-English (EN) (6.2 MB - PDF)
+**Reference number:**EMA/165387/2025
+
+[English Opens in a new window](/en/documents/assessment-report/zadenvi-epar-public-assessment-report_en.pdf) (en) (PDF - 6.2 MB)
 
 **First published:** 09/10/2025
 
-[View](/en/documents/assessment-report/zadenvi-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Zadenvi
 
-CHMP summary of positive opinion for Zadenvi
+Adopted
 
-Adopted Reference Number: EMA/127794/2025
+**Reference number:**EMA/127794/2025
 
-English (EN) (145.14 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-zadenvi_en.pdf) (en) (PDF - 145.14 KB)
 
 **First published:** 25/04/2025
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-zadenvi_en.pdf)
 
 ## News on Zadenvi
 
@@ -676,6 +328,6 @@ English (EN) (145.14 KB - PDF)
 
 **This page was last updated on**
 
-01/09/2026
+15/12/2026
 
 ## Share this page

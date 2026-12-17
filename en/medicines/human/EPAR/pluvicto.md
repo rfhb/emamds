@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-07-20 16:38:00
+document_datetime: 2026-12-15 12:02:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/pluvicto.html
 document_name: pluvicto.html
 version: success
-processing_time: 0.1306792
-conversion_datetime: 2026-07-28 12:55:05.897849
+processing_time: 0.3390068
+conversion_datetime: 2026-12-17 09:17:22.422251
 docling_version:
-  docling-serve: 1.28.0
-  docling-jobkit: 3.1.0
-  docling: 2.115.0
-  docling-core: 2.88.0
-  docling-ibm-models: 3.13.3
-  docling-parse: 7.8.1
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.5.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Pluvicto
 
 [RSS](/en/individual-human-medicine.xml/67637)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 lutetium (177Lu) vipivotide tetraxetan
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -50,7 +50,7 @@ Pluvicto is a medicine used to treat cancer of the prostate (a gland of the male
 
 Pluvicto is used together with androgen deprivation therapy (treatment to lower male sex hormones) in adults previously treated with androgen receptor pathway inhibitors (medicines for prostate cancer), and a medicine of the group of cancer medicines known as taxanes. Androgen receptor pathway inhibitors may also be added to Pluvicto and androgen deprivation therapy.
 
-Pluvicto is a radiopharmaceutical (a medicine that gives off a small amount of radioactivity) that contains the active substance lutetium ( 177 Lu) vipivotide tetraxetan.
+Pluvicto is a radiopharmaceutical (a medicine that gives off a small amount of radioactivity) that contains the active substance lutetium (177Lu) vipivotide tetraxetan.
 
 Expand section
 
@@ -102,324 +102,94 @@ As for all medicines, data on the use of Pluvicto are continuously monitored. Su
 
 Pluvicto received a marketing authorisation valid throughout the EU on 09 December 2022.
 
-Pluvicto : EPAR - Medicine overview
+##### Pluvicto : EPAR - Medicine overview
 
-Reference Number: EMA/837969/2022
+**Reference number:**EMA/837969/2022
 
-English (EN) (123.97 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/en/documents/overview/pluvicto-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-925)
-
-български (BG) (147.09 KB - PDF)
+[English Opens in a new window](/en/documents/overview/pluvicto-epar-medicine-overview_en.pdf) (en) (PDF - 123.97 KB)
 
 **First published:** 21/12/2022
 
-[View](/bg/documents/overview/pluvicto-epar-medicine-overview_bg.pdf)
+Available translations: (22)
 
-español (ES) (122.62 KB - PDF)
+- [български Opens in a new window](/bg/documents/overview/pluvicto-epar-medicine-overview_bg.pdf) (bg) (PDF - 147.09 KB) **First published:** 21/12/2022
+- [español Opens in a new window](/es/documents/overview/pluvicto-epar-medicine-overview_es.pdf) (es) (PDF - 122.62 KB) **First published:** 21/12/2022
+- [čeština Opens in a new window](/cs/documents/overview/pluvicto-epar-medicine-overview_cs.pdf) (cs) (PDF - 145.25 KB) **First published:** 21/12/2022
+- [dansk Opens in a new window](/da/documents/overview/pluvicto-epar-medicine-overview_da.pdf) (da) (PDF - 122.14 KB) **First published:** 21/12/2022
+- [Deutsch Opens in a new window](/de/documents/overview/pluvicto-epar-medicine-overview_de.pdf) (de) (PDF - 126.25 KB) **First published:** 21/12/2022
+- [eesti Opens in a new window](/et/documents/overview/pluvicto-epar-medicine-overview_et.pdf) (et) (PDF - 108.57 KB) **First published:** 21/12/2022
+- [ελληνικά Opens in a new window](/el/documents/overview/pluvicto-epar-medicine-overview_el.pdf) (el) (PDF - 155.13 KB) **First published:** 21/12/2022
+- [français Opens in a new window](/fr/documents/overview/pluvicto-epar-medicine-overview_fr.pdf) (fr) (PDF - 124.21 KB) **First published:** 21/12/2022
+- [hrvatski Opens in a new window](/hr/documents/overview/pluvicto-epar-medicine-overview_hr.pdf) (hr) (PDF - 145.57 KB) **First published:** 21/12/2022
+- [italiano Opens in a new window](/it/documents/overview/pluvicto-epar-medicine-overview_it.pdf) (it) (PDF - 121.32 KB) **First published:** 21/12/2022
+- [latviešu Opens in a new window](/lv/documents/overview/pluvicto-epar-medicine-overview_lv.pdf) (lv) (PDF - 159.03 KB) **First published:** 21/12/2022
+- [lietuvių Opens in a new window](/lt/documents/overview/pluvicto-epar-medicine-overview_lt.pdf) (lt) (PDF - 145.27 KB) **First published:** 21/12/2022
+- [magyar Opens in a new window](/hu/documents/overview/pluvicto-epar-medicine-overview_hu.pdf) (hu) (PDF - 144.25 KB) **First published:** 21/12/2022
+- [Malti Opens in a new window](/mt/documents/overview/pluvicto-epar-medicine-overview_mt.pdf) (mt) (PDF - 146.96 KB) **First published:** 21/12/2022
+- [Nederlands Opens in a new window](/nl/documents/overview/pluvicto-epar-medicine-overview_nl.pdf) (nl) (PDF - 122.93 KB) **First published:** 21/12/2022
+- [polski Opens in a new window](/pl/documents/overview/pluvicto-epar-medicine-overview_pl.pdf) (pl) (PDF - 148.84 KB) **First published:** 21/12/2022
+- [português Opens in a new window](/pt/documents/overview/pluvicto-epar-medicine-overview_pt.pdf) (pt) (PDF - 123.14 KB) **First published:** 21/12/2022
+- [română Opens in a new window](/ro/documents/overview/pluvicto-epar-medicine-overview_ro.pdf) (ro) (PDF - 150.17 KB) **First published:** 21/12/2022
+- [slovenčina Opens in a new window](/sk/documents/overview/pluvicto-epar-medicine-overview_sk.pdf) (sk) (PDF - 145.96 KB) **First published:** 21/12/2022
+- [slovenščina Opens in a new window](/sl/documents/overview/pluvicto-epar-medicine-overview_sl.pdf) (sl) (PDF - 143.55 KB) **First published:** 21/12/2022
+- [suomi Opens in a new window](/fi/documents/overview/pluvicto-epar-medicine-overview_fi.pdf) (fi) (PDF - 120.92 KB) **First published:** 21/12/2022
+- [svenska Opens in a new window](/sv/documents/overview/pluvicto-epar-medicine-overview_sv.pdf) (sv) (PDF - 121.54 KB) **First published:** 21/12/2022
 
-**First published:** 21/12/2022
+Available translations: (22)
 
-[View](/es/documents/overview/pluvicto-epar-medicine-overview_es.pdf)
+##### Pluvicto : EPAR - Risk-management-plan
 
-čeština (CS) (145.25 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/cs/documents/overview/pluvicto-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (122.14 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/da/documents/overview/pluvicto-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (126.25 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/de/documents/overview/pluvicto-epar-medicine-overview_de.pdf)
-
-eesti (ET) (108.57 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/et/documents/overview/pluvicto-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (155.13 KB - PDF)
+[English Opens in a new window](/en/documents/rmp/pluvicto-epar-risk-management-plan_en.pdf) (en) (PDF - 1.3 MB)
 
 **First published:** 21/12/2022
-
-[View](/el/documents/overview/pluvicto-epar-medicine-overview_el.pdf)
-
-français (FR) (124.21 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/fr/documents/overview/pluvicto-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (145.57 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/hr/documents/overview/pluvicto-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (121.32 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/it/documents/overview/pluvicto-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (159.03 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/lv/documents/overview/pluvicto-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (145.27 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/lt/documents/overview/pluvicto-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (144.25 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/hu/documents/overview/pluvicto-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (146.96 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/mt/documents/overview/pluvicto-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (122.93 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/nl/documents/overview/pluvicto-epar-medicine-overview_nl.pdf)
-
-polski (PL) (148.84 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/pl/documents/overview/pluvicto-epar-medicine-overview_pl.pdf)
-
-português (PT) (123.14 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/pt/documents/overview/pluvicto-epar-medicine-overview_pt.pdf)
-
-română (RO) (150.17 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/ro/documents/overview/pluvicto-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (145.96 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/sk/documents/overview/pluvicto-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (143.55 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/sl/documents/overview/pluvicto-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (120.92 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/fi/documents/overview/pluvicto-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (121.54 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/sv/documents/overview/pluvicto-epar-medicine-overview_sv.pdf)
-
-Pluvicto : EPAR - Risk-management-plan
-
-English (EN) (1.3 MB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/en/documents/rmp/pluvicto-epar-risk-management-plan_en.pdf)
 
 ## Product information
 
-Pluvicto : EPAR - Product information
-
-English (EN) (576.43 KB - PDF)
-
-**First published:** 21/12/2022 **Last updated:** 20/07/2026
-
-[View](/en/documents/product-information/pluvicto-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-828)
-
-български (BG) (633.92 KB - PDF)
-
-**First published:** 21/12/2022 **Last updated:** 20/07/2026
-
-[View](/bg/documents/product-information/pluvicto-epar-product-information_bg.pdf)
-
-español (ES) (593.89 KB - PDF)
-
-**First published:** 21/12/2022 **Last updated:** 20/07/2026
-
-[View](/es/documents/product-information/pluvicto-epar-product-information_es.pdf)
-
-čeština (CS) (616.27 KB - PDF)
-
-**First published:** 21/12/2022 **Last updated:** 20/07/2026
-
-[View](/cs/documents/product-information/pluvicto-epar-product-information_cs.pdf)
-
-dansk (DA) (580.71 KB - PDF)
-
-**First published:** 21/12/2022 **Last updated:** 20/07/2026
-
-[View](/da/documents/product-information/pluvicto-epar-product-information_da.pdf)
-
-Deutsch (DE) (563.78 KB - PDF)
-
-**First published:** 21/12/2022 **Last updated:** 20/07/2026
-
-[View](/de/documents/product-information/pluvicto-epar-product-information_de.pdf)
-
-eesti (ET) (588.79 KB - PDF)
-
-**First published:** 21/12/2022 **Last updated:** 20/07/2026
-
-[View](/et/documents/product-information/pluvicto-epar-product-information_et.pdf)
-
-ελληνικά (EL) (652.97 KB - PDF)
-
-**First published:** 21/12/2022 **Last updated:** 20/07/2026
-
-[View](/el/documents/product-information/pluvicto-epar-product-information_el.pdf)
-
-français (FR) (609.31 KB - PDF)
-
-**First published:** 21/12/2022 **Last updated:** 20/07/2026
-
-[View](/fr/documents/product-information/pluvicto-epar-product-information_fr.pdf)
-
-hrvatski (HR) (640.71 KB - PDF)
-
-**First published:** 21/12/2022 **Last updated:** 20/07/2026
-
-[View](/hr/documents/product-information/pluvicto-epar-product-information_hr.pdf)
-
-italiano (IT) (563.76 KB - PDF)
-
-**First published:** 21/12/2022 **Last updated:** 20/07/2026
-
-[View](/it/documents/product-information/pluvicto-epar-product-information_it.pdf)
-
-latviešu (LV) (609.93 KB - PDF)
-
-**First published:** 21/12/2022 **Last updated:** 20/07/2026
-
-[View](/lv/documents/product-information/pluvicto-epar-product-information_lv.pdf)
-
-lietuvių (LT) (606.19 KB - PDF)
-
-**First published:** 21/12/2022 **Last updated:** 20/07/2026
-
-[View](/lt/documents/product-information/pluvicto-epar-product-information_lt.pdf)
-
-magyar (HU) (605.43 KB - PDF)
-
-**First published:** 21/12/2022 **Last updated:** 20/07/2026
-
-[View](/hu/documents/product-information/pluvicto-epar-product-information_hu.pdf)
-
-Malti (MT) (602.46 KB - PDF)
-
-**First published:** 21/12/2022 **Last updated:** 20/07/2026
-
-[View](/mt/documents/product-information/pluvicto-epar-product-information_mt.pdf)
-
-Nederlands (NL) (608.19 KB - PDF)
-
-**First published:** 21/12/2022 **Last updated:** 20/07/2026
-
-[View](/nl/documents/product-information/pluvicto-epar-product-information_nl.pdf)
-
-polski (PL) (615.61 KB - PDF)
-
-**First published:** 21/12/2022 **Last updated:** 20/07/2026
-
-[View](/pl/documents/product-information/pluvicto-epar-product-information_pl.pdf)
-
-português (PT) (581.22 KB - PDF)
-
-**First published:** 21/12/2022 **Last updated:** 20/07/2026
-
-[View](/pt/documents/product-information/pluvicto-epar-product-information_pt.pdf)
-
-română (RO) (611.78 KB - PDF)
-
-**First published:** 21/12/2022 **Last updated:** 20/07/2026
-
-[View](/ro/documents/product-information/pluvicto-epar-product-information_ro.pdf)
-
-slovenčina (SK) (620.46 KB - PDF)
-
-**First published:** 21/12/2022 **Last updated:** 20/07/2026
-
-[View](/sk/documents/product-information/pluvicto-epar-product-information_sk.pdf)
-
-slovenščina (SL) (592.25 KB - PDF)
-
-**First published:** 21/12/2022 **Last updated:** 20/07/2026
-
-[View](/sl/documents/product-information/pluvicto-epar-product-information_sl.pdf)
-
-suomi (FI) (561.79 KB - PDF)
-
-**First published:** 21/12/2022 **Last updated:** 20/07/2026
-
-[View](/fi/documents/product-information/pluvicto-epar-product-information_fi.pdf)
-
-svenska (SV) (551.85 KB - PDF)
-
-**First published:** 21/12/2022 **Last updated:** 20/07/2026
-
-[View](/sv/documents/product-information/pluvicto-epar-product-information_sv.pdf)
-
-Íslenska (IS) (579.33 KB - PDF)
-
-**First published:** 21/12/2022 **Last updated:** 20/07/2026
-
-[View](/is/documents/product-information/pluvicto-epar-product-information_is.pdf)
-
-norsk (NO) (566.35 KB - PDF)
-
-**First published:** 21/12/2022 **Last updated:** 20/07/2026
-
-[View](/no/documents/product-information/pluvicto-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** N/0000361057
-
-20/07/2026
+##### Pluvicto : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/pluvicto-epar-product-information_en.pdf) (en) (PDF - 599.23 KB)
+
+**First published:** 21/12/2022 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/pluvicto-epar-product-information_bg.pdf) (bg) (PDF - 509.87 KB) **First published:** 21/12/2022 **Last updated:** 15/12/2026
+- [español Opens in a new window](/es/documents/product-information/pluvicto-epar-product-information_es.pdf) (es) (PDF - 641.29 KB) **First published:** 21/12/2022 **Last updated:** 15/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/pluvicto-epar-product-information_cs.pdf) (cs) (PDF - 662.36 KB) **First published:** 21/12/2022 **Last updated:** 15/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/pluvicto-epar-product-information_da.pdf) (da) (PDF - 622.56 KB) **First published:** 21/12/2022 **Last updated:** 15/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/pluvicto-epar-product-information_de.pdf) (de) (PDF - 613.8 KB) **First published:** 21/12/2022 **Last updated:** 15/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/pluvicto-epar-product-information_et.pdf) (et) (PDF - 472.79 KB) **First published:** 21/12/2022 **Last updated:** 15/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/pluvicto-epar-product-information_el.pdf) (el) (PDF - 717.25 KB) **First published:** 21/12/2022 **Last updated:** 15/12/2026
+- [français Opens in a new window](/fr/documents/product-information/pluvicto-epar-product-information_fr.pdf) (fr) (PDF - 658.64 KB) **First published:** 21/12/2022 **Last updated:** 15/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/pluvicto-epar-product-information_hr.pdf) (hr) (PDF - 685.38 KB) **First published:** 21/12/2022 **Last updated:** 15/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/pluvicto-epar-product-information_it.pdf) (it) (PDF - 450.72 KB) **First published:** 21/12/2022 **Last updated:** 15/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/pluvicto-epar-product-information_lv.pdf) (lv) (PDF - 659.58 KB) **First published:** 21/12/2022 **Last updated:** 15/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/pluvicto-epar-product-information_lt.pdf) (lt) (PDF - 644.89 KB) **First published:** 21/12/2022 **Last updated:** 15/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/pluvicto-epar-product-information_hu.pdf) (hu) (PDF - 647.28 KB) **First published:** 21/12/2022 **Last updated:** 15/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/pluvicto-epar-product-information_mt.pdf) (mt) (PDF - 651.48 KB) **First published:** 21/12/2022 **Last updated:** 15/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/pluvicto-epar-product-information_nl.pdf) (nl) (PDF - 648.26 KB) **First published:** 21/12/2022 **Last updated:** 15/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/pluvicto-epar-product-information_pl.pdf) (pl) (PDF - 667.62 KB) **First published:** 21/12/2022 **Last updated:** 15/12/2026
+- [português Opens in a new window](/pt/documents/product-information/pluvicto-epar-product-information_pt.pdf) (pt) (PDF - 634.18 KB) **First published:** 21/12/2022 **Last updated:** 15/12/2026
+- [română Opens in a new window](/ro/documents/product-information/pluvicto-epar-product-information_ro.pdf) (ro) (PDF - 671.09 KB) **First published:** 21/12/2022 **Last updated:** 15/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/pluvicto-epar-product-information_sk.pdf) (sk) (PDF - 675.76 KB) **First published:** 21/12/2022 **Last updated:** 15/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/pluvicto-epar-product-information_sl.pdf) (sl) (PDF - 641.52 KB) **First published:** 21/12/2022 **Last updated:** 15/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/pluvicto-epar-product-information_fi.pdf) (fi) (PDF - 602.93 KB) **First published:** 21/12/2022 **Last updated:** 15/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/pluvicto-epar-product-information_sv.pdf) (sv) (PDF - 590.87 KB) **First published:** 21/12/2022 **Last updated:** 15/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/pluvicto-epar-product-information_is.pdf) (is) (PDF - 629.36 KB) **First published:** 21/12/2022 **Last updated:** 15/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/pluvicto-epar-product-information_no.pdf) (no) (PDF - 612.56 KB) **First published:** 21/12/2022 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000391635
+
+10/12/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .
-Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -429,159 +199,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Pluvicto : EPAR - All authorised presentations
+##### Pluvicto : EPAR - All authorised presentations
 
-English (EN) (41.03 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/en/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-731)
-
-български (BG) (48.12 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_en.pdf) (en) (PDF - 41.03 KB)
 
 **First published:** 21/12/2022
 
-[View](/bg/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (42.8 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/es/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (45.76 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/cs/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (48.71 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/da/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (45.23 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/de/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (41.03 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/et/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (44.28 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/el/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (43.31 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/fr/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (43.54 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/hr/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (41.79 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/it/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (45.27 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/lv/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (45.18 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/lt/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (45.27 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/hu/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (46.25 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/mt/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (41.9 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/nl/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (46.14 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/pl/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (43.57 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/pt/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (44.18 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/ro/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (46.27 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/sk/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (42.75 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/sl/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (40.57 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/fi/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (46.09 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/sv/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (45.47 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/is/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (45 KB - PDF)
-
-**First published:** 21/12/2022
-
-[View](/no/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 48.12 KB) **First published:** 21/12/2022
+- [español Opens in a new window](/es/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_es.pdf) (es) (PDF - 42.8 KB) **First published:** 21/12/2022
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 45.76 KB) **First published:** 21/12/2022
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_da.pdf) (da) (PDF - 48.71 KB) **First published:** 21/12/2022
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_de.pdf) (de) (PDF - 45.23 KB) **First published:** 21/12/2022
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_et.pdf) (et) (PDF - 41.03 KB) **First published:** 21/12/2022
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_el.pdf) (el) (PDF - 44.28 KB) **First published:** 21/12/2022
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 43.31 KB) **First published:** 21/12/2022
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 43.54 KB) **First published:** 21/12/2022
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_it.pdf) (it) (PDF - 41.79 KB) **First published:** 21/12/2022
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 45.27 KB) **First published:** 21/12/2022
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 45.18 KB) **First published:** 21/12/2022
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 45.27 KB) **First published:** 21/12/2022
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 46.25 KB) **First published:** 21/12/2022
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 41.9 KB) **First published:** 21/12/2022
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 46.14 KB) **First published:** 21/12/2022
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 43.57 KB) **First published:** 21/12/2022
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 44.18 KB) **First published:** 21/12/2022
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 46.27 KB) **First published:** 21/12/2022
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 42.75 KB) **First published:** 21/12/2022
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 40.57 KB) **First published:** 21/12/2022
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 46.09 KB) **First published:** 21/12/2022
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_is.pdf) (is) (PDF - 45.47 KB) **First published:** 21/12/2022
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/pluvicto-epar-all-authorised-presentations_no.pdf) (no) (PDF - 45 KB) **First published:** 21/12/2022
+
+Available translations: (24)
 
 ## Product details
 
@@ -609,15 +260,20 @@ Pluvicto in combination with androgen deprivation therapy (ADT) with or without 
 - **EMA product number**
     - EMEA/H/C/005483
 - **Additional monitoring**
-    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821) .
+    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
 - **Marketing authorisation holder**
-    - Novartis Europharm Limited Vista Building  Elm Park  Merrion Road  Dublin 4  Ireland
+    - Novartis Europharm Limited Vista Building  
+    Elm Park  
+    Merrion Road  
+    Dublin 4  
+    D04 A9N6  
+    Ireland
 - **Opinion adopted**
     - 13/10/2022
 - **Marketing authorisation issued**
     - 09/12/2022
 - **Revision**
-    - 13
+    - 14
 
 ## Assessment history
 
@@ -627,43 +283,39 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Pluvicto : EPAR - Procedural steps taken and scientific information after authorisation
+##### Pluvicto : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (184.12 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/pluvicto-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 203.51 KB)
 
-**First published:** 19/02/2025 **Last updated:** 20/07/2026
+**First published:** 19/02/2025 **Last updated:** 15/12/2026
 
-[View](/en/documents/procedural-steps-after/pluvicto-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Pluvicto : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Pluvicto : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (168.07 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/pluvicto-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 168.07 KB)
 
 **First published:** 02/02/2023 **Last updated:** 02/09/2025
 
-[View](/en/documents/procedural-steps-after/pluvicto-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Pluvicto : EPAR - Public assessment report
+##### Pluvicto : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/871459/2022
+Adopted
 
-English (EN) (3.87 MB - PDF)
+**Reference number:**EMA/871459/2022
+
+[English Opens in a new window](/en/documents/assessment-report/pluvicto-epar-public-assessment-report_en.pdf) (en) (PDF - 3.87 MB)
 
 **First published:** 21/12/2022
 
-[View](/en/documents/assessment-report/pluvicto-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Pluvicto
 
-CHMP summary of positive opinion for Pluvicto
+Adopted
 
-Adopted Reference Number: EMA/CHMP/793918/2022
+**Reference number:**EMA/CHMP/793918/2022
 
-English (EN) (150.08 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-pluvicto_en.pdf) (en) (PDF - 150.08 KB)
 
 **First published:** 14/10/2022
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-pluvicto_en.pdf)
 
 ## News on Pluvicto
 
@@ -683,6 +335,6 @@ English (EN) (150.08 KB - PDF)
 
 **This page was last updated on**
 
-20/07/2026
+15/12/2026
 
 ## Share this page

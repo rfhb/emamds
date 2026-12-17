@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-07-03 17:30:00
+document_datetime: 2026-12-15 17:00:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/rexatilux.html
 document_name: rexatilux.html
 version: success
-processing_time: 0.1320147
-conversion_datetime: 2026-07-04 13:02:15.956738
+processing_time: 0.135154
+conversion_datetime: 2026-12-17 09:19:12.640263
 docling_version:
-  docling-serve: 1.26.0
-  docling-jobkit: 2.0.0
-  docling: 2.109.0
-  docling-core: 2.86.0
-  docling-ibm-models: 3.13.3
-  docling-parse: 7.5.0
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.5.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Rexatilux
 
 [RSS](/en/individual-human-medicine.xml/277548)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 ranibizumab
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -52,7 +52,7 @@ Rexatilux is a medicine used to treat adults with certain sight problems caused 
 - proliferative diabetic retinopathy (growth of abnormal tiny blood vessels in the eye, associated with diabetes);
 - other sight problems associated with choroidal neovascularisation.
 
-Rexatilux contains the active substance ranibizumab and is a biological medicine. It is a 'biosimilar medicine'; this means that Rexatilux is highly similar to another biological medicine (the 'reference medicine') that is already authorised in the EU. The reference medicine for Rexatilux is Lucentis. For more information on biosimilar medicines, see [here](https://www.ema.europa.eu/en/human-regulatory/overview/biosimilar-medicines) .
+Rexatilux contains the active substance ranibizumab and is a biological medicine. It is a 'biosimilar medicine'; this means that Rexatilux is highly similar to another biological medicine (the 'reference medicine') that is already authorised in the EU. The reference medicine for Rexatilux is Lucentis.
 
 Expand section
 
@@ -100,7 +100,7 @@ All these data were considered sufficient to conclude that Rexatilux will have t
 
 The company that markets Rexatilux will provide information packs to patients to help them prepare for treatment, recognise serious side effects and know when to seek urgent medical attention.
 
-These materials may be made available by national competent authorities on their websites. A list of national repositories is available on the [EMA website](https://www.ema.europa.eu/en/human-regulatory-overview/post-authorisation/pharmacovigilance-post-authorisation/risk-minimisation-measures-rmm#national-repositories-76380) .
+These materials may be made available by national competent authorities on their websites. A list of national repositories is available on the [EMA website](https://www.ema.europa.eu/en/human-regulatory-overview/post-authorisation/pharmacovigilance-post-authorisation/risk-minimisation-measures-rmm#national-repositories-76380).
 
 Recommendations and precautions to be followed by healthcare professionals and patients for the safe and effective use of Rexatilux have also been included in the summary of product characteristics and the package leaflet.
 
@@ -110,318 +110,92 @@ As for all medicines, data on the use of Rexatilux are continuously monitored. S
 
 Rexatilux received a marketing authorisation valid throughout the EU on 19 June 2026.
 
-Rexatilux : EPAR - Medicine overview
+##### Rexatilux : EPAR - Medicine overview
 
-English (EN) (159.42 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/en/documents/overview/rexatilux-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-286)
-
-български (BG) (174.2 KB - PDF)
+[English Opens in a new window](/en/documents/overview/rexatilux-epar-medicine-overview_en.pdf) (en) (PDF - 159.42 KB)
 
 **First published:** 03/07/2026
 
-[View](/bg/documents/overview/rexatilux-epar-medicine-overview_bg.pdf)
+Available translations: (22)
 
-español (ES) (159.03 KB - PDF)
+- [български Opens in a new window](/bg/documents/overview/rexatilux-epar-medicine-overview_bg.pdf) (bg) (PDF - 174.2 KB) **First published:** 03/07/2026
+- [español Opens in a new window](/es/documents/overview/rexatilux-epar-medicine-overview_es.pdf) (es) (PDF - 159.03 KB) **First published:** 03/07/2026
+- [čeština Opens in a new window](/cs/documents/overview/rexatilux-epar-medicine-overview_cs.pdf) (cs) (PDF - 171.88 KB) **First published:** 03/07/2026
+- [dansk Opens in a new window](/da/documents/overview/rexatilux-epar-medicine-overview_da.pdf) (da) (PDF - 160.49 KB) **First published:** 03/07/2026
+- [Deutsch Opens in a new window](/de/documents/overview/rexatilux-epar-medicine-overview_de.pdf) (de) (PDF - 164.12 KB) **First published:** 03/07/2026
+- [eesti Opens in a new window](/et/documents/overview/rexatilux-epar-medicine-overview_et.pdf) (et) (PDF - 157.25 KB) **First published:** 03/07/2026
+- [ελληνικά Opens in a new window](/el/documents/overview/rexatilux-epar-medicine-overview_el.pdf) (el) (PDF - 176.25 KB) **First published:** 03/07/2026
+- [français Opens in a new window](/fr/documents/overview/rexatilux-epar-medicine-overview_fr.pdf) (fr) (PDF - 161.45 KB) **First published:** 03/07/2026
+- [hrvatski Opens in a new window](/hr/documents/overview/rexatilux-epar-medicine-overview_hr.pdf) (hr) (PDF - 172.5 KB) **First published:** 03/07/2026
+- [italiano Opens in a new window](/it/documents/overview/rexatilux-epar-medicine-overview_it.pdf) (it) (PDF - 159 KB) **First published:** 03/07/2026
+- [latviešu Opens in a new window](/lv/documents/overview/rexatilux-epar-medicine-overview_lv.pdf) (lv) (PDF - 179.93 KB) **First published:** 03/07/2026
+- [lietuvių Opens in a new window](/lt/documents/overview/rexatilux-epar-medicine-overview_lt.pdf) (lt) (PDF - 171.03 KB) **First published:** 03/07/2026
+- [magyar Opens in a new window](/hu/documents/overview/rexatilux-epar-medicine-overview_hu.pdf) (hu) (PDF - 172.13 KB) **First published:** 03/07/2026
+- [Malti Opens in a new window](/mt/documents/overview/rexatilux-epar-medicine-overview_mt.pdf) (mt) (PDF - 172.65 KB) **First published:** 03/07/2026
+- [Nederlands Opens in a new window](/nl/documents/overview/rexatilux-epar-medicine-overview_nl.pdf) (nl) (PDF - 160.55 KB) **First published:** 03/07/2026
+- [polski Opens in a new window](/pl/documents/overview/rexatilux-epar-medicine-overview_pl.pdf) (pl) (PDF - 176.74 KB) **First published:** 03/07/2026
+- [português Opens in a new window](/pt/documents/overview/rexatilux-epar-medicine-overview_pt.pdf) (pt) (PDF - 160.22 KB) **First published:** 03/07/2026
+- [română Opens in a new window](/ro/documents/overview/rexatilux-epar-medicine-overview_ro.pdf) (ro) (PDF - 167.37 KB) **First published:** 03/07/2026
+- [slovenčina Opens in a new window](/sk/documents/overview/rexatilux-epar-medicine-overview_sk.pdf) (sk) (PDF - 172.76 KB) **First published:** 03/07/2026
+- [slovenščina Opens in a new window](/sl/documents/overview/rexatilux-epar-medicine-overview_sl.pdf) (sl) (PDF - 158.75 KB) **First published:** 03/07/2026
+- [suomi Opens in a new window](/fi/documents/overview/rexatilux-epar-medicine-overview_fi.pdf) (fi) (PDF - 155.84 KB) **First published:** 03/07/2026
+- [svenska Opens in a new window](/sv/documents/overview/rexatilux-epar-medicine-overview_sv.pdf) (sv) (PDF - 148.08 KB) **First published:** 03/07/2026
 
-**First published:** 03/07/2026
+Available translations: (22)
 
-[View](/es/documents/overview/rexatilux-epar-medicine-overview_es.pdf)
+##### Rexatilux : EPAR - Risk management plan
 
-čeština (CS) (171.88 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/cs/documents/overview/rexatilux-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (160.49 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/da/documents/overview/rexatilux-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (164.12 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/de/documents/overview/rexatilux-epar-medicine-overview_de.pdf)
-
-eesti (ET) (157.25 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/et/documents/overview/rexatilux-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (176.25 KB - PDF)
+[English Opens in a new window](/en/documents/rmp/rexatilux-epar-risk-management-plan_en.pdf) (en) (PDF - 478.98 KB)
 
 **First published:** 03/07/2026
-
-[View](/el/documents/overview/rexatilux-epar-medicine-overview_el.pdf)
-
-français (FR) (161.45 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/fr/documents/overview/rexatilux-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (172.5 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/hr/documents/overview/rexatilux-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (159 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/it/documents/overview/rexatilux-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (179.93 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/lv/documents/overview/rexatilux-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (171.03 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/lt/documents/overview/rexatilux-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (172.13 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/hu/documents/overview/rexatilux-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (172.65 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/mt/documents/overview/rexatilux-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (160.55 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/nl/documents/overview/rexatilux-epar-medicine-overview_nl.pdf)
-
-polski (PL) (176.74 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/pl/documents/overview/rexatilux-epar-medicine-overview_pl.pdf)
-
-português (PT) (160.22 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/pt/documents/overview/rexatilux-epar-medicine-overview_pt.pdf)
-
-română (RO) (167.37 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/ro/documents/overview/rexatilux-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (172.76 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/sk/documents/overview/rexatilux-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (158.75 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/sl/documents/overview/rexatilux-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (155.84 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/fi/documents/overview/rexatilux-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (148.08 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/sv/documents/overview/rexatilux-epar-medicine-overview_sv.pdf)
-
-Rexatilux : EPAR - Risk management plan
-
-English (EN) (478.98 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/en/documents/rmp/rexatilux-epar-risk-management-plan_en.pdf)
 
 ## Product information
 
-Rexatilux : EPAR - Product information
-
-English (EN) (1.01 MB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/en/documents/product-information/rexatilux-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-624)
-
-български (BG) (1.32 MB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/bg/documents/product-information/rexatilux-epar-product-information_bg.pdf)
-
-español (ES) (1.17 MB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/es/documents/product-information/rexatilux-epar-product-information_es.pdf)
-
-čeština (CS) (1.21 MB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/cs/documents/product-information/rexatilux-epar-product-information_cs.pdf)
-
-dansk (DA) (1.05 MB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/da/documents/product-information/rexatilux-epar-product-information_da.pdf)
-
-Deutsch (DE) (1002.82 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/de/documents/product-information/rexatilux-epar-product-information_de.pdf)
-
-eesti (ET) (1023.9 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/et/documents/product-information/rexatilux-epar-product-information_et.pdf)
-
-ελληνικά (EL) (1.17 MB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/el/documents/product-information/rexatilux-epar-product-information_el.pdf)
-
-français (FR) (1.05 MB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/fr/documents/product-information/rexatilux-epar-product-information_fr.pdf)
-
-hrvatski (HR) (1.24 MB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/hr/documents/product-information/rexatilux-epar-product-information_hr.pdf)
-
-italiano (IT) (1.05 MB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/it/documents/product-information/rexatilux-epar-product-information_it.pdf)
-
-latviešu (LV) (1.2 MB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/lv/documents/product-information/rexatilux-epar-product-information_lv.pdf)
-
-lietuvių (LT) (1.16 MB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/lt/documents/product-information/rexatilux-epar-product-information_lt.pdf)
-
-magyar (HU) (1.26 MB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/hu/documents/product-information/rexatilux-epar-product-information_hu.pdf)
-
-Malti (MT) (1.15 MB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/mt/documents/product-information/rexatilux-epar-product-information_mt.pdf)
-
-Nederlands (NL) (956.57 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/nl/documents/product-information/rexatilux-epar-product-information_nl.pdf)
-
-polski (PL) (1.2 MB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/pl/documents/product-information/rexatilux-epar-product-information_pl.pdf)
-
-português (PT) (1.07 MB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/pt/documents/product-information/rexatilux-epar-product-information_pt.pdf)
-
-română (RO) (1.29 MB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/ro/documents/product-information/rexatilux-epar-product-information_ro.pdf)
-
-slovenčina (SK) (1.38 MB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/sk/documents/product-information/rexatilux-epar-product-information_sk.pdf)
-
-slovenščina (SL) (1.08 MB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/sl/documents/product-information/rexatilux-epar-product-information_sl.pdf)
-
-suomi (FI) (913.35 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/fi/documents/product-information/rexatilux-epar-product-information_fi.pdf)
-
-svenska (SV) (1019.62 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/sv/documents/product-information/rexatilux-epar-product-information_sv.pdf)
-
-Íslenska (IS) (1.28 MB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/is/documents/product-information/rexatilux-epar-product-information_is.pdf)
-
-norsk (NO) (857.13 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/no/documents/product-information/rexatilux-epar-product-information_no.pdf)
+##### Rexatilux : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/rexatilux-epar-product-information_en.pdf) (en) (PDF - 1.41 MB)
+
+**First published:** 03/07/2026 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/rexatilux-epar-product-information_bg.pdf) (bg) (PDF - 1.55 MB) **First published:** 03/07/2026 **Last updated:** 15/12/2026
+- [español Opens in a new window](/es/documents/product-information/rexatilux-epar-product-information_es.pdf) (es) (PDF - 1.4 MB) **First published:** 03/07/2026 **Last updated:** 15/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/rexatilux-epar-product-information_cs.pdf) (cs) (PDF - 1.4 MB) **First published:** 03/07/2026 **Last updated:** 15/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/rexatilux-epar-product-information_da.pdf) (da) (PDF - 1.43 MB) **First published:** 03/07/2026 **Last updated:** 15/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/rexatilux-epar-product-information_de.pdf) (de) (PDF - 1.28 MB) **First published:** 03/07/2026 **Last updated:** 15/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/rexatilux-epar-product-information_et.pdf) (et) (PDF - 1.3 MB) **First published:** 03/07/2026 **Last updated:** 15/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/rexatilux-epar-product-information_el.pdf) (el) (PDF - 1.53 MB) **First published:** 03/07/2026 **Last updated:** 15/12/2026
+- [français Opens in a new window](/fr/documents/product-information/rexatilux-epar-product-information_fr.pdf) (fr) (PDF - 1.51 MB) **First published:** 03/07/2026 **Last updated:** 15/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/rexatilux-epar-product-information_hr.pdf) (hr) (PDF - 1.55 MB) **First published:** 03/07/2026 **Last updated:** 15/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/rexatilux-epar-product-information_it.pdf) (it) (PDF - 1.37 MB) **First published:** 03/07/2026 **Last updated:** 15/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/rexatilux-epar-product-information_lv.pdf) (lv) (PDF - 1.54 MB) **First published:** 03/07/2026 **Last updated:** 15/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/rexatilux-epar-product-information_lt.pdf) (lt) (PDF - 1.55 MB) **First published:** 03/07/2026 **Last updated:** 15/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/rexatilux-epar-product-information_hu.pdf) (hu) (PDF - 1.57 MB) **First published:** 03/07/2026 **Last updated:** 15/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/rexatilux-epar-product-information_mt.pdf) (mt) (PDF - 1.49 MB) **First published:** 03/07/2026 **Last updated:** 15/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/rexatilux-epar-product-information_nl.pdf) (nl) (PDF - 1.22 MB) **First published:** 03/07/2026 **Last updated:** 15/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/rexatilux-epar-product-information_pl.pdf) (pl) (PDF - 1.49 MB) **First published:** 03/07/2026 **Last updated:** 15/12/2026
+- [português Opens in a new window](/pt/documents/product-information/rexatilux-epar-product-information_pt.pdf) (pt) (PDF - 1.36 MB) **First published:** 03/07/2026 **Last updated:** 15/12/2026
+- [română Opens in a new window](/ro/documents/product-information/rexatilux-epar-product-information_ro.pdf) (ro) (PDF - 1.72 MB) **First published:** 03/07/2026 **Last updated:** 15/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/rexatilux-epar-product-information_sk.pdf) (sk) (PDF - 1.37 MB) **First published:** 03/07/2026 **Last updated:** 15/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/rexatilux-epar-product-information_sl.pdf) (sl) (PDF - 1.43 MB) **First published:** 03/07/2026 **Last updated:** 15/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/rexatilux-epar-product-information_fi.pdf) (fi) (PDF - 1.24 MB) **First published:** 03/07/2026 **Last updated:** 15/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/rexatilux-epar-product-information_sv.pdf) (sv) (PDF - 1.31 MB) **First published:** 03/07/2026 **Last updated:** 15/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/rexatilux-epar-product-information_is.pdf) (is) (PDF - 1.59 MB) **First published:** 03/07/2026 **Last updated:** 15/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/rexatilux-epar-product-information_no.pdf) (no) (PDF - 1.19 MB) **First published:** 03/07/2026 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000391118
+
+15/12/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .
-Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -431,159 +205,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Rexatilux : EPAR - All authorised presentations
+##### Rexatilux : EPAR - All authorised presentations
 
-English (EN) (85.35 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/en/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-483)
-
-български (BG) (92.78 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_en.pdf) (en) (PDF - 85.35 KB)
 
 **First published:** 03/07/2026
 
-[View](/bg/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (84.7 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/es/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (101.04 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/cs/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (85.79 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/da/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (85.72 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/de/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (83.67 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/et/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (100.5 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/el/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (84.46 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/fr/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (101.6 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/hr/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (83.91 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/it/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (103.46 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/lv/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (103.69 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/lt/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (83.93 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/hu/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (104.17 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/mt/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (84.27 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/nl/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (105.46 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/pl/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (85.24 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/pt/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (101.26 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/ro/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (102.25 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/sk/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (91.57 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/sl/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (83.61 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/fi/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (84.1 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/sv/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (87.13 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/is/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (85.58 KB - PDF)
-
-**First published:** 03/07/2026
-
-[View](/no/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 92.78 KB) **First published:** 03/07/2026
+- [español Opens in a new window](/es/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_es.pdf) (es) (PDF - 84.7 KB) **First published:** 03/07/2026
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 101.04 KB) **First published:** 03/07/2026
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_da.pdf) (da) (PDF - 85.79 KB) **First published:** 03/07/2026
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_de.pdf) (de) (PDF - 85.72 KB) **First published:** 03/07/2026
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_et.pdf) (et) (PDF - 83.67 KB) **First published:** 03/07/2026
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_el.pdf) (el) (PDF - 100.5 KB) **First published:** 03/07/2026
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 84.46 KB) **First published:** 03/07/2026
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 101.6 KB) **First published:** 03/07/2026
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_it.pdf) (it) (PDF - 83.91 KB) **First published:** 03/07/2026
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 103.46 KB) **First published:** 03/07/2026
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 103.69 KB) **First published:** 03/07/2026
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 83.93 KB) **First published:** 03/07/2026
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 104.17 KB) **First published:** 03/07/2026
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 84.27 KB) **First published:** 03/07/2026
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 105.46 KB) **First published:** 03/07/2026
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 85.24 KB) **First published:** 03/07/2026
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 101.26 KB) **First published:** 03/07/2026
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 102.25 KB) **First published:** 03/07/2026
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 91.57 KB) **First published:** 03/07/2026
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 83.61 KB) **First published:** 03/07/2026
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 84.1 KB) **First published:** 03/07/2026
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_is.pdf) (is) (PDF - 87.13 KB) **First published:** 03/07/2026
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/rexatilux-epar-all-authorised-presentations_no.pdf) (no) (PDF - 85.58 KB) **First published:** 03/07/2026
+
+Available translations: (24)
 
 ## Product details
 
@@ -621,39 +276,57 @@ Rexatilux is indicated in adults for:
 - **EMA product number**
     - EMEA/H/C/006634
 - **Additional monitoring**
-    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821) .
+    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
 - **Biosimilar**
-    - This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323) .
+    - This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323).
 - **Marketing authorisation holder**
-    - Intas Third Party Sales 2005 S.L. Moll De Barcelona  S/n Edificio Este World Trade Center 6  Planta 08039  Barcelona  Spain
+    - Intas Third Party Sales 2005 S.L. Moll De Barcelona  
+    S/n Edificio Este World Trade Center 6  
+    Planta 08039  
+    Barcelona  
+    Spain
 - **Opinion adopted**
     - 23/04/2026
 - **Marketing authorisation issued**
     - 19/06/2026
+- **Revision**
+    - 1
 
 ## Assessment history
 
+Expand section
+
+Collapse section
+
+### Changes since initial authorisation of medicine
+
+##### Rexatilux : EPAR - Procedural steps taken and scientific information after authorisation
+
+[English Opens in a new window](/en/documents/procedural-steps-after/rexatilux-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 144.73 KB)
+
+**First published:** 15/12/2026
+
 ### Initial marketing authorisation documents
 
-Rexatilux : EPAR - Public assessment report
+##### Rexatilux : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/112901/2026
+Adopted
 
-English (EN) (4.64 MB - PDF)
+**Reference number:**EMA/112901/2026
+
+[English Opens in a new window](/en/documents/assessment-report/rexatilux-epar-public-assessment-report_en.pdf) (en) (PDF - 4.64 MB)
 
 **First published:** 03/07/2026
 
-[View](/en/documents/assessment-report/rexatilux-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive for Rexatilux
 
-CHMP summary of positive for Rexatilux
+Adopted
 
-Adopted Reference Number: EMA/CHMP/91490/2026
+**Reference number:**EMA/CHMP/91490/2026
 
-English (EN) (176.11 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-rexatilux_en.pdf) (en) (PDF - 176.11 KB)
 
 **First published:** 24/04/2026
-
-[View](/en/documents/smop-initial/chmp-summary-positive-rexatilux_en.pdf)
 
 ## News on Rexatilux
 
@@ -663,6 +336,6 @@ English (EN) (176.11 KB - PDF)
 
 **This page was last updated on**
 
-03/07/2026
+15/12/2026
 
 ## Share this page

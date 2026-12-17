@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-10-14 11:35:00
+document_datetime: 2026-12-14 15:46:59
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/nemluvio.html
 document_name: nemluvio.html
 version: success
-processing_time: 0.1769074
-conversion_datetime: 2026-10-19 23:47:41.303068
+processing_time: 0.1505084
+conversion_datetime: 2026-12-17 09:15:32.593525
 docling_version:
-  docling-serve: 1.37.0
-  docling-jobkit: 3.8.2
-  docling: 2.140.0
-  docling-core: 2.103.0
-  docling-ibm-models: 4.0.3
-  docling-parse: 7.22.3
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.1-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Nemluvio
 
@@ -26,7 +26,7 @@ This medicine is authorised for use in the European Union
 
 nemolizumab
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -102,324 +102,94 @@ As for all medicines, data on the use of Nemluvio are continuously monitored. Su
 
 Nemluvio received a marketing authorisation valid throughout the EU on 12 February 2025.
 
-Nemluvio : EPAR - Medicine overview
+##### Nemluvio : EPAR - Medicine overview
 
-Reference Number: EMA/8709/2025
+**Reference number:**EMA/8709/2025
 
-English (EN) (97.99 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 21/02/2025
-
-[View](/en/documents/overview/nemluvio-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-577)
-
-български (BG) (124.73 KB - PDF)
+[English Opens in a new window](/en/documents/overview/nemluvio-epar-medicine-overview_en.pdf) (en) (PDF - 97.99 KB)
 
 **First published:** 19/02/2025 **Last updated:** 21/02/2025
 
-[View](/bg/documents/overview/nemluvio-epar-medicine-overview_bg.pdf)
-
-español (ES) (101.49 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 21/02/2025
-
-[View](/es/documents/overview/nemluvio-epar-medicine-overview_es.pdf)
-
-čeština (CS) (120.18 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 21/02/2025
-
-[View](/cs/documents/overview/nemluvio-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (101.13 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 21/02/2025
-
-[View](/da/documents/overview/nemluvio-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (102 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 21/02/2025
-
-[View](/de/documents/overview/nemluvio-epar-medicine-overview_de.pdf)
-
-eesti (ET) (100.53 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 21/02/2025
-
-[View](/et/documents/overview/nemluvio-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (132.41 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 21/02/2025
-
-[View](/el/documents/overview/nemluvio-epar-medicine-overview_el.pdf)
-
-français (FR) (102.11 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 21/02/2025
-
-[View](/fr/documents/overview/nemluvio-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (114.44 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 21/02/2025
-
-[View](/hr/documents/overview/nemluvio-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (101.25 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 21/02/2025
-
-[View](/it/documents/overview/nemluvio-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (121.49 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 21/02/2025
-
-[View](/lv/documents/overview/nemluvio-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (119.17 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 21/02/2025
-
-[View](/lt/documents/overview/nemluvio-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (117.27 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 21/02/2025
-
-[View](/hu/documents/overview/nemluvio-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (120.51 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 21/02/2025
-
-[View](/mt/documents/overview/nemluvio-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (101.64 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 21/02/2025
-
-[View](/nl/documents/overview/nemluvio-epar-medicine-overview_nl.pdf)
-
-polski (PL) (120 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 21/02/2025
-
-[View](/pl/documents/overview/nemluvio-epar-medicine-overview_pl.pdf)
-
-português (PT) (101.37 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 21/02/2025
-
-[View](/pt/documents/overview/nemluvio-epar-medicine-overview_pt.pdf)
-
-română (RO) (118.78 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 21/02/2025
-
-[View](/ro/documents/overview/nemluvio-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (118.09 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 21/02/2025
-
-[View](/sk/documents/overview/nemluvio-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (114.67 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 21/02/2025
-
-[View](/sl/documents/overview/nemluvio-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (101.09 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 21/02/2025
-
-[View](/fi/documents/overview/nemluvio-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (100.97 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 21/02/2025
-
-[View](/sv/documents/overview/nemluvio-epar-medicine-overview_sv.pdf)
-
-Nemluvio : EPAR - Risk management plan
-
-English (EN) (1.22 MB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/nemluvio-epar-medicine-overview_bg.pdf) (bg) (PDF - 124.73 KB) **First published:** 19/02/2025 **Last updated:** 21/02/2025
+- [español Opens in a new window](/es/documents/overview/nemluvio-epar-medicine-overview_es.pdf) (es) (PDF - 101.49 KB) **First published:** 19/02/2025 **Last updated:** 21/02/2025
+- [čeština Opens in a new window](/cs/documents/overview/nemluvio-epar-medicine-overview_cs.pdf) (cs) (PDF - 120.18 KB) **First published:** 19/02/2025 **Last updated:** 21/02/2025
+- [dansk Opens in a new window](/da/documents/overview/nemluvio-epar-medicine-overview_da.pdf) (da) (PDF - 101.13 KB) **First published:** 19/02/2025 **Last updated:** 21/02/2025
+- [Deutsch Opens in a new window](/de/documents/overview/nemluvio-epar-medicine-overview_de.pdf) (de) (PDF - 102 KB) **First published:** 19/02/2025 **Last updated:** 21/02/2025
+- [eesti Opens in a new window](/et/documents/overview/nemluvio-epar-medicine-overview_et.pdf) (et) (PDF - 100.53 KB) **First published:** 19/02/2025 **Last updated:** 21/02/2025
+- [ελληνικά Opens in a new window](/el/documents/overview/nemluvio-epar-medicine-overview_el.pdf) (el) (PDF - 132.41 KB) **First published:** 19/02/2025 **Last updated:** 21/02/2025
+- [français Opens in a new window](/fr/documents/overview/nemluvio-epar-medicine-overview_fr.pdf) (fr) (PDF - 102.11 KB) **First published:** 19/02/2025 **Last updated:** 21/02/2025
+- [hrvatski Opens in a new window](/hr/documents/overview/nemluvio-epar-medicine-overview_hr.pdf) (hr) (PDF - 114.44 KB) **First published:** 19/02/2025 **Last updated:** 21/02/2025
+- [italiano Opens in a new window](/it/documents/overview/nemluvio-epar-medicine-overview_it.pdf) (it) (PDF - 101.25 KB) **First published:** 19/02/2025 **Last updated:** 21/02/2025
+- [latviešu Opens in a new window](/lv/documents/overview/nemluvio-epar-medicine-overview_lv.pdf) (lv) (PDF - 121.49 KB) **First published:** 19/02/2025 **Last updated:** 21/02/2025
+- [lietuvių Opens in a new window](/lt/documents/overview/nemluvio-epar-medicine-overview_lt.pdf) (lt) (PDF - 119.17 KB) **First published:** 19/02/2025 **Last updated:** 21/02/2025
+- [magyar Opens in a new window](/hu/documents/overview/nemluvio-epar-medicine-overview_hu.pdf) (hu) (PDF - 117.27 KB) **First published:** 19/02/2025 **Last updated:** 21/02/2025
+- [Malti Opens in a new window](/mt/documents/overview/nemluvio-epar-medicine-overview_mt.pdf) (mt) (PDF - 120.51 KB) **First published:** 19/02/2025 **Last updated:** 21/02/2025
+- [Nederlands Opens in a new window](/nl/documents/overview/nemluvio-epar-medicine-overview_nl.pdf) (nl) (PDF - 101.64 KB) **First published:** 19/02/2025 **Last updated:** 21/02/2025
+- [polski Opens in a new window](/pl/documents/overview/nemluvio-epar-medicine-overview_pl.pdf) (pl) (PDF - 120 KB) **First published:** 19/02/2025 **Last updated:** 21/02/2025
+- [português Opens in a new window](/pt/documents/overview/nemluvio-epar-medicine-overview_pt.pdf) (pt) (PDF - 101.37 KB) **First published:** 19/02/2025 **Last updated:** 21/02/2025
+- [română Opens in a new window](/ro/documents/overview/nemluvio-epar-medicine-overview_ro.pdf) (ro) (PDF - 118.78 KB) **First published:** 19/02/2025 **Last updated:** 21/02/2025
+- [slovenčina Opens in a new window](/sk/documents/overview/nemluvio-epar-medicine-overview_sk.pdf) (sk) (PDF - 118.09 KB) **First published:** 19/02/2025 **Last updated:** 21/02/2025
+- [slovenščina Opens in a new window](/sl/documents/overview/nemluvio-epar-medicine-overview_sl.pdf) (sl) (PDF - 114.67 KB) **First published:** 19/02/2025 **Last updated:** 21/02/2025
+- [suomi Opens in a new window](/fi/documents/overview/nemluvio-epar-medicine-overview_fi.pdf) (fi) (PDF - 101.09 KB) **First published:** 19/02/2025 **Last updated:** 21/02/2025
+- [svenska Opens in a new window](/sv/documents/overview/nemluvio-epar-medicine-overview_sv.pdf) (sv) (PDF - 100.97 KB) **First published:** 19/02/2025 **Last updated:** 21/02/2025
+
+Available translations: (22)
+
+##### Nemluvio : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/nemluvio-epar-risk-management-plan_en.pdf) (en) (PDF - 1.22 MB)
 
 **First published:** 19/02/2025
 
-[View](/en/documents/rmp/nemluvio-epar-risk-management-plan_en.pdf)
-
 ## Product information
 
-Nemluvio : EPAR - Product information
-
-English (EN) (1.02 MB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 14/10/2026
-
-[View](/en/documents/product-information/nemluvio-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-835)
-
-български (BG) (1.36 MB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 14/10/2026
-
-[View](/bg/documents/product-information/nemluvio-epar-product-information_bg.pdf)
-
-español (ES) (878.77 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 14/10/2026
-
-[View](/es/documents/product-information/nemluvio-epar-product-information_es.pdf)
-
-čeština (CS) (877.75 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 14/10/2026
-
-[View](/cs/documents/product-information/nemluvio-epar-product-information_cs.pdf)
-
-dansk (DA) (840.06 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 14/10/2026
-
-[View](/da/documents/product-information/nemluvio-epar-product-information_da.pdf)
-
-Deutsch (DE) (905.39 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 14/10/2026
-
-[View](/de/documents/product-information/nemluvio-epar-product-information_de.pdf)
-
-eesti (ET) (816.27 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 14/10/2026
-
-[View](/et/documents/product-information/nemluvio-epar-product-information_et.pdf)
-
-ελληνικά (EL) (1.08 MB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 14/10/2026
-
-[View](/el/documents/product-information/nemluvio-epar-product-information_el.pdf)
-
-français (FR) (822.53 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 14/10/2026
-
-[View](/fr/documents/product-information/nemluvio-epar-product-information_fr.pdf)
-
-hrvatski (HR) (1018.21 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 14/10/2026
-
-[View](/hr/documents/product-information/nemluvio-epar-product-information_hr.pdf)
-
-italiano (IT) (851.79 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 14/10/2026
-
-[View](/it/documents/product-information/nemluvio-epar-product-information_it.pdf)
-
-latviešu (LV) (901.98 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 14/10/2026
-
-[View](/lv/documents/product-information/nemluvio-epar-product-information_lv.pdf)
-
-lietuvių (LT) (1006.1 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 14/10/2026
-
-[View](/lt/documents/product-information/nemluvio-epar-product-information_lt.pdf)
-
-magyar (HU) (918.42 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 14/10/2026
-
-[View](/hu/documents/product-information/nemluvio-epar-product-information_hu.pdf)
-
-Malti (MT) (904.72 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 14/10/2026
-
-[View](/mt/documents/product-information/nemluvio-epar-product-information_mt.pdf)
-
-Nederlands (NL) (869.83 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 14/10/2026
-
-[View](/nl/documents/product-information/nemluvio-epar-product-information_nl.pdf)
-
-polski (PL) (1.04 MB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 14/10/2026
-
-[View](/pl/documents/product-information/nemluvio-epar-product-information_pl.pdf)
-
-português (PT) (978.57 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 14/10/2026
-
-[View](/pt/documents/product-information/nemluvio-epar-product-information_pt.pdf)
-
-română (RO) (993.95 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 14/10/2026
-
-[View](/ro/documents/product-information/nemluvio-epar-product-information_ro.pdf)
-
-slovenčina (SK) (942.51 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 14/10/2026
-
-[View](/sk/documents/product-information/nemluvio-epar-product-information_sk.pdf)
-
-slovenščina (SL) (1020.38 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 14/10/2026
-
-[View](/sl/documents/product-information/nemluvio-epar-product-information_sl.pdf)
-
-suomi (FI) (955.36 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 14/10/2026
-
-[View](/fi/documents/product-information/nemluvio-epar-product-information_fi.pdf)
-
-svenska (SV) (893.85 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 14/10/2026
-
-[View](/sv/documents/product-information/nemluvio-epar-product-information_sv.pdf)
-
-Íslenska (IS) (919.56 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 14/10/2026
-
-[View](/is/documents/product-information/nemluvio-epar-product-information_is.pdf)
-
-norsk (NO) (818.75 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 14/10/2026
-
-[View](/no/documents/product-information/nemluvio-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000316339
-
-03/09/2026
+##### Nemluvio : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/nemluvio-epar-product-information_en.pdf) (en) (PDF - 5.09 MB)
+
+**First published:** 19/02/2025 **Last updated:** 14/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/nemluvio-epar-product-information_bg.pdf) (bg) (PDF - 5.08 MB) **First published:** 19/02/2025 **Last updated:** 14/12/2026
+- [español Opens in a new window](/es/documents/product-information/nemluvio-epar-product-information_es.pdf) (es) (PDF - 4.63 MB) **First published:** 19/02/2025 **Last updated:** 14/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/nemluvio-epar-product-information_cs.pdf) (cs) (PDF - 3.96 MB) **First published:** 19/02/2025 **Last updated:** 14/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/nemluvio-epar-product-information_da.pdf) (da) (PDF - 3.9 MB) **First published:** 19/02/2025 **Last updated:** 14/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/nemluvio-epar-product-information_de.pdf) (de) (PDF - 4.64 MB) **First published:** 19/02/2025 **Last updated:** 14/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/nemluvio-epar-product-information_et.pdf) (et) (PDF - 4.59 MB) **First published:** 19/02/2025 **Last updated:** 14/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/nemluvio-epar-product-information_el.pdf) (el) (PDF - 6.41 MB) **First published:** 19/02/2025 **Last updated:** 14/12/2026
+- [français Opens in a new window](/fr/documents/product-information/nemluvio-epar-product-information_fr.pdf) (fr) (PDF - 3.84 MB) **First published:** 19/02/2025 **Last updated:** 14/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/nemluvio-epar-product-information_hr.pdf) (hr) (PDF - 5.06 MB) **First published:** 19/02/2025 **Last updated:** 14/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/nemluvio-epar-product-information_it.pdf) (it) (PDF - 4.62 MB) **First published:** 19/02/2025 **Last updated:** 14/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/nemluvio-epar-product-information_lv.pdf) (lv) (PDF - 4.98 MB) **First published:** 19/02/2025 **Last updated:** 14/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/nemluvio-epar-product-information_lt.pdf) (lt) (PDF - 4.44 MB) **First published:** 19/02/2025 **Last updated:** 14/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/nemluvio-epar-product-information_hu.pdf) (hu) (PDF - 3.95 MB) **First published:** 19/02/2025 **Last updated:** 14/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/nemluvio-epar-product-information_mt.pdf) (mt) (PDF - 3.75 MB) **First published:** 19/02/2025 **Last updated:** 14/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/nemluvio-epar-product-information_nl.pdf) (nl) (PDF - 3.86 MB) **First published:** 19/02/2025 **Last updated:** 14/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/nemluvio-epar-product-information_pl.pdf) (pl) (PDF - 5.02 MB) **First published:** 19/02/2025 **Last updated:** 14/12/2026
+- [português Opens in a new window](/pt/documents/product-information/nemluvio-epar-product-information_pt.pdf) (pt) (PDF - 4.94 MB) **First published:** 19/02/2025 **Last updated:** 14/12/2026
+- [română Opens in a new window](/ro/documents/product-information/nemluvio-epar-product-information_ro.pdf) (ro) (PDF - 4.91 MB) **First published:** 19/02/2025 **Last updated:** 14/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/nemluvio-epar-product-information_sk.pdf) (sk) (PDF - 4.85 MB) **First published:** 19/02/2025 **Last updated:** 14/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/nemluvio-epar-product-information_sl.pdf) (sl) (PDF - 4.9 MB) **First published:** 19/02/2025 **Last updated:** 14/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/nemluvio-epar-product-information_fi.pdf) (fi) (PDF - 5.05 MB) **First published:** 19/02/2025 **Last updated:** 14/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/nemluvio-epar-product-information_sv.pdf) (sv) (PDF - 5.74 MB) **First published:** 19/02/2025 **Last updated:** 14/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/nemluvio-epar-product-information_is.pdf) (is) (PDF - 5.53 MB) **First published:** 19/02/2025 **Last updated:** 14/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/nemluvio-epar-product-information_no.pdf) (no) (PDF - 3.82 MB) **First published:** 19/02/2025 **Last updated:** 14/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**T/0000382911
+
+03/12/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
-Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -429,159 +199,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Nemluvio : EPAR - All authorised presentations
+##### Nemluvio : EPAR - All authorised presentations
 
-English (EN) (59.88 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 17/07/2025
-
-[View](/en/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-243)
-
-български (BG) (58.33 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_en.pdf) (en) (PDF - 59.88 KB)
 
 **First published:** 19/02/2025 **Last updated:** 17/07/2025
 
-[View](/bg/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (39.16 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 17/07/2025
-
-[View](/es/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (51.06 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 17/07/2025
-
-[View](/cs/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (41.84 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 17/07/2025
-
-[View](/da/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (71.8 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 17/07/2025
-
-[View](/de/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (39.64 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 17/07/2025
-
-[View](/et/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (56.37 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 17/07/2025
-
-[View](/el/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (39.68 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 17/07/2025
-
-[View](/fr/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (119.59 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 17/07/2025
-
-[View](/hr/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (38.44 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 17/07/2025
-
-[View](/it/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (49.91 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 17/07/2025
-
-[View](/lv/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (60.86 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 17/07/2025
-
-[View](/lt/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (56.65 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 17/07/2025
-
-[View](/hu/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (61.2 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 17/07/2025
-
-[View](/mt/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (39.34 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 17/07/2025
-
-[View](/nl/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (61.18 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 17/07/2025
-
-[View](/pl/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (40.16 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 17/07/2025
-
-[View](/pt/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (49.45 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 17/07/2025
-
-[View](/ro/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (59.56 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 17/07/2025
-
-[View](/sk/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (54.84 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 17/07/2025
-
-[View](/sl/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (38.15 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 17/07/2025
-
-[View](/fi/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (40 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 17/07/2025
-
-[View](/sv/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (40.53 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 17/07/2025
-
-[View](/is/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (41.31 KB - PDF)
-
-**First published:** 19/02/2025 **Last updated:** 17/07/2025
-
-[View](/no/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 58.33 KB) **First published:** 19/02/2025 **Last updated:** 17/07/2025
+- [español Opens in a new window](/es/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_es.pdf) (es) (PDF - 39.16 KB) **First published:** 19/02/2025 **Last updated:** 17/07/2025
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 51.06 KB) **First published:** 19/02/2025 **Last updated:** 17/07/2025
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_da.pdf) (da) (PDF - 41.84 KB) **First published:** 19/02/2025 **Last updated:** 17/07/2025
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_de.pdf) (de) (PDF - 71.8 KB) **First published:** 19/02/2025 **Last updated:** 17/07/2025
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_et.pdf) (et) (PDF - 39.64 KB) **First published:** 19/02/2025 **Last updated:** 17/07/2025
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_el.pdf) (el) (PDF - 56.37 KB) **First published:** 19/02/2025 **Last updated:** 17/07/2025
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 39.68 KB) **First published:** 19/02/2025 **Last updated:** 17/07/2025
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 119.59 KB) **First published:** 19/02/2025 **Last updated:** 17/07/2025
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_it.pdf) (it) (PDF - 38.44 KB) **First published:** 19/02/2025 **Last updated:** 17/07/2025
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 49.91 KB) **First published:** 19/02/2025 **Last updated:** 17/07/2025
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 60.86 KB) **First published:** 19/02/2025 **Last updated:** 17/07/2025
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 56.65 KB) **First published:** 19/02/2025 **Last updated:** 17/07/2025
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 61.2 KB) **First published:** 19/02/2025 **Last updated:** 17/07/2025
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 39.34 KB) **First published:** 19/02/2025 **Last updated:** 17/07/2025
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 61.18 KB) **First published:** 19/02/2025 **Last updated:** 17/07/2025
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 40.16 KB) **First published:** 19/02/2025 **Last updated:** 17/07/2025
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 49.45 KB) **First published:** 19/02/2025 **Last updated:** 17/07/2025
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 59.56 KB) **First published:** 19/02/2025 **Last updated:** 17/07/2025
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 54.84 KB) **First published:** 19/02/2025 **Last updated:** 17/07/2025
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 38.15 KB) **First published:** 19/02/2025 **Last updated:** 17/07/2025
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 40 KB) **First published:** 19/02/2025 **Last updated:** 17/07/2025
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_is.pdf) (is) (PDF - 40.53 KB) **First published:** 19/02/2025 **Last updated:** 17/07/2025
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/nemluvio-epar-all-authorised-presentations_no.pdf) (no) (PDF - 41.31 KB) **First published:** 19/02/2025 **Last updated:** 17/07/2025
+
+Available translations: (24)
 
 ## Product details
 
@@ -592,7 +243,7 @@ norsk (NO) (41.31 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - nemolizumab
 - **Therapeutic area (MeSH)**
-        - Dermatitis, Atopic
+    -   - Dermatitis, Atopic
         - Prurigo
 - **Anatomical therapeutic chemical (ATC) code**
     - D11AH12
@@ -614,19 +265,17 @@ Nemluvio is indicated for the treatment of adults with moderate-to-severe prurig
 - **EMA product number**
     - EMEA/H/C/006149
 - **Additional monitoring**
-    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821) .
+    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
 - **Marketing authorisation holder**
-    - Galderma International Tour Europlaza  
-La Défense 4  
-20 avenue André Prothin  
-92927 La Défense Cedex  
-France
+    - Galderma S.A. (Netherlands Branch) De Ruijterkade 6  
+    1013 AA Amsterdam  
+    Netherlands
 - **Opinion adopted**
     - 12/12/2024
 - **Marketing authorisation issued**
     - 12/02/2025
 - **Revision**
-    - 7
+    - 8
 
 ## Assessment history
 
@@ -636,55 +285,51 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Nemluvio : EPAR - Procedural steps taken and scientific information after authorisation
+##### Nemluvio : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (162.52 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/nemluvio-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 170.54 KB)
 
-**First published:** 17/07/2025 **Last updated:** 14/10/2026
+**First published:** 17/07/2025 **Last updated:** 14/12/2026
 
-[View](/en/documents/procedural-steps-after/nemluvio-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Nemluvio-PAM-0000308775 : EPAR - Assessment report
 
-Nemluvio-PAM-0000308775 : EPAR - Assessment report
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-2608875
+**Reference number:**EMADOC-1700519818-2608875
 
-English (EN) (711.44 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/nemluvio-pam-0000308775-epar-assessment-report_en.pdf) (en) (PDF - 711.44 KB)
 
 **First published:** 02/03/2026
 
-[View](/en/documents/variation-report/nemluvio-pam-0000308775-epar-assessment-report_en.pdf)
+##### Nemluvio-PSUSA-00011111-202503 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Nemluvio-PSUSA-00011111-202503 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMADOC-1700519818-2819768
 
-Reference Number: EMADOC-1700519818-2819768
-
-English (EN) (166.41 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/nemluvio-psusa-00011111-202503-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 166.41 KB)
 
 **First published:** 14/01/2026
 
-[View](/en/documents/scientific-conclusion/nemluvio-psusa-00011111-202503-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Nemluvio : EPAR - Public assessment report
+##### Nemluvio : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/CHMP/487280/2024
+Adopted
 
-English (EN) (3.16 MB - PDF)
+**Reference number:**EMA/CHMP/487280/2024
+
+[English Opens in a new window](/en/documents/assessment-report/nemluvio-epar-public-assessment-report_en.pdf) (en) (PDF - 3.16 MB)
 
 **First published:** 19/02/2025
 
-[View](/en/documents/assessment-report/nemluvio-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Nemluvio
 
-CHMP summary of positive opinion for Nemluvio
+Adopted
 
-Adopted Reference Number: EMA/CHMP/561246/2024
+**Reference number:**EMA/CHMP/561246/2024
 
-English (EN) (93.26 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-nemluvio_en.pdf) (en) (PDF - 93.26 KB)
 
 **First published:** 13/12/2024
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-nemluvio_en.pdf)
 
 ## News on Nemluvio
 
@@ -698,6 +343,6 @@ English (EN) (93.26 KB - PDF)
 
 **This page was last updated on**
 
-14/10/2026
+14/12/2026
 
 ## Share this page

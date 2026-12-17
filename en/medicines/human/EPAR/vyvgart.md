@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-10-21 16:52:00
+document_datetime: 2026-12-15 15:56:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/vyvgart.html
 document_name: vyvgart.html
 version: success
-processing_time: 0.1891445
-conversion_datetime: 2026-10-25 15:29:57.73343
+processing_time: 0.1670321
+conversion_datetime: 2026-12-17 09:24:29.454254
 docling_version:
-  docling-serve: 1.38.1
-  docling-jobkit: 3.9.1
-  docling: 2.142.1
-  docling-core: 2.104.0
-  docling-ibm-models: 4.0.4
-  docling-parse: 7.23.0
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.1-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Vyvgart
 
@@ -26,7 +26,7 @@ This medicine is authorised for use in the European Union
 
 efgartigimod alfa
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -51,7 +51,7 @@ Vyvgart is a medicine for treating adults with:
 - generalised myasthenia gravis (a disease that leads to muscle weakness and tiredness) and whose immune system (the body's defence system) produce antibodies against a protein called acetylcholine receptor, found on muscle cells. It is given together with other medicines used for the treatment of myasthenia gravis;
 - chronic inflammatory demyelinating polyneuropathy (CIDP), a disease in which the immune system works abnormally and destroys the protective covering around the nerves. It is used in patients whose disease is worsening or came back and who have had previous treatment with corticosteroids or immunoglobulins (other medicines used to treat CIDP).
 
-Myasthenia gravis and CIDP are rare, and Vyvgart was designated an 'orphan medicine' for these diseases on [21 March 2018](https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-18-1992) and [14 January 2022](https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-21-2555) , respectively.
+Myasthenia gravis and CIDP are rare, and Vyvgart was designated an 'orphan medicine' for these diseases on [21 March 2018](https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-18-1992) and [14 January 2022](https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-21-2555), respectively.
 
 Vyvgart contains the active substance efgartigimod alfa
 
@@ -113,324 +113,94 @@ As for all medicines, data on the use of Vyvgart are continuously monitored. Sus
 
 Vyvgart received a marketing authorisation valid throughout the EU on 10 August 2022.
 
-Vyvgart : EPAR - Medicine Overview
+##### Vyvgart : EPAR - Medicine Overview
 
-Reference Number: EMA/181244/2025
+**Reference number:**EMA/181244/2025
 
-English (EN) (144.42 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/07/2025
-
-[View](/en/documents/overview/vyvgart-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-349)
-
-български (BG) (166.01 KB - PDF)
+[English Opens in a new window](/en/documents/overview/vyvgart-epar-medicine-overview_en.pdf) (en) (PDF - 144.42 KB)
 
 **First published:** 12/09/2022 **Last updated:** 30/07/2025
 
-[View](/bg/documents/overview/vyvgart-epar-medicine-overview_bg.pdf)
-
-español (ES) (140.49 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/07/2025
-
-[View](/es/documents/overview/vyvgart-epar-medicine-overview_es.pdf)
-
-čeština (CS) (162.35 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/07/2025
-
-[View](/cs/documents/overview/vyvgart-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (140.74 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/07/2025
-
-[View](/da/documents/overview/vyvgart-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (147.84 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/07/2025
-
-[View](/de/documents/overview/vyvgart-epar-medicine-overview_de.pdf)
-
-eesti (ET) (137.87 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/07/2025
-
-[View](/et/documents/overview/vyvgart-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (168.69 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/07/2025
-
-[View](/el/documents/overview/vyvgart-epar-medicine-overview_el.pdf)
-
-français (FR) (142.6 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/07/2025
-
-[View](/fr/documents/overview/vyvgart-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (166.01 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/07/2025
-
-[View](/hr/documents/overview/vyvgart-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (139.55 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/07/2025
-
-[View](/it/documents/overview/vyvgart-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (174.61 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/07/2025
-
-[View](/lv/documents/overview/vyvgart-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (163.2 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/07/2025
-
-[View](/lt/documents/overview/vyvgart-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (165.05 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/07/2025
-
-[View](/hu/documents/overview/vyvgart-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (167.49 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/07/2025
-
-[View](/mt/documents/overview/vyvgart-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (141.88 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/07/2025
-
-[View](/nl/documents/overview/vyvgart-epar-medicine-overview_nl.pdf)
-
-polski (PL) (169.58 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/07/2025
-
-[View](/pl/documents/overview/vyvgart-epar-medicine-overview_pl.pdf)
-
-português (PT) (140.88 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/07/2025
-
-[View](/pt/documents/overview/vyvgart-epar-medicine-overview_pt.pdf)
-
-română (RO) (162.37 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/07/2025
-
-[View](/ro/documents/overview/vyvgart-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (165.41 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/07/2025
-
-[View](/sk/documents/overview/vyvgart-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (164.04 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/07/2025
-
-[View](/sl/documents/overview/vyvgart-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (138.35 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/07/2025
-
-[View](/fi/documents/overview/vyvgart-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (138.9 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/07/2025
-
-[View](/sv/documents/overview/vyvgart-epar-medicine-overview_sv.pdf)
-
-Vyvgart : EPAR - Risk management plan
-
-English (EN) (935.78 KB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/vyvgart-epar-medicine-overview_bg.pdf) (bg) (PDF - 166.01 KB) **First published:** 12/09/2022 **Last updated:** 30/07/2025
+- [español Opens in a new window](/es/documents/overview/vyvgart-epar-medicine-overview_es.pdf) (es) (PDF - 140.49 KB) **First published:** 12/09/2022 **Last updated:** 30/07/2025
+- [čeština Opens in a new window](/cs/documents/overview/vyvgart-epar-medicine-overview_cs.pdf) (cs) (PDF - 162.35 KB) **First published:** 12/09/2022 **Last updated:** 30/07/2025
+- [dansk Opens in a new window](/da/documents/overview/vyvgart-epar-medicine-overview_da.pdf) (da) (PDF - 140.74 KB) **First published:** 12/09/2022 **Last updated:** 30/07/2025
+- [Deutsch Opens in a new window](/de/documents/overview/vyvgart-epar-medicine-overview_de.pdf) (de) (PDF - 147.84 KB) **First published:** 12/09/2022 **Last updated:** 30/07/2025
+- [eesti Opens in a new window](/et/documents/overview/vyvgart-epar-medicine-overview_et.pdf) (et) (PDF - 137.87 KB) **First published:** 12/09/2022 **Last updated:** 30/07/2025
+- [ελληνικά Opens in a new window](/el/documents/overview/vyvgart-epar-medicine-overview_el.pdf) (el) (PDF - 168.69 KB) **First published:** 12/09/2022 **Last updated:** 30/07/2025
+- [français Opens in a new window](/fr/documents/overview/vyvgart-epar-medicine-overview_fr.pdf) (fr) (PDF - 142.6 KB) **First published:** 12/09/2022 **Last updated:** 30/07/2025
+- [hrvatski Opens in a new window](/hr/documents/overview/vyvgart-epar-medicine-overview_hr.pdf) (hr) (PDF - 166.01 KB) **First published:** 12/09/2022 **Last updated:** 30/07/2025
+- [italiano Opens in a new window](/it/documents/overview/vyvgart-epar-medicine-overview_it.pdf) (it) (PDF - 139.55 KB) **First published:** 12/09/2022 **Last updated:** 30/07/2025
+- [latviešu Opens in a new window](/lv/documents/overview/vyvgart-epar-medicine-overview_lv.pdf) (lv) (PDF - 174.61 KB) **First published:** 12/09/2022 **Last updated:** 30/07/2025
+- [lietuvių Opens in a new window](/lt/documents/overview/vyvgart-epar-medicine-overview_lt.pdf) (lt) (PDF - 163.2 KB) **First published:** 12/09/2022 **Last updated:** 30/07/2025
+- [magyar Opens in a new window](/hu/documents/overview/vyvgart-epar-medicine-overview_hu.pdf) (hu) (PDF - 165.05 KB) **First published:** 12/09/2022 **Last updated:** 30/07/2025
+- [Malti Opens in a new window](/mt/documents/overview/vyvgart-epar-medicine-overview_mt.pdf) (mt) (PDF - 167.49 KB) **First published:** 12/09/2022 **Last updated:** 30/07/2025
+- [Nederlands Opens in a new window](/nl/documents/overview/vyvgart-epar-medicine-overview_nl.pdf) (nl) (PDF - 141.88 KB) **First published:** 12/09/2022 **Last updated:** 30/07/2025
+- [polski Opens in a new window](/pl/documents/overview/vyvgart-epar-medicine-overview_pl.pdf) (pl) (PDF - 169.58 KB) **First published:** 12/09/2022 **Last updated:** 30/07/2025
+- [português Opens in a new window](/pt/documents/overview/vyvgart-epar-medicine-overview_pt.pdf) (pt) (PDF - 140.88 KB) **First published:** 12/09/2022 **Last updated:** 30/07/2025
+- [română Opens in a new window](/ro/documents/overview/vyvgart-epar-medicine-overview_ro.pdf) (ro) (PDF - 162.37 KB) **First published:** 12/09/2022 **Last updated:** 30/07/2025
+- [slovenčina Opens in a new window](/sk/documents/overview/vyvgart-epar-medicine-overview_sk.pdf) (sk) (PDF - 165.41 KB) **First published:** 12/09/2022 **Last updated:** 30/07/2025
+- [slovenščina Opens in a new window](/sl/documents/overview/vyvgart-epar-medicine-overview_sl.pdf) (sl) (PDF - 164.04 KB) **First published:** 12/09/2022 **Last updated:** 30/07/2025
+- [suomi Opens in a new window](/fi/documents/overview/vyvgart-epar-medicine-overview_fi.pdf) (fi) (PDF - 138.35 KB) **First published:** 12/09/2022 **Last updated:** 30/07/2025
+- [svenska Opens in a new window](/sv/documents/overview/vyvgart-epar-medicine-overview_sv.pdf) (sv) (PDF - 138.9 KB) **First published:** 12/09/2022 **Last updated:** 30/07/2025
+
+Available translations: (22)
+
+##### Vyvgart : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/vyvgart-epar-risk-management-plan_en.pdf) (en) (PDF - 935.78 KB)
 
 **First published:** 12/09/2022 **Last updated:** 23/01/2026
 
-[View](/en/documents/rmp/vyvgart-epar-risk-management-plan_en.pdf)
-
 ## Product information
 
-Vyvgart : EPAR - Product Information
-
-English (EN) (1.13 MB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 21/10/2026
-
-[View](/en/documents/product-information/vyvgart-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-401)
-
-български (BG) (1.46 MB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 15/01/2026
-
-[View](/bg/documents/product-information/vyvgart-epar-product-information_bg.pdf)
-
-español (ES) (1.22 MB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 15/01/2026
-
-[View](/es/documents/product-information/vyvgart-epar-product-information_es.pdf)
-
-čeština (CS) (1.37 MB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 15/01/2026
-
-[View](/cs/documents/product-information/vyvgart-epar-product-information_cs.pdf)
-
-dansk (DA) (1.07 MB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 15/01/2026
-
-[View](/da/documents/product-information/vyvgart-epar-product-information_da.pdf)
-
-Deutsch (DE) (1.23 MB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 15/01/2026
-
-[View](/de/documents/product-information/vyvgart-epar-product-information_de.pdf)
-
-eesti (ET) (1.18 MB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 15/01/2026
-
-[View](/et/documents/product-information/vyvgart-epar-product-information_et.pdf)
-
-ελληνικά (EL) (1.42 MB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 15/01/2026
-
-[View](/el/documents/product-information/vyvgart-epar-product-information_el.pdf)
-
-français (FR) (1.24 MB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 15/01/2026
-
-[View](/fr/documents/product-information/vyvgart-epar-product-information_fr.pdf)
-
-hrvatski (HR) (1.37 MB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 15/01/2026
-
-[View](/hr/documents/product-information/vyvgart-epar-product-information_hr.pdf)
-
-italiano (IT) (1.19 MB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 15/01/2026
-
-[View](/it/documents/product-information/vyvgart-epar-product-information_it.pdf)
-
-latviešu (LV) (1.3 MB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 15/01/2026
-
-[View](/lv/documents/product-information/vyvgart-epar-product-information_lv.pdf)
-
-lietuvių (LT) (1.35 MB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 15/01/2026
-
-[View](/lt/documents/product-information/vyvgart-epar-product-information_lt.pdf)
-
-magyar (HU) (1.37 MB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 15/01/2026
-
-[View](/hu/documents/product-information/vyvgart-epar-product-information_hu.pdf)
-
-Malti (MT) (1.66 MB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 15/01/2026
-
-[View](/mt/documents/product-information/vyvgart-epar-product-information_mt.pdf)
-
-Nederlands (NL) (1.69 MB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 15/01/2026
-
-[View](/nl/documents/product-information/vyvgart-epar-product-information_nl.pdf)
-
-polski (PL) (1.79 MB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 21/10/2026
-
-[View](/pl/documents/product-information/vyvgart-epar-product-information_pl.pdf)
-
-português (PT) (1.12 MB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 21/10/2026
-
-[View](/pt/documents/product-information/vyvgart-epar-product-information_pt.pdf)
-
-română (RO) (1.36 MB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 21/10/2026
-
-[View](/ro/documents/product-information/vyvgart-epar-product-information_ro.pdf)
-
-slovenčina (SK) (1.35 MB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 21/10/2026
-
-[View](/sk/documents/product-information/vyvgart-epar-product-information_sk.pdf)
-
-slovenščina (SL) (1.37 MB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 21/10/2026
-
-[View](/sl/documents/product-information/vyvgart-epar-product-information_sl.pdf)
-
-suomi (FI) (1.22 MB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 15/01/2026
-
-[View](/fi/documents/product-information/vyvgart-epar-product-information_fi.pdf)
-
-svenska (SV) (1.18 MB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 21/10/2026
-
-[View](/sv/documents/product-information/vyvgart-epar-product-information_sv.pdf)
-
-Íslenska (IS) (1.18 MB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 21/10/2026
-
-[View](/is/documents/product-information/vyvgart-epar-product-information_is.pdf)
-
-norsk (NO) (1.21 MB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 21/10/2026
-
-[View](/no/documents/product-information/vyvgart-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000335474
-
-17/09/2026
+##### Vyvgart : EPAR - Product Information
+
+[English Opens in a new window](/en/documents/product-information/vyvgart-epar-product-information_en.pdf) (en) (PDF - 1.64 MB)
+
+**First published:** 12/09/2022 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/vyvgart-epar-product-information_bg.pdf) (bg) (PDF - 1.96 MB) **First published:** 12/09/2022 **Last updated:** 15/12/2026
+- [español Opens in a new window](/es/documents/product-information/vyvgart-epar-product-information_es.pdf) (es) (PDF - 1.8 MB) **First published:** 12/09/2022 **Last updated:** 15/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/vyvgart-epar-product-information_cs.pdf) (cs) (PDF - 1.88 MB) **First published:** 12/09/2022 **Last updated:** 15/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/vyvgart-epar-product-information_da.pdf) (da) (PDF - 1.8 MB) **First published:** 12/09/2022 **Last updated:** 15/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/vyvgart-epar-product-information_de.pdf) (de) (PDF - 1.86 MB) **First published:** 12/09/2022 **Last updated:** 15/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/vyvgart-epar-product-information_et.pdf) (et) (PDF - 1.84 MB) **First published:** 12/09/2022 **Last updated:** 15/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/vyvgart-epar-product-information_el.pdf) (el) (PDF - 2.02 MB) **First published:** 12/09/2022 **Last updated:** 15/12/2026
+- [français Opens in a new window](/fr/documents/product-information/vyvgart-epar-product-information_fr.pdf) (fr) (PDF - 1.9 MB) **First published:** 12/09/2022 **Last updated:** 15/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/vyvgart-epar-product-information_hr.pdf) (hr) (PDF - 1.99 MB) **First published:** 12/09/2022 **Last updated:** 15/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/vyvgart-epar-product-information_it.pdf) (it) (PDF - 1.82 MB) **First published:** 12/09/2022 **Last updated:** 15/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/vyvgart-epar-product-information_lv.pdf) (lv) (PDF - 2.05 MB) **First published:** 12/09/2022 **Last updated:** 15/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/vyvgart-epar-product-information_lt.pdf) (lt) (PDF - 1.97 MB) **First published:** 12/09/2022 **Last updated:** 15/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/vyvgart-epar-product-information_hu.pdf) (hu) (PDF - 1.99 MB) **First published:** 12/09/2022 **Last updated:** 15/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/vyvgart-epar-product-information_mt.pdf) (mt) (PDF - 1.97 MB) **First published:** 12/09/2022 **Last updated:** 15/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/vyvgart-epar-product-information_nl.pdf) (nl) (PDF - 1.92 MB) **First published:** 12/09/2022 **Last updated:** 15/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/vyvgart-epar-product-information_pl.pdf) (pl) (PDF - 1.99 MB) **First published:** 12/09/2022 **Last updated:** 15/12/2026
+- [português Opens in a new window](/pt/documents/product-information/vyvgart-epar-product-information_pt.pdf) (pt) (PDF - 1.74 MB) **First published:** 12/09/2022 **Last updated:** 15/12/2026
+- [română Opens in a new window](/ro/documents/product-information/vyvgart-epar-product-information_ro.pdf) (ro) (PDF - 1.98 MB) **First published:** 12/09/2022 **Last updated:** 15/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/vyvgart-epar-product-information_sk.pdf) (sk) (PDF - 1.87 MB) **First published:** 12/09/2022 **Last updated:** 15/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/vyvgart-epar-product-information_sl.pdf) (sl) (PDF - 1.99 MB) **First published:** 12/09/2022 **Last updated:** 15/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/vyvgart-epar-product-information_fi.pdf) (fi) (PDF - 1.87 MB) **First published:** 12/09/2022 **Last updated:** 15/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/vyvgart-epar-product-information_sv.pdf) (sv) (PDF - 1.82 MB) **First published:** 12/09/2022 **Last updated:** 15/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/vyvgart-epar-product-information_is.pdf) (is) (PDF - 1.83 MB) **First published:** 12/09/2022 **Last updated:** 15/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/vyvgart-epar-product-information_no.pdf) (no) (PDF - 1.86 MB) **First published:** 12/09/2022 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000357676
+
+10/12/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
-Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -440,159 +210,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Vyvgart : EPAR - All authorised presentations
+##### Vyvgart : EPAR - All authorised presentations
 
-English (EN) (45.7 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/04/2025
-
-[View](/en/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-434)
-
-български (BG) (60.34 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_en.pdf) (en) (PDF - 45.7 KB)
 
 **First published:** 12/09/2022 **Last updated:** 30/04/2025
 
-[View](/bg/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (55.34 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/04/2025
-
-[View](/es/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (57.34 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/04/2025
-
-[View](/cs/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (57.52 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/04/2025
-
-[View](/da/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (47.65 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/04/2025
-
-[View](/de/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (51.68 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/04/2025
-
-[View](/et/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (54.41 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/04/2025
-
-[View](/el/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (53.87 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/04/2025
-
-[View](/fr/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (54.18 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/04/2025
-
-[View](/hr/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (52.39 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/04/2025
-
-[View](/it/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (55.69 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/04/2025
-
-[View](/lv/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (55.56 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/04/2025
-
-[View](/lt/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (56.52 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/04/2025
-
-[View](/hu/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (57.87 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/04/2025
-
-[View](/mt/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (50.85 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/04/2025
-
-[View](/nl/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (57.61 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/04/2025
-
-[View](/pl/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (56.53 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/04/2025
-
-[View](/pt/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (54.74 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/04/2025
-
-[View](/ro/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (56.62 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/04/2025
-
-[View](/sk/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (52.67 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/04/2025
-
-[View](/sl/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (52.34 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/04/2025
-
-[View](/fi/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (53.87 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/04/2025
-
-[View](/sv/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (58.85 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/04/2025
-
-[View](/is/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (56.52 KB - PDF)
-
-**First published:** 12/09/2022 **Last updated:** 30/04/2025
-
-[View](/no/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 60.34 KB) **First published:** 12/09/2022 **Last updated:** 30/04/2025
+- [español Opens in a new window](/es/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_es.pdf) (es) (PDF - 55.34 KB) **First published:** 12/09/2022 **Last updated:** 30/04/2025
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 57.34 KB) **First published:** 12/09/2022 **Last updated:** 30/04/2025
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_da.pdf) (da) (PDF - 57.52 KB) **First published:** 12/09/2022 **Last updated:** 30/04/2025
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_de.pdf) (de) (PDF - 47.65 KB) **First published:** 12/09/2022 **Last updated:** 30/04/2025
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_et.pdf) (et) (PDF - 51.68 KB) **First published:** 12/09/2022 **Last updated:** 30/04/2025
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_el.pdf) (el) (PDF - 54.41 KB) **First published:** 12/09/2022 **Last updated:** 30/04/2025
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 53.87 KB) **First published:** 12/09/2022 **Last updated:** 30/04/2025
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 54.18 KB) **First published:** 12/09/2022 **Last updated:** 30/04/2025
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_it.pdf) (it) (PDF - 52.39 KB) **First published:** 12/09/2022 **Last updated:** 30/04/2025
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 55.69 KB) **First published:** 12/09/2022 **Last updated:** 30/04/2025
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 55.56 KB) **First published:** 12/09/2022 **Last updated:** 30/04/2025
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 56.52 KB) **First published:** 12/09/2022 **Last updated:** 30/04/2025
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 57.87 KB) **First published:** 12/09/2022 **Last updated:** 30/04/2025
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 50.85 KB) **First published:** 12/09/2022 **Last updated:** 30/04/2025
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 57.61 KB) **First published:** 12/09/2022 **Last updated:** 30/04/2025
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 56.53 KB) **First published:** 12/09/2022 **Last updated:** 30/04/2025
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 54.74 KB) **First published:** 12/09/2022 **Last updated:** 30/04/2025
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 56.62 KB) **First published:** 12/09/2022 **Last updated:** 30/04/2025
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 52.67 KB) **First published:** 12/09/2022 **Last updated:** 30/04/2025
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 52.34 KB) **First published:** 12/09/2022 **Last updated:** 30/04/2025
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 53.87 KB) **First published:** 12/09/2022 **Last updated:** 30/04/2025
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_is.pdf) (is) (PDF - 58.85 KB) **First published:** 12/09/2022 **Last updated:** 30/04/2025
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/vyvgart-epar-all-authorised-presentations_no.pdf) (no) (PDF - 56.52 KB) **First published:** 12/09/2022 **Last updated:** 30/04/2025
+
+Available translations: (24)
 
 ## Product details
 
@@ -603,7 +254,7 @@ norsk (NO) (56.52 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - efgartigimod alfa
 - **Therapeutic area (MeSH)**
-        - Myasthenia Gravis
+    -   - Myasthenia Gravis
         - Polyradiculoneuropathy, Chronic Inflammatory Demyelinating
 - **Anatomical therapeutic chemical (ATC) code**
     - L04AA58
@@ -623,19 +274,19 @@ Vyvgart is indicated as
 - **EMA product number**
     - EMEA/H/C/005849
 - **Additional monitoring**
-    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821) .
+    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
 - **Orphan**
-    - This medicine was designated an orphan medicine. This means that it was developed for use against a rare, life-threatening or chronically debilitating condition or, for economic reasons, it would be unlikely to have been developed without incentives. For more information, see [Orphan designation](/node/69983) .
+    - This medicine was designated an orphan medicine. This means that it was developed for use against a rare, life-threatening or chronically debilitating condition or, for economic reasons, it would be unlikely to have been developed without incentives. For more information, see [Orphan designation](/node/69983).
 - **Marketing authorisation holder**
     - Argenx Industriepark-Zwijnaarde 7  
-B-9052 Gent  
-Belgium
+    B-9052 Gent  
+    Belgium
 - **Opinion adopted**
     - 23/06/2022
 - **Marketing authorisation issued**
     - 10/08/2022
 - **Revision**
-    - 11
+    - 12
 
 ## Assessment history
 
@@ -645,113 +296,105 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Vyvgart : Procedural steps taken and scientific information after the authorisation
+##### Vyvgart : Procedural steps taken and scientific information after the authorisation
 
-English (EN) (219.62 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/vyvgart-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 240.99 KB)
 
-**First published:** 15/01/2026 **Last updated:** 21/10/2026
+**First published:** 15/01/2026 **Last updated:** 15/12/2026
 
-[View](/en/documents/procedural-steps-after/vyvgart-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Vyvgart : Procedural steps taken and scientific information after the authorisation (archive)
 
-Vyvgart : Procedural steps taken and scientific information after the authorisation (archive)
-
-English (EN) (182.59 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/vyvgart-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 182.59 KB)
 
 **First published:** 26/09/2022 **Last updated:** 15/01/2026
 
-[View](/en/documents/procedural-steps-after/vyvgart-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### Vyvgart : Orphan maintenance assessment report (post authorisation)
 
-Vyvgart : Orphan maintenance assessment report (post authorisation)
+Adopted
 
-Adopted Reference Number: EMA/OD/0000222245
+**Reference number:**EMA/OD/0000222245
 
-English (EN) (886.87 KB - PDF)
-
-**First published:** 30/07/2025
-
-[View](/en/documents/orphan-maintenance-report-post/vyvgart-orphan-maintenance-assessment-report-post-authorisation_en.pdf)
-
-Vyvgart-H-C-005849-II-0020 : EPAR - Assessment report - Variation
-
-Adopted Reference Number: EMA/166659/2025
-
-English (EN) (10.56 MB - PDF)
+[English Opens in a new window](/en/documents/orphan-maintenance-report-post/vyvgart-orphan-maintenance-assessment-report-post-authorisation_en.pdf) (en) (PDF - 886.87 KB)
 
 **First published:** 30/07/2025
 
-[View](/en/documents/variation-report/vyvgart-h-c-005849-ii-0020-epar-assessment-report-variation_en.pdf)
+##### Vyvgart-H-C-005849-II-0020 : EPAR - Assessment report - Variation
 
-CHMP post-authorisation summary of positive opinion for Vyvgart (II-20)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/135941/2025
+**Reference number:**EMA/166659/2025
 
-English (EN) (148.55 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/vyvgart-h-c-005849-ii-0020-epar-assessment-report-variation_en.pdf) (en) (PDF - 10.56 MB)
+
+**First published:** 30/07/2025
+
+##### CHMP post-authorisation summary of positive opinion for Vyvgart (II-20)
+
+Adopted
+
+**Reference number:**EMA/CHMP/135941/2025
+
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-vyvgart-ii-20_en.pdf) (en) (PDF - 148.55 KB)
 
 **First published:** 25/04/2025
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-vyvgart-ii-20_en.pdf)
+##### Vyvgart-H-C-PSUSA-00011014-202406 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Vyvgart-H-C-PSUSA-00011014-202406 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/134330/2025
 
-Reference Number: EMA/134330/2025
-
-English (EN) (128.05 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/vyvgart-h-c-psusa-00011014-202406-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 128.05 KB)
 
 **First published:** 16/04/2025
 
-[View](/en/documents/scientific-conclusion/vyvgart-h-c-psusa-00011014-202406-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Vyvgart-H-C-005849-X-0003 : EPAR - Assessment report
 
-Vyvgart-H-C-005849-X-0003 : EPAR - Assessment report
+Adopted
 
-Adopted Reference Number: EMA/CHMP/443026/2023
+**Reference number:**EMA/CHMP/443026/2023
 
-English (EN) (10.03 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/vyvgart-h-c-005849-x-0003-epar-assessment-report_en.pdf) (en) (PDF - 10.03 MB)
 
 **First published:** 28/11/2023
 
-[View](/en/documents/variation-report/vyvgart-h-c-005849-x-0003-epar-assessment-report_en.pdf)
+##### Vyvgart: EPAR: Scientific conclusions and grounds for the variation to the terms of the marketing authorisation(s)
 
-Vyvgart: EPAR: Scientific conclusions and grounds for the variation to the terms of the marketing authorisation(s)
+**Reference number:**EMA/449300/2023
 
-Reference Number: EMA/449300/2023
-
-English (EN) (129.25 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/vyvgart-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisations_en.pdf) (en) (PDF - 129.25 KB)
 
 **First published:** 05/10/2023
 
-[View](/en/documents/scientific-conclusion/vyvgart-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisations_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Vyvgart : EPAR - Orphan Maintenance Assessment Report
+##### Vyvgart : EPAR - Orphan Maintenance Assessment Report
 
-Adopted Reference Number: EMA/OD/0000083237
+Adopted
 
-English (EN) (290.68 KB - PDF)
+**Reference number:**EMA/OD/0000083237
 
-**First published:** 12/09/2022
-
-[View](/en/documents/orphan-maintenance-report/vyvgart-epar-orphan-maintenance-assessment-report_en.pdf)
-
-Vyvgart : EPAR - Public Assessment Report
-
-Adopted Reference Number: EMA/641081/2022
-
-English (EN) (9.22 MB - PDF)
+[English Opens in a new window](/en/documents/orphan-maintenance-report/vyvgart-epar-orphan-maintenance-assessment-report_en.pdf) (en) (PDF - 290.68 KB)
 
 **First published:** 12/09/2022
 
-[View](/en/documents/assessment-report/vyvgart-epar-public-assessment-report_en.pdf)
+##### Vyvgart : EPAR - Public Assessment Report
 
-CHMP summary of positive opinion for Vyvgart
+Adopted
 
-Adopted Reference Number: EMA/373753/2022
+**Reference number:**EMA/641081/2022
 
-English (EN) (136.83 KB - PDF)
+[English Opens in a new window](/en/documents/assessment-report/vyvgart-epar-public-assessment-report_en.pdf) (en) (PDF - 9.22 MB)
+
+**First published:** 12/09/2022
+
+##### CHMP summary of positive opinion for Vyvgart
+
+Adopted
+
+**Reference number:**EMA/373753/2022
+
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-vyvgart_en.pdf) (en) (PDF - 136.83 KB)
 
 **First published:** 24/06/2022
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-vyvgart_en.pdf)
 
 ## News on Vyvgart
 
@@ -782,6 +425,6 @@ English (EN) (136.83 KB - PDF)
 
 **This page was last updated on**
 
-21/10/2026
+15/12/2026
 
 ## Share this page

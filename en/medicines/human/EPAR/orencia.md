@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-11-17 12:40:00
+document_datetime: 2026-12-15 17:20:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/orencia.html
 document_name: orencia.html
 version: success
-processing_time: 0.2299757
-conversion_datetime: 2026-11-20 19:22:06.883085
+processing_time: 0.1825418
+conversion_datetime: 2026-12-17 09:16:26.66726
 docling_version:
-  docling-serve: 1.38.2
-  docling-jobkit: 3.9.1
-  docling: 2.151.1
-  docling-core: 2.108.0
-  docling-ibm-models: 4.0.4
-  docling-parse: 7.27.0
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.3-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Orencia
 
@@ -125,311 +125,81 @@ As for all medicines, data on the use of Orencia is continuously monitored. Side
 
 Orencia received a marketing authorisation valid throughout the EU on 21 May 2007.
 
-Orencia : EPAR - Medicine overview
+##### Orencia : EPAR - Medicine overview
 
-English (EN) (95.67 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/en/documents/overview/orencia-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-397)
-
-български (BG) (135.92 KB - PDF)
+[English Opens in a new window](/en/documents/overview/orencia-epar-medicine-overview_en.pdf) (en) (PDF - 95.67 KB)
 
 **First published:** 05/06/2007 **Last updated:** 12/04/2019
 
-[View](/bg/documents/overview/orencia-epar-medicine-overview_bg.pdf)
-
-español (ES) (110.83 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/es/documents/overview/orencia-epar-medicine-overview_es.pdf)
-
-čeština (CS) (131.4 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/cs/documents/overview/orencia-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (110.2 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/da/documents/overview/orencia-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (111.38 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/de/documents/overview/orencia-epar-medicine-overview_de.pdf)
-
-eesti (ET) (117.01 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/et/documents/overview/orencia-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (143.75 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/el/documents/overview/orencia-epar-medicine-overview_el.pdf)
-
-français (FR) (111.73 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/fr/documents/overview/orencia-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (125.82 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/hr/documents/overview/orencia-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (110.45 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/it/documents/overview/orencia-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (131.3 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/lv/documents/overview/orencia-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (128.71 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/lt/documents/overview/orencia-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (127.09 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/hu/documents/overview/orencia-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (136.61 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/mt/documents/overview/orencia-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (111.05 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/nl/documents/overview/orencia-epar-medicine-overview_nl.pdf)
-
-polski (PL) (131.7 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/pl/documents/overview/orencia-epar-medicine-overview_pl.pdf)
-
-português (PT) (110.71 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/pt/documents/overview/orencia-epar-medicine-overview_pt.pdf)
-
-română (RO) (129.62 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/ro/documents/overview/orencia-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (128.42 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/sk/documents/overview/orencia-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (125.25 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/sl/documents/overview/orencia-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (109.96 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/fi/documents/overview/orencia-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (109.78 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/sv/documents/overview/orencia-epar-medicine-overview_sv.pdf)
-
-Orencia : EPAR - Risk management plan
-
-English (EN) (5.66 MB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/orencia-epar-medicine-overview_bg.pdf) (bg) (PDF - 135.92 KB) **First published:** 05/06/2007 **Last updated:** 12/04/2019
+- [español Opens in a new window](/es/documents/overview/orencia-epar-medicine-overview_es.pdf) (es) (PDF - 110.83 KB) **First published:** 05/06/2007 **Last updated:** 12/04/2019
+- [čeština Opens in a new window](/cs/documents/overview/orencia-epar-medicine-overview_cs.pdf) (cs) (PDF - 131.4 KB) **First published:** 05/06/2007 **Last updated:** 12/04/2019
+- [dansk Opens in a new window](/da/documents/overview/orencia-epar-medicine-overview_da.pdf) (da) (PDF - 110.2 KB) **First published:** 05/06/2007 **Last updated:** 12/04/2019
+- [Deutsch Opens in a new window](/de/documents/overview/orencia-epar-medicine-overview_de.pdf) (de) (PDF - 111.38 KB) **First published:** 05/06/2007 **Last updated:** 12/04/2019
+- [eesti Opens in a new window](/et/documents/overview/orencia-epar-medicine-overview_et.pdf) (et) (PDF - 117.01 KB) **First published:** 05/06/2007 **Last updated:** 12/04/2019
+- [ελληνικά Opens in a new window](/el/documents/overview/orencia-epar-medicine-overview_el.pdf) (el) (PDF - 143.75 KB) **First published:** 05/06/2007 **Last updated:** 12/04/2019
+- [français Opens in a new window](/fr/documents/overview/orencia-epar-medicine-overview_fr.pdf) (fr) (PDF - 111.73 KB) **First published:** 05/06/2007 **Last updated:** 12/04/2019
+- [hrvatski Opens in a new window](/hr/documents/overview/orencia-epar-medicine-overview_hr.pdf) (hr) (PDF - 125.82 KB) **First published:** 05/06/2007 **Last updated:** 12/04/2019
+- [italiano Opens in a new window](/it/documents/overview/orencia-epar-medicine-overview_it.pdf) (it) (PDF - 110.45 KB) **First published:** 05/06/2007 **Last updated:** 12/04/2019
+- [latviešu Opens in a new window](/lv/documents/overview/orencia-epar-medicine-overview_lv.pdf) (lv) (PDF - 131.3 KB) **First published:** 05/06/2007 **Last updated:** 12/04/2019
+- [lietuvių Opens in a new window](/lt/documents/overview/orencia-epar-medicine-overview_lt.pdf) (lt) (PDF - 128.71 KB) **First published:** 05/06/2007 **Last updated:** 12/04/2019
+- [magyar Opens in a new window](/hu/documents/overview/orencia-epar-medicine-overview_hu.pdf) (hu) (PDF - 127.09 KB) **First published:** 05/06/2007 **Last updated:** 12/04/2019
+- [Malti Opens in a new window](/mt/documents/overview/orencia-epar-medicine-overview_mt.pdf) (mt) (PDF - 136.61 KB) **First published:** 05/06/2007 **Last updated:** 12/04/2019
+- [Nederlands Opens in a new window](/nl/documents/overview/orencia-epar-medicine-overview_nl.pdf) (nl) (PDF - 111.05 KB) **First published:** 05/06/2007 **Last updated:** 12/04/2019
+- [polski Opens in a new window](/pl/documents/overview/orencia-epar-medicine-overview_pl.pdf) (pl) (PDF - 131.7 KB) **First published:** 05/06/2007 **Last updated:** 12/04/2019
+- [português Opens in a new window](/pt/documents/overview/orencia-epar-medicine-overview_pt.pdf) (pt) (PDF - 110.71 KB) **First published:** 05/06/2007 **Last updated:** 12/04/2019
+- [română Opens in a new window](/ro/documents/overview/orencia-epar-medicine-overview_ro.pdf) (ro) (PDF - 129.62 KB) **First published:** 05/06/2007 **Last updated:** 12/04/2019
+- [slovenčina Opens in a new window](/sk/documents/overview/orencia-epar-medicine-overview_sk.pdf) (sk) (PDF - 128.42 KB) **First published:** 05/06/2007 **Last updated:** 12/04/2019
+- [slovenščina Opens in a new window](/sl/documents/overview/orencia-epar-medicine-overview_sl.pdf) (sl) (PDF - 125.25 KB) **First published:** 05/06/2007 **Last updated:** 12/04/2019
+- [suomi Opens in a new window](/fi/documents/overview/orencia-epar-medicine-overview_fi.pdf) (fi) (PDF - 109.96 KB) **First published:** 05/06/2007 **Last updated:** 12/04/2019
+- [svenska Opens in a new window](/sv/documents/overview/orencia-epar-medicine-overview_sv.pdf) (sv) (PDF - 109.78 KB) **First published:** 05/06/2007 **Last updated:** 12/04/2019
+
+Available translations: (22)
+
+##### Orencia : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/orencia-epar-risk-management-plan_en.pdf) (en) (PDF - 5.66 MB)
 
 **First published:** 12/04/2019 **Last updated:** 17/11/2026
 
-[View](/en/documents/rmp/orencia-epar-risk-management-plan_en.pdf)
-
 ## Product information
 
-Orencia : EPAR - Product Information
+##### Orencia : EPAR - Product Information
 
-English (EN) (2.23 MB - PDF)
-
-**First published:** 08/07/2009 **Last updated:** 17/11/2026
-
-[View](/en/documents/product-information/orencia-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-56)
-
-български (BG) (2.54 MB - PDF)
+[English Opens in a new window](/en/documents/product-information/orencia-epar-product-information_en.pdf) (en) (PDF - 2.23 MB)
 
 **First published:** 08/07/2009 **Last updated:** 17/11/2026
 
-[View](/bg/documents/product-information/orencia-epar-product-information_bg.pdf)
-
-español (ES) (2.24 MB - PDF)
-
-**First published:** 08/07/2009 **Last updated:** 17/11/2026
-
-[View](/es/documents/product-information/orencia-epar-product-information_es.pdf)
-
-čeština (CS) (2.58 MB - PDF)
-
-**First published:** 08/07/2009 **Last updated:** 17/11/2026
-
-[View](/cs/documents/product-information/orencia-epar-product-information_cs.pdf)
-
-dansk (DA) (2.22 MB - PDF)
-
-**First published:** 08/07/2009 **Last updated:** 17/11/2026
-
-[View](/da/documents/product-information/orencia-epar-product-information_da.pdf)
-
-Deutsch (DE) (2.32 MB - PDF)
-
-**First published:** 08/07/2009 **Last updated:** 17/11/2026
-
-[View](/de/documents/product-information/orencia-epar-product-information_de.pdf)
-
-eesti (ET) (2.22 MB - PDF)
-
-**First published:** 08/07/2009 **Last updated:** 17/11/2026
-
-[View](/et/documents/product-information/orencia-epar-product-information_et.pdf)
-
-ελληνικά (EL) (2.45 MB - PDF)
-
-**First published:** 08/07/2009 **Last updated:** 17/11/2026
-
-[View](/el/documents/product-information/orencia-epar-product-information_el.pdf)
-
-français (FR) (2.27 MB - PDF)
-
-**First published:** 08/07/2009 **Last updated:** 17/11/2026
-
-[View](/fr/documents/product-information/orencia-epar-product-information_fr.pdf)
-
-hrvatski (HR) (2.4 MB - PDF)
-
-**First published:** 08/07/2009 **Last updated:** 17/11/2026
-
-[View](/hr/documents/product-information/orencia-epar-product-information_hr.pdf)
-
-italiano (IT) (2.28 MB - PDF)
-
-**First published:** 08/07/2009 **Last updated:** 17/11/2026
-
-[View](/it/documents/product-information/orencia-epar-product-information_it.pdf)
-
-latviešu (LV) (2.02 MB - PDF)
-
-**First published:** 08/07/2009 **Last updated:** 17/11/2026
-
-[View](/lv/documents/product-information/orencia-epar-product-information_lv.pdf)
-
-lietuvių (LT) (2.42 MB - PDF)
-
-**First published:** 08/07/2009 **Last updated:** 17/11/2026
-
-[View](/lt/documents/product-information/orencia-epar-product-information_lt.pdf)
-
-magyar (HU) (2.46 MB - PDF)
-
-**First published:** 08/07/2009 **Last updated:** 17/11/2026
-
-[View](/hu/documents/product-information/orencia-epar-product-information_hu.pdf)
-
-Malti (MT) (2.47 MB - PDF)
-
-**First published:** 08/07/2009 **Last updated:** 17/11/2026
-
-[View](/mt/documents/product-information/orencia-epar-product-information_mt.pdf)
-
-Nederlands (NL) (2.25 MB - PDF)
-
-**First published:** 08/07/2009 **Last updated:** 17/11/2026
-
-[View](/nl/documents/product-information/orencia-epar-product-information_nl.pdf)
-
-polski (PL) (2.52 MB - PDF)
-
-**First published:** 08/07/2009 **Last updated:** 17/11/2026
-
-[View](/pl/documents/product-information/orencia-epar-product-information_pl.pdf)
-
-português (PT) (2.23 MB - PDF)
-
-**First published:** 08/07/2009 **Last updated:** 17/11/2026
-
-[View](/pt/documents/product-information/orencia-epar-product-information_pt.pdf)
-
-română (RO) (2.44 MB - PDF)
-
-**First published:** 08/07/2009 **Last updated:** 17/11/2026
-
-[View](/ro/documents/product-information/orencia-epar-product-information_ro.pdf)
-
-slovenčina (SK) (2.5 MB - PDF)
-
-**First published:** 08/07/2009 **Last updated:** 17/11/2026
-
-[View](/sk/documents/product-information/orencia-epar-product-information_sk.pdf)
-
-slovenščina (SL) (2.49 MB - PDF)
-
-**First published:** 08/07/2009 **Last updated:** 17/11/2026
-
-[View](/sl/documents/product-information/orencia-epar-product-information_sl.pdf)
-
-suomi (FI) (2.62 MB - PDF)
-
-**First published:** 08/07/2009 **Last updated:** 17/11/2026
-
-[View](/fi/documents/product-information/orencia-epar-product-information_fi.pdf)
-
-svenska (SV) (2.24 MB - PDF)
-
-**First published:** 08/07/2009 **Last updated:** 17/11/2026
-
-[View](/sv/documents/product-information/orencia-epar-product-information_sv.pdf)
-
-Íslenska (IS) (2.23 MB - PDF)
-
-**First published:** 08/07/2009 **Last updated:** 17/11/2026
-
-[View](/is/documents/product-information/orencia-epar-product-information_is.pdf)
-
-norsk (NO) (2.24 MB - PDF)
-
-**First published:** 08/07/2009 **Last updated:** 17/11/2026
-
-[View](/no/documents/product-information/orencia-epar-product-information_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/orencia-epar-product-information_bg.pdf) (bg) (PDF - 2.54 MB) **First published:** 08/07/2009 **Last updated:** 17/11/2026
+- [español Opens in a new window](/es/documents/product-information/orencia-epar-product-information_es.pdf) (es) (PDF - 2.24 MB) **First published:** 08/07/2009 **Last updated:** 17/11/2026
+- [čeština Opens in a new window](/cs/documents/product-information/orencia-epar-product-information_cs.pdf) (cs) (PDF - 2.58 MB) **First published:** 08/07/2009 **Last updated:** 17/11/2026
+- [dansk Opens in a new window](/da/documents/product-information/orencia-epar-product-information_da.pdf) (da) (PDF - 2.22 MB) **First published:** 08/07/2009 **Last updated:** 17/11/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/orencia-epar-product-information_de.pdf) (de) (PDF - 2.32 MB) **First published:** 08/07/2009 **Last updated:** 17/11/2026
+- [eesti Opens in a new window](/et/documents/product-information/orencia-epar-product-information_et.pdf) (et) (PDF - 2.22 MB) **First published:** 08/07/2009 **Last updated:** 17/11/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/orencia-epar-product-information_el.pdf) (el) (PDF - 2.45 MB) **First published:** 08/07/2009 **Last updated:** 17/11/2026
+- [français Opens in a new window](/fr/documents/product-information/orencia-epar-product-information_fr.pdf) (fr) (PDF - 2.27 MB) **First published:** 08/07/2009 **Last updated:** 17/11/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/orencia-epar-product-information_hr.pdf) (hr) (PDF - 2.4 MB) **First published:** 08/07/2009 **Last updated:** 17/11/2026
+- [italiano Opens in a new window](/it/documents/product-information/orencia-epar-product-information_it.pdf) (it) (PDF - 2.28 MB) **First published:** 08/07/2009 **Last updated:** 17/11/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/orencia-epar-product-information_lv.pdf) (lv) (PDF - 2.02 MB) **First published:** 08/07/2009 **Last updated:** 17/11/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/orencia-epar-product-information_lt.pdf) (lt) (PDF - 2.42 MB) **First published:** 08/07/2009 **Last updated:** 17/11/2026
+- [magyar Opens in a new window](/hu/documents/product-information/orencia-epar-product-information_hu.pdf) (hu) (PDF - 2.46 MB) **First published:** 08/07/2009 **Last updated:** 17/11/2026
+- [Malti Opens in a new window](/mt/documents/product-information/orencia-epar-product-information_mt.pdf) (mt) (PDF - 2.47 MB) **First published:** 08/07/2009 **Last updated:** 17/11/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/orencia-epar-product-information_nl.pdf) (nl) (PDF - 2.25 MB) **First published:** 08/07/2009 **Last updated:** 17/11/2026
+- [polski Opens in a new window](/pl/documents/product-information/orencia-epar-product-information_pl.pdf) (pl) (PDF - 2.52 MB) **First published:** 08/07/2009 **Last updated:** 17/11/2026
+- [português Opens in a new window](/pt/documents/product-information/orencia-epar-product-information_pt.pdf) (pt) (PDF - 2.23 MB) **First published:** 08/07/2009 **Last updated:** 17/11/2026
+- [română Opens in a new window](/ro/documents/product-information/orencia-epar-product-information_ro.pdf) (ro) (PDF - 2.44 MB) **First published:** 08/07/2009 **Last updated:** 17/11/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/orencia-epar-product-information_sk.pdf) (sk) (PDF - 2.5 MB) **First published:** 08/07/2009 **Last updated:** 17/11/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/orencia-epar-product-information_sl.pdf) (sl) (PDF - 2.49 MB) **First published:** 08/07/2009 **Last updated:** 17/11/2026
+- [suomi Opens in a new window](/fi/documents/product-information/orencia-epar-product-information_fi.pdf) (fi) (PDF - 2.62 MB) **First published:** 08/07/2009 **Last updated:** 17/11/2026
+- [svenska Opens in a new window](/sv/documents/product-information/orencia-epar-product-information_sv.pdf) (sv) (PDF - 2.24 MB) **First published:** 08/07/2009 **Last updated:** 17/11/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/orencia-epar-product-information_is.pdf) (is) (PDF - 2.23 MB) **First published:** 08/07/2009 **Last updated:** 17/11/2026
+- [norsk Opens in a new window](/no/documents/product-information/orencia-epar-product-information_no.pdf) (no) (PDF - 2.24 MB) **First published:** 08/07/2009 **Last updated:** 17/11/2026
+
+Available translations: (24)
 
 **Latest procedure affecting product information:**PSUR/0000344377
 
@@ -440,7 +210,7 @@ icon globe
 <!-- image -->
 
 This medicine's product information is available in all **official EU languages**.  
-Select 'available languages' to access the language you need.
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -450,159 +220,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Orencia : EPAR - All Authorised presentations
-
-English (EN) (100.53 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/en/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-397)
-
-български (BG) (73.14 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/bg/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (67.26 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/es/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (117.98 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/cs/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (56.2 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/da/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (56.62 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/de/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (102.86 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/et/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (74.96 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/el/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (38.68 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/fr/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (66.9 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/hr/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (103.69 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/it/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (127.01 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/lv/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (121 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/lt/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (129.11 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/hu/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (125.91 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/mt/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (96.14 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/nl/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (129.3 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/pl/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (103.85 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/pt/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (122.5 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/ro/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (127.34 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/sk/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (114.85 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/sl/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (52.4 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/fi/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (103.61 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/sv/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (53.86 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/is/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (98.61 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 12/04/2019
-
-[View](/no/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_no.pdf)
+##### Orencia : EPAR - All Authorised presentations
+
+[English Opens in a new window](/en/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_en.pdf) (en) (PDF - 104.67 KB)
+
+**First published:** 05/06/2007 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 107.67 KB) **First published:** 05/06/2007 **Last updated:** 15/12/2026
+- [español Opens in a new window](/es/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_es.pdf) (es) (PDF - 96.79 KB) **First published:** 05/06/2007 **Last updated:** 15/12/2026
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 111.44 KB) **First published:** 05/06/2007 **Last updated:** 15/12/2026
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_da.pdf) (da) (PDF - 97.78 KB) **First published:** 05/06/2007 **Last updated:** 15/12/2026
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_de.pdf) (de) (PDF - 99.36 KB) **First published:** 05/06/2007 **Last updated:** 15/12/2026
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_et.pdf) (et) (PDF - 91.54 KB) **First published:** 05/06/2007 **Last updated:** 15/12/2026
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_el.pdf) (el) (PDF - 109.23 KB) **First published:** 05/06/2007 **Last updated:** 15/12/2026
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 96.6 KB) **First published:** 05/06/2007 **Last updated:** 15/12/2026
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 117.45 KB) **First published:** 05/06/2007 **Last updated:** 15/12/2026
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_it.pdf) (it) (PDF - 96.48 KB) **First published:** 05/06/2007 **Last updated:** 15/12/2026
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 117.13 KB) **First published:** 05/06/2007 **Last updated:** 15/12/2026
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 119.1 KB) **First published:** 05/06/2007 **Last updated:** 15/12/2026
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 117.97 KB) **First published:** 05/06/2007 **Last updated:** 15/12/2026
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 119.16 KB) **First published:** 05/06/2007 **Last updated:** 15/12/2026
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 95.58 KB) **First published:** 05/06/2007 **Last updated:** 15/12/2026
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 121.82 KB) **First published:** 05/06/2007 **Last updated:** 15/12/2026
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 97.75 KB) **First published:** 05/06/2007 **Last updated:** 15/12/2026
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 118.77 KB) **First published:** 05/06/2007 **Last updated:** 15/12/2026
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 109.82 KB) **First published:** 05/06/2007 **Last updated:** 15/12/2026
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 103.74 KB) **First published:** 05/06/2007 **Last updated:** 15/12/2026
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 94.85 KB) **First published:** 05/06/2007 **Last updated:** 15/12/2026
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 95.96 KB) **First published:** 05/06/2007 **Last updated:** 15/12/2026
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_is.pdf) (is) (PDF - 97.51 KB) **First published:** 05/06/2007 **Last updated:** 15/12/2026
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/orencia-epar-all-authorised-presentations_no.pdf) (no) (PDF - 96.79 KB) **First published:** 05/06/2007 **Last updated:** 15/12/2026
+
+Available translations: (24)
 
 ## Product details
 
@@ -613,7 +264,7 @@ norsk (NO) (98.61 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - abatacept
 - **Therapeutic area (MeSH)**
-        - Arthritis, Psoriatic
+    -   - Arthritis, Psoriatic
         - Arthritis, Juvenile Rheumatoid
         - Arthritis, Rheumatoid
 - **Anatomical therapeutic chemical (ATC) code**
@@ -650,15 +301,15 @@ Orencia can be given as monotherapy in case of intolerance to methotrexate or wh
     - EMEA/H/C/000701
 - **Marketing authorisation holder**
     - Bristol-Myers Squibb Pharma EEIG Plaza 254  
-Blanchardstown Corporate Park 2  
-Dublin 15, D15 T867  
-Ireland
+    Blanchardstown Corporate Park 2  
+    Dublin 15, D15 T867  
+    Ireland
 - **Opinion adopted**
     - 22/03/2007
 - **Marketing authorisation issued**
     - 21/05/2007
 - **Revision**
-    - 44
+    - 45
 
 ## Assessment history
 
@@ -668,209 +319,193 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Orencia : EPAR - Procedural steps taken and scientific information after authorisation
+##### Orencia : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (155.55 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/orencia-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 191.54 KB)
 
-**First published:** 11/05/2026 **Last updated:** 17/11/2026
+**First published:** 11/05/2026 **Last updated:** 15/12/2026
 
-[View](/en/documents/procedural-steps-after/orencia-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Orencia : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Orencia : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (409.5 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/orencia-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 409.5 KB)
 
 **First published:** 05/06/2007 **Last updated:** 11/05/2026
 
-[View](/en/documents/procedural-steps-after/orencia-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### Orencia-PSUSA-00000013-202512 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Orencia-PSUSA-00000013-202512 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMADOC-1700519818-3568410
 
-Reference Number: EMADOC-1700519818-3568410
-
-English (EN) (148.23 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/orencia-psusa-00000013-202512-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 148.23 KB)
 
 **First published:** 17/11/2026
 
-[View](/en/documents/scientific-conclusion/orencia-psusa-00000013-202512-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
-
-Orencia-H-C-000701-P46-072 : EPAR - Assessment Report
-
-Adopted Reference Number: EMA/165651/2025
-
-English (EN) (486.42 KB - PDF)
-
-**First published:** 19/05/2025
-
-[View](/en/documents/variation-report/orencia-h-c-000701-p46-072-epar-assessment-report_en.pdf)
-
-Orencia-H-C-000701-P46-067 : EPAR - Assessment Report
-
-Adopted Reference Number: EMA/696828/2021
-
-English (EN) (650.17 KB - PDF)
-
-**First published:** 19/01/2022
-
-[View](/en/documents/variation-report/orencia-h-c-000701-p46-067-epar-assessment-report_en.pdf)
-
-Orencia-H-C-701-P46-065 : EPAR - Assessment Report
-
-Adopted Reference Number: EMA/485288/2020
-
-English (EN) (1.98 MB - PDF)
-
-**First published:** 13/11/2020
-
-[View](/en/documents/variation-report/orencia-h-c-701-p46-065-epar-assessment-report_en.pdf)
-
-Orencia-H-C-701-II-0134 : EPAR - Assessment Report - Variation
-
-Adopted Reference Number: EMA/692959/2019
-
-English (EN) (418.06 KB - PDF)
-
-**First published:** 17/01/2020
-
-[View](/en/documents/variation-report/orencia-h-c-701-ii-0134-epar-assessment-report-variation_en.pdf)
-
-Orencia-H-C-701-P46-064 : EPAR - Assessment Report
-
-Adopted Reference Number: EMA/257651/2019
-
-English (EN) (830.37 KB - PDF)
-
-**First published:** 09/09/2019
-
-[View](/en/documents/variation-report/orencia-h-c-701-p46-064-epar-assessment-report_en.pdf)
-
-Orencia-H-C-701-P46-063 : EPAR - Assessment Report
-
-Adopted Reference Number: EMA/191269/2019
-
-English (EN) (452.56 KB - PDF)
-
-**First published:** 21/05/2019
-
-[View](/en/documents/variation-report/orencia-h-c-701-p46-063-epar-assessment-report_en.pdf)
-
-Orencia-H-C-000701-X-117-G : EPAR - Assessment report - Extension
-
-Adopted Reference Number: EMA/126226/2019
-
-English (EN) (2.36 MB - PDF)
-
-**First published:** 12/04/2019
-
-[View](/en/documents/variation-report/orencia-h-c-000701-x-117-g-epar-assessment-report-extension_en.pdf)
-
-CHMP post-authorisation summary of positive opinion for Orencia (X-117-G)
-
-Adopted Reference Number: EMA/CHMP/917551/2019
-
-English (EN) (83.69 KB - PDF)
-
-**First published:** 01/02/2019
-
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-orencia-x-117-g_en.pdf)
-
-Orencia-H-C-701-II-0105 : EPAR - Assessment Report - Variation
-
-Reference Number: EMA/455579/2017
-
-English (EN) (4.54 MB - PDF)
-
-**First published:** 09/08/2017 **Last updated:** 09/08/2017
-
-[View](/en/documents/variation-report/orencia-h-c-701-ii-0105-epar-assessment-report-variation_en.pdf)
-
-CHMP post-authorisation summary of positive opinion for Orencia
-
-Reference Number: EMA/CHMP/368672/2017
-
-English (EN) (124.44 KB - PDF)
-
-**First published:** 23/06/2017 **Last updated:** 23/06/2017
-
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-orencia_en.pdf-0)
-
-Orencia-H-C-701-II-0097 : EPAR - Assessment Report - Variation
-
-Adopted Reference Number: EMA/639090/2016
-
-English (EN) (2.43 MB - PDF)
-
-**First published:** 08/11/2016 **Last updated:** 08/11/2016
-
-[View](/en/documents/variation-report/orencia-h-c-701-ii-0097-epar-assessment-report-variation_en.pdf)
-
-CHMP post-authorisation summary of positive opinion for Orencia
-
-Adopted Reference Number: EMA/CHMP/486928/2016
-
-English (EN) (53.55 KB - PDF)
-
-**First published:** 22/07/2016 **Last updated:** 22/07/2016
-
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-orencia_en.pdf-2)
-
-Orencia-H-C-701-P46-0039 : EPAR - Assessment Report
-
-Adopted Reference Number: EMA/763437/2012
-
-English (EN) (261.05 KB - PDF)
-
-**First published:** 29/11/2012 **Last updated:** 29/11/2012
-
-[View](/en/documents/variation-report/orencia-h-c-701-p46-0039-epar-assessment-report_en.pdf)
-
-Orencia-H-C-701-II-0033 : EPAR - Scientific Discussion - Variation
+##### Orencia-H-C-000701-P46-072 : EPAR - Assessment Report
 
 Adopted
 
-English (EN) (387.58 KB - PDF)
+**Reference number:**EMA/165651/2025
+
+[English Opens in a new window](/en/documents/variation-report/orencia-h-c-000701-p46-072-epar-assessment-report_en.pdf) (en) (PDF - 486.42 KB)
+
+**First published:** 19/05/2025
+
+##### Orencia-H-C-000701-P46-067 : EPAR - Assessment Report
+
+Adopted
+
+**Reference number:**EMA/696828/2021
+
+[English Opens in a new window](/en/documents/variation-report/orencia-h-c-000701-p46-067-epar-assessment-report_en.pdf) (en) (PDF - 650.17 KB)
+
+**First published:** 19/01/2022
+
+##### Orencia-H-C-701-P46-065 : EPAR - Assessment Report
+
+Adopted
+
+**Reference number:**EMA/485288/2020
+
+[English Opens in a new window](/en/documents/variation-report/orencia-h-c-701-p46-065-epar-assessment-report_en.pdf) (en) (PDF - 1.98 MB)
+
+**First published:** 13/11/2020
+
+##### Orencia-H-C-701-II-0134 : EPAR - Assessment Report - Variation
+
+Adopted
+
+**Reference number:**EMA/692959/2019
+
+[English Opens in a new window](/en/documents/variation-report/orencia-h-c-701-ii-0134-epar-assessment-report-variation_en.pdf) (en) (PDF - 418.06 KB)
+
+**First published:** 17/01/2020
+
+##### Orencia-H-C-701-P46-064 : EPAR - Assessment Report
+
+Adopted
+
+**Reference number:**EMA/257651/2019
+
+[English Opens in a new window](/en/documents/variation-report/orencia-h-c-701-p46-064-epar-assessment-report_en.pdf) (en) (PDF - 830.37 KB)
+
+**First published:** 09/09/2019
+
+##### Orencia-H-C-701-P46-063 : EPAR - Assessment Report
+
+Adopted
+
+**Reference number:**EMA/191269/2019
+
+[English Opens in a new window](/en/documents/variation-report/orencia-h-c-701-p46-063-epar-assessment-report_en.pdf) (en) (PDF - 452.56 KB)
+
+**First published:** 21/05/2019
+
+##### Orencia-H-C-000701-X-117-G : EPAR - Assessment report - Extension
+
+Adopted
+
+**Reference number:**EMA/126226/2019
+
+[English Opens in a new window](/en/documents/variation-report/orencia-h-c-000701-x-117-g-epar-assessment-report-extension_en.pdf) (en) (PDF - 2.36 MB)
+
+**First published:** 12/04/2019
+
+##### CHMP post-authorisation summary of positive opinion for Orencia (X-117-G)
+
+Adopted
+
+**Reference number:**EMA/CHMP/917551/2019
+
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-orencia-x-117-g_en.pdf) (en) (PDF - 83.69 KB)
+
+**First published:** 01/02/2019
+
+##### Orencia-H-C-701-II-0105 : EPAR - Assessment Report - Variation
+
+**Reference number:**EMA/455579/2017
+
+[English Opens in a new window](/en/documents/variation-report/orencia-h-c-701-ii-0105-epar-assessment-report-variation_en.pdf) (en) (PDF - 4.54 MB)
+
+**First published:** 09/08/2017 **Last updated:** 09/08/2017
+
+##### CHMP post-authorisation summary of positive opinion for Orencia
+
+**Reference number:**EMA/CHMP/368672/2017
+
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-orencia_en.pdf-0) (en) (PDF - 124.44 KB)
+
+**First published:** 23/06/2017 **Last updated:** 23/06/2017
+
+##### Orencia-H-C-701-II-0097 : EPAR - Assessment Report - Variation
+
+Adopted
+
+**Reference number:**EMA/639090/2016
+
+[English Opens in a new window](/en/documents/variation-report/orencia-h-c-701-ii-0097-epar-assessment-report-variation_en.pdf) (en) (PDF - 2.43 MB)
+
+**First published:** 08/11/2016 **Last updated:** 08/11/2016
+
+##### CHMP post-authorisation summary of positive opinion for Orencia
+
+Adopted
+
+**Reference number:**EMA/CHMP/486928/2016
+
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-orencia_en.pdf-2) (en) (PDF - 53.55 KB)
+
+**First published:** 22/07/2016 **Last updated:** 22/07/2016
+
+##### Orencia-H-C-701-P46-0039 : EPAR - Assessment Report
+
+Adopted
+
+**Reference number:**EMA/763437/2012
+
+[English Opens in a new window](/en/documents/variation-report/orencia-h-c-701-p46-0039-epar-assessment-report_en.pdf) (en) (PDF - 261.05 KB)
+
+**First published:** 29/11/2012 **Last updated:** 29/11/2012
+
+##### Orencia-H-C-701-II-0033 : EPAR - Scientific Discussion - Variation
+
+Adopted
+
+[English Opens in a new window](/en/documents/scientific-discussion-variation/orencia-h-c-701-ii-0033-epar-scientific-discussion-variation_en.pdf) (en) (PDF - 387.58 KB)
 
 **First published:** 23/07/2010 **Last updated:** 23/07/2010
 
-[View](/en/documents/scientific-discussion-variation/orencia-h-c-701-ii-0033-epar-scientific-discussion-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Orencia
 
-CHMP post-authorisation summary of positive opinion for Orencia
+Adopted
 
-Adopted Reference Number: EMA/CHMP/316572/2010
+**Reference number:**EMA/CHMP/316572/2010
 
-English (EN) (63.6 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-orencia_en.pdf) (en) (PDF - 63.6 KB)
 
 **First published:** 21/05/2010 **Last updated:** 21/05/2010
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-orencia_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Orencia
 
-CHMP post-authorisation summary of positive opinion for Orencia
+Adopted
 
-Adopted Reference Number: EMA/CHMP/811199/2009
+**Reference number:**EMA/CHMP/811199/2009
 
-English (EN) (31.99 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-orencia_en.pdf-1) (en) (PDF - 31.99 KB)
 
 **First published:** 17/12/2009 **Last updated:** 17/12/2009
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-orencia_en.pdf-1)
-
 ### Initial marketing authorisation documents
 
-Orencia : EPAR - Scientific Discussion
+##### Orencia : EPAR - Scientific Discussion
 
-English (EN) (370.84 KB - PDF)
-
-**First published:** 05/06/2007 **Last updated:** 05/06/2007
-
-[View](/en/documents/scientific-discussion/orencia-epar-scientific-discussion_en.pdf)
-
-Orencia : EPAR - Procedural steps taken before authorisation
-
-English (EN) (17.03 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-discussion/orencia-epar-scientific-discussion_en.pdf) (en) (PDF - 370.84 KB)
 
 **First published:** 05/06/2007 **Last updated:** 05/06/2007
 
-[View](/en/documents/procedural-steps/orencia-epar-procedural-steps-taken-authorisation_en.pdf)
+##### Orencia : EPAR - Procedural steps taken before authorisation
+
+[English Opens in a new window](/en/documents/procedural-steps/orencia-epar-procedural-steps-taken-authorisation_en.pdf) (en) (PDF - 17.03 KB)
+
+**First published:** 05/06/2007 **Last updated:** 05/06/2007
 
 ## News on Orencia
 
@@ -903,6 +538,6 @@ English (EN) (17.03 KB - PDF)
 
 **This page was last updated on**
 
-17/11/2026
+15/12/2026
 
 ## Share this page

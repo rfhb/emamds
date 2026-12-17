@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-09-04 11:26:00
+document_datetime: 2026-12-14 16:15:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/repatha.html
 document_name: repatha.html
 version: success
-processing_time: 0.1724948
-conversion_datetime: 2026-09-11 17:58:31.267283
+processing_time: 0.1673282
+conversion_datetime: 2026-12-17 09:18:35.931997
 docling_version:
-  docling-serve: 1.32.0
-  docling-jobkit: 3.5.0
-  docling: 2.126.0
-  docling-core: 2.96.0
-  docling-ibm-models: 4.0.2
-  docling-parse: 7.19.1
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.6.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Repatha
 
 [RSS](/en/individual-human-medicine.xml/67019)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 evolocumab
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -112,315 +112,85 @@ As for all medicines, data on the use of Repatha are continuously monitored. Sid
 
 Repatha received a marketing authorisation valid throughout the EU on 17 July 2015.
 
-Repatha : EPAR - Medicine overview
+##### Repatha : EPAR - Medicine overview
 
-Reference Number: EMA/5899/2022
+**Reference number:**EMA/5899/2022
 
-English (EN) (134.96 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 05/01/2022
-
-[View](/en/documents/overview/repatha-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-565)
-
-български (BG) (161.34 KB - PDF)
+[English Opens in a new window](/en/documents/overview/repatha-epar-medicine-overview_en.pdf) (en) (PDF - 134.96 KB)
 
 **First published:** 03/08/2015 **Last updated:** 05/01/2022
 
-[View](/bg/documents/overview/repatha-epar-medicine-overview_bg.pdf)
-
-español (ES) (132.52 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 05/01/2022
-
-[View](/es/documents/overview/repatha-epar-medicine-overview_es.pdf)
-
-čeština (CS) (158.6 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 05/01/2022
-
-[View](/cs/documents/overview/repatha-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (129.38 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 05/01/2022
-
-[View](/da/documents/overview/repatha-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (134.42 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 05/01/2022
-
-[View](/de/documents/overview/repatha-epar-medicine-overview_de.pdf)
-
-eesti (ET) (132.51 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 05/01/2022
-
-[View](/et/documents/overview/repatha-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (161.59 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 05/01/2022
-
-[View](/el/documents/overview/repatha-epar-medicine-overview_el.pdf)
-
-français (FR) (134.51 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 05/01/2022
-
-[View](/fr/documents/overview/repatha-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (156.58 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 05/01/2022
-
-[View](/hr/documents/overview/repatha-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (130.31 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 05/01/2022
-
-[View](/it/documents/overview/repatha-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (163.11 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 05/01/2022
-
-[View](/lv/documents/overview/repatha-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (155.94 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 05/01/2022
-
-[View](/lt/documents/overview/repatha-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (158.12 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 05/01/2022
-
-[View](/hu/documents/overview/repatha-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (158.91 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 05/01/2022
-
-[View](/mt/documents/overview/repatha-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (130.27 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 05/01/2022
-
-[View](/nl/documents/overview/repatha-epar-medicine-overview_nl.pdf)
-
-polski (PL) (160.34 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 05/01/2022
-
-[View](/pl/documents/overview/repatha-epar-medicine-overview_pl.pdf)
-
-português (PT) (133.66 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 05/01/2022
-
-[View](/pt/documents/overview/repatha-epar-medicine-overview_pt.pdf)
-
-română (RO) (154.66 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 05/01/2022
-
-[View](/ro/documents/overview/repatha-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (160.17 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 05/01/2022
-
-[View](/sk/documents/overview/repatha-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (154.98 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 05/01/2022
-
-[View](/sl/documents/overview/repatha-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (128.93 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 05/01/2022
-
-[View](/fi/documents/overview/repatha-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (130.24 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 05/01/2022
-
-[View](/sv/documents/overview/repatha-epar-medicine-overview_sv.pdf)
-
-Repatha : EPAR - Risk-management-plan summary
-
-English (EN) (155.1 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 06/09/2024
-
-[View](/en/documents/rmp-summary/repatha-epar-risk-management-plan-summary_en.pdf)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/repatha-epar-medicine-overview_bg.pdf) (bg) (PDF - 161.34 KB) **First published:** 03/08/2015 **Last updated:** 05/01/2022
+- [español Opens in a new window](/es/documents/overview/repatha-epar-medicine-overview_es.pdf) (es) (PDF - 132.52 KB) **First published:** 03/08/2015 **Last updated:** 05/01/2022
+- [čeština Opens in a new window](/cs/documents/overview/repatha-epar-medicine-overview_cs.pdf) (cs) (PDF - 158.6 KB) **First published:** 03/08/2015 **Last updated:** 05/01/2022
+- [dansk Opens in a new window](/da/documents/overview/repatha-epar-medicine-overview_da.pdf) (da) (PDF - 129.38 KB) **First published:** 03/08/2015 **Last updated:** 05/01/2022
+- [Deutsch Opens in a new window](/de/documents/overview/repatha-epar-medicine-overview_de.pdf) (de) (PDF - 134.42 KB) **First published:** 03/08/2015 **Last updated:** 05/01/2022
+- [eesti Opens in a new window](/et/documents/overview/repatha-epar-medicine-overview_et.pdf) (et) (PDF - 132.51 KB) **First published:** 03/08/2015 **Last updated:** 05/01/2022
+- [ελληνικά Opens in a new window](/el/documents/overview/repatha-epar-medicine-overview_el.pdf) (el) (PDF - 161.59 KB) **First published:** 03/08/2015 **Last updated:** 05/01/2022
+- [français Opens in a new window](/fr/documents/overview/repatha-epar-medicine-overview_fr.pdf) (fr) (PDF - 134.51 KB) **First published:** 03/08/2015 **Last updated:** 05/01/2022
+- [hrvatski Opens in a new window](/hr/documents/overview/repatha-epar-medicine-overview_hr.pdf) (hr) (PDF - 156.58 KB) **First published:** 03/08/2015 **Last updated:** 05/01/2022
+- [italiano Opens in a new window](/it/documents/overview/repatha-epar-medicine-overview_it.pdf) (it) (PDF - 130.31 KB) **First published:** 03/08/2015 **Last updated:** 05/01/2022
+- [latviešu Opens in a new window](/lv/documents/overview/repatha-epar-medicine-overview_lv.pdf) (lv) (PDF - 163.11 KB) **First published:** 03/08/2015 **Last updated:** 05/01/2022
+- [lietuvių Opens in a new window](/lt/documents/overview/repatha-epar-medicine-overview_lt.pdf) (lt) (PDF - 155.94 KB) **First published:** 03/08/2015 **Last updated:** 05/01/2022
+- [magyar Opens in a new window](/hu/documents/overview/repatha-epar-medicine-overview_hu.pdf) (hu) (PDF - 158.12 KB) **First published:** 03/08/2015 **Last updated:** 05/01/2022
+- [Malti Opens in a new window](/mt/documents/overview/repatha-epar-medicine-overview_mt.pdf) (mt) (PDF - 158.91 KB) **First published:** 03/08/2015 **Last updated:** 05/01/2022
+- [Nederlands Opens in a new window](/nl/documents/overview/repatha-epar-medicine-overview_nl.pdf) (nl) (PDF - 130.27 KB) **First published:** 03/08/2015 **Last updated:** 05/01/2022
+- [polski Opens in a new window](/pl/documents/overview/repatha-epar-medicine-overview_pl.pdf) (pl) (PDF - 160.34 KB) **First published:** 03/08/2015 **Last updated:** 05/01/2022
+- [português Opens in a new window](/pt/documents/overview/repatha-epar-medicine-overview_pt.pdf) (pt) (PDF - 133.66 KB) **First published:** 03/08/2015 **Last updated:** 05/01/2022
+- [română Opens in a new window](/ro/documents/overview/repatha-epar-medicine-overview_ro.pdf) (ro) (PDF - 154.66 KB) **First published:** 03/08/2015 **Last updated:** 05/01/2022
+- [slovenčina Opens in a new window](/sk/documents/overview/repatha-epar-medicine-overview_sk.pdf) (sk) (PDF - 160.17 KB) **First published:** 03/08/2015 **Last updated:** 05/01/2022
+- [slovenščina Opens in a new window](/sl/documents/overview/repatha-epar-medicine-overview_sl.pdf) (sl) (PDF - 154.98 KB) **First published:** 03/08/2015 **Last updated:** 05/01/2022
+- [suomi Opens in a new window](/fi/documents/overview/repatha-epar-medicine-overview_fi.pdf) (fi) (PDF - 128.93 KB) **First published:** 03/08/2015 **Last updated:** 05/01/2022
+- [svenska Opens in a new window](/sv/documents/overview/repatha-epar-medicine-overview_sv.pdf) (sv) (PDF - 130.24 KB) **First published:** 03/08/2015 **Last updated:** 05/01/2022
+
+Available translations: (22)
+
+##### Repatha : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/repatha-epar-risk-management-plan_en.pdf) (en) (PDF - 2.1 MB)
+
+**First published:** 03/08/2015 **Last updated:** 14/12/2026
 
 ## Product information
 
-Repatha : EPAR - Product Information
+##### Repatha : EPAR - Product Information
 
-English (EN) (1.88 MB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 04/09/2026
-
-[View](/en/documents/product-information/repatha-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-389)
-
-български (BG) (2.11 MB - PDF)
+[English Opens in a new window](/en/documents/product-information/repatha-epar-product-information_en.pdf) (en) (PDF - 1.88 MB)
 
 **First published:** 03/08/2015 **Last updated:** 04/09/2026
 
-[View](/bg/documents/product-information/repatha-epar-product-information_bg.pdf)
-
-español (ES) (2.03 MB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 04/09/2026
-
-[View](/es/documents/product-information/repatha-epar-product-information_es.pdf)
-
-čeština (CS) (2.11 MB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 04/09/2026
-
-[View](/cs/documents/product-information/repatha-epar-product-information_cs.pdf)
-
-dansk (DA) (2.07 MB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 04/09/2026
-
-[View](/da/documents/product-information/repatha-epar-product-information_da.pdf)
-
-Deutsch (DE) (2.1 MB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 04/09/2026
-
-[View](/de/documents/product-information/repatha-epar-product-information_de.pdf)
-
-eesti (ET) (2.05 MB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 04/09/2026
-
-[View](/et/documents/product-information/repatha-epar-product-information_et.pdf)
-
-ελληνικά (EL) (2.14 MB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 04/09/2026
-
-[View](/el/documents/product-information/repatha-epar-product-information_el.pdf)
-
-français (FR) (2.09 MB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 04/09/2026
-
-[View](/fr/documents/product-information/repatha-epar-product-information_fr.pdf)
-
-hrvatski (HR) (2.1 MB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 04/09/2026
-
-[View](/hr/documents/product-information/repatha-epar-product-information_hr.pdf)
-
-italiano (IT) (2.08 MB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 04/09/2026
-
-[View](/it/documents/product-information/repatha-epar-product-information_it.pdf)
-
-latviešu (LV) (2.09 MB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 04/09/2026
-
-[View](/lv/documents/product-information/repatha-epar-product-information_lv.pdf)
-
-lietuvių (LT) (2.08 MB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 04/09/2026
-
-[View](/lt/documents/product-information/repatha-epar-product-information_lt.pdf)
-
-magyar (HU) (2.06 MB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 04/09/2026
-
-[View](/hu/documents/product-information/repatha-epar-product-information_hu.pdf)
-
-Malti (MT) (2.19 MB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 04/09/2026
-
-[View](/mt/documents/product-information/repatha-epar-product-information_mt.pdf)
-
-Nederlands (NL) (2.06 MB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 04/09/2026
-
-[View](/nl/documents/product-information/repatha-epar-product-information_nl.pdf)
-
-polski (PL) (2.13 MB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 04/09/2026
-
-[View](/pl/documents/product-information/repatha-epar-product-information_pl.pdf)
-
-português (PT) (2.09 MB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 04/09/2026
-
-[View](/pt/documents/product-information/repatha-epar-product-information_pt.pdf)
-
-română (RO) (2.1 MB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 04/09/2026
-
-[View](/ro/documents/product-information/repatha-epar-product-information_ro.pdf)
-
-slovenčina (SK) (2.13 MB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 04/09/2026
-
-[View](/sk/documents/product-information/repatha-epar-product-information_sk.pdf)
-
-slovenščina (SL) (2.07 MB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 04/09/2026
-
-[View](/sl/documents/product-information/repatha-epar-product-information_sl.pdf)
-
-suomi (FI) (2.07 MB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 04/09/2026
-
-[View](/fi/documents/product-information/repatha-epar-product-information_fi.pdf)
-
-svenska (SV) (2.04 MB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 04/09/2026
-
-[View](/sv/documents/product-information/repatha-epar-product-information_sv.pdf)
-
-Íslenska (IS) (2.06 MB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 04/09/2026
-
-[View](/is/documents/product-information/repatha-epar-product-information_is.pdf)
-
-norsk (NO) (2.03 MB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 04/09/2026
-
-[View](/no/documents/product-information/repatha-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000322435
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/repatha-epar-product-information_bg.pdf) (bg) (PDF - 2.11 MB) **First published:** 03/08/2015 **Last updated:** 04/09/2026
+- [español Opens in a new window](/es/documents/product-information/repatha-epar-product-information_es.pdf) (es) (PDF - 2.03 MB) **First published:** 03/08/2015 **Last updated:** 04/09/2026
+- [čeština Opens in a new window](/cs/documents/product-information/repatha-epar-product-information_cs.pdf) (cs) (PDF - 2.11 MB) **First published:** 03/08/2015 **Last updated:** 04/09/2026
+- [dansk Opens in a new window](/da/documents/product-information/repatha-epar-product-information_da.pdf) (da) (PDF - 2.07 MB) **First published:** 03/08/2015 **Last updated:** 04/09/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/repatha-epar-product-information_de.pdf) (de) (PDF - 2.1 MB) **First published:** 03/08/2015 **Last updated:** 04/09/2026
+- [eesti Opens in a new window](/et/documents/product-information/repatha-epar-product-information_et.pdf) (et) (PDF - 2.05 MB) **First published:** 03/08/2015 **Last updated:** 04/09/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/repatha-epar-product-information_el.pdf) (el) (PDF - 2.14 MB) **First published:** 03/08/2015 **Last updated:** 04/09/2026
+- [français Opens in a new window](/fr/documents/product-information/repatha-epar-product-information_fr.pdf) (fr) (PDF - 2.09 MB) **First published:** 03/08/2015 **Last updated:** 04/09/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/repatha-epar-product-information_hr.pdf) (hr) (PDF - 2.1 MB) **First published:** 03/08/2015 **Last updated:** 04/09/2026
+- [italiano Opens in a new window](/it/documents/product-information/repatha-epar-product-information_it.pdf) (it) (PDF - 2.08 MB) **First published:** 03/08/2015 **Last updated:** 04/09/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/repatha-epar-product-information_lv.pdf) (lv) (PDF - 2.09 MB) **First published:** 03/08/2015 **Last updated:** 04/09/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/repatha-epar-product-information_lt.pdf) (lt) (PDF - 2.08 MB) **First published:** 03/08/2015 **Last updated:** 04/09/2026
+- [magyar Opens in a new window](/hu/documents/product-information/repatha-epar-product-information_hu.pdf) (hu) (PDF - 2.06 MB) **First published:** 03/08/2015 **Last updated:** 04/09/2026
+- [Malti Opens in a new window](/mt/documents/product-information/repatha-epar-product-information_mt.pdf) (mt) (PDF - 2.19 MB) **First published:** 03/08/2015 **Last updated:** 04/09/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/repatha-epar-product-information_nl.pdf) (nl) (PDF - 2.06 MB) **First published:** 03/08/2015 **Last updated:** 04/09/2026
+- [polski Opens in a new window](/pl/documents/product-information/repatha-epar-product-information_pl.pdf) (pl) (PDF - 2.13 MB) **First published:** 03/08/2015 **Last updated:** 04/09/2026
+- [português Opens in a new window](/pt/documents/product-information/repatha-epar-product-information_pt.pdf) (pt) (PDF - 2.09 MB) **First published:** 03/08/2015 **Last updated:** 04/09/2026
+- [română Opens in a new window](/ro/documents/product-information/repatha-epar-product-information_ro.pdf) (ro) (PDF - 2.1 MB) **First published:** 03/08/2015 **Last updated:** 04/09/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/repatha-epar-product-information_sk.pdf) (sk) (PDF - 2.13 MB) **First published:** 03/08/2015 **Last updated:** 04/09/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/repatha-epar-product-information_sl.pdf) (sl) (PDF - 2.07 MB) **First published:** 03/08/2015 **Last updated:** 04/09/2026
+- [suomi Opens in a new window](/fi/documents/product-information/repatha-epar-product-information_fi.pdf) (fi) (PDF - 2.07 MB) **First published:** 03/08/2015 **Last updated:** 04/09/2026
+- [svenska Opens in a new window](/sv/documents/product-information/repatha-epar-product-information_sv.pdf) (sv) (PDF - 2.04 MB) **First published:** 03/08/2015 **Last updated:** 04/09/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/repatha-epar-product-information_is.pdf) (is) (PDF - 2.06 MB) **First published:** 03/08/2015 **Last updated:** 04/09/2026
+- [norsk Opens in a new window](/no/documents/product-information/repatha-epar-product-information_no.pdf) (no) (PDF - 2.03 MB) **First published:** 03/08/2015 **Last updated:** 04/09/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000322435
 
 21/08/2026
 
@@ -428,8 +198,8 @@ icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
-Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -439,159 +209,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Repatha : EPAR - All Authorised presentations
+##### Repatha : EPAR - All Authorised presentations
 
-English (EN) (52.68 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 03/03/2017
-
-[View](/en/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-623)
-
-български (BG) (59.83 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_en.pdf) (en) (PDF - 52.68 KB)
 
 **First published:** 03/08/2015 **Last updated:** 03/03/2017
 
-[View](/bg/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (52.4 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 03/03/2017
-
-[View](/es/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (56.92 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 03/03/2017
-
-[View](/cs/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (55 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 03/03/2017
-
-[View](/da/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (51.13 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 03/03/2017
-
-[View](/de/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (48.04 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 03/03/2017
-
-[View](/et/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (59.3 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 03/03/2017
-
-[View](/el/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (54.21 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 03/03/2017
-
-[View](/fr/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (52.02 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 03/03/2017
-
-[View](/hr/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (48.28 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 03/03/2017
-
-[View](/it/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (53.67 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 03/03/2017
-
-[View](/lv/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (52.01 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 03/03/2017
-
-[View](/lt/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (56.44 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 03/03/2017
-
-[View](/hu/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (53.72 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 03/03/2017
-
-[View](/mt/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (49.51 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 03/03/2017
-
-[View](/nl/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (53.99 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 03/03/2017
-
-[View](/pl/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (49.69 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 03/03/2017
-
-[View](/pt/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (52.48 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 03/03/2017
-
-[View](/ro/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (53.3 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 03/03/2017
-
-[View](/sk/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (51.27 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 03/03/2017
-
-[View](/sl/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (48.46 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 03/03/2017
-
-[View](/fi/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (49.75 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 03/03/2017
-
-[View](/sv/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (52.84 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 03/03/2017
-
-[View](/is/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (54.29 KB - PDF)
-
-**First published:** 03/08/2015 **Last updated:** 03/03/2017
-
-[View](/no/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 59.83 KB) **First published:** 03/08/2015 **Last updated:** 03/03/2017
+- [español Opens in a new window](/es/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_es.pdf) (es) (PDF - 52.4 KB) **First published:** 03/08/2015 **Last updated:** 03/03/2017
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 56.92 KB) **First published:** 03/08/2015 **Last updated:** 03/03/2017
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_da.pdf) (da) (PDF - 55 KB) **First published:** 03/08/2015 **Last updated:** 03/03/2017
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_de.pdf) (de) (PDF - 51.13 KB) **First published:** 03/08/2015 **Last updated:** 03/03/2017
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_et.pdf) (et) (PDF - 48.04 KB) **First published:** 03/08/2015 **Last updated:** 03/03/2017
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_el.pdf) (el) (PDF - 59.3 KB) **First published:** 03/08/2015 **Last updated:** 03/03/2017
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 54.21 KB) **First published:** 03/08/2015 **Last updated:** 03/03/2017
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 52.02 KB) **First published:** 03/08/2015 **Last updated:** 03/03/2017
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_it.pdf) (it) (PDF - 48.28 KB) **First published:** 03/08/2015 **Last updated:** 03/03/2017
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 53.67 KB) **First published:** 03/08/2015 **Last updated:** 03/03/2017
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 52.01 KB) **First published:** 03/08/2015 **Last updated:** 03/03/2017
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 56.44 KB) **First published:** 03/08/2015 **Last updated:** 03/03/2017
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 53.72 KB) **First published:** 03/08/2015 **Last updated:** 03/03/2017
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 49.51 KB) **First published:** 03/08/2015 **Last updated:** 03/03/2017
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 53.99 KB) **First published:** 03/08/2015 **Last updated:** 03/03/2017
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 49.69 KB) **First published:** 03/08/2015 **Last updated:** 03/03/2017
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 52.48 KB) **First published:** 03/08/2015 **Last updated:** 03/03/2017
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 53.3 KB) **First published:** 03/08/2015 **Last updated:** 03/03/2017
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 51.27 KB) **First published:** 03/08/2015 **Last updated:** 03/03/2017
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 48.46 KB) **First published:** 03/08/2015 **Last updated:** 03/03/2017
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 49.75 KB) **First published:** 03/08/2015 **Last updated:** 03/03/2017
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_is.pdf) (is) (PDF - 52.84 KB) **First published:** 03/08/2015 **Last updated:** 03/03/2017
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/repatha-epar-all-authorised-presentations_no.pdf) (no) (PDF - 54.29 KB) **First published:** 03/08/2015 **Last updated:** 03/03/2017
+
+Available translations: (24)
 
 ## Product details
 
@@ -602,7 +253,7 @@ norsk (NO) (54.29 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - evolocumab
 - **Therapeutic area (MeSH)**
-        - Dyslipidemias
+    -   - Dyslipidemias
         - Hypercholesterolemia
 - **Anatomical therapeutic chemical (ATC) code**
     - C10AX13
@@ -638,13 +289,15 @@ For study results with respect to effects on LDL-C, cardiovascular events and po
 - **EMA product number**
     - EMEA/H/C/003766
 - **Marketing authorisation holder**
-    - Amgen Europe B.V. Minervum 7061  NL-4817 ZK Breda  The Netherlands
+    - Amgen Europe B.V. Minervum 7061  
+    NL-4817 ZK Breda  
+    The Netherlands
 - **Opinion adopted**
     - 20/05/2015
 - **Marketing authorisation issued**
     - 17/07/2015
 - **Revision**
-    - 28
+    - 29
 
 ## Assessment history
 
@@ -654,131 +307,121 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Repatha : EPAR - Procedural steps taken and scientific information after authorisation
+##### Repatha : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (146.49 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/repatha-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 164.68 KB)
 
-**First published:** 15/12/2025 **Last updated:** 04/09/2026
+**First published:** 15/12/2025 **Last updated:** 14/12/2026
 
-[View](/en/documents/procedural-steps-after/repatha-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Repatha : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Repatha : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (203.42 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/repatha-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 203.42 KB)
 
 **First published:** 08/07/2016 **Last updated:** 15/12/2025
 
-[View](/en/documents/procedural-steps-after/repatha-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Repatha (VR-00003222435)
 
-CHMP post-authorisation summary of positive opinion for Repatha (VR-00003222435)
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-3316327
+**Reference number:**EMADOC-1700519818-3316327
 
-English (EN) (136.54 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-repatha-vr-00003222435_en.pdf) (en) (PDF - 136.54 KB)
 
 **First published:** 24/07/2026
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-repatha-vr-00003222435_en.pdf)
+##### Repatha: EPAR - Paediatric investigation plan compliance statement
 
-Repatha: EPAR - Paediatric investigation plan compliance statement
+**Reference number:**EMA/690314/2022
 
-Reference Number: EMA/690314/2022
-
-English (EN) (100.32 KB - PDF)
+[English Opens in a new window](/en/documents/pip-compliance/repatha-epar-paediatric-investigation-plan-compliance-statement_en.pdf) (en) (PDF - 100.32 KB)
 
 **First published:** 23/01/2023
 
-[View](/en/documents/pip-compliance/repatha-epar-paediatric-investigation-plan-compliance-statement_en.pdf)
+##### Repatha-H-C-3766-II-0049-G : EPAR - Assessment Report - Variation
 
-Repatha-H-C-3766-II-0049-G : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/CHMP/572365/2021
+**Reference number:**EMA/CHMP/572365/2021
 
-English (EN) (3.65 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/repatha-h-c-3766-ii-0049-g-epar-assessment-report-variation_en.pdf) (en) (PDF - 3.65 MB)
 
 **First published:** 05/01/2022
 
-[View](/en/documents/variation-report/repatha-h-c-3766-ii-0049-g-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of opinion for Repatha (II-49-G)
 
-CHMP post-authorisation summary of opinion for Repatha (II-49-G)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/584205/2021
+**Reference number:**EMA/CHMP/584205/2021
 
-English (EN) (161.58 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-opinion-repatha-ii-49-g_en.pdf) (en) (PDF - 161.58 KB)
 
 **First published:** 14/10/2021
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-opinion-repatha-ii-49-g_en.pdf)
+##### Repatha-H-C-PSUSA-00010405-202007 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Repatha-H-C-PSUSA-00010405-202007 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/241723/2021
 
-Reference Number: EMA/241723/2021
-
-English (EN) (134.26 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/repatha-h-c-psusa-00010405-202007-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 134.26 KB)
 
 **First published:** 29/04/2021
 
-[View](/en/documents/scientific-conclusion/repatha-h-c-psusa-00010405-202007-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Repatha-H-C-3766-II-0017-G : EPAR - Assessment Report - Variation
 
-Repatha-H-C-3766-II-0017-G : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/233126/2018
+**Reference number:**EMA/233126/2018
 
-English (EN) (2.53 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/repatha-h-c-3766-ii-0017-g-epar-assessment-report-variation_en.pdf) (en) (PDF - 2.53 MB)
 
 **First published:** 29/05/2018 **Last updated:** 29/05/2018
 
-[View](/en/documents/variation-report/repatha-h-c-3766-ii-0017-g-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Repatha II-17-G
 
-CHMP post-authorisation summary of positive opinion for Repatha II-17-G
+Adopted
 
-Adopted Reference Number: EMA/CHMP/799799/2017
+**Reference number:**EMA/CHMP/799799/2017
 
-English (EN) (82.21 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-repatha-ii-17-g_en.pdf) (en) (PDF - 82.21 KB)
 
 **First published:** 23/03/2018 **Last updated:** 23/03/2018
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-repatha-ii-17-g_en.pdf)
+##### Repatha-H-C-3766-X-0002 : EPAR - Assessment Report - Variation
 
-Repatha-H-C-3766-X-0002 : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/140771/2017
+**Reference number:**EMA/140771/2017
 
-English (EN) (381.26 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/repatha-h-c-3766-x-0002-epar-assessment-report-variation_en.pdf) (en) (PDF - 381.26 KB)
 
 **First published:** 03/03/2017 **Last updated:** 03/03/2017
 
-[View](/en/documents/variation-report/repatha-h-c-3766-x-0002-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Repatha
 
-CHMP post-authorisation summary of positive opinion for Repatha
-
-English (EN) (63.46 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-repatha_en.pdf) (en) (PDF - 63.46 KB)
 
 **First published:** 16/12/2016 **Last updated:** 16/12/2016
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-repatha_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Repatha : EPAR - Public assessment report
+##### Repatha : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/CHMP/222019/2015
+Adopted
 
-English (EN) (5.47 MB - PDF)
+**Reference number:**EMA/CHMP/222019/2015
+
+[English Opens in a new window](/en/documents/assessment-report/repatha-epar-public-assessment-report_en.pdf) (en) (PDF - 5.47 MB)
 
 **First published:** 03/08/2015 **Last updated:** 03/08/2015
 
-[View](/en/documents/assessment-report/repatha-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Repatha
 
-CHMP summary of positive opinion for Repatha
+Adopted
 
-Adopted Reference Number: EMA/CHMP/291871/2015
+**Reference number:**EMA/CHMP/291871/2015
 
-English (EN) (70.64 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-repatha_en.pdf) (en) (PDF - 70.64 KB)
 
 **First published:** 22/05/2015 **Last updated:** 22/05/2015
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-repatha_en.pdf)
 
 ## News on Repatha
 
@@ -827,6 +470,6 @@ English (EN) (70.64 KB - PDF)
 
 **This page was last updated on**
 
-04/09/2026
+14/12/2026
 
 ## Share this page

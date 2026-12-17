@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-11-06 16:55:00
+document_datetime: 2026-12-15 14:08:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/yorvipath.html
 document_name: yorvipath.html
 version: success
-processing_time: 0.1842585
-conversion_datetime: 2026-11-09 13:14:03.222673
+processing_time: 0.1475922
+conversion_datetime: 2026-12-17 09:25:05.153157
 docling_version:
-  docling-serve: 1.38.2
-  docling-jobkit: 3.9.1
-  docling: 2.149.0
-  docling-core: 2.106.0
-  docling-ibm-models: 4.0.4
-  docling-parse: 7.25.0
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Yorvipath
 
@@ -96,324 +96,94 @@ As for all medicines, data on the use of Yorvipath are continuously monitored. S
 
 Yorvipath received a marketing authorisation valid throughout the EU on 17 November 2023.
 
-Yorvipath : EPAR - Medicine overview
+##### Yorvipath : EPAR - Medicine overview
 
-Reference Number: EMA/432465/2023
+**Reference number:**EMA/432465/2023
 
-English (EN) (114.39 KB - PDF)
-
-**First published:** 06/12/2023
-
-[View](/en/documents/overview/yorvipath-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-983)
-
-български (BG) (131.12 KB - PDF)
+[English Opens in a new window](/en/documents/overview/yorvipath-epar-medicine-overview_en.pdf) (en) (PDF - 114.39 KB)
 
 **First published:** 06/12/2023
 
-[View](/bg/documents/overview/yorvipath-epar-medicine-overview_bg.pdf)
+Available translations: (22)
 
-español (ES) (107.52 KB - PDF)
+- [български Opens in a new window](/bg/documents/overview/yorvipath-epar-medicine-overview_bg.pdf) (bg) (PDF - 131.12 KB) **First published:** 06/12/2023
+- [español Opens in a new window](/es/documents/overview/yorvipath-epar-medicine-overview_es.pdf) (es) (PDF - 107.52 KB) **First published:** 06/12/2023
+- [čeština Opens in a new window](/cs/documents/overview/yorvipath-epar-medicine-overview_cs.pdf) (cs) (PDF - 128.23 KB) **First published:** 06/12/2023
+- [dansk Opens in a new window](/da/documents/overview/yorvipath-epar-medicine-overview_da.pdf) (da) (PDF - 106.27 KB) **First published:** 06/12/2023
+- [Deutsch Opens in a new window](/de/documents/overview/yorvipath-epar-medicine-overview_de.pdf) (de) (PDF - 110.54 KB) **First published:** 06/12/2023
+- [eesti Opens in a new window](/et/documents/overview/yorvipath-epar-medicine-overview_et.pdf) (et) (PDF - 104.99 KB) **First published:** 06/12/2023
+- [ελληνικά Opens in a new window](/el/documents/overview/yorvipath-epar-medicine-overview_el.pdf) (el) (PDF - 130.91 KB) **First published:** 06/12/2023
+- [français Opens in a new window](/fr/documents/overview/yorvipath-epar-medicine-overview_fr.pdf) (fr) (PDF - 108.64 KB) **First published:** 06/12/2023
+- [hrvatski Opens in a new window](/hr/documents/overview/yorvipath-epar-medicine-overview_hr.pdf) (hr) (PDF - 128.21 KB) **First published:** 06/12/2023
+- [italiano Opens in a new window](/it/documents/overview/yorvipath-epar-medicine-overview_it.pdf) (it) (PDF - 105.94 KB) **First published:** 06/12/2023
+- [latviešu Opens in a new window](/lv/documents/overview/yorvipath-epar-medicine-overview_lv.pdf) (lv) (PDF - 144.96 KB) **First published:** 06/12/2023
+- [lietuvių Opens in a new window](/lt/documents/overview/yorvipath-epar-medicine-overview_lt.pdf) (lt) (PDF - 129.35 KB) **First published:** 06/12/2023
+- [magyar Opens in a new window](/hu/documents/overview/yorvipath-epar-medicine-overview_hu.pdf) (hu) (PDF - 128.9 KB) **First published:** 06/12/2023
+- [Malti Opens in a new window](/mt/documents/overview/yorvipath-epar-medicine-overview_mt.pdf) (mt) (PDF - 130.98 KB) **First published:** 06/12/2023
+- [Nederlands Opens in a new window](/nl/documents/overview/yorvipath-epar-medicine-overview_nl.pdf) (nl) (PDF - 106.73 KB) **First published:** 06/12/2023
+- [polski Opens in a new window](/pl/documents/overview/yorvipath-epar-medicine-overview_pl.pdf) (pl) (PDF - 131.53 KB) **First published:** 06/12/2023
+- [português Opens in a new window](/pt/documents/overview/yorvipath-epar-medicine-overview_pt.pdf) (pt) (PDF - 108.08 KB) **First published:** 06/12/2023
+- [română Opens in a new window](/ro/documents/overview/yorvipath-epar-medicine-overview_ro.pdf) (ro) (PDF - 125.83 KB) **First published:** 06/12/2023
+- [slovenčina Opens in a new window](/sk/documents/overview/yorvipath-epar-medicine-overview_sk.pdf) (sk) (PDF - 127.83 KB) **First published:** 06/12/2023
+- [slovenščina Opens in a new window](/sl/documents/overview/yorvipath-epar-medicine-overview_sl.pdf) (sl) (PDF - 126.26 KB) **First published:** 06/12/2023
+- [suomi Opens in a new window](/fi/documents/overview/yorvipath-epar-medicine-overview_fi.pdf) (fi) (PDF - 104.72 KB) **First published:** 06/12/2023
+- [svenska Opens in a new window](/sv/documents/overview/yorvipath-epar-medicine-overview_sv.pdf) (sv) (PDF - 106.8 KB) **First published:** 06/12/2023
 
-**First published:** 06/12/2023
+Available translations: (22)
 
-[View](/es/documents/overview/yorvipath-epar-medicine-overview_es.pdf)
+##### Yorvipath : EPAR - Risk management plan
 
-čeština (CS) (128.23 KB - PDF)
-
-**First published:** 06/12/2023
-
-[View](/cs/documents/overview/yorvipath-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (106.27 KB - PDF)
-
-**First published:** 06/12/2023
-
-[View](/da/documents/overview/yorvipath-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (110.54 KB - PDF)
-
-**First published:** 06/12/2023
-
-[View](/de/documents/overview/yorvipath-epar-medicine-overview_de.pdf)
-
-eesti (ET) (104.99 KB - PDF)
-
-**First published:** 06/12/2023
-
-[View](/et/documents/overview/yorvipath-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (130.91 KB - PDF)
+[English Opens in a new window](/en/documents/rmp/yorvipath-epar-risk-management-plan_en.pdf) (en) (PDF - 2.1 MB)
 
 **First published:** 06/12/2023
-
-[View](/el/documents/overview/yorvipath-epar-medicine-overview_el.pdf)
-
-français (FR) (108.64 KB - PDF)
-
-**First published:** 06/12/2023
-
-[View](/fr/documents/overview/yorvipath-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (128.21 KB - PDF)
-
-**First published:** 06/12/2023
-
-[View](/hr/documents/overview/yorvipath-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (105.94 KB - PDF)
-
-**First published:** 06/12/2023
-
-[View](/it/documents/overview/yorvipath-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (144.96 KB - PDF)
-
-**First published:** 06/12/2023
-
-[View](/lv/documents/overview/yorvipath-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (129.35 KB - PDF)
-
-**First published:** 06/12/2023
-
-[View](/lt/documents/overview/yorvipath-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (128.9 KB - PDF)
-
-**First published:** 06/12/2023
-
-[View](/hu/documents/overview/yorvipath-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (130.98 KB - PDF)
-
-**First published:** 06/12/2023
-
-[View](/mt/documents/overview/yorvipath-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (106.73 KB - PDF)
-
-**First published:** 06/12/2023
-
-[View](/nl/documents/overview/yorvipath-epar-medicine-overview_nl.pdf)
-
-polski (PL) (131.53 KB - PDF)
-
-**First published:** 06/12/2023
-
-[View](/pl/documents/overview/yorvipath-epar-medicine-overview_pl.pdf)
-
-português (PT) (108.08 KB - PDF)
-
-**First published:** 06/12/2023
-
-[View](/pt/documents/overview/yorvipath-epar-medicine-overview_pt.pdf)
-
-română (RO) (125.83 KB - PDF)
-
-**First published:** 06/12/2023
-
-[View](/ro/documents/overview/yorvipath-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (127.83 KB - PDF)
-
-**First published:** 06/12/2023
-
-[View](/sk/documents/overview/yorvipath-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (126.26 KB - PDF)
-
-**First published:** 06/12/2023
-
-[View](/sl/documents/overview/yorvipath-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (104.72 KB - PDF)
-
-**First published:** 06/12/2023
-
-[View](/fi/documents/overview/yorvipath-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (106.8 KB - PDF)
-
-**First published:** 06/12/2023
-
-[View](/sv/documents/overview/yorvipath-epar-medicine-overview_sv.pdf)
-
-Yorvipath : EPAR - Risk management plan
-
-English (EN) (2.1 MB - PDF)
-
-**First published:** 06/12/2023
-
-[View](/en/documents/rmp/yorvipath-epar-risk-management-plan_en.pdf)
 
 ## Product information
 
-Yorvipath : EPAR - Product information
-
-English (EN) (956.66 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 06/11/2026
-
-[View](/en/documents/product-information/yorvipath-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-309)
-
-български (BG) (1015.74 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 06/11/2026
-
-[View](/bg/documents/product-information/yorvipath-epar-product-information_bg.pdf)
-
-español (ES) (843.35 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 06/11/2026
-
-[View](/es/documents/product-information/yorvipath-epar-product-information_es.pdf)
-
-čeština (CS) (948.06 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 06/11/2026
-
-[View](/cs/documents/product-information/yorvipath-epar-product-information_cs.pdf)
-
-dansk (DA) (893.5 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 06/11/2026
-
-[View](/da/documents/product-information/yorvipath-epar-product-information_da.pdf)
-
-Deutsch (DE) (908.23 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 06/11/2026
-
-[View](/de/documents/product-information/yorvipath-epar-product-information_de.pdf)
-
-eesti (ET) (888.25 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 06/11/2026
-
-[View](/et/documents/product-information/yorvipath-epar-product-information_et.pdf)
-
-ελληνικά (EL) (1.04 MB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 06/11/2026
-
-[View](/el/documents/product-information/yorvipath-epar-product-information_el.pdf)
-
-français (FR) (870.24 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 06/11/2026
-
-[View](/fr/documents/product-information/yorvipath-epar-product-information_fr.pdf)
-
-hrvatski (HR) (935.05 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 06/11/2026
-
-[View](/hr/documents/product-information/yorvipath-epar-product-information_hr.pdf)
-
-italiano (IT) (919.76 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 06/11/2026
-
-[View](/it/documents/product-information/yorvipath-epar-product-information_it.pdf)
-
-latviešu (LV) (1.23 MB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 06/11/2026
-
-[View](/lv/documents/product-information/yorvipath-epar-product-information_lv.pdf)
-
-lietuvių (LT) (1005.72 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 06/11/2026
-
-[View](/lt/documents/product-information/yorvipath-epar-product-information_lt.pdf)
-
-magyar (HU) (995.07 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 06/11/2026
-
-[View](/hu/documents/product-information/yorvipath-epar-product-information_hu.pdf)
-
-Malti (MT) (1013.7 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 06/11/2026
-
-[View](/mt/documents/product-information/yorvipath-epar-product-information_mt.pdf)
-
-Nederlands (NL) (871.2 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 06/11/2026
-
-[View](/nl/documents/product-information/yorvipath-epar-product-information_nl.pdf)
-
-polski (PL) (999.84 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 06/11/2026
-
-[View](/pl/documents/product-information/yorvipath-epar-product-information_pl.pdf)
-
-português (PT) (926.37 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 06/11/2026
-
-[View](/pt/documents/product-information/yorvipath-epar-product-information_pt.pdf)
-
-română (RO) (2.04 MB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 06/11/2026
-
-[View](/ro/documents/product-information/yorvipath-epar-product-information_ro.pdf)
-
-slovenčina (SK) (956 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 06/11/2026
-
-[View](/sk/documents/product-information/yorvipath-epar-product-information_sk.pdf)
-
-slovenščina (SL) (989.45 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 06/11/2026
-
-[View](/sl/documents/product-information/yorvipath-epar-product-information_sl.pdf)
-
-suomi (FI) (847.89 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 06/11/2026
-
-[View](/fi/documents/product-information/yorvipath-epar-product-information_fi.pdf)
-
-svenska (SV) (1.35 MB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 06/11/2026
-
-[View](/sv/documents/product-information/yorvipath-epar-product-information_sv.pdf)
-
-Íslenska (IS) (919.24 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 06/11/2026
-
-[View](/is/documents/product-information/yorvipath-epar-product-information_is.pdf)
-
-norsk (NO) (857.69 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 06/11/2026
-
-[View](/no/documents/product-information/yorvipath-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:**PSUR/0000327865
-
-27/08/2026
+##### Yorvipath : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/yorvipath-epar-product-information_en.pdf) (en) (PDF - 953.81 KB)
+
+**First published:** 06/12/2023 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/yorvipath-epar-product-information_bg.pdf) (bg) (PDF - 1008.33 KB) **First published:** 06/12/2023 **Last updated:** 15/12/2026
+- [español Opens in a new window](/es/documents/product-information/yorvipath-epar-product-information_es.pdf) (es) (PDF - 836.54 KB) **First published:** 06/12/2023 **Last updated:** 15/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/yorvipath-epar-product-information_cs.pdf) (cs) (PDF - 942.27 KB) **First published:** 06/12/2023 **Last updated:** 15/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/yorvipath-epar-product-information_da.pdf) (da) (PDF - 888.68 KB) **First published:** 06/12/2023 **Last updated:** 15/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/yorvipath-epar-product-information_de.pdf) (de) (PDF - 903.9 KB) **First published:** 06/12/2023 **Last updated:** 15/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/yorvipath-epar-product-information_et.pdf) (et) (PDF - 882.78 KB) **First published:** 06/12/2023 **Last updated:** 15/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/yorvipath-epar-product-information_el.pdf) (el) (PDF - 1.04 MB) **First published:** 06/12/2023 **Last updated:** 15/12/2026
+- [français Opens in a new window](/fr/documents/product-information/yorvipath-epar-product-information_fr.pdf) (fr) (PDF - 862.81 KB) **First published:** 06/12/2023 **Last updated:** 15/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/yorvipath-epar-product-information_hr.pdf) (hr) (PDF - 932.73 KB) **First published:** 06/12/2023 **Last updated:** 15/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/yorvipath-epar-product-information_it.pdf) (it) (PDF - 908.31 KB) **First published:** 06/12/2023 **Last updated:** 15/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/yorvipath-epar-product-information_lv.pdf) (lv) (PDF - 967.43 KB) **First published:** 06/12/2023 **Last updated:** 15/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/yorvipath-epar-product-information_lt.pdf) (lt) (PDF - 998.67 KB) **First published:** 06/12/2023 **Last updated:** 15/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/yorvipath-epar-product-information_hu.pdf) (hu) (PDF - 994.58 KB) **First published:** 06/12/2023 **Last updated:** 15/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/yorvipath-epar-product-information_mt.pdf) (mt) (PDF - 1012.03 KB) **First published:** 06/12/2023 **Last updated:** 15/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/yorvipath-epar-product-information_nl.pdf) (nl) (PDF - 886.31 KB) **First published:** 06/12/2023 **Last updated:** 15/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/yorvipath-epar-product-information_pl.pdf) (pl) (PDF - 997.26 KB) **First published:** 06/12/2023 **Last updated:** 15/12/2026
+- [português Opens in a new window](/pt/documents/product-information/yorvipath-epar-product-information_pt.pdf) (pt) (PDF - 931.93 KB) **First published:** 06/12/2023 **Last updated:** 15/12/2026
+- [română Opens in a new window](/ro/documents/product-information/yorvipath-epar-product-information_ro.pdf) (ro) (PDF - 1.02 MB) **First published:** 06/12/2023 **Last updated:** 15/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/yorvipath-epar-product-information_sk.pdf) (sk) (PDF - 959.06 KB) **First published:** 06/12/2023 **Last updated:** 15/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/yorvipath-epar-product-information_sl.pdf) (sl) (PDF - 986.95 KB) **First published:** 06/12/2023 **Last updated:** 15/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/yorvipath-epar-product-information_fi.pdf) (fi) (PDF - 841.02 KB) **First published:** 06/12/2023 **Last updated:** 15/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/yorvipath-epar-product-information_sv.pdf) (sv) (PDF - 902.69 KB) **First published:** 06/12/2023 **Last updated:** 15/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/yorvipath-epar-product-information_is.pdf) (is) (PDF - 917.02 KB) **First published:** 06/12/2023 **Last updated:** 15/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/yorvipath-epar-product-information_no.pdf) (no) (PDF - 855.33 KB) **First published:** 06/12/2023 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**N/0000391263
+
+11/12/2026
 
 icon globe
 
 <!-- image -->
 
 This medicine's product information is available in all **official EU languages**.  
-Select 'available languages' to access the language you need.
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -423,159 +193,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Yorvipath : EPAR - All authorised presentations
+##### Yorvipath : EPAR - All authorised presentations
 
-English (EN) (18.97 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 14/11/2024
-
-[View](/en/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-131)
-
-български (BG) (41.34 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_en.pdf) (en) (PDF - 18.97 KB)
 
 **First published:** 06/12/2023 **Last updated:** 14/11/2024
 
-[View](/bg/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (14.8 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 14/11/2024
-
-[View](/es/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (39.62 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 14/11/2024
-
-[View](/cs/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (15.55 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 14/11/2024
-
-[View](/da/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (60.18 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 14/11/2024
-
-[View](/de/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (14.41 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 14/11/2024
-
-[View](/et/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (39.95 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 14/11/2024
-
-[View](/el/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (14.95 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 14/11/2024
-
-[View](/fr/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (101.51 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 14/11/2024
-
-[View](/hr/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (14.93 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 14/11/2024
-
-[View](/it/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (41.37 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 14/11/2024
-
-[View](/lv/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (37.78 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 14/11/2024
-
-[View](/lt/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (33.63 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 14/11/2024
-
-[View](/hu/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (38.2 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 14/11/2024
-
-[View](/mt/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (14.68 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 14/11/2024
-
-[View](/nl/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (37.81 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 14/11/2024
-
-[View](/pl/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (14.94 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 14/11/2024
-
-[View](/pt/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (39.81 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 14/11/2024
-
-[View](/ro/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (39.02 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 14/11/2024
-
-[View](/sk/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (34.99 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 14/11/2024
-
-[View](/sl/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (14.94 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 14/11/2024
-
-[View](/fi/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (14.78 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 14/11/2024
-
-[View](/sv/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (14.75 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 14/11/2024
-
-[View](/is/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (15.13 KB - PDF)
-
-**First published:** 06/12/2023 **Last updated:** 14/11/2024
-
-[View](/no/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 41.34 KB) **First published:** 06/12/2023 **Last updated:** 14/11/2024
+- [español Opens in a new window](/es/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_es.pdf) (es) (PDF - 14.8 KB) **First published:** 06/12/2023 **Last updated:** 14/11/2024
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 39.62 KB) **First published:** 06/12/2023 **Last updated:** 14/11/2024
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_da.pdf) (da) (PDF - 15.55 KB) **First published:** 06/12/2023 **Last updated:** 14/11/2024
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_de.pdf) (de) (PDF - 60.18 KB) **First published:** 06/12/2023 **Last updated:** 14/11/2024
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_et.pdf) (et) (PDF - 14.41 KB) **First published:** 06/12/2023 **Last updated:** 14/11/2024
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_el.pdf) (el) (PDF - 39.95 KB) **First published:** 06/12/2023 **Last updated:** 14/11/2024
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 14.95 KB) **First published:** 06/12/2023 **Last updated:** 14/11/2024
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 101.51 KB) **First published:** 06/12/2023 **Last updated:** 14/11/2024
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_it.pdf) (it) (PDF - 14.93 KB) **First published:** 06/12/2023 **Last updated:** 14/11/2024
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 41.37 KB) **First published:** 06/12/2023 **Last updated:** 14/11/2024
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 37.78 KB) **First published:** 06/12/2023 **Last updated:** 14/11/2024
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 33.63 KB) **First published:** 06/12/2023 **Last updated:** 14/11/2024
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 38.2 KB) **First published:** 06/12/2023 **Last updated:** 14/11/2024
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 14.68 KB) **First published:** 06/12/2023 **Last updated:** 14/11/2024
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 37.81 KB) **First published:** 06/12/2023 **Last updated:** 14/11/2024
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 14.94 KB) **First published:** 06/12/2023 **Last updated:** 14/11/2024
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 39.81 KB) **First published:** 06/12/2023 **Last updated:** 14/11/2024
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 39.02 KB) **First published:** 06/12/2023 **Last updated:** 14/11/2024
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 34.99 KB) **First published:** 06/12/2023 **Last updated:** 14/11/2024
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 14.94 KB) **First published:** 06/12/2023 **Last updated:** 14/11/2024
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 14.78 KB) **First published:** 06/12/2023 **Last updated:** 14/11/2024
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_is.pdf) (is) (PDF - 14.75 KB) **First published:** 06/12/2023 **Last updated:** 14/11/2024
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/yorvipath-epar-all-authorised-presentations_no.pdf) (no) (PDF - 15.13 KB) **First published:** 06/12/2023 **Last updated:** 14/11/2024
+
+Available translations: (24)
 
 ## Product details
 
@@ -608,14 +259,14 @@ Yorvipath is a parathyroid hormone (PTH) replacement therapy indicated for the t
     - This medicine was designated an orphan medicine. This means that it was developed for use against a rare, life-threatening or chronically debilitating condition or, for economic reasons, it would be unlikely to have been developed without incentives. For more information, see [Orphan designation](/node/69983).
 - **Marketing authorisation holder**
     - Ascendis Pharma Bone Diseases A/S Tuborg Boulevard 12  
-2900 Hellerup  
-DENMARK
+    2900 Hellerup  
+    DENMARK
 - **Opinion adopted**
     - 14/09/2023
 - **Marketing authorisation issued**
     - 17/11/2023
 - **Revision**
-    - 6
+    - 7
 
 ## Assessment history
 
@@ -625,63 +276,57 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Yorvipath : EPAR - Procedural steps taken and scientific information after authorisation
+##### Yorvipath : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (146.07 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/yorvipath-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 164.9 KB)
 
-**First published:** 20/06/2025 **Last updated:** 06/11/2026
+**First published:** 20/06/2025 **Last updated:** 15/12/2026
 
-[View](/en/documents/procedural-steps-after/yorvipath-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Yorvipath : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Yorvipath : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (109.19 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/yorvipath-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 109.19 KB)
 
 **First published:** 11/04/2024 **Last updated:** 20/06/2025
 
-[View](/en/documents/procedural-steps-after/yorvipath-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### Yorvipath-PSUSA-00000173-202511 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Yorvipath-PSUSA-00000173-202511 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMADOC-1700519818-3376702
 
-Reference Number: EMADOC-1700519818-3376702
-
-English (EN) (167.49 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/yorvipath-psusa-00000173-202511-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 167.49 KB)
 
 **First published:** 06/11/2026
 
-[View](/en/documents/scientific-conclusion/yorvipath-psusa-00000173-202511-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Yorvipath : Orphan Maintenance Assessment Report
+##### Yorvipath : Orphan Maintenance Assessment Report
 
-Adopted Reference Number: EMA/OD/0000140073
+Adopted
 
-English (EN) (439.13 KB - PDF)
+**Reference number:**EMA/OD/0000140073
 
-**First published:** 06/12/2023
-
-[View](/en/documents/orphan-maintenance-report/yorvipath-orphan-maintenance-assessment-report_en.pdf)
-
-Yorvipath : EPAR - Public assessment report
-
-Adopted Reference Number: EMA/439682/2023
-
-English (EN) (6.12 MB - PDF)
+[English Opens in a new window](/en/documents/orphan-maintenance-report/yorvipath-orphan-maintenance-assessment-report_en.pdf) (en) (PDF - 439.13 KB)
 
 **First published:** 06/12/2023
 
-[View](/en/documents/assessment-report/yorvipath-epar-public-assessment-report_en.pdf)
+##### Yorvipath : EPAR - Public assessment report
 
-CHMP summary of positive for Yorvipath
+Adopted
 
-Draft Reference Number: EMA/CHMP/405555/2023
+**Reference number:**EMA/439682/2023
 
-English (EN) (131.37 KB - PDF)
+[English Opens in a new window](/en/documents/assessment-report/yorvipath-epar-public-assessment-report_en.pdf) (en) (PDF - 6.12 MB)
+
+**First published:** 06/12/2023
+
+##### CHMP summary of positive for Yorvipath
+
+Draft
+
+**Reference number:**EMA/CHMP/405555/2023
+
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-yorvipath_en.pdf) (en) (PDF - 131.37 KB)
 
 **First published:** 15/09/2023
-
-[View](/en/documents/smop-initial/chmp-summary-positive-yorvipath_en.pdf)
 
 ## News on Yorvipath
 
@@ -698,6 +343,6 @@ English (EN) (131.37 KB - PDF)
 
 **This page was last updated on**
 
-06/11/2026
+15/12/2026
 
 ## Share this page

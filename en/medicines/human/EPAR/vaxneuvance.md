@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-07-16 16:10:00
+document_datetime: 2026-12-14 09:44:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/vaxneuvance.html
 document_name: vaxneuvance.html
 version: success
-processing_time: 0.1611095
-conversion_datetime: 2026-07-19 12:01:54.500543
+processing_time: 0.1609729
+conversion_datetime: 2026-12-17 09:23:07.147308
 docling_version:
-  docling-serve: 1.26.0
-  docling-jobkit: 2.1.0
-  docling: 2.113.0
-  docling-core: 2.87.1
-  docling-ibm-models: 3.13.3
-  docling-parse: 7.8.0
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.5.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Vaxneuvance
 
 [RSS](/en/individual-human-medicine.xml/67503)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 pneumococcal polysaccharide conjugate vaccine (adsorbed)
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -46,7 +46,7 @@ Page contents
 
 ## Overview
 
-Vaxneuvance is a vaccine used to protect against three types of infections caused by the bacterium *Streptococcus pneumoniae* ( *S. pneumoniae* ):
+Vaxneuvance is a vaccine used to protect against three types of infections caused by the bacterium *Streptococcus pneumoniae* (*S. pneumoniae*):
 
 - acute otitis media (ear infection), in children aged from 6 weeks to less than 18 years
 - pneumonia (infection of the lungs), in adults and children from 6 weeks of age;
@@ -94,7 +94,7 @@ For the full list of side effects and restrictions with Vaxneuvance, see the pac
 
 ### Why is Vaxneuvance authorised in the EU?
 
-Vaxneuvance was shown to cause an immune response to different types of *S. pneumoniae* . This reaction is comparable to that caused by another authorised pneumococcal conjugate vaccine. It is therefore reasonable to conclude that Vaxneuvance can provide similar protection. Vaxneuvance also contains two types of *S.pneumoniae* not contained in the other vaccine. In addition, its most common side effects are mild and manageable. Therefore, the European Medicines Agency decided that Vaxneuvance's benefits are greater than its risks and it can be authorised for use in the EU.
+Vaxneuvance was shown to cause an immune response to different types of *S. pneumoniae*. This reaction is comparable to that caused by another authorised pneumococcal conjugate vaccine. It is therefore reasonable to conclude that Vaxneuvance can provide similar protection. Vaxneuvance also contains two types of *S.pneumoniae* not contained in the other vaccine. In addition, its most common side effects are mild and manageable. Therefore, the European Medicines Agency decided that Vaxneuvance's benefits are greater than its risks and it can be authorised for use in the EU.
 
 ### What measures are being taken to ensure the safe and effective use of Vaxneuvance?
 
@@ -106,324 +106,94 @@ As for all medicines, data on the use of Vaxneuvance are continuously monitored.
 
 Vaxneuvance received a marketing authorisation valid throughout the EU on 13 December 2021.
 
-Vaxneuvance : EPAR - Medicine overview
+##### Vaxneuvance : EPAR - Medicine overview
 
-Reference Number: EMA/804710/2022
+**Reference number:**EMA/804710/2022
 
-English (EN) (149.8 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 29/11/2022
-
-[View](/en/documents/overview/vaxneuvance-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-826)
-
-български (BG) (183.15 KB - PDF)
+[English Opens in a new window](/en/documents/overview/vaxneuvance-epar-medicine-overview_en.pdf) (en) (PDF - 149.8 KB)
 
 **First published:** 17/01/2022 **Last updated:** 29/11/2022
 
-[View](/bg/documents/overview/vaxneuvance-epar-medicine-overview_bg.pdf)
-
-español (ES) (149.59 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 29/11/2022
-
-[View](/es/documents/overview/vaxneuvance-epar-medicine-overview_es.pdf)
-
-čeština (CS) (173.44 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 29/11/2022
-
-[View](/cs/documents/overview/vaxneuvance-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (149.27 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 29/11/2022
-
-[View](/da/documents/overview/vaxneuvance-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (154.08 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 29/11/2022
-
-[View](/de/documents/overview/vaxneuvance-epar-medicine-overview_de.pdf)
-
-eesti (ET) (145.15 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 29/11/2022
-
-[View](/et/documents/overview/vaxneuvance-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (186.19 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 29/11/2022
-
-[View](/el/documents/overview/vaxneuvance-epar-medicine-overview_el.pdf)
-
-français (FR) (150.96 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 29/11/2022
-
-[View](/fr/documents/overview/vaxneuvance-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (173.1 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 29/11/2022
-
-[View](/hr/documents/overview/vaxneuvance-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (148.41 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 29/11/2022
-
-[View](/it/documents/overview/vaxneuvance-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (189.46 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 29/11/2022
-
-[View](/lv/documents/overview/vaxneuvance-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (179.33 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 29/11/2022
-
-[View](/lt/documents/overview/vaxneuvance-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (172.67 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 29/11/2022
-
-[View](/hu/documents/overview/vaxneuvance-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (179.92 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 29/11/2022
-
-[View](/mt/documents/overview/vaxneuvance-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (151.11 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 29/11/2022
-
-[View](/nl/documents/overview/vaxneuvance-epar-medicine-overview_nl.pdf)
-
-polski (PL) (177.42 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 29/11/2022
-
-[View](/pl/documents/overview/vaxneuvance-epar-medicine-overview_pl.pdf)
-
-português (PT) (150.4 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 29/11/2022
-
-[View](/pt/documents/overview/vaxneuvance-epar-medicine-overview_pt.pdf)
-
-română (RO) (170.59 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 29/11/2022
-
-[View](/ro/documents/overview/vaxneuvance-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (183.48 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 29/11/2022
-
-[View](/sk/documents/overview/vaxneuvance-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (171.17 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 29/11/2022
-
-[View](/sl/documents/overview/vaxneuvance-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (146.97 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 29/11/2022
-
-[View](/fi/documents/overview/vaxneuvance-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (147.55 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 29/11/2022
-
-[View](/sv/documents/overview/vaxneuvance-epar-medicine-overview_sv.pdf)
-
-Vaxneuvance : EPAR - Risk management plan summary
-
-English (EN) (91.15 KB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/vaxneuvance-epar-medicine-overview_bg.pdf) (bg) (PDF - 183.15 KB) **First published:** 17/01/2022 **Last updated:** 29/11/2022
+- [español Opens in a new window](/es/documents/overview/vaxneuvance-epar-medicine-overview_es.pdf) (es) (PDF - 149.59 KB) **First published:** 17/01/2022 **Last updated:** 29/11/2022
+- [čeština Opens in a new window](/cs/documents/overview/vaxneuvance-epar-medicine-overview_cs.pdf) (cs) (PDF - 173.44 KB) **First published:** 17/01/2022 **Last updated:** 29/11/2022
+- [dansk Opens in a new window](/da/documents/overview/vaxneuvance-epar-medicine-overview_da.pdf) (da) (PDF - 149.27 KB) **First published:** 17/01/2022 **Last updated:** 29/11/2022
+- [Deutsch Opens in a new window](/de/documents/overview/vaxneuvance-epar-medicine-overview_de.pdf) (de) (PDF - 154.08 KB) **First published:** 17/01/2022 **Last updated:** 29/11/2022
+- [eesti Opens in a new window](/et/documents/overview/vaxneuvance-epar-medicine-overview_et.pdf) (et) (PDF - 145.15 KB) **First published:** 17/01/2022 **Last updated:** 29/11/2022
+- [ελληνικά Opens in a new window](/el/documents/overview/vaxneuvance-epar-medicine-overview_el.pdf) (el) (PDF - 186.19 KB) **First published:** 17/01/2022 **Last updated:** 29/11/2022
+- [français Opens in a new window](/fr/documents/overview/vaxneuvance-epar-medicine-overview_fr.pdf) (fr) (PDF - 150.96 KB) **First published:** 17/01/2022 **Last updated:** 29/11/2022
+- [hrvatski Opens in a new window](/hr/documents/overview/vaxneuvance-epar-medicine-overview_hr.pdf) (hr) (PDF - 173.1 KB) **First published:** 17/01/2022 **Last updated:** 29/11/2022
+- [italiano Opens in a new window](/it/documents/overview/vaxneuvance-epar-medicine-overview_it.pdf) (it) (PDF - 148.41 KB) **First published:** 17/01/2022 **Last updated:** 29/11/2022
+- [latviešu Opens in a new window](/lv/documents/overview/vaxneuvance-epar-medicine-overview_lv.pdf) (lv) (PDF - 189.46 KB) **First published:** 17/01/2022 **Last updated:** 29/11/2022
+- [lietuvių Opens in a new window](/lt/documents/overview/vaxneuvance-epar-medicine-overview_lt.pdf) (lt) (PDF - 179.33 KB) **First published:** 17/01/2022 **Last updated:** 29/11/2022
+- [magyar Opens in a new window](/hu/documents/overview/vaxneuvance-epar-medicine-overview_hu.pdf) (hu) (PDF - 172.67 KB) **First published:** 17/01/2022 **Last updated:** 29/11/2022
+- [Malti Opens in a new window](/mt/documents/overview/vaxneuvance-epar-medicine-overview_mt.pdf) (mt) (PDF - 179.92 KB) **First published:** 17/01/2022 **Last updated:** 29/11/2022
+- [Nederlands Opens in a new window](/nl/documents/overview/vaxneuvance-epar-medicine-overview_nl.pdf) (nl) (PDF - 151.11 KB) **First published:** 17/01/2022 **Last updated:** 29/11/2022
+- [polski Opens in a new window](/pl/documents/overview/vaxneuvance-epar-medicine-overview_pl.pdf) (pl) (PDF - 177.42 KB) **First published:** 17/01/2022 **Last updated:** 29/11/2022
+- [português Opens in a new window](/pt/documents/overview/vaxneuvance-epar-medicine-overview_pt.pdf) (pt) (PDF - 150.4 KB) **First published:** 17/01/2022 **Last updated:** 29/11/2022
+- [română Opens in a new window](/ro/documents/overview/vaxneuvance-epar-medicine-overview_ro.pdf) (ro) (PDF - 170.59 KB) **First published:** 17/01/2022 **Last updated:** 29/11/2022
+- [slovenčina Opens in a new window](/sk/documents/overview/vaxneuvance-epar-medicine-overview_sk.pdf) (sk) (PDF - 183.48 KB) **First published:** 17/01/2022 **Last updated:** 29/11/2022
+- [slovenščina Opens in a new window](/sl/documents/overview/vaxneuvance-epar-medicine-overview_sl.pdf) (sl) (PDF - 171.17 KB) **First published:** 17/01/2022 **Last updated:** 29/11/2022
+- [suomi Opens in a new window](/fi/documents/overview/vaxneuvance-epar-medicine-overview_fi.pdf) (fi) (PDF - 146.97 KB) **First published:** 17/01/2022 **Last updated:** 29/11/2022
+- [svenska Opens in a new window](/sv/documents/overview/vaxneuvance-epar-medicine-overview_sv.pdf) (sv) (PDF - 147.55 KB) **First published:** 17/01/2022 **Last updated:** 29/11/2022
+
+Available translations: (22)
+
+##### Vaxneuvance : EPAR - Risk management plan summary
+
+[English Opens in a new window](/en/documents/rmp-summary/vaxneuvance-epar-risk-management-plan-summary_en.pdf) (en) (PDF - 91.15 KB)
 
 **First published:** 17/01/2022 **Last updated:** 12/05/2023
 
-[View](/en/documents/rmp-summary/vaxneuvance-epar-risk-management-plan-summary_en.pdf)
-
 ## Product information
 
-Vaxneuvance : EPAR - Product Information
-
-English (EN) (438.45 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 16/07/2026
-
-[View](/en/documents/product-information/vaxneuvance-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-411)
-
-български (BG) (976.67 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 16/07/2026
-
-[View](/bg/documents/product-information/vaxneuvance-epar-product-information_bg.pdf)
-
-español (ES) (427.57 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 16/07/2026
-
-[View](/es/documents/product-information/vaxneuvance-epar-product-information_es.pdf)
-
-čeština (CS) (944.79 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 16/07/2026
-
-[View](/cs/documents/product-information/vaxneuvance-epar-product-information_cs.pdf)
-
-dansk (DA) (423.6 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 16/07/2026
-
-[View](/da/documents/product-information/vaxneuvance-epar-product-information_da.pdf)
-
-Deutsch (DE) (461.82 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 16/07/2026
-
-[View](/de/documents/product-information/vaxneuvance-epar-product-information_de.pdf)
-
-eesti (ET) (528.79 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 16/07/2026
-
-[View](/et/documents/product-information/vaxneuvance-epar-product-information_et.pdf)
-
-ελληνικά (EL) (1.12 MB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 16/07/2026
-
-[View](/el/documents/product-information/vaxneuvance-epar-product-information_el.pdf)
-
-français (FR) (584.45 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 16/07/2026
-
-[View](/fr/documents/product-information/vaxneuvance-epar-product-information_fr.pdf)
-
-hrvatski (HR) (768.68 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 16/07/2026
-
-[View](/hr/documents/product-information/vaxneuvance-epar-product-information_hr.pdf)
-
-italiano (IT) (566.75 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 16/07/2026
-
-[View](/it/documents/product-information/vaxneuvance-epar-product-information_it.pdf)
-
-latviešu (LV) (900.95 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 16/07/2026
-
-[View](/lv/documents/product-information/vaxneuvance-epar-product-information_lv.pdf)
-
-lietuvių (LT) (944 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 16/07/2026
-
-[View](/lt/documents/product-information/vaxneuvance-epar-product-information_lt.pdf)
-
-magyar (HU) (750.07 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 16/07/2026
-
-[View](/hu/documents/product-information/vaxneuvance-epar-product-information_hu.pdf)
-
-Malti (MT) (912.67 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 16/07/2026
-
-[View](/mt/documents/product-information/vaxneuvance-epar-product-information_mt.pdf)
-
-Nederlands (NL) (504.82 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 16/07/2026
-
-[View](/nl/documents/product-information/vaxneuvance-epar-product-information_nl.pdf)
-
-polski (PL) (965.23 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 16/07/2026
-
-[View](/pl/documents/product-information/vaxneuvance-epar-product-information_pl.pdf)
-
-português (PT) (433.67 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 16/07/2026
-
-[View](/pt/documents/product-information/vaxneuvance-epar-product-information_pt.pdf)
-
-română (RO) (893.54 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 16/07/2026
-
-[View](/ro/documents/product-information/vaxneuvance-epar-product-information_ro.pdf)
-
-slovenčina (SK) (888.15 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 16/07/2026
-
-[View](/sk/documents/product-information/vaxneuvance-epar-product-information_sk.pdf)
-
-slovenščina (SL) (698.37 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 16/07/2026
-
-[View](/sl/documents/product-information/vaxneuvance-epar-product-information_sl.pdf)
-
-suomi (FI) (449.82 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 16/07/2026
-
-[View](/fi/documents/product-information/vaxneuvance-epar-product-information_fi.pdf)
-
-svenska (SV) (455.81 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 16/07/2026
-
-[View](/sv/documents/product-information/vaxneuvance-epar-product-information_sv.pdf)
-
-Íslenska (IS) (361.96 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 16/07/2026
-
-[View](/is/documents/product-information/vaxneuvance-epar-product-information_is.pdf)
-
-norsk (NO) (363.18 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 16/07/2026
-
-[View](/no/documents/product-information/vaxneuvance-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** R/0000326976
-
-14/07/2026
+##### Vaxneuvance : EPAR - Product Information
+
+[English Opens in a new window](/en/documents/product-information/vaxneuvance-epar-product-information_en.pdf) (en) (PDF - 443.11 KB)
+
+**First published:** 17/01/2022 **Last updated:** 14/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/vaxneuvance-epar-product-information_bg.pdf) (bg) (PDF - 912.74 KB) **First published:** 17/01/2022 **Last updated:** 14/12/2026
+- [español Opens in a new window](/es/documents/product-information/vaxneuvance-epar-product-information_es.pdf) (es) (PDF - 436.67 KB) **First published:** 17/01/2022 **Last updated:** 14/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/vaxneuvance-epar-product-information_cs.pdf) (cs) (PDF - 1011.87 KB) **First published:** 17/01/2022 **Last updated:** 14/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/vaxneuvance-epar-product-information_da.pdf) (da) (PDF - 437.28 KB) **First published:** 17/01/2022 **Last updated:** 14/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/vaxneuvance-epar-product-information_de.pdf) (de) (PDF - 478.27 KB) **First published:** 17/01/2022 **Last updated:** 14/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/vaxneuvance-epar-product-information_et.pdf) (et) (PDF - 568.67 KB) **First published:** 17/01/2022 **Last updated:** 14/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/vaxneuvance-epar-product-information_el.pdf) (el) (PDF - 1.1 MB) **First published:** 17/01/2022 **Last updated:** 14/12/2026
+- [français Opens in a new window](/fr/documents/product-information/vaxneuvance-epar-product-information_fr.pdf) (fr) (PDF - 741.01 KB) **First published:** 17/01/2022 **Last updated:** 14/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/vaxneuvance-epar-product-information_hr.pdf) (hr) (PDF - 631.14 KB) **First published:** 17/01/2022 **Last updated:** 14/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/vaxneuvance-epar-product-information_it.pdf) (it) (PDF - 606.09 KB) **First published:** 17/01/2022 **Last updated:** 14/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/vaxneuvance-epar-product-information_lv.pdf) (lv) (PDF - 895.4 KB) **First published:** 17/01/2022 **Last updated:** 14/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/vaxneuvance-epar-product-information_lt.pdf) (lt) (PDF - 872.34 KB) **First published:** 17/01/2022 **Last updated:** 14/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/vaxneuvance-epar-product-information_hu.pdf) (hu) (PDF - 887.08 KB) **First published:** 17/01/2022 **Last updated:** 14/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/vaxneuvance-epar-product-information_mt.pdf) (mt) (PDF - 975.28 KB) **First published:** 17/01/2022 **Last updated:** 14/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/vaxneuvance-epar-product-information_nl.pdf) (nl) (PDF - 523.99 KB) **First published:** 17/01/2022 **Last updated:** 14/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/vaxneuvance-epar-product-information_pl.pdf) (pl) (PDF - 1 MB) **First published:** 17/01/2022 **Last updated:** 14/12/2026
+- [português Opens in a new window](/pt/documents/product-information/vaxneuvance-epar-product-information_pt.pdf) (pt) (PDF - 459.37 KB) **First published:** 17/01/2022 **Last updated:** 14/12/2026
+- [română Opens in a new window](/ro/documents/product-information/vaxneuvance-epar-product-information_ro.pdf) (ro) (PDF - 873.98 KB) **First published:** 17/01/2022 **Last updated:** 14/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/vaxneuvance-epar-product-information_sk.pdf) (sk) (PDF - 984.79 KB) **First published:** 17/01/2022 **Last updated:** 14/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/vaxneuvance-epar-product-information_sl.pdf) (sl) (PDF - 793.01 KB) **First published:** 17/01/2022 **Last updated:** 14/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/vaxneuvance-epar-product-information_fi.pdf) (fi) (PDF - 457.52 KB) **First published:** 17/01/2022 **Last updated:** 14/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/vaxneuvance-epar-product-information_sv.pdf) (sv) (PDF - 468.7 KB) **First published:** 17/01/2022 **Last updated:** 14/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/vaxneuvance-epar-product-information_is.pdf) (is) (PDF - 448.65 KB) **First published:** 17/01/2022 **Last updated:** 14/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/vaxneuvance-epar-product-information_no.pdf) (no) (PDF - 457.34 KB) **First published:** 17/01/2022 **Last updated:** 14/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000380531
+
+08/12/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .
-Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -433,159 +203,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Vaxneuvance : EPAR - All authorised presentations
+##### Vaxneuvance : EPAR - All authorised presentations
 
-English (EN) (26.9 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 25/04/2022
-
-[View](/en/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-367)
-
-български (BG) (36.29 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_en.pdf) (en) (PDF - 26.9 KB)
 
 **First published:** 17/01/2022 **Last updated:** 25/04/2022
 
-[View](/bg/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (28.37 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 25/04/2022
-
-[View](/es/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (35.59 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 25/04/2022
-
-[View](/cs/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (25.36 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 25/04/2022
-
-[View](/da/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (28.48 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 25/04/2022
-
-[View](/de/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (26.11 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 25/04/2022
-
-[View](/et/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (36.04 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 25/04/2022
-
-[View](/el/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (32.18 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 25/04/2022
-
-[View](/fr/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (37.53 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 25/04/2022
-
-[View](/hr/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (23.99 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 25/04/2022
-
-[View](/it/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (49.26 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 25/04/2022
-
-[View](/lv/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (37.64 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 25/04/2022
-
-[View](/lt/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (34.67 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 25/04/2022
-
-[View](/hu/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (37.97 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 25/04/2022
-
-[View](/mt/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (38.72 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 25/04/2022
-
-[View](/nl/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (36.58 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 25/04/2022
-
-[View](/pl/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (25.39 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 25/04/2022
-
-[View](/pt/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (33.69 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 25/04/2022
-
-[View](/ro/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (32.66 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 25/04/2022
-
-[View](/sk/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (35.02 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 25/04/2022
-
-[View](/sl/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (25.18 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 25/04/2022
-
-[View](/fi/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (25 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 25/04/2022
-
-[View](/sv/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (25.43 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 25/04/2022
-
-[View](/is/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (25.05 KB - PDF)
-
-**First published:** 17/01/2022 **Last updated:** 25/04/2022
-
-[View](/no/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 36.29 KB) **First published:** 17/01/2022 **Last updated:** 25/04/2022
+- [español Opens in a new window](/es/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_es.pdf) (es) (PDF - 28.37 KB) **First published:** 17/01/2022 **Last updated:** 25/04/2022
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 35.59 KB) **First published:** 17/01/2022 **Last updated:** 25/04/2022
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_da.pdf) (da) (PDF - 25.36 KB) **First published:** 17/01/2022 **Last updated:** 25/04/2022
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_de.pdf) (de) (PDF - 28.48 KB) **First published:** 17/01/2022 **Last updated:** 25/04/2022
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_et.pdf) (et) (PDF - 26.11 KB) **First published:** 17/01/2022 **Last updated:** 25/04/2022
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_el.pdf) (el) (PDF - 36.04 KB) **First published:** 17/01/2022 **Last updated:** 25/04/2022
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 32.18 KB) **First published:** 17/01/2022 **Last updated:** 25/04/2022
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 37.53 KB) **First published:** 17/01/2022 **Last updated:** 25/04/2022
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_it.pdf) (it) (PDF - 23.99 KB) **First published:** 17/01/2022 **Last updated:** 25/04/2022
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 49.26 KB) **First published:** 17/01/2022 **Last updated:** 25/04/2022
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 37.64 KB) **First published:** 17/01/2022 **Last updated:** 25/04/2022
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 34.67 KB) **First published:** 17/01/2022 **Last updated:** 25/04/2022
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 37.97 KB) **First published:** 17/01/2022 **Last updated:** 25/04/2022
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 38.72 KB) **First published:** 17/01/2022 **Last updated:** 25/04/2022
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 36.58 KB) **First published:** 17/01/2022 **Last updated:** 25/04/2022
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 25.39 KB) **First published:** 17/01/2022 **Last updated:** 25/04/2022
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 33.69 KB) **First published:** 17/01/2022 **Last updated:** 25/04/2022
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 32.66 KB) **First published:** 17/01/2022 **Last updated:** 25/04/2022
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 35.02 KB) **First published:** 17/01/2022 **Last updated:** 25/04/2022
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 25.18 KB) **First published:** 17/01/2022 **Last updated:** 25/04/2022
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 25 KB) **First published:** 17/01/2022 **Last updated:** 25/04/2022
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_is.pdf) (is) (PDF - 25.43 KB) **First published:** 17/01/2022 **Last updated:** 25/04/2022
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/vaxneuvance-epar-all-authorised-presentations_no.pdf) (no) (PDF - 25.05 KB) **First published:** 17/01/2022 **Last updated:** 25/04/2022
+
+Available translations: (24)
 
 ## Product details
 
@@ -617,13 +268,15 @@ The use of Vaxneuvance should be in accordance with official recommendations.
 - **EMA product number**
     - EMEA/H/C/005477
 - **Marketing authorisation holder**
-    - Merck Sharp &amp; Dohme B.V. Waarderweg 39  2031 BN Haarlem  The Netherlands
+    - Merck Sharp &amp; Dohme B.V. Waarderweg 39  
+    2031 BN Haarlem  
+    The Netherlands
 - **Opinion adopted**
     - 14/10/2021
 - **Marketing authorisation issued**
     - 13/12/2021
 - **Revision**
-    - 9
+    - 10
 
 ## Assessment history
 
@@ -633,73 +286,67 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Vaxneuvance : EPAR - Procedural steps taken and scientific information after authorisation
+##### Vaxneuvance : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (162.22 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/vaxneuvance-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 176.94 KB)
 
-**First published:** 06/01/2026 **Last updated:** 16/07/2026
+**First published:** 06/01/2026 **Last updated:** 14/12/2026
 
-[View](/en/documents/procedural-steps-after/vaxneuvance-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Vaxneuvance : EPAR - Procedural steps taken and scientific information after authorisation (archived)
 
-Vaxneuvance : EPAR - Procedural steps taken and scientific information after authorisation (archived)
-
-English (EN) (135.67 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/vaxneuvance-epar-procedural-steps-taken-scientific-information-after-authorisation-archived_en.pdf) (en) (PDF - 135.67 KB)
 
 **First published:** 25/04/2022 **Last updated:** 16/01/2025
 
-[View](/en/documents/procedural-steps-after/vaxneuvance-epar-procedural-steps-taken-scientific-information-after-authorisation-archived_en.pdf)
+##### Vaxneuvance-H-C-005477-P46-003 : EPAR - Assessment report
 
-Vaxneuvance-H-C-005477-P46-003 : EPAR - Assessment report
+**Reference number:**EMA/429416/2023
 
-Reference Number: EMA/429416/2023
-
-English (EN) (1.02 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/vaxneuvance-h-c-005477-p46-003-epar-assessment-report_en.pdf) (en) (PDF - 1.02 MB)
 
 **First published:** 22/09/2023
 
-[View](/en/documents/variation-report/vaxneuvance-h-c-005477-p46-003-epar-assessment-report_en.pdf)
+##### Vaxneuvance-H-C-005477-II-0001 : EPAR - Assessment report - Variation
 
-Vaxneuvance-H-C-005477-II-0001 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/836730/2022
+**Reference number:**EMA/836730/2022
 
-English (EN) (5.06 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/vaxneuvance-h-c-005477-ii-0001-epar-assessment-report-variation_en.pdf) (en) (PDF - 5.06 MB)
 
 **First published:** 29/11/2022
 
-[View](/en/documents/variation-report/vaxneuvance-h-c-005477-ii-0001-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Vaxneuvance (II-01)
 
-CHMP post-authorisation summary of positive opinion for Vaxneuvance (II-01)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/762289/2022
+**Reference number:**EMA/CHMP/762289/2022
 
-English (EN) (125 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-vaxneuvance-ii-01_en.pdf) (en) (PDF - 125 KB)
 
 **First published:** 16/09/2022
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-vaxneuvance-ii-01_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Vaxneuvance : EPAR - Public Assessment Report
+##### Vaxneuvance : EPAR - Public Assessment Report
 
-Adopted Reference Number: EMA/620380/2021
+Adopted
 
-English (EN) (5.55 MB - PDF)
+**Reference number:**EMA/620380/2021
+
+[English Opens in a new window](/en/documents/assessment-report/vaxneuvance-epar-public-assessment-report_en.pdf) (en) (PDF - 5.55 MB)
 
 **First published:** 17/01/2022
 
-[View](/en/documents/assessment-report/vaxneuvance-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Vaxneuvance
 
-CHMP summary of positive opinion for Vaxneuvance
+Adopted
 
-Adopted Reference Number: EMA/CHMP/539313/2021
+**Reference number:**EMA/CHMP/539313/2021
 
-English (EN) (137.75 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-vaxneuvance_en.pdf) (en) (PDF - 137.75 KB)
 
 **First published:** 15/10/2021
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-vaxneuvance_en.pdf)
 
 ## News on Vaxneuvance
 
@@ -717,6 +364,6 @@ English (EN) (137.75 KB - PDF)
 
 **This page was last updated on**
 
-16/07/2026
+14/12/2026
 
 ## Share this page

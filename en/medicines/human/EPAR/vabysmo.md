@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-11-06 10:30:00
+document_datetime: 2026-12-11 10:30:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/vabysmo.html
 document_name: vabysmo.html
 version: success
-processing_time: 0.1951822
-conversion_datetime: 2026-11-09 13:12:01.112386
+processing_time: 0.1490781
+conversion_datetime: 2026-12-17 09:22:49.702025
 docling_version:
-  docling-serve: 1.38.2
-  docling-jobkit: 3.9.1
-  docling: 2.149.0
-  docling-core: 2.106.0
-  docling-ibm-models: 4.0.4
-  docling-parse: 7.25.0
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Vabysmo
 
@@ -118,324 +118,94 @@ As for all medicines, data on the use of Vabysmo are continuously monitored. Sus
 
 Vabysmo received a marketing authorisation valid throughout the EU on 15 September 2022.
 
-Vabysmo : EPAR - Medicine Overview
+##### Vabysmo : EPAR - Medicine Overview
 
-Reference Number: EMEA/H/C/005642
+**Reference number:**EMEA/H/C/005642
 
-English (EN) (144.88 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 29/08/2024
-
-[View](/en/documents/overview/vabysmo-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-326)
-
-български (BG) (165.37 KB - PDF)
+[English Opens in a new window](/en/documents/overview/vabysmo-epar-medicine-overview_en.pdf) (en) (PDF - 144.88 KB)
 
 **First published:** 13/10/2022 **Last updated:** 29/08/2024
 
-[View](/bg/documents/overview/vabysmo-epar-medicine-overview_bg.pdf)
-
-español (ES) (136.88 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 29/08/2024
-
-[View](/es/documents/overview/vabysmo-epar-medicine-overview_es.pdf)
-
-čeština (CS) (161.98 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 29/08/2024
-
-[View](/cs/documents/overview/vabysmo-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (137.92 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 29/08/2024
-
-[View](/da/documents/overview/vabysmo-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (141.15 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 29/08/2024
-
-[View](/de/documents/overview/vabysmo-epar-medicine-overview_de.pdf)
-
-eesti (ET) (134.91 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 29/08/2024
-
-[View](/et/documents/overview/vabysmo-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (167.8 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 29/08/2024
-
-[View](/el/documents/overview/vabysmo-epar-medicine-overview_el.pdf)
-
-français (FR) (139.82 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 29/08/2024
-
-[View](/fr/documents/overview/vabysmo-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (159.17 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 29/08/2024
-
-[View](/hr/documents/overview/vabysmo-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (136.2 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 29/08/2024
-
-[View](/it/documents/overview/vabysmo-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (169.11 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 29/08/2024
-
-[View](/lv/documents/overview/vabysmo-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (160.38 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 29/08/2024
-
-[View](/lt/documents/overview/vabysmo-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (161.11 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 29/08/2024
-
-[View](/hu/documents/overview/vabysmo-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (164.5 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 29/08/2024
-
-[View](/mt/documents/overview/vabysmo-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (138.8 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 29/08/2024
-
-[View](/nl/documents/overview/vabysmo-epar-medicine-overview_nl.pdf)
-
-polski (PL) (166.33 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 29/08/2024
-
-[View](/pl/documents/overview/vabysmo-epar-medicine-overview_pl.pdf)
-
-português (PT) (137.63 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 29/08/2024
-
-[View](/pt/documents/overview/vabysmo-epar-medicine-overview_pt.pdf)
-
-română (RO) (158.76 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 29/08/2024
-
-[View](/ro/documents/overview/vabysmo-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (162.12 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 29/08/2024
-
-[View](/sk/documents/overview/vabysmo-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (159.77 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 29/08/2024
-
-[View](/sl/documents/overview/vabysmo-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (134.57 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 29/08/2024
-
-[View](/fi/documents/overview/vabysmo-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (135.23 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 29/08/2024
-
-[View](/sv/documents/overview/vabysmo-epar-medicine-overview_sv.pdf)
-
-Vabysmo : EPAR - Risk management plan
-
-English (EN) (3.25 MB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 21/08/2026
-
-[View](/en/documents/rmp/vabysmo-epar-risk-management-plan_en.pdf)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/vabysmo-epar-medicine-overview_bg.pdf) (bg) (PDF - 165.37 KB) **First published:** 13/10/2022 **Last updated:** 29/08/2024
+- [español Opens in a new window](/es/documents/overview/vabysmo-epar-medicine-overview_es.pdf) (es) (PDF - 136.88 KB) **First published:** 13/10/2022 **Last updated:** 29/08/2024
+- [čeština Opens in a new window](/cs/documents/overview/vabysmo-epar-medicine-overview_cs.pdf) (cs) (PDF - 161.98 KB) **First published:** 13/10/2022 **Last updated:** 29/08/2024
+- [dansk Opens in a new window](/da/documents/overview/vabysmo-epar-medicine-overview_da.pdf) (da) (PDF - 137.92 KB) **First published:** 13/10/2022 **Last updated:** 29/08/2024
+- [Deutsch Opens in a new window](/de/documents/overview/vabysmo-epar-medicine-overview_de.pdf) (de) (PDF - 141.15 KB) **First published:** 13/10/2022 **Last updated:** 29/08/2024
+- [eesti Opens in a new window](/et/documents/overview/vabysmo-epar-medicine-overview_et.pdf) (et) (PDF - 134.91 KB) **First published:** 13/10/2022 **Last updated:** 29/08/2024
+- [ελληνικά Opens in a new window](/el/documents/overview/vabysmo-epar-medicine-overview_el.pdf) (el) (PDF - 167.8 KB) **First published:** 13/10/2022 **Last updated:** 29/08/2024
+- [français Opens in a new window](/fr/documents/overview/vabysmo-epar-medicine-overview_fr.pdf) (fr) (PDF - 139.82 KB) **First published:** 13/10/2022 **Last updated:** 29/08/2024
+- [hrvatski Opens in a new window](/hr/documents/overview/vabysmo-epar-medicine-overview_hr.pdf) (hr) (PDF - 159.17 KB) **First published:** 13/10/2022 **Last updated:** 29/08/2024
+- [italiano Opens in a new window](/it/documents/overview/vabysmo-epar-medicine-overview_it.pdf) (it) (PDF - 136.2 KB) **First published:** 13/10/2022 **Last updated:** 29/08/2024
+- [latviešu Opens in a new window](/lv/documents/overview/vabysmo-epar-medicine-overview_lv.pdf) (lv) (PDF - 169.11 KB) **First published:** 13/10/2022 **Last updated:** 29/08/2024
+- [lietuvių Opens in a new window](/lt/documents/overview/vabysmo-epar-medicine-overview_lt.pdf) (lt) (PDF - 160.38 KB) **First published:** 13/10/2022 **Last updated:** 29/08/2024
+- [magyar Opens in a new window](/hu/documents/overview/vabysmo-epar-medicine-overview_hu.pdf) (hu) (PDF - 161.11 KB) **First published:** 13/10/2022 **Last updated:** 29/08/2024
+- [Malti Opens in a new window](/mt/documents/overview/vabysmo-epar-medicine-overview_mt.pdf) (mt) (PDF - 164.5 KB) **First published:** 13/10/2022 **Last updated:** 29/08/2024
+- [Nederlands Opens in a new window](/nl/documents/overview/vabysmo-epar-medicine-overview_nl.pdf) (nl) (PDF - 138.8 KB) **First published:** 13/10/2022 **Last updated:** 29/08/2024
+- [polski Opens in a new window](/pl/documents/overview/vabysmo-epar-medicine-overview_pl.pdf) (pl) (PDF - 166.33 KB) **First published:** 13/10/2022 **Last updated:** 29/08/2024
+- [português Opens in a new window](/pt/documents/overview/vabysmo-epar-medicine-overview_pt.pdf) (pt) (PDF - 137.63 KB) **First published:** 13/10/2022 **Last updated:** 29/08/2024
+- [română Opens in a new window](/ro/documents/overview/vabysmo-epar-medicine-overview_ro.pdf) (ro) (PDF - 158.76 KB) **First published:** 13/10/2022 **Last updated:** 29/08/2024
+- [slovenčina Opens in a new window](/sk/documents/overview/vabysmo-epar-medicine-overview_sk.pdf) (sk) (PDF - 162.12 KB) **First published:** 13/10/2022 **Last updated:** 29/08/2024
+- [slovenščina Opens in a new window](/sl/documents/overview/vabysmo-epar-medicine-overview_sl.pdf) (sl) (PDF - 159.77 KB) **First published:** 13/10/2022 **Last updated:** 29/08/2024
+- [suomi Opens in a new window](/fi/documents/overview/vabysmo-epar-medicine-overview_fi.pdf) (fi) (PDF - 134.57 KB) **First published:** 13/10/2022 **Last updated:** 29/08/2024
+- [svenska Opens in a new window](/sv/documents/overview/vabysmo-epar-medicine-overview_sv.pdf) (sv) (PDF - 135.23 KB) **First published:** 13/10/2022 **Last updated:** 29/08/2024
+
+Available translations: (22)
+
+##### Vabysmo : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/vabysmo-epar-risk-management-plan_en.pdf) (en) (PDF - 3.32 MB)
+
+**First published:** 13/10/2022 **Last updated:** 11/12/2026
 
 ## Product information
 
-Vabysmo : EPAR - Product Information
+##### Vabysmo : EPAR - Product Information
 
-English (EN) (663.57 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 06/11/2026
-
-[View](/en/documents/product-information/vabysmo-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-815)
-
-български (BG) (888.96 KB - PDF)
+[English Opens in a new window](/en/documents/product-information/vabysmo-epar-product-information_en.pdf) (en) (PDF - 663.57 KB)
 
 **First published:** 13/10/2022 **Last updated:** 06/11/2026
 
-[View](/bg/documents/product-information/vabysmo-epar-product-information_bg.pdf)
-
-español (ES) (731.72 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 06/11/2026
-
-[View](/es/documents/product-information/vabysmo-epar-product-information_es.pdf)
-
-čeština (CS) (758.74 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 06/11/2026
-
-[View](/cs/documents/product-information/vabysmo-epar-product-information_cs.pdf)
-
-dansk (DA) (634 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 06/11/2026
-
-[View](/da/documents/product-information/vabysmo-epar-product-information_da.pdf)
-
-Deutsch (DE) (1.06 MB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 06/11/2026
-
-[View](/de/documents/product-information/vabysmo-epar-product-information_de.pdf)
-
-eesti (ET) (692.71 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 06/11/2026
-
-[View](/et/documents/product-information/vabysmo-epar-product-information_et.pdf)
-
-ελληνικά (EL) (846.11 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 06/11/2026
-
-[View](/el/documents/product-information/vabysmo-epar-product-information_el.pdf)
-
-français (FR) (741.7 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 06/11/2026
-
-[View](/fr/documents/product-information/vabysmo-epar-product-information_fr.pdf)
-
-hrvatski (HR) (731.32 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 06/11/2026
-
-[View](/hr/documents/product-information/vabysmo-epar-product-information_hr.pdf)
-
-italiano (IT) (640.3 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 06/11/2026
-
-[View](/it/documents/product-information/vabysmo-epar-product-information_it.pdf)
-
-latviešu (LV) (753.43 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 06/11/2026
-
-[View](/lv/documents/product-information/vabysmo-epar-product-information_lv.pdf)
-
-lietuvių (LT) (715.65 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 06/11/2026
-
-[View](/lt/documents/product-information/vabysmo-epar-product-information_lt.pdf)
-
-magyar (HU) (693.92 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 06/11/2026
-
-[View](/hu/documents/product-information/vabysmo-epar-product-information_hu.pdf)
-
-Malti (MT) (759.92 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 06/11/2026
-
-[View](/mt/documents/product-information/vabysmo-epar-product-information_mt.pdf)
-
-Nederlands (NL) (698.42 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 06/11/2026
-
-[View](/nl/documents/product-information/vabysmo-epar-product-information_nl.pdf)
-
-polski (PL) (873.4 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 06/11/2026
-
-[View](/pl/documents/product-information/vabysmo-epar-product-information_pl.pdf)
-
-português (PT) (689.46 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 06/11/2026
-
-[View](/pt/documents/product-information/vabysmo-epar-product-information_pt.pdf)
-
-română (RO) (691.24 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 06/11/2026
-
-[View](/ro/documents/product-information/vabysmo-epar-product-information_ro.pdf)
-
-slovenčina (SK) (888.65 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 06/11/2026
-
-[View](/sk/documents/product-information/vabysmo-epar-product-information_sk.pdf)
-
-slovenščina (SL) (549.88 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 06/11/2026
-
-[View](/sl/documents/product-information/vabysmo-epar-product-information_sl.pdf)
-
-suomi (FI) (579.35 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 06/11/2026
-
-[View](/fi/documents/product-information/vabysmo-epar-product-information_fi.pdf)
-
-svenska (SV) (736.3 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 06/11/2026
-
-[View](/sv/documents/product-information/vabysmo-epar-product-information_sv.pdf)
-
-Íslenska (IS) (741.68 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 06/11/2026
-
-[View](/is/documents/product-information/vabysmo-epar-product-information_is.pdf)
-
-norsk (NO) (683.31 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 06/11/2026
-
-[View](/no/documents/product-information/vabysmo-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:**N/0000384558
-
-05/11/2026
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/vabysmo-epar-product-information_bg.pdf) (bg) (PDF - 888.96 KB) **First published:** 13/10/2022 **Last updated:** 06/11/2026
+- [español Opens in a new window](/es/documents/product-information/vabysmo-epar-product-information_es.pdf) (es) (PDF - 731.72 KB) **First published:** 13/10/2022 **Last updated:** 06/11/2026
+- [čeština Opens in a new window](/cs/documents/product-information/vabysmo-epar-product-information_cs.pdf) (cs) (PDF - 758.74 KB) **First published:** 13/10/2022 **Last updated:** 06/11/2026
+- [dansk Opens in a new window](/da/documents/product-information/vabysmo-epar-product-information_da.pdf) (da) (PDF - 634 KB) **First published:** 13/10/2022 **Last updated:** 06/11/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/vabysmo-epar-product-information_de.pdf) (de) (PDF - 1.06 MB) **First published:** 13/10/2022 **Last updated:** 06/11/2026
+- [eesti Opens in a new window](/et/documents/product-information/vabysmo-epar-product-information_et.pdf) (et) (PDF - 692.71 KB) **First published:** 13/10/2022 **Last updated:** 06/11/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/vabysmo-epar-product-information_el.pdf) (el) (PDF - 846.11 KB) **First published:** 13/10/2022 **Last updated:** 06/11/2026
+- [français Opens in a new window](/fr/documents/product-information/vabysmo-epar-product-information_fr.pdf) (fr) (PDF - 741.7 KB) **First published:** 13/10/2022 **Last updated:** 06/11/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/vabysmo-epar-product-information_hr.pdf) (hr) (PDF - 731.32 KB) **First published:** 13/10/2022 **Last updated:** 06/11/2026
+- [italiano Opens in a new window](/it/documents/product-information/vabysmo-epar-product-information_it.pdf) (it) (PDF - 640.3 KB) **First published:** 13/10/2022 **Last updated:** 06/11/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/vabysmo-epar-product-information_lv.pdf) (lv) (PDF - 753.43 KB) **First published:** 13/10/2022 **Last updated:** 06/11/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/vabysmo-epar-product-information_lt.pdf) (lt) (PDF - 715.65 KB) **First published:** 13/10/2022 **Last updated:** 06/11/2026
+- [magyar Opens in a new window](/hu/documents/product-information/vabysmo-epar-product-information_hu.pdf) (hu) (PDF - 693.92 KB) **First published:** 13/10/2022 **Last updated:** 06/11/2026
+- [Malti Opens in a new window](/mt/documents/product-information/vabysmo-epar-product-information_mt.pdf) (mt) (PDF - 759.92 KB) **First published:** 13/10/2022 **Last updated:** 06/11/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/vabysmo-epar-product-information_nl.pdf) (nl) (PDF - 698.42 KB) **First published:** 13/10/2022 **Last updated:** 06/11/2026
+- [polski Opens in a new window](/pl/documents/product-information/vabysmo-epar-product-information_pl.pdf) (pl) (PDF - 873.4 KB) **First published:** 13/10/2022 **Last updated:** 06/11/2026
+- [português Opens in a new window](/pt/documents/product-information/vabysmo-epar-product-information_pt.pdf) (pt) (PDF - 689.46 KB) **First published:** 13/10/2022 **Last updated:** 06/11/2026
+- [română Opens in a new window](/ro/documents/product-information/vabysmo-epar-product-information_ro.pdf) (ro) (PDF - 691.24 KB) **First published:** 13/10/2022 **Last updated:** 06/11/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/vabysmo-epar-product-information_sk.pdf) (sk) (PDF - 888.65 KB) **First published:** 13/10/2022 **Last updated:** 06/11/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/vabysmo-epar-product-information_sl.pdf) (sl) (PDF - 549.88 KB) **First published:** 13/10/2022 **Last updated:** 06/11/2026
+- [suomi Opens in a new window](/fi/documents/product-information/vabysmo-epar-product-information_fi.pdf) (fi) (PDF - 579.35 KB) **First published:** 13/10/2022 **Last updated:** 06/11/2026
+- [svenska Opens in a new window](/sv/documents/product-information/vabysmo-epar-product-information_sv.pdf) (sv) (PDF - 736.3 KB) **First published:** 13/10/2022 **Last updated:** 06/11/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/vabysmo-epar-product-information_is.pdf) (is) (PDF - 741.68 KB) **First published:** 13/10/2022 **Last updated:** 06/11/2026
+- [norsk Opens in a new window](/no/documents/product-information/vabysmo-epar-product-information_no.pdf) (no) (PDF - 683.31 KB) **First published:** 13/10/2022 **Last updated:** 06/11/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000385726
+
+07/12/2026
 
 icon globe
 
 <!-- image -->
 
 This medicine's product information is available in all **official EU languages**.  
-Select 'available languages' to access the language you need.
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -445,159 +215,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Vabysmo : EPAR - All Authorised Presentations
+##### Vabysmo : EPAR - All Authorised Presentations
 
-English (EN) (12.88 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 05/02/2025
-
-[View](/en/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-353)
-
-български (BG) (37.55 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_en.pdf) (en) (PDF - 12.88 KB)
 
 **First published:** 13/10/2022 **Last updated:** 05/02/2025
 
-[View](/bg/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (14.22 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 05/02/2025
-
-[View](/es/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (36.6 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 05/02/2025
-
-[View](/cs/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (16.65 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 05/02/2025
-
-[View](/da/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (13.37 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 05/02/2025
-
-[View](/de/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (13.49 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 05/02/2025
-
-[View](/et/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (35.46 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 05/02/2025
-
-[View](/el/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (13.47 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 05/02/2025
-
-[View](/fr/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (31.52 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 05/02/2025
-
-[View](/hr/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (14.73 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 05/02/2025
-
-[View](/it/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (36.17 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 05/02/2025
-
-[View](/lv/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (33.04 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 05/02/2025
-
-[View](/lt/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (31.01 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 05/02/2025
-
-[View](/hu/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (34.88 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 05/02/2025
-
-[View](/mt/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (13.1 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 05/02/2025
-
-[View](/nl/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (59.78 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 05/02/2025
-
-[View](/pl/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (17.15 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 05/02/2025
-
-[View](/pt/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (37.23 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 05/02/2025
-
-[View](/ro/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (33.98 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 05/02/2025
-
-[View](/sk/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (22.35 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 05/02/2025
-
-[View](/sl/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (13.43 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 05/02/2025
-
-[View](/fi/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (18.12 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 05/02/2025
-
-[View](/sv/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (13.11 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 05/02/2025
-
-[View](/is/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (13.6 KB - PDF)
-
-**First published:** 13/10/2022 **Last updated:** 05/02/2025
-
-[View](/no/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 37.55 KB) **First published:** 13/10/2022 **Last updated:** 05/02/2025
+- [español Opens in a new window](/es/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_es.pdf) (es) (PDF - 14.22 KB) **First published:** 13/10/2022 **Last updated:** 05/02/2025
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 36.6 KB) **First published:** 13/10/2022 **Last updated:** 05/02/2025
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_da.pdf) (da) (PDF - 16.65 KB) **First published:** 13/10/2022 **Last updated:** 05/02/2025
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_de.pdf) (de) (PDF - 13.37 KB) **First published:** 13/10/2022 **Last updated:** 05/02/2025
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_et.pdf) (et) (PDF - 13.49 KB) **First published:** 13/10/2022 **Last updated:** 05/02/2025
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_el.pdf) (el) (PDF - 35.46 KB) **First published:** 13/10/2022 **Last updated:** 05/02/2025
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 13.47 KB) **First published:** 13/10/2022 **Last updated:** 05/02/2025
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 31.52 KB) **First published:** 13/10/2022 **Last updated:** 05/02/2025
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_it.pdf) (it) (PDF - 14.73 KB) **First published:** 13/10/2022 **Last updated:** 05/02/2025
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 36.17 KB) **First published:** 13/10/2022 **Last updated:** 05/02/2025
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 33.04 KB) **First published:** 13/10/2022 **Last updated:** 05/02/2025
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 31.01 KB) **First published:** 13/10/2022 **Last updated:** 05/02/2025
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 34.88 KB) **First published:** 13/10/2022 **Last updated:** 05/02/2025
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 13.1 KB) **First published:** 13/10/2022 **Last updated:** 05/02/2025
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 59.78 KB) **First published:** 13/10/2022 **Last updated:** 05/02/2025
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 17.15 KB) **First published:** 13/10/2022 **Last updated:** 05/02/2025
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 37.23 KB) **First published:** 13/10/2022 **Last updated:** 05/02/2025
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 33.98 KB) **First published:** 13/10/2022 **Last updated:** 05/02/2025
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 22.35 KB) **First published:** 13/10/2022 **Last updated:** 05/02/2025
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 13.43 KB) **First published:** 13/10/2022 **Last updated:** 05/02/2025
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 18.12 KB) **First published:** 13/10/2022 **Last updated:** 05/02/2025
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_is.pdf) (is) (PDF - 13.11 KB) **First published:** 13/10/2022 **Last updated:** 05/02/2025
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/vabysmo-epar-all-authorised-presentations_no.pdf) (no) (PDF - 13.6 KB) **First published:** 13/10/2022 **Last updated:** 05/02/2025
+
+Available translations: (24)
 
 ## Product details
 
@@ -608,7 +259,7 @@ norsk (NO) (13.6 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - faricimab
 - **Therapeutic area (MeSH)**
-        - Wet Macular Degeneration
+    -   - Wet Macular Degeneration
         - Macular Edema
         - Diabetes Complications
 - **Anatomical therapeutic chemical (ATC) code**
@@ -634,14 +285,14 @@ Vabysmo is indicated for the treatment of adult patients with:
     - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
 - **Marketing authorisation holder**
     - Roche Registration GmbH Emil-Barell-Strasse 1  
-79639 Grenzach-Wyhlen  
-Germany
+    79639 Grenzach-Wyhlen  
+    Germany
 - **Opinion adopted**
     - 21/07/2022
 - **Marketing authorisation issued**
     - 15/09/2022
 - **Revision**
-    - 11
+    - 12
 
 ## Assessment history
 
@@ -651,63 +302,59 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Vabysmo : EPAR - Procedural steps taken and scientific information after authorisation
+##### Vabysmo : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (169.29 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/vabysmo-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 173.86 KB)
 
-**First published:** 19/07/2023 **Last updated:** 06/11/2026
+**First published:** 19/07/2023 **Last updated:** 11/12/2026
 
-[View](/en/documents/procedural-steps-after/vabysmo-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Vabysmo : EPAR - Procedural steps taken and scientific information after authorisation (archived)
 
-Vabysmo : EPAR - Procedural steps taken and scientific information after authorisation (archived)
-
-English (EN) (157.55 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/vabysmo-epar-procedural-steps-taken-scientific-information-after-authorisation-archived_en.pdf) (en) (PDF - 157.55 KB)
 
 **First published:** 19/07/2023 **Last updated:** 13/03/2026
 
-[View](/en/documents/procedural-steps-after/vabysmo-epar-procedural-steps-taken-scientific-information-after-authorisation-archived_en.pdf)
+##### Vabysmo-H-C-5642-II-0005 : EPAR - Assessment Report - Variation
 
-Vabysmo-H-C-5642-II-0005 : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/333706/2024
+**Reference number:**EMA/333706/2024
 
-English (EN) (12.46 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/vabysmo-h-c-5642-ii-0005-epar-assessment-report-variation_en.pdf) (en) (PDF - 12.46 MB)
 
 **First published:** 29/08/2024
 
-[View](/en/documents/variation-report/vabysmo-h-c-5642-ii-0005-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Vabysmo (II-05)
 
-CHMP post-authorisation summary of positive opinion for Vabysmo (II-05)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/254404/2024
+**Reference number:**EMA/CHMP/254404/2024
 
-English (EN) (118.83 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-vabysmo-ii-05_en.pdf) (en) (PDF - 118.83 KB)
 
 **First published:** 28/06/2024
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-vabysmo-ii-05_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Vabysmo : EPAR - Public Assessment Report
+##### Vabysmo : EPAR - Public Assessment Report
 
-Adopted Reference Number: EMA/687844/2022
+Adopted
 
-English (EN) (14.92 MB - PDF)
+**Reference number:**EMA/687844/2022
+
+[English Opens in a new window](/en/documents/assessment-report/vabysmo-epar-public-assessment-report_en.pdf) (en) (PDF - 14.92 MB)
 
 **First published:** 13/10/2022
 
-[View](/en/documents/assessment-report/vabysmo-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Vabysmo
 
-CHMP summary of positive opinion for Vabysmo
+Adopted
 
-Adopted Reference Number: EMA/CHMP/644170/2022
+**Reference number:**EMA/CHMP/644170/2022
 
-English (EN) (127.77 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-vabysmo_en.pdf) (en) (PDF - 127.77 KB)
 
 **First published:** 22/07/2022
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-vabysmo_en.pdf)
 
 ## News on Vabysmo
 
@@ -724,10 +371,10 @@ English (EN) (127.77 KB - PDF)
 - [Vabysmo - direct healthcare professional communication (DHPC)](/en/medicines/dhpc/vabysmo)
 - [Vabysmo - direct healthcare professional communication (DHPC)](/en/medicines/dhpc/vabysmo-0)
 - [EMEA-002817-PIP05-23 - paediatric investigation plan](/en/medicines/human/paediatric-investigation-plans/emea-002817-pip05-23)
-- [Incidence of Retinal Vasculitis With or Without Retinal Vascular Occlusion Among Eyes Treated With Approved Anti-Vascular Endothelial Growth Factor Agents in Neovascular Age-Related Macular Degeneration or Diabetic Macular Edema - post-authorisation study](https://catalogues.ema.europa.eu/study/107731)
+- [Incidence of Retinal Vasculitis With or Without Retinal Vascular Occlusion Among Eyes Treated With Approved Anti-Vascular Endothelial Growth Factor Agents in Neovascular Age-Related Macular Degeneration or Diabetic Macular Edema as Recorded in Electronic Health Records - post-authorisation study](https://catalogues.ema.europa.eu/study/107731)
 
 **This page was last updated on**
 
-06/11/2026
+11/12/2026
 
 ## Share this page

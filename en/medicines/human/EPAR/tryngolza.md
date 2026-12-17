@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-10-30 15:26:00
+document_datetime: 2026-12-16 08:48:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/tryngolza.html
 document_name: tryngolza.html
 version: success
-processing_time: 0.1637569
-conversion_datetime: 2026-11-09 13:11:45.891782
+processing_time: 0.1243457
+conversion_datetime: 2026-12-17 09:22:16.272803
 docling_version:
-  docling-serve: 1.38.2
-  docling-jobkit: 3.9.1
-  docling: 2.149.0
-  docling-core: 2.106.0
-  docling-ibm-models: 4.0.4
-  docling-parse: 7.25.0
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Tryngolza
 
@@ -46,7 +46,10 @@ Page contents
 
 ## Overview
 
-Tryngolza is a medicine used together with diet to treat adults with familial chylomicronaemia syndrome (FCS), a genetic condition that gives rise to high levels of fats called triglycerides in the blood. The excess fat builds up in various parts of the body and leads to symptoms including abdominal pain (belly ache), deposits of fat under the skin and pancreatitis (inflammation of the pancreas). Tryngolza is used to treat FCS that has been confirmed by genetic testing.
+Tryngolza is a medicine used together with diet in adults to treat:
+
+- familial chylomicronaemia syndrome (FCS), a genetic condition that gives rise to high levels of fats called triglycerides in the blood. The excess fat builds up in various parts of the body and leads to symptoms including abdominal pain (belly ache), deposits of fat under the skin and pancreatitis (inflammation of the pancreas). Tryngolza is used to treat FCS that has been confirmed by genetic testing;
+- severe hypertriglyceridaemia, where triglyceride levels in the blood are very high, at least 880 mg/dL (10 mmol/L). Tryngolza is used together with other medicines that lower fat levels in the blood.
 
 FCS is rare, and Tryngolza was designated an 'orphan medicine' (a medicine used in rare diseases) on 21 August 2024.
 
@@ -64,23 +67,37 @@ For more information about using Tryngolza, see the package leaflet or contact y
 
 ### How does Tryngolza work?
 
-The active substance in Tryngolza, olezarsen, is an 'antisense oligonucleotide,' a very short piece of synthetic (man-made) RNA (a type of genetic material). It has been designed to block the production of a protein called apolipoprotein C-III (apoC-III), which slows down the breakdown of fats. By blocking the production of this protein, the medicine reduces the level of triglycerides in the blood and, as a result, fat accumulation in the body.
+The active substance in Tryngolza, olezarsen, is an 'antisense oligonucleotide,' a very short piece of synthetic (man-made) RNA (a type of genetic material). It has been designed to block the production of a protein called apolipoprotein C-III (apoC-III), which slows down the breakdown and removal of triglycerides from the blood. By blocking the production of this protein, olezarsen reduces the level of triglycerides in the blood and, as a result, the accumulation of fats in the body.
 
 ### What benefits of Tryngolza have been shown in studies?
 
-Tryngolza was shown to be effective at reducing triglycerides levels in the blood in one main study involving 66 adults with FCS. All patients in the study were on a controlled diet in addition to receiving Tryngolza or placebo (a dummy treatment).
+**Familial chylomicronaemia syndrome**
 
-After 6 months of treatment, patients receiving Tryngolza had an average reduction in the blood level of triglycerides of 32%, compared with an average increase of 12% in patients given placebo. This effect was maintained and improved after one year of treatment; the study also showed that there were much fewer cases of acute pancreatitis in patients using Tryngolza compared with those using placebo.
+Tryngolza was shown to be effective at reducing triglyceride levels in the blood in one main study involving 66 adults with FCS. All patients in the study were on a controlled diet in addition to receiving Tryngolza or placebo (a dummy treatment).
 
-### What are the risks associated with Tryngolza?
+After 6 months of treatment, patients receiving Tryngolza had an average reduction in the blood level of triglycerides of 32%, compared with an average increase of 12% in patients given placebo. This effect was maintained and improved after one year of treatment; the study also showed that there were much fewer cases of acute pancreatitis (sudden inflammation of the pancreas) in patients using Tryngolza compared with those using placebo.
+
+**Severe hypertriglyceridaemia**
+
+Two main studies showed that Tryngolza was effective at reducing triglyceride levels in adults with severe hypertriglyceridaemia. The main analysis involved 305 adults with triglyceride levels of at least 880 mg/dL, who were given either the recommended dose of Tryngolza or placebo. All patients also followed diet and lifestyle measures and received other medicines to lower fat levels in the blood.
+
+In the first study, after 6 months, triglyceride levels had decreased by an average of 75% in adults receiving Tryngolza, compared with around 2% in those given placebo. In the second study, triglyceride levels decreased by an average of 70% in adults receiving Tryngolza, compared with 18% with placebo.
+
+The reductions in triglyceride levels were maintained after one year of treatment. When the results of the two studies were considered together, around 82% of patients receiving Tryngolza had triglyceride levels below 880 mg/dL after one year compared with around 40% of patients receiving placebo.
+
+The studies also showed that adults with a history of pancreatitis who received Tryngolza had fewer episodes of acute pancreatitis over one year of treatment compared with those who were given placebo.
+
+Studies carried out with Tryngolza are described in more detail in the medicine's assessment reports.
+
+### What are the side effects and restrictions with Tryngolza?
 
 For the full list of side effects and restrictions with Tryngolza, see the package leaflet.
 
-The most common side effects with Tryngolza (which may affect more than 1 in 10 people) include erythema (reddening of the skin) at the injection site, headache, joint pain and vomiting.
+The most common side effects with Tryngolza (which may affect more than 1 in 10 people) include reactions at the injection site and joint pain. Headache, vomiting and muscle pain may affect up to 1 in 10 people.
 
 ### Why is Tryngolza authorised in the EU?
 
-Tryngolza was shown to reduce blood levels of triglycerides and lower the risk of acute pancreatitis in patients with FCS. The safety of the medicine was considered acceptable, especially the fact that Tryngolza does not seem to affect blood levels of platelets (components that help the blood to clot). Its monthly dosing schedule and improved safety were also considered of benefit to patients with FCS. The European Medicines Agency therefore decided that Tryngolza's benefits are greater than its risks and it can be authorised for use in the EU.
+Tryngolza was shown to reduce blood levels of triglycerides and lower the risk of acute pancreatitis in adults with FCS and severe hypertriglyceridaemia. The safety of the medicine was considered acceptable, especially the fact that Tryngolza does not seem to affect blood levels of platelets (components that help the blood to clot). The medicine is well tolerated, and its monthly dosing schedule is considered to be a benefit to patients with FCS. The European Medicines Agency therefore decided that Tryngolza's benefits are greater than its risks and it can be authorised for use in the EU.
 
 ### What measures are being taken to ensure the safe and effective use of Tryngolza?
 
@@ -92,324 +109,69 @@ As for all medicines, data on the use of Tryngolza are continuously monitored. S
 
 Tryngolza received a marketing authorisation valid throughout the EU on 17 September 2025.
 
-Tryngolza : EPAR - Medicine overview
+For information about the availability of this medicine in your country, contact your national competent authority.
 
-Reference Number: EMA/258552/2025
+##### Tryngolza : EPAR - Medicine overview
 
-English (EN) (111.12 KB - PDF)
+**Reference number:**EMADOC-1829012207-78166
 
-**First published:** 17/10/2025
+[English Opens in a new window](/en/documents/overview/tryngolza-epar-medicine-overview_en.pdf) (en) (PDF - 158.15 KB)
 
-[View](/en/documents/overview/tryngolza-epar-medicine-overview_en.pdf)
+**First published:** 17/10/2025 **Last updated:** 15/12/2026
 
-[Other languages (22)](#file-language-dropdown-888)
+##### Tryngolza : EPAR - Risk management plan
 
-български (BG) (136.12 KB - PDF)
+[English Opens in a new window](/en/documents/rmp/tryngolza-epar-risk-management-plan_en.pdf) (en) (PDF - 1.79 MB)
 
-**First published:** 17/10/2025
-
-[View](/bg/documents/overview/tryngolza-epar-medicine-overview_bg.pdf)
-
-español (ES) (118.38 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/es/documents/overview/tryngolza-epar-medicine-overview_es.pdf)
-
-čeština (CS) (139.6 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/cs/documents/overview/tryngolza-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (118.33 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/da/documents/overview/tryngolza-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (121.26 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/de/documents/overview/tryngolza-epar-medicine-overview_de.pdf)
-
-eesti (ET) (115.83 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/et/documents/overview/tryngolza-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (140.92 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/el/documents/overview/tryngolza-epar-medicine-overview_el.pdf)
-
-français (FR) (119.11 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/fr/documents/overview/tryngolza-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (139.35 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/hr/documents/overview/tryngolza-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (117.72 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/it/documents/overview/tryngolza-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (146.19 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/lv/documents/overview/tryngolza-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (138.46 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/lt/documents/overview/tryngolza-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (137.47 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/hu/documents/overview/tryngolza-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (141.2 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/mt/documents/overview/tryngolza-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (118.46 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/nl/documents/overview/tryngolza-epar-medicine-overview_nl.pdf)
-
-polski (PL) (143.64 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/pl/documents/overview/tryngolza-epar-medicine-overview_pl.pdf)
-
-português (PT) (119.03 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/pt/documents/overview/tryngolza-epar-medicine-overview_pt.pdf)
-
-română (RO) (136.93 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/ro/documents/overview/tryngolza-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (140.22 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/sk/documents/overview/tryngolza-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (138.92 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/sl/documents/overview/tryngolza-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (115.74 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/fi/documents/overview/tryngolza-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (116.45 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/sv/documents/overview/tryngolza-epar-medicine-overview_sv.pdf)
-
-Tryngolza : EPAR - Risk management plan
-
-English (EN) (1.67 MB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/en/documents/rmp/tryngolza-epar-risk-management-plan_en.pdf)
+**First published:** 17/10/2025 **Last updated:** 15/12/2026
 
 ## Product information
 
-Tryngolza : EPAR - Product information
-
-English (EN) (429.25 KB - PDF)
-
-**First published:** 17/10/2025 **Last updated:** 03/12/2025
-
-[View](/en/documents/product-information/tryngolza-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-915)
-
-български (BG) (630.09 KB - PDF)
-
-**First published:** 17/10/2025 **Last updated:** 03/12/2025
-
-[View](/bg/documents/product-information/tryngolza-epar-product-information_bg.pdf)
-
-español (ES) (445.35 KB - PDF)
-
-**First published:** 17/10/2025 **Last updated:** 03/12/2025
-
-[View](/es/documents/product-information/tryngolza-epar-product-information_es.pdf)
-
-čeština (CS) (658.88 KB - PDF)
-
-**First published:** 17/10/2025 **Last updated:** 03/12/2025
-
-[View](/cs/documents/product-information/tryngolza-epar-product-information_cs.pdf)
-
-dansk (DA) (504.88 KB - PDF)
-
-**First published:** 17/10/2025 **Last updated:** 03/12/2025
-
-[View](/da/documents/product-information/tryngolza-epar-product-information_da.pdf)
-
-Deutsch (DE) (505.65 KB - PDF)
-
-**First published:** 17/10/2025 **Last updated:** 03/12/2025
-
-[View](/de/documents/product-information/tryngolza-epar-product-information_de.pdf)
-
-eesti (ET) (549.1 KB - PDF)
-
-**First published:** 17/10/2025 **Last updated:** 03/12/2025
-
-[View](/et/documents/product-information/tryngolza-epar-product-information_et.pdf)
-
-ελληνικά (EL) (622.73 KB - PDF)
-
-**First published:** 17/10/2025 **Last updated:** 03/12/2025
-
-[View](/el/documents/product-information/tryngolza-epar-product-information_el.pdf)
-
-français (FR) (602.98 KB - PDF)
-
-**First published:** 17/10/2025 **Last updated:** 03/12/2025
-
-[View](/fr/documents/product-information/tryngolza-epar-product-information_fr.pdf)
-
-hrvatski (HR) (618.69 KB - PDF)
-
-**First published:** 17/10/2025 **Last updated:** 03/12/2025
-
-[View](/hr/documents/product-information/tryngolza-epar-product-information_hr.pdf)
-
-italiano (IT) (651.24 KB - PDF)
-
-**First published:** 17/10/2025 **Last updated:** 03/12/2025
-
-[View](/it/documents/product-information/tryngolza-epar-product-information_it.pdf)
-
-latviešu (LV) (605.92 KB - PDF)
-
-**First published:** 17/10/2025 **Last updated:** 03/12/2025
-
-[View](/lv/documents/product-information/tryngolza-epar-product-information_lv.pdf)
-
-lietuvių (LT) (626.42 KB - PDF)
-
-**First published:** 17/10/2025 **Last updated:** 03/12/2025
-
-[View](/lt/documents/product-information/tryngolza-epar-product-information_lt.pdf)
-
-magyar (HU) (610.25 KB - PDF)
-
-**First published:** 17/10/2025 **Last updated:** 03/12/2025
-
-[View](/hu/documents/product-information/tryngolza-epar-product-information_hu.pdf)
-
-Malti (MT) (681.66 KB - PDF)
-
-**First published:** 17/10/2025 **Last updated:** 03/12/2025
-
-[View](/mt/documents/product-information/tryngolza-epar-product-information_mt.pdf)
-
-Nederlands (NL) (505.59 KB - PDF)
-
-**First published:** 17/10/2025 **Last updated:** 03/12/2025
-
-[View](/nl/documents/product-information/tryngolza-epar-product-information_nl.pdf)
-
-polski (PL) (638.45 KB - PDF)
-
-**First published:** 17/10/2025 **Last updated:** 03/12/2025
-
-[View](/pl/documents/product-information/tryngolza-epar-product-information_pl.pdf)
-
-português (PT) (500.37 KB - PDF)
-
-**First published:** 17/10/2025 **Last updated:** 03/12/2025
-
-[View](/pt/documents/product-information/tryngolza-epar-product-information_pt.pdf)
-
-română (RO) (626.63 KB - PDF)
-
-**First published:** 17/10/2025 **Last updated:** 03/12/2025
-
-[View](/ro/documents/product-information/tryngolza-epar-product-information_ro.pdf)
-
-slovenčina (SK) (654.97 KB - PDF)
-
-**First published:** 17/10/2025 **Last updated:** 03/12/2025
-
-[View](/sk/documents/product-information/tryngolza-epar-product-information_sk.pdf)
-
-slovenščina (SL) (608.78 KB - PDF)
-
-**First published:** 17/10/2025 **Last updated:** 03/12/2025
-
-[View](/sl/documents/product-information/tryngolza-epar-product-information_sl.pdf)
-
-suomi (FI) (529.66 KB - PDF)
-
-**First published:** 17/10/2025 **Last updated:** 03/12/2025
-
-[View](/fi/documents/product-information/tryngolza-epar-product-information_fi.pdf)
-
-svenska (SV) (517.08 KB - PDF)
-
-**First published:** 17/10/2025 **Last updated:** 03/12/2025
-
-[View](/sv/documents/product-information/tryngolza-epar-product-information_sv.pdf)
-
-Íslenska (IS) (487.27 KB - PDF)
-
-**First published:** 17/10/2025 **Last updated:** 03/12/2025
-
-[View](/is/documents/product-information/tryngolza-epar-product-information_is.pdf)
-
-norsk (NO) (531.19 KB - PDF)
-
-**First published:** 17/10/2025 **Last updated:** 03/12/2025
-
-[View](/no/documents/product-information/tryngolza-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:**VR/0000314777
-
-01/12/2025
+##### Tryngolza : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/tryngolza-epar-product-information_en.pdf) (en) (PDF - 337.87 KB)
+
+**First published:** 17/10/2025 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/tryngolza-epar-product-information_bg.pdf) (bg) (PDF - 568.79 KB) **First published:** 17/10/2025 **Last updated:** 15/12/2026
+- [español Opens in a new window](/es/documents/product-information/tryngolza-epar-product-information_es.pdf) (es) (PDF - 332.19 KB) **First published:** 17/10/2025 **Last updated:** 15/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/tryngolza-epar-product-information_cs.pdf) (cs) (PDF - 498.48 KB) **First published:** 17/10/2025 **Last updated:** 15/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/tryngolza-epar-product-information_da.pdf) (da) (PDF - 360.2 KB) **First published:** 17/10/2025 **Last updated:** 15/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/tryngolza-epar-product-information_de.pdf) (de) (PDF - 340.28 KB) **First published:** 17/10/2025 **Last updated:** 15/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/tryngolza-epar-product-information_et.pdf) (et) (PDF - 368.77 KB) **First published:** 17/10/2025 **Last updated:** 15/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/tryngolza-epar-product-information_el.pdf) (el) (PDF - 540.58 KB) **First published:** 17/10/2025 **Last updated:** 15/12/2026
+- [français Opens in a new window](/fr/documents/product-information/tryngolza-epar-product-information_fr.pdf) (fr) (PDF - 342.97 KB) **First published:** 17/10/2025 **Last updated:** 15/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/tryngolza-epar-product-information_hr.pdf) (hr) (PDF - 469.86 KB) **First published:** 17/10/2025 **Last updated:** 15/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/tryngolza-epar-product-information_it.pdf) (it) (PDF - 375.04 KB) **First published:** 17/10/2025 **Last updated:** 15/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/tryngolza-epar-product-information_lv.pdf) (lv) (PDF - 512.7 KB) **First published:** 17/10/2025 **Last updated:** 15/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/tryngolza-epar-product-information_lt.pdf) (lt) (PDF - 507.72 KB) **First published:** 17/10/2025 **Last updated:** 15/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/tryngolza-epar-product-information_hu.pdf) (hu) (PDF - 474.89 KB) **First published:** 17/10/2025 **Last updated:** 15/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/tryngolza-epar-product-information_mt.pdf) (mt) (PDF - 541.29 KB) **First published:** 17/10/2025 **Last updated:** 15/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/tryngolza-epar-product-information_nl.pdf) (nl) (PDF - 332.09 KB) **First published:** 17/10/2025 **Last updated:** 15/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/tryngolza-epar-product-information_pl.pdf) (pl) (PDF - 514.46 KB) **First published:** 17/10/2025 **Last updated:** 15/12/2026
+- [português Opens in a new window](/pt/documents/product-information/tryngolza-epar-product-information_pt.pdf) (pt) (PDF - 350.96 KB) **First published:** 17/10/2025 **Last updated:** 15/12/2026
+- [română Opens in a new window](/ro/documents/product-information/tryngolza-epar-product-information_ro.pdf) (ro) (PDF - 506.06 KB) **First published:** 17/10/2025 **Last updated:** 15/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/tryngolza-epar-product-information_sk.pdf) (sk) (PDF - 501.76 KB) **First published:** 17/10/2025 **Last updated:** 15/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/tryngolza-epar-product-information_sl.pdf) (sl) (PDF - 496.4 KB) **First published:** 17/10/2025 **Last updated:** 15/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/tryngolza-epar-product-information_fi.pdf) (fi) (PDF - 343.57 KB) **First published:** 17/10/2025 **Last updated:** 15/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/tryngolza-epar-product-information_sv.pdf) (sv) (PDF - 339.95 KB) **First published:** 17/10/2025 **Last updated:** 15/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/tryngolza-epar-product-information_is.pdf) (is) (PDF - 334.2 KB) **First published:** 17/10/2025 **Last updated:** 15/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/tryngolza-epar-product-information_no.pdf) (no) (PDF - 338.47 KB) **First published:** 17/10/2025 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000336189
+
+13/11/2026
 
 icon globe
 
 <!-- image -->
 
 This medicine's product information is available in all **official EU languages**.  
-Select 'available languages' to access the language you need.
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -419,159 +181,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Tryngolza : EPAR - All authorised presentations
+##### Tryngolza : EPAR - All authorised presentations
 
-English (EN) (38.62 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/en/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-772)
-
-български (BG) (57.4 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_en.pdf) (en) (PDF - 38.62 KB)
 
 **First published:** 17/10/2025
 
-[View](/bg/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (39.03 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/es/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (55.87 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/cs/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (42.76 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/da/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (40.68 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/de/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (40.11 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/et/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (57.03 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/el/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (40.83 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/fr/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (48.34 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/hr/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (37.43 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/it/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (58.23 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/lv/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (57.56 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/lt/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (58.78 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/hu/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (61.17 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/mt/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (40.42 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/nl/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (59.91 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/pl/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (39.29 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/pt/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (57.21 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/ro/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (57.16 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/sk/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (46 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/sl/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (44.92 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/fi/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (37.26 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/sv/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (38.83 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/is/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (40.46 KB - PDF)
-
-**First published:** 17/10/2025
-
-[View](/no/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 57.4 KB) **First published:** 17/10/2025
+- [español Opens in a new window](/es/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_es.pdf) (es) (PDF - 39.03 KB) **First published:** 17/10/2025
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 55.87 KB) **First published:** 17/10/2025
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_da.pdf) (da) (PDF - 42.76 KB) **First published:** 17/10/2025
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_de.pdf) (de) (PDF - 40.68 KB) **First published:** 17/10/2025
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_et.pdf) (et) (PDF - 40.11 KB) **First published:** 17/10/2025
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_el.pdf) (el) (PDF - 57.03 KB) **First published:** 17/10/2025
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 40.83 KB) **First published:** 17/10/2025
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 48.34 KB) **First published:** 17/10/2025
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_it.pdf) (it) (PDF - 37.43 KB) **First published:** 17/10/2025
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 58.23 KB) **First published:** 17/10/2025
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 57.56 KB) **First published:** 17/10/2025
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 58.78 KB) **First published:** 17/10/2025
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 61.17 KB) **First published:** 17/10/2025
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 40.42 KB) **First published:** 17/10/2025
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 59.91 KB) **First published:** 17/10/2025
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 39.29 KB) **First published:** 17/10/2025
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 57.21 KB) **First published:** 17/10/2025
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 57.16 KB) **First published:** 17/10/2025
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 46 KB) **First published:** 17/10/2025
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 44.92 KB) **First published:** 17/10/2025
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 37.26 KB) **First published:** 17/10/2025
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_is.pdf) (is) (PDF - 38.83 KB) **First published:** 17/10/2025
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/tryngolza-epar-all-authorised-presentations_no.pdf) (no) (PDF - 40.46 KB) **First published:** 17/10/2025
+
+Available translations: (24)
 
 ## Product details
 
@@ -594,6 +237,8 @@ Lipid modifying agents
 
 Tryngolza is indicated as an adjunct to diet in adult patients for the treatment of genetically confirmed familial chylomicronemia syndrome (FCS).
 
+Tryngolza is indicated as an adjunct to diet, in combination with other lipid-lowering therapies, for the treatment of adult patients with severe hypertriglyceridaemia (sHTG, fasting triglyceride levels of ≥ 880 mg/dL [≥ 10 mmol/L]).
+
 ## Authorisation details
 
 - **EMA product number**
@@ -602,13 +247,13 @@ Tryngolza is indicated as an adjunct to diet in adult patients for the treatment
     - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
 - **Marketing authorisation holder**
     - Swedish Orphan Biovitrum AB (publ) SE-112 76 Stockholm  
-Sweden
+    Sweden
 - **Opinion adopted**
     - 24/07/2025
 - **Marketing authorisation issued**
     - 17/09/2025
 - **Revision**
-    - 1
+    - 2
 
 ## Assessment history
 
@@ -618,45 +263,63 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Tryngolza : EPAR - Procedural steps taken and scientific information after authorisation
+##### Tryngolza : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (235.11 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/tryngolza-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 160.95 KB)
 
-**First published:** 03/12/2025
+**First published:** 03/12/2025 **Last updated:** 15/12/2026
 
-[View](/en/documents/procedural-steps-after/tryngolza-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Tryngolza (VR-0000336189)
+
+Adopted
+
+**Reference number:**EMADOC-1700519818-3506777
+
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-tryngolza-vr-0000336189_en.pdf) (en) (PDF - 118.24 KB)
+
+**First published:** 16/12/2026
+
+##### Tryngolza-VR-0000336189 : EPAR - Assessment report - Variation
+
+Adopted
+
+**Reference number:**EMADOC-1700519818-3584396
+
+[English Opens in a new window](/en/documents/variation-report/tryngolza-vr-0000336189-epar-assessment-report-variation_en.pdf) (en) (PDF - 8.88 MB)
+
+**First published:** 15/12/2026
 
 ### Initial marketing authorisation documents
 
-Tryngolza - Orphan maintenance assessment report (initial authorisation)
+##### Tryngolza - Orphan maintenance assessment report (initial authorisation)
 
-Adopted Reference Number: EMADOC-1700519818-2329606
+Adopted
 
-English (EN) (279.16 KB - PDF)
+**Reference number:**EMADOC-1700519818-2329606
 
-**First published:** 17/10/2025
-
-[View](/en/documents/orphan-maintenance-report/tryngolza-orphan-maintenance-assessment-report-initial-authorisation_en.pdf)
-
-Tryngolza : EPAR - Public assessment report
-
-Adopted Reference Number: EMA/CHMP/216788/2025
-
-English (EN) (6.17 MB - PDF)
+[English Opens in a new window](/en/documents/orphan-maintenance-report/tryngolza-orphan-maintenance-assessment-report-initial-authorisation_en.pdf) (en) (PDF - 279.16 KB)
 
 **First published:** 17/10/2025
 
-[View](/en/documents/assessment-report/tryngolza-epar-public-assessment-report_en.pdf)
+##### Tryngolza : EPAR - Public assessment report
 
-CHMP summary of positive opinion for Tryngolza
+Adopted
 
-Adopted Reference Number: EMA/CHMP/225521/2025
+**Reference number:**EMA/CHMP/216788/2025
 
-English (EN) (121.14 KB - PDF)
+[English Opens in a new window](/en/documents/assessment-report/tryngolza-epar-public-assessment-report_en.pdf) (en) (PDF - 6.17 MB)
+
+**First published:** 17/10/2025
+
+##### CHMP summary of positive opinion for Tryngolza
+
+Adopted
+
+**Reference number:**EMA/CHMP/225521/2025
+
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-tryngolza_en.pdf) (en) (PDF - 121.14 KB)
 
 **First published:** 25/07/2025
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-tryngolza_en.pdf)
 
 ## News on Tryngolza
 
@@ -676,6 +339,6 @@ Tryngolza was withdrawn from the Community register of orphan medicinal products
 
 **This page was last updated on**
 
-30/10/2026
+16/12/2026
 
 ## Share this page

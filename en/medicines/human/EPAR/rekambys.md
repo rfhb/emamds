@@ -1,32 +1,32 @@
 ---
-document_datetime: 2025-12-29 14:36:14
+document_datetime: 2026-12-15 12:01:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/rekambys.html
 document_name: rekambys.html
 version: success
-processing_time: 0.1125417
-conversion_datetime: 2025-12-30 09:46:04.485054
+processing_time: 0.1513432
+conversion_datetime: 2026-12-17 09:18:18.670873
 docling_version:
-  docling-serve: 1.9.0
-  docling-jobkit: 1.8.0
-  docling: 2.66.0
-  docling-core: 2.57.0
-  docling-ibm-models: 3.10.3
-  docling-parse: 4.7.2
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Rekambys
 
 [RSS](/en/individual-human-medicine.xml/67386)
 
-##### Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
-rilpivirine Medicine Human Authorised
+rilpivirine
 
-On Monday, 12 January 2026, between 07:00 and 10:00 CET (Amsterdam time), this website will be unavailable due to scheduled maintenance.
+MedicineHumanAuthorised
 
 Page contents
 
@@ -54,7 +54,7 @@ Expand section
 
 Collapse section
 
-## How is Rekambys used?
+### How is Rekambys used?
 
 Rekambys is given by injection into a muscle of the hip or buttock. After being injected, the active substance in Rekambys is released slowly over a few weeks into the bloodstream.
 
@@ -68,11 +68,11 @@ Rekambys can only be obtained with a prescription and treatment should be starte
 
 For more information about using Rekambys, including the schedule for the injections, see the package leaflet or contact your doctor or pharmacist.
 
-## How does Rekambys work?
+### How does Rekambys work?
 
 Rekambys is a type of HIV medicine called a non-nucleoside reverse transcriptase inhibitor (NNRTI). It blocks the activity of reverse transcriptase, an enzyme produced by HIV-1 that allows it to make more viruses in the cells it has infected. By blocking this enzyme, Rekambys, taken in combination with cabotegravir, reduces the amount of HIV in the blood and keeps it at a low level. Rekambys does not cure HIV infection or AIDS, but it can hold off damage to the immune system and the development of infections and diseases associated with AIDS.
 
-## What benefits of Rekambys have been shown in studies?
+### What benefits of Rekambys have been shown in studies?
 
 Rekambys, taken together with cabotegravir, was as effective as other HIV medicines in maintaining the HIV-1 level in the blood (viral load) below a defined level (less than 50 HIV-1 RNA copies/ml) in 3 main studies involving adults with HIV-1 infection. The studies involved patients who had not taken HIV medicines before or who had been taking these medicines for at least 6 months.
 
@@ -82,7 +82,7 @@ The third study showed that injections of Rekambys and cabotegravir given monthl
 
 A further study showed that giving Rekambys to adolescents aged 12 years and older and weighing at least 35 kg resulted in blood levels of the active substance similar to those seen in adults. Therefore, the medicine is expected to have similar effects in adolescents.
 
-## What are the risks associated with Rekambys?
+### What are the risks associated with Rekambys?
 
 For the full list of side effects and restrictions with Rekambys, see the package leaflet.
 
@@ -95,11 +95,11 @@ Rekambys must not be used with the following medicines as they may lead to reduc
 - systemic dexamethasone (a steroid anti-inflammatory and immunosuppressant medicine), except when used as a single dose treatment;
 - St John's wort (a herbal antidepressant medicine).
 
-## Why is Rekambys authorised in the EU?
+### Why is Rekambys authorised in the EU?
 
 Injections every month or every 2 months may be more convenient for patients than taking medicines every day. Studies showed that the injections were as effective at keeping the virus level low as other standard medicines. It is important that patients keep to the schedule of injections to avoid the virus becoming resistant to treatment, and further studies will determine whether this is happening while the medicine is on the market. The European Medicines Agency decided that Rekambys's benefits are greater than its risks and it can be authorised for use in the EU.
 
-## What measures are being taken to ensure the safe and effective use of Rekambys?
+### What measures are being taken to ensure the safe and effective use of Rekambys?
 
 The company that markets Rekambys will carry out 2 studies on how the medicine is used and its effectiveness. The outcomes for patients who switch to other treatments after taking Rekambys will also be studied.
 
@@ -107,607 +107,98 @@ Recommendations and precautions to be followed by healthcare professionals and p
 
 As for all medicines, data on the use of Rekambys are continuously monitored. Side effects reported with Rekambys are carefully evaluated and any necessary action taken to protect patients.
 
-## Other information about Rekambys
+### Other information about Rekambys
 
 Rekambys received a marketing authorisation valid throughout the EU on 17 December 2020.
 
-Rekambys : EPAR - Medicine overview
-
-Reference Number: EMA/7564/2025
-
-English (EN) (148.21 KB - PDF)
-
-**First published:** 04/01/2021
-
-**Last updated:** 12/03/2025
-
-[View](/en/documents/overview/rekambys-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-691)
-
-български (BG) (172.58 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-12/03/2025
-
-[View](/bg/documents/overview/rekambys-epar-medicine-overview_bg.pdf)
-
-español (ES) (147.98 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-12/03/2025
-
-[View](/es/documents/overview/rekambys-epar-medicine-overview_es.pdf)
-
-čeština (CS) (170.78 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-12/03/2025
-
-[View](/cs/documents/overview/rekambys-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (146.05 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-12/03/2025
-
-[View](/da/documents/overview/rekambys-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (150.15 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-12/03/2025
-
-[View](/de/documents/overview/rekambys-epar-medicine-overview_de.pdf)
-
-eesti keel (ET) (145.11 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-12/03/2025
-
-[View](/et/documents/overview/rekambys-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (173.59 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-12/03/2025
-
-[View](/el/documents/overview/rekambys-epar-medicine-overview_el.pdf)
-
-français (FR) (148.76 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-12/03/2025
-
-[View](/fr/documents/overview/rekambys-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (170.7 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-12/03/2025
-
-[View](/hr/documents/overview/rekambys-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (146.56 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-12/03/2025
-
-[View](/it/documents/overview/rekambys-epar-medicine-overview_it.pdf)
-
-latviešu valoda (LV) (187.63 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-12/03/2025
-
-[View](/lv/documents/overview/rekambys-epar-medicine-overview_lv.pdf)
-
-lietuvių kalba (LT) (170.09 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-12/03/2025
-
-[View](/lt/documents/overview/rekambys-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (170 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-12/03/2025
-
-[View](/hu/documents/overview/rekambys-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (175.35 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-12/03/2025
-
-[View](/mt/documents/overview/rekambys-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (147.3 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-12/03/2025
-
-[View](/nl/documents/overview/rekambys-epar-medicine-overview_nl.pdf)
-
-polski (PL) (172.3 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-12/03/2025
-
-[View](/pl/documents/overview/rekambys-epar-medicine-overview_pl.pdf)
-
-português (PT) (148.92 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-12/03/2025
-
-[View](/pt/documents/overview/rekambys-epar-medicine-overview_pt.pdf)
-
-română (RO) (168.45 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-12/03/2025
-
-[View](/ro/documents/overview/rekambys-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (169.53 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-12/03/2025
-
-[View](/sk/documents/overview/rekambys-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (167.96 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-12/03/2025
-
-[View](/sl/documents/overview/rekambys-epar-medicine-overview_sl.pdf)
-
-Suomi (FI) (146.14 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-12/03/2025
-
-[View](/fi/documents/overview/rekambys-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (146.85 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-12/03/2025
-
-[View](/sv/documents/overview/rekambys-epar-medicine-overview_sv.pdf)
-
-Rekambys : EPAR - Risk management plan
-
-English (EN) (379.81 KB - PDF)
-
-**First published:** 04/01/2021
-
-**Last updated:** 04/11/2025
-
-[View](/en/documents/rmp/rekambys-epar-risk-management-plan_en.pdf)
+##### Rekambys : EPAR - Medicine overview
+
+**Reference number:**EMA/7564/2025
+
+[English Opens in a new window](/en/documents/overview/rekambys-epar-medicine-overview_en.pdf) (en) (PDF - 148.21 KB)
+
+**First published:** 04/01/2021 **Last updated:** 12/03/2025
+
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/rekambys-epar-medicine-overview_bg.pdf) (bg) (PDF - 172.58 KB) **First published:** 04/01/2021 **Last updated:** 12/03/2025
+- [español Opens in a new window](/es/documents/overview/rekambys-epar-medicine-overview_es.pdf) (es) (PDF - 147.98 KB) **First published:** 04/01/2021 **Last updated:** 12/03/2025
+- [čeština Opens in a new window](/cs/documents/overview/rekambys-epar-medicine-overview_cs.pdf) (cs) (PDF - 170.78 KB) **First published:** 04/01/2021 **Last updated:** 12/03/2025
+- [dansk Opens in a new window](/da/documents/overview/rekambys-epar-medicine-overview_da.pdf) (da) (PDF - 146.05 KB) **First published:** 04/01/2021 **Last updated:** 12/03/2025
+- [Deutsch Opens in a new window](/de/documents/overview/rekambys-epar-medicine-overview_de.pdf) (de) (PDF - 150.15 KB) **First published:** 04/01/2021 **Last updated:** 12/03/2025
+- [eesti Opens in a new window](/et/documents/overview/rekambys-epar-medicine-overview_et.pdf) (et) (PDF - 145.11 KB) **First published:** 04/01/2021 **Last updated:** 12/03/2025
+- [ελληνικά Opens in a new window](/el/documents/overview/rekambys-epar-medicine-overview_el.pdf) (el) (PDF - 173.59 KB) **First published:** 04/01/2021 **Last updated:** 12/03/2025
+- [français Opens in a new window](/fr/documents/overview/rekambys-epar-medicine-overview_fr.pdf) (fr) (PDF - 148.76 KB) **First published:** 04/01/2021 **Last updated:** 12/03/2025
+- [hrvatski Opens in a new window](/hr/documents/overview/rekambys-epar-medicine-overview_hr.pdf) (hr) (PDF - 170.7 KB) **First published:** 04/01/2021 **Last updated:** 12/03/2025
+- [italiano Opens in a new window](/it/documents/overview/rekambys-epar-medicine-overview_it.pdf) (it) (PDF - 146.56 KB) **First published:** 04/01/2021 **Last updated:** 12/03/2025
+- [latviešu Opens in a new window](/lv/documents/overview/rekambys-epar-medicine-overview_lv.pdf) (lv) (PDF - 187.63 KB) **First published:** 04/01/2021 **Last updated:** 12/03/2025
+- [lietuvių Opens in a new window](/lt/documents/overview/rekambys-epar-medicine-overview_lt.pdf) (lt) (PDF - 170.09 KB) **First published:** 04/01/2021 **Last updated:** 12/03/2025
+- [magyar Opens in a new window](/hu/documents/overview/rekambys-epar-medicine-overview_hu.pdf) (hu) (PDF - 170 KB) **First published:** 04/01/2021 **Last updated:** 12/03/2025
+- [Malti Opens in a new window](/mt/documents/overview/rekambys-epar-medicine-overview_mt.pdf) (mt) (PDF - 175.35 KB) **First published:** 04/01/2021 **Last updated:** 12/03/2025
+- [Nederlands Opens in a new window](/nl/documents/overview/rekambys-epar-medicine-overview_nl.pdf) (nl) (PDF - 147.3 KB) **First published:** 04/01/2021 **Last updated:** 12/03/2025
+- [polski Opens in a new window](/pl/documents/overview/rekambys-epar-medicine-overview_pl.pdf) (pl) (PDF - 172.3 KB) **First published:** 04/01/2021 **Last updated:** 12/03/2025
+- [português Opens in a new window](/pt/documents/overview/rekambys-epar-medicine-overview_pt.pdf) (pt) (PDF - 148.92 KB) **First published:** 04/01/2021 **Last updated:** 12/03/2025
+- [română Opens in a new window](/ro/documents/overview/rekambys-epar-medicine-overview_ro.pdf) (ro) (PDF - 168.45 KB) **First published:** 04/01/2021 **Last updated:** 12/03/2025
+- [slovenčina Opens in a new window](/sk/documents/overview/rekambys-epar-medicine-overview_sk.pdf) (sk) (PDF - 169.53 KB) **First published:** 04/01/2021 **Last updated:** 12/03/2025
+- [slovenščina Opens in a new window](/sl/documents/overview/rekambys-epar-medicine-overview_sl.pdf) (sl) (PDF - 167.96 KB) **First published:** 04/01/2021 **Last updated:** 12/03/2025
+- [suomi Opens in a new window](/fi/documents/overview/rekambys-epar-medicine-overview_fi.pdf) (fi) (PDF - 146.14 KB) **First published:** 04/01/2021 **Last updated:** 12/03/2025
+- [svenska Opens in a new window](/sv/documents/overview/rekambys-epar-medicine-overview_sv.pdf) (sv) (PDF - 146.85 KB) **First published:** 04/01/2021 **Last updated:** 12/03/2025
+
+Available translations: (22)
+
+##### Rekambys : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/rekambys-epar-risk-management-plan_en.pdf) (en) (PDF - 379.81 KB)
+
+**First published:** 04/01/2021 **Last updated:** 04/11/2025
 
 ## Product information
 
-Rekambys : EPAR - Product information
-
-English (EN) (2.06 MB - PDF)
-
-**First published:** 04/01/2021
-
-**Last updated:** 10/09/2025
-
-[View](/en/documents/product-information/rekambys-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-148)
-
-български (BG) (2.39 MB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-10/09/2025
-
-[View](/bg/documents/product-information/rekambys-epar-product-information_bg.pdf)
-
-español (ES) (2.04 MB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-10/09/2025
-
-[View](/es/documents/product-information/rekambys-epar-product-information_es.pdf)
-
-čeština (CS) (2.1 MB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-10/09/2025
-
-[View](/cs/documents/product-information/rekambys-epar-product-information_cs.pdf)
-
-dansk (DA) (2.02 MB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-10/09/2025
-
-[View](/da/documents/product-information/rekambys-epar-product-information_da.pdf)
-
-Deutsch (DE) (2.09 MB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-10/09/2025
-
-[View](/de/documents/product-information/rekambys-epar-product-information_de.pdf)
-
-eesti keel (ET) (2.07 MB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-10/09/2025
-
-[View](/et/documents/product-information/rekambys-epar-product-information_et.pdf)
-
-ελληνικά (EL) (2.19 MB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-10/09/2025
-
-[View](/el/documents/product-information/rekambys-epar-product-information_el.pdf)
-
-français (FR) (1.98 MB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-10/09/2025
-
-[View](/fr/documents/product-information/rekambys-epar-product-information_fr.pdf)
-
-hrvatski (HR) (2.12 MB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-10/09/2025
-
-[View](/hr/documents/product-information/rekambys-epar-product-information_hr.pdf)
-
-íslenska (IS) (2.26 MB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-10/09/2025
-
-[View](/is/documents/product-information/rekambys-epar-product-information_is.pdf)
-
-italiano (IT) (2.04 MB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-10/09/2025
-
-[View](/it/documents/product-information/rekambys-epar-product-information_it.pdf)
-
-latviešu valoda (LV) (2.06 MB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-10/09/2025
-
-[View](/lv/documents/product-information/rekambys-epar-product-information_lv.pdf)
-
-lietuvių kalba (LT) (2.1 MB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-10/09/2025
-
-[View](/lt/documents/product-information/rekambys-epar-product-information_lt.pdf)
-
-magyar (HU) (1.84 MB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-10/09/2025
-
-[View](/hu/documents/product-information/rekambys-epar-product-information_hu.pdf)
-
-Malti (MT) (2.26 MB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-10/09/2025
-
-[View](/mt/documents/product-information/rekambys-epar-product-information_mt.pdf)
-
-Nederlands (NL) (2.22 MB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-10/09/2025
-
-[View](/nl/documents/product-information/rekambys-epar-product-information_nl.pdf)
-
-norsk (NO) (2.16 MB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-10/09/2025
-
-[View](/no/documents/product-information/rekambys-epar-product-information_no.pdf)
-
-polski (PL) (2.12 MB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-10/09/2025
-
-[View](/pl/documents/product-information/rekambys-epar-product-information_pl.pdf)
-
-português (PT) (1.9 MB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-10/09/2025
-
-[View](/pt/documents/product-information/rekambys-epar-product-information_pt.pdf)
-
-română (RO) (1.97 MB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-10/09/2025
-
-[View](/ro/documents/product-information/rekambys-epar-product-information_ro.pdf)
-
-slovenčina (SK) (1.95 MB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-10/09/2025
-
-[View](/sk/documents/product-information/rekambys-epar-product-information_sk.pdf)
-
-slovenščina (SL) (2.19 MB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-10/09/2025
-
-[View](/sl/documents/product-information/rekambys-epar-product-information_sl.pdf)
-
-Suomi (FI) (2.11 MB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-10/09/2025
-
-[View](/fi/documents/product-information/rekambys-epar-product-information_fi.pdf)
-
-svenska (SV) (2.01 MB - PDF)
-
-**First published:**
-
-04/01/2021
-
-**Last updated:**
-
-10/09/2025
-
-[View](/sv/documents/product-information/rekambys-epar-product-information_sv.pdf)
-
-**Latest procedure affecting product information:** R/0000257069 14/08/2025
+##### Rekambys : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/rekambys-epar-product-information_en.pdf) (en) (PDF - 2.06 MB)
+
+**First published:** 04/01/2021 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/rekambys-epar-product-information_bg.pdf) (bg) (PDF - 2.39 MB) **First published:** 04/01/2021 **Last updated:** 15/12/2026
+- [español Opens in a new window](/es/documents/product-information/rekambys-epar-product-information_es.pdf) (es) (PDF - 2.04 MB) **First published:** 04/01/2021 **Last updated:** 15/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/rekambys-epar-product-information_cs.pdf) (cs) (PDF - 2.1 MB) **First published:** 04/01/2021 **Last updated:** 15/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/rekambys-epar-product-information_da.pdf) (da) (PDF - 2.02 MB) **First published:** 04/01/2021 **Last updated:** 15/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/rekambys-epar-product-information_de.pdf) (de) (PDF - 2.09 MB) **First published:** 04/01/2021 **Last updated:** 15/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/rekambys-epar-product-information_et.pdf) (et) (PDF - 2.07 MB) **First published:** 04/01/2021 **Last updated:** 15/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/rekambys-epar-product-information_el.pdf) (el) (PDF - 2.2 MB) **First published:** 04/01/2021 **Last updated:** 15/12/2026
+- [français Opens in a new window](/fr/documents/product-information/rekambys-epar-product-information_fr.pdf) (fr) (PDF - 1.98 MB) **First published:** 04/01/2021 **Last updated:** 15/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/rekambys-epar-product-information_hr.pdf) (hr) (PDF - 2.12 MB) **First published:** 04/01/2021 **Last updated:** 15/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/rekambys-epar-product-information_it.pdf) (it) (PDF - 2.03 MB) **First published:** 04/01/2021 **Last updated:** 15/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/rekambys-epar-product-information_lv.pdf) (lv) (PDF - 2.07 MB) **First published:** 04/01/2021 **Last updated:** 15/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/rekambys-epar-product-information_lt.pdf) (lt) (PDF - 2.05 MB) **First published:** 04/01/2021 **Last updated:** 15/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/rekambys-epar-product-information_hu.pdf) (hu) (PDF - 1.83 MB) **First published:** 04/01/2021 **Last updated:** 15/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/rekambys-epar-product-information_mt.pdf) (mt) (PDF - 2.27 MB) **First published:** 04/01/2021 **Last updated:** 15/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/rekambys-epar-product-information_nl.pdf) (nl) (PDF - 2.23 MB) **First published:** 04/01/2021 **Last updated:** 15/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/rekambys-epar-product-information_pl.pdf) (pl) (PDF - 2.11 MB) **First published:** 04/01/2021 **Last updated:** 15/12/2026
+- [português Opens in a new window](/pt/documents/product-information/rekambys-epar-product-information_pt.pdf) (pt) (PDF - 1.91 MB) **First published:** 04/01/2021 **Last updated:** 15/12/2026
+- [română Opens in a new window](/ro/documents/product-information/rekambys-epar-product-information_ro.pdf) (ro) (PDF - 2.26 MB) **First published:** 04/01/2021 **Last updated:** 15/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/rekambys-epar-product-information_sk.pdf) (sk) (PDF - 1.96 MB) **First published:** 04/01/2021 **Last updated:** 15/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/rekambys-epar-product-information_sl.pdf) (sl) (PDF - 2.2 MB) **First published:** 04/01/2021 **Last updated:** 15/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/rekambys-epar-product-information_fi.pdf) (fi) (PDF - 2.11 MB) **First published:** 04/01/2021 **Last updated:** 15/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/rekambys-epar-product-information_sv.pdf) (sv) (PDF - 2.01 MB) **First published:** 04/01/2021 **Last updated:** 15/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/rekambys-epar-product-information_is.pdf) (is) (PDF - 2.27 MB) **First published:** 04/01/2021 **Last updated:** 15/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/rekambys-epar-product-information_no.pdf) (no) (PDF - 2.17 MB) **First published:** 04/01/2021 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**PSUR/0000351164
+
+09/12/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** . Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -717,211 +208,53 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Rekambys : EPAR - All authorised presentations
+##### Rekambys : EPAR - All authorised presentations
 
-English (EN) (30.24 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_en.pdf) (en) (PDF - 30.24 KB)
 
 **First published:** 04/01/2021
 
-[View](/en/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-140)
-
-български (BG) (32.35 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-[View](/bg/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (29.42 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-[View](/es/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (30.81 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-[View](/cs/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (31.47 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-[View](/da/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (38.3 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-[View](/de/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_de.pdf)
-
-eesti keel (ET) (28.94 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-[View](/et/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (29.76 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-[View](/el/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (29.6 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-[View](/fr/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (36.32 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-[View](/hr/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_hr.pdf)
-
-íslenska (IS) (30.23 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-[View](/is/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_is.pdf)
-
-italiano (IT) (28.95 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-[View](/it/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_it.pdf)
-
-latviešu valoda (LV) (30.2 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-[View](/lv/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių kalba (LT) (30.32 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-[View](/lt/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (30.08 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-[View](/hu/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (37.56 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-[View](/mt/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (29.48 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-[View](/nl/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_nl.pdf)
-
-norsk (NO) (30.87 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-[View](/no/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_no.pdf)
-
-polski (PL) (31.78 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-[View](/pl/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (30.33 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-[View](/pt/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (29.28 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-[View](/ro/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (31.39 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-[View](/sk/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (29.73 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-[View](/sl/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_sl.pdf)
-
-Suomi (FI) (28.76 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-[View](/fi/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (29.16 KB - PDF)
-
-**First published:**
-
-04/01/2021
-
-[View](/sv/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_sv.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 32.35 KB) **First published:** 04/01/2021
+- [español Opens in a new window](/es/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_es.pdf) (es) (PDF - 29.42 KB) **First published:** 04/01/2021
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 30.81 KB) **First published:** 04/01/2021
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_da.pdf) (da) (PDF - 31.47 KB) **First published:** 04/01/2021
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_de.pdf) (de) (PDF - 38.3 KB) **First published:** 04/01/2021
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_et.pdf) (et) (PDF - 28.94 KB) **First published:** 04/01/2021
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_el.pdf) (el) (PDF - 29.76 KB) **First published:** 04/01/2021
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 29.6 KB) **First published:** 04/01/2021
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 36.32 KB) **First published:** 04/01/2021
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_it.pdf) (it) (PDF - 28.95 KB) **First published:** 04/01/2021
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 30.2 KB) **First published:** 04/01/2021
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 30.32 KB) **First published:** 04/01/2021
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 30.08 KB) **First published:** 04/01/2021
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 37.56 KB) **First published:** 04/01/2021
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 29.48 KB) **First published:** 04/01/2021
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 31.78 KB) **First published:** 04/01/2021
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 30.33 KB) **First published:** 04/01/2021
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 29.28 KB) **First published:** 04/01/2021
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 31.39 KB) **First published:** 04/01/2021
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 29.73 KB) **First published:** 04/01/2021
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 28.76 KB) **First published:** 04/01/2021
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 29.16 KB) **First published:** 04/01/2021
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_is.pdf) (is) (PDF - 30.23 KB) **First published:** 04/01/2021
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/rekambys-epar-all-authorised-presentations_no.pdf) (no) (PDF - 30.87 KB) **First published:** 04/01/2021
+
+Available translations: (24)
 
 ## Product details
 
-Name of medicine Rekambys Active substance rilpivirine International non-proprietary name (INN) or common name rilpivirine Therapeutic area (MeSH) HIV Infections Anatomical therapeutic chemical (ATC) code J05AG05
+- **Name of medicine**
+    - Rekambys
+- **Active substance**
+    - rilpivirine
+- **International non-proprietary name (INN) or common name**
+    - rilpivirine
+- **Therapeutic area (MeSH)**
+    - HIV Infections
+- **Anatomical therapeutic chemical (ATC) code**
+    - J05AG05
 
 ### Pharmacotherapeutic group
 
@@ -929,23 +262,24 @@ Antivirals for systemic use
 
 ### Therapeutic indication
 
-REKAMBYS is indicated, in combination with cabotegravir injection, for the treatment of human immunodeficiency virus type 1 (HIV 1) infection in adults and adolescents (at least 12 years of age and weighing at least 35 kg) who are virologically suppressed (HIV-1 RNA &lt; 50 copies/mL) on a stable antiretroviral regimen without present or past evidence of viral resistance to, and no prior virological failure with, agents of the non-nucleoside reverse transcriptase inhibitor (NNRTI) and integrase inhibitor (INI) class.
+Rekambys is indicated, in combination with cabotegravir injection, for the treatment of human immunodeficiency virus type 1 (HIV 1) infection in adults and adolescents (at least 12 years of age and weighing at least 35 kg) who are virologically suppressed (HIV-1 RNA &lt; 50 copies/mL) on a stable antiretroviral regimen without present or past evidence of viral resistance to, and no prior virological failure with, agents of the non-nucleoside reverse transcriptase inhibitor (NNRTI) and integrase inhibitor (INI) class.
 
 ## Authorisation details
 
-EMA product number EMEA/H/C/005060
-
-Additional monitoring
-
-This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821) .
-
-Marketing authorisation holder
-
-Janssen-Cilag International NV
-
-Turnhoutseweg 30
-
-Opinion adopted 15/10/2020 Marketing authorisation issued 17/12/2020 Revision 13
+- **EMA product number**
+    - EMEA/H/C/005060
+- **Additional monitoring**
+    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
+- **Marketing authorisation holder**
+    - Janssen-Cilag International NV Turnhoutseweg 30  
+    B-2340 Beerse  
+    Belgium
+- **Opinion adopted**
+    - 15/10/2020
+- **Marketing authorisation issued**
+    - 17/12/2020
+- **Revision**
+    - 14
 
 ## Assessment history
 
@@ -953,96 +287,87 @@ Expand section
 
 Collapse section
 
-## Changes since initial authorisation of medicine
+### Changes since initial authorisation of medicine
 
-Rekambys : EPAR - Procedural steps taken and scientific information after authorisation
+##### Rekambys : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (148.9 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/rekambys-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 164.16 KB)
 
-**First published:** 10/09/2025
+**First published:** 10/09/2025 **Last updated:** 15/12/2026
 
-**Last updated:** 04/11/2025
+##### Rekambys : EPAR - Procedural steps taken and scientific information after the authorisation (archive)
 
-[View](/en/documents/procedural-steps-after/rekambys-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+[English Opens in a new window](/en/documents/procedural-steps-after/rekambys-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 219.84 KB)
 
-Rekambys : EPAR - Procedural steps taken and scientific information after the authorisation (archive)
+**First published:** 28/07/2021 **Last updated:** 10/09/2025
 
-English (EN) (219.84 KB - PDF)
-
-**First published:** 28/07/2021
-
-**Last updated:** 10/09/2025
-
-[View](/en/documents/procedural-steps-after/rekambys-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
-
-Rekambys-H-C-005060-II-0022 : EPAR - Assessment report - Variation
+##### Rekambys-H-C-005060-II-0022 : EPAR - Assessment report - Variation
 
 Adopted
 
-Reference Number: EMA/5038/2025
+**Reference number:**EMA/5038/2025
 
-English (EN) (3.13 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/rekambys-h-c-005060-ii-0022-epar-assessment-report-variation_en.pdf) (en) (PDF - 3.13 MB)
 
 **First published:** 22/01/2025
 
-[View](/en/documents/variation-report/rekambys-h-c-005060-ii-0022-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Rekambys (II-22)
 
-CHMP post-authorisation summary of positive opinion for Rekambys  (II-22)
+**Reference number:**EMA/CHMP/559420/2024
 
-Reference Number: EMA/CHMP/559420/2024
-
-English (EN) (133.33 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-rekambys-ii-22_en.pdf) (en) (PDF - 133.33 KB)
 
 **First published:** 13/12/2024
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-rekambys-ii-22_en.pdf)
+### Initial marketing authorisation documents
 
-## Initial marketing authorisation documents
-
-Rekambys : EPAR - Public assessment report
+##### Rekambys : EPAR - Public assessment report
 
 Adopted
 
-Reference Number: EMA/CHMP/455298/2020
+**Reference number:**EMA/CHMP/455298/2020
 
-English (EN) (3.06 MB - PDF)
+[English Opens in a new window](/en/documents/assessment-report/rekambys-epar-public-assessment-report_en.pdf) (en) (PDF - 3.06 MB)
 
 **First published:** 04/01/2021
 
-[View](/en/documents/assessment-report/rekambys-epar-public-assessment-report_en.pdf)
-
-CHMP summary of positive opinion for Rekambys
+##### CHMP summary of positive opinion for Rekambys
 
 Adopted
 
-Reference Number: EMA/CHMP/455296/2020
+**Reference number:**EMA/CHMP/455296/2020
 
-English (EN) (175.74 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-rekambys_en.pdf) (en) (PDF - 175.74 KB)
 
 **First published:** 16/10/2020
 
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-rekambys_en.pdf)
+## News on Rekambys
 
-#### News on Rekambys
+[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 9-12 December 2024](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-december-2024)
 
-[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 9-12 December 2024](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-december-2024) 13/12/2024
+13/12/2024
 
-[First long-acting injectable antiretroviral therapy for HIV recommended for approval](/en/news/first-long-acting-injectable-antiretroviral-therapy-hiv-recommended-approval) 16/10/2020
+[First long-acting injectable antiretroviral therapy for HIV recommended for approval](/en/news/first-long-acting-injectable-antiretroviral-therapy-hiv-recommended-approval)
 
-[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 12-15 October 2020](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-12-15-october-2020) 16/10/2020
+16/10/2020
 
-#### More information on Rekambys
+[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 12-15 October 2020](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-12-15-october-2020)
+
+16/10/2020
+
+## More information on Rekambys
 
 - [EMEA-000317-PIP02-18-M01 - paediatric investigation plan](/en/medicines/human/paediatric-investigation-plans/emea-000317-pip02-18-m01)
-- [Drug Utilization, Adherence, Effectiveness and Resistance: A Prospective Observational Cohort Study in People living with HIV (PLWH) initiating ARV regimen CAB+RPV LA in Collaboration with EuroSIDA (215161) - post-authorisation study](https://catalogues.ema.europa.eu/study/46179)
-- [Drug Utilization, Adherence, Effectiveness and Resistance: A Prospective Observational Cohort Study in People living with HIV (PLWH) initiating ARV regimen CAB+RPV LA in Collaboration with EuroSIDA (215161) - post-authorisation study](https://catalogues.ema.europa.eu/study/46179)
-- [Drug Utilization, Adherence, Effectiveness and Resistance: A Prospective Observational Cohort Study in People living with HIV (PLWH) initiating ARV regimen CAB+RPV LA in Collaboration with EuroSIDA (215161) - post-authorisation study](https://catalogues.ema.europa.eu/study/46179)
 - [C2C: COMBINE-2 for Cabotegravir+Rilpivirine LA Regimen - A Prospective Cohort Study to Monitor Effectiveness, Adherence and Resistance (215160) - post-authorisation study](https://catalogues.ema.europa.eu/study/49488)
 - [C2C: COMBINE-2 for Cabotegravir+Rilpivirine LA Regimen - A Prospective Cohort Study to Monitor Effectiveness, Adherence and Resistance (215160) - post-authorisation study](https://catalogues.ema.europa.eu/study/49488)
 - [C2C: COMBINE-2 for Cabotegravir+Rilpivirine LA Regimen - A Prospective Cohort Study to Monitor Effectiveness, Adherence and Resistance (215160) - post-authorisation study](https://catalogues.ema.europa.eu/study/49488)
+- [CABFIDENCE CAB+RPV LA Study: Global Real-World Evidence Cohort Study to evaluate Utilization, Clinical and Patient-Reported Outcomes among CAB+RPV LA users (224047) - post-authorisation study](https://catalogues.ema.europa.eu/study/1000000616)
+- [Drug Utilization, Adherence, Effectiveness and Resistance: A Prospective Observational Cohort Study in People living with HIV (PLWH) initiating ARV regimen CAB+RPV LA in Collaboration with EuroSIDA (215161) - post-authorisation study](https://catalogues.ema.europa.eu/study/46179)
+- [Drug Utilization, Adherence, Effectiveness and Resistance: A Prospective Observational Cohort Study in People living with HIV (PLWH) initiating ARV regimen CAB+RPV LA in Collaboration with EuroSIDA (215161) - post-authorisation study](https://catalogues.ema.europa.eu/study/46179)
+- [Drug Utilization, Adherence, Effectiveness and Resistance: A Prospective Observational Cohort Study in People living with HIV (PLWH) initiating ARV regimen CAB+RPV LA in Collaboration with EuroSIDA (215161) - post-authorisation study](https://catalogues.ema.europa.eu/study/46179)
 
-**This page was last updated on** 04/11/2025
+**This page was last updated on**
+
+15/12/2026
 
 ## Share this page
-
-[Back to top](#main-content)

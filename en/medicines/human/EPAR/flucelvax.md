@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-07-17 15:00:00
+document_datetime: 2026-12-15 16:48:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/flucelvax.html
 document_name: flucelvax.html
 version: success
-processing_time: 0.1567551
-conversion_datetime: 2026-07-19 12:04:01.968687
+processing_time: 0.4050461
+conversion_datetime: 2026-12-17 09:12:37.854279
 docling_version:
-  docling-serve: 1.26.0
-  docling-jobkit: 2.1.0
-  docling: 2.113.0
-  docling-core: 2.87.1
-  docling-ibm-models: 3.13.3
-  docling-parse: 7.8.0
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.5.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Flucelvax
 
 [RSS](/en/individual-human-medicine.xml/250701)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 influenza vaccine (surface antigen, inactivated, prepared in cell cultures)
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -80,7 +80,7 @@ A main study showed that Optaflu was more effective than placebo (a dummy treatm
 
 Two main studies involving around 5,000 people aged 4 years and older compared Flucelvax Tetra with two other vaccines that each protect against three virus strains. The immune response triggered by the vaccines was evaluated by measuring the average antibody levels and the percentage of people whose antibody levels increased significantly, three weeks after vaccination. Results showed that Flucelvax Tetra produced an immune response similar to that of the two other vaccines, leading to comparable levels of protective antibodies in people aged 9 and older.
 
-In another study involving over 4,500 children aged from 2 to less than 18 years of age, Flucelvax Tetra was found to be effective in preventing flu. The study compared Flucelvax Tetra to a non - influenza vaccine. Flucelvax Tetra reduced the cases of flu: 7.8% of children vaccinated with Flucelvax Tetra got flu compared with 16.2% of those given the non-influenza vaccine.
+In another study involving over 4,500 children aged from 2 to less than 18 years of age, Flucelvax Tetra was found to be effective in preventing flu. The study compared Flucelvax Tetra to a non-influenza vaccine. Flucelvax Tetra reduced the cases of flu: 7.8% of children vaccinated with Flucelvax Tetra got flu compared with 16.2% of those given the non-influenza vaccine.
 
 A study involving around 5,700 children aged from 6 months to less than 4 years of age compared Flucelvax Tetra (1 or 2 doses, depending on whether they had received a past flu vaccination) with a non-influenza vaccine. Flucelvax Tetra was found to reduce the risk of getting flu: around 3.6% (104 out of 2856) of children vaccinated with Flucelvax Tetra got flu from any type of flu virus compared with 6.1% (173 out of 2835) of those given the non-influenza vaccine. Around 1.5% (44 out of 2856) of children vaccinated with Flucelvax Tetra got flu caused from virus strains specifically targeted by the vaccine, compared with around 2.9% (82 out of 2835) of children vaccinated with the non-influenza vaccine.
 
@@ -112,324 +112,94 @@ As for all medicines, data on the use of Flucelvax are continuously monitored. S
 
 Flucelvax received a marketing authorisation valid throughout the EU on 15 November 2024.
 
-Flucelvax : EPAR - Medicine overview
+##### Flucelvax : EPAR - Medicine overview
 
-Reference Number: EMA/152765/2025
+**Reference number:**EMA/152765/2025
 
-English (EN) (139.63 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 16/05/2025
-
-[View](/en/documents/overview/flucelvax-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-408)
-
-български (BG) (151.91 KB - PDF)
+[English Opens in a new window](/en/documents/overview/flucelvax-epar-medicine-overview_en.pdf) (en) (PDF - 139.63 KB)
 
 **First published:** 28/11/2024 **Last updated:** 16/05/2025
 
-[View](/bg/documents/overview/flucelvax-epar-medicine-overview_bg.pdf)
-
-español (ES) (127.56 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 16/05/2025
-
-[View](/es/documents/overview/flucelvax-epar-medicine-overview_es.pdf)
-
-čeština (CS) (159.67 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 16/05/2025
-
-[View](/cs/documents/overview/flucelvax-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (127.8 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 16/05/2025
-
-[View](/da/documents/overview/flucelvax-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (132.86 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 16/05/2025
-
-[View](/de/documents/overview/flucelvax-epar-medicine-overview_de.pdf)
-
-eesti (ET) (124.35 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 16/05/2025
-
-[View](/et/documents/overview/flucelvax-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (153.87 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 16/05/2025
-
-[View](/el/documents/overview/flucelvax-epar-medicine-overview_el.pdf)
-
-français (FR) (128.64 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 16/05/2025
-
-[View](/fr/documents/overview/flucelvax-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (161.06 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 16/05/2025
-
-[View](/hr/documents/overview/flucelvax-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (126.73 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 16/05/2025
-
-[View](/it/documents/overview/flucelvax-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (164.9 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 16/05/2025
-
-[View](/lv/documents/overview/flucelvax-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (158.94 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 16/05/2025
-
-[View](/lt/documents/overview/flucelvax-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (161.51 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 16/05/2025
-
-[View](/hu/documents/overview/flucelvax-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (161.63 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 16/05/2025
-
-[View](/mt/documents/overview/flucelvax-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (130.01 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 16/05/2025
-
-[View](/nl/documents/overview/flucelvax-epar-medicine-overview_nl.pdf)
-
-polski (PL) (157.48 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 16/05/2025
-
-[View](/pl/documents/overview/flucelvax-epar-medicine-overview_pl.pdf)
-
-português (PT) (128.77 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 16/05/2025
-
-[View](/pt/documents/overview/flucelvax-epar-medicine-overview_pt.pdf)
-
-română (RO) (157.6 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 16/05/2025
-
-[View](/ro/documents/overview/flucelvax-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (151.81 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 16/05/2025
-
-[View](/sk/documents/overview/flucelvax-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (158.4 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 16/05/2025
-
-[View](/sl/documents/overview/flucelvax-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (125.59 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 16/05/2025
-
-[View](/fi/documents/overview/flucelvax-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (127.5 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 16/05/2025
-
-[View](/sv/documents/overview/flucelvax-epar-medicine-overview_sv.pdf)
-
-Flucelvax : EPAR - Risk management plan
-
-English (EN) (9.39 MB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/flucelvax-epar-medicine-overview_bg.pdf) (bg) (PDF - 151.91 KB) **First published:** 28/11/2024 **Last updated:** 16/05/2025
+- [español Opens in a new window](/es/documents/overview/flucelvax-epar-medicine-overview_es.pdf) (es) (PDF - 127.56 KB) **First published:** 28/11/2024 **Last updated:** 16/05/2025
+- [čeština Opens in a new window](/cs/documents/overview/flucelvax-epar-medicine-overview_cs.pdf) (cs) (PDF - 159.67 KB) **First published:** 28/11/2024 **Last updated:** 16/05/2025
+- [dansk Opens in a new window](/da/documents/overview/flucelvax-epar-medicine-overview_da.pdf) (da) (PDF - 127.8 KB) **First published:** 28/11/2024 **Last updated:** 16/05/2025
+- [Deutsch Opens in a new window](/de/documents/overview/flucelvax-epar-medicine-overview_de.pdf) (de) (PDF - 132.86 KB) **First published:** 28/11/2024 **Last updated:** 16/05/2025
+- [eesti Opens in a new window](/et/documents/overview/flucelvax-epar-medicine-overview_et.pdf) (et) (PDF - 124.35 KB) **First published:** 28/11/2024 **Last updated:** 16/05/2025
+- [ελληνικά Opens in a new window](/el/documents/overview/flucelvax-epar-medicine-overview_el.pdf) (el) (PDF - 153.87 KB) **First published:** 28/11/2024 **Last updated:** 16/05/2025
+- [français Opens in a new window](/fr/documents/overview/flucelvax-epar-medicine-overview_fr.pdf) (fr) (PDF - 128.64 KB) **First published:** 28/11/2024 **Last updated:** 16/05/2025
+- [hrvatski Opens in a new window](/hr/documents/overview/flucelvax-epar-medicine-overview_hr.pdf) (hr) (PDF - 161.06 KB) **First published:** 28/11/2024 **Last updated:** 16/05/2025
+- [italiano Opens in a new window](/it/documents/overview/flucelvax-epar-medicine-overview_it.pdf) (it) (PDF - 126.73 KB) **First published:** 28/11/2024 **Last updated:** 16/05/2025
+- [latviešu Opens in a new window](/lv/documents/overview/flucelvax-epar-medicine-overview_lv.pdf) (lv) (PDF - 164.9 KB) **First published:** 28/11/2024 **Last updated:** 16/05/2025
+- [lietuvių Opens in a new window](/lt/documents/overview/flucelvax-epar-medicine-overview_lt.pdf) (lt) (PDF - 158.94 KB) **First published:** 28/11/2024 **Last updated:** 16/05/2025
+- [magyar Opens in a new window](/hu/documents/overview/flucelvax-epar-medicine-overview_hu.pdf) (hu) (PDF - 161.51 KB) **First published:** 28/11/2024 **Last updated:** 16/05/2025
+- [Malti Opens in a new window](/mt/documents/overview/flucelvax-epar-medicine-overview_mt.pdf) (mt) (PDF - 161.63 KB) **First published:** 28/11/2024 **Last updated:** 16/05/2025
+- [Nederlands Opens in a new window](/nl/documents/overview/flucelvax-epar-medicine-overview_nl.pdf) (nl) (PDF - 130.01 KB) **First published:** 28/11/2024 **Last updated:** 16/05/2025
+- [polski Opens in a new window](/pl/documents/overview/flucelvax-epar-medicine-overview_pl.pdf) (pl) (PDF - 157.48 KB) **First published:** 28/11/2024 **Last updated:** 16/05/2025
+- [português Opens in a new window](/pt/documents/overview/flucelvax-epar-medicine-overview_pt.pdf) (pt) (PDF - 128.77 KB) **First published:** 28/11/2024 **Last updated:** 16/05/2025
+- [română Opens in a new window](/ro/documents/overview/flucelvax-epar-medicine-overview_ro.pdf) (ro) (PDF - 157.6 KB) **First published:** 28/11/2024 **Last updated:** 16/05/2025
+- [slovenčina Opens in a new window](/sk/documents/overview/flucelvax-epar-medicine-overview_sk.pdf) (sk) (PDF - 151.81 KB) **First published:** 28/11/2024 **Last updated:** 16/05/2025
+- [slovenščina Opens in a new window](/sl/documents/overview/flucelvax-epar-medicine-overview_sl.pdf) (sl) (PDF - 158.4 KB) **First published:** 28/11/2024 **Last updated:** 16/05/2025
+- [suomi Opens in a new window](/fi/documents/overview/flucelvax-epar-medicine-overview_fi.pdf) (fi) (PDF - 125.59 KB) **First published:** 28/11/2024 **Last updated:** 16/05/2025
+- [svenska Opens in a new window](/sv/documents/overview/flucelvax-epar-medicine-overview_sv.pdf) (sv) (PDF - 127.5 KB) **First published:** 28/11/2024 **Last updated:** 16/05/2025
+
+Available translations: (22)
+
+##### Flucelvax : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/flucelvax-epar-risk-management-plan_en.pdf) (en) (PDF - 9.39 MB)
 
 **First published:** 28/11/2024 **Last updated:** 15/04/2025
 
-[View](/en/documents/rmp/flucelvax-epar-risk-management-plan_en.pdf)
-
 ## Product information
 
-Flucelvax : EPAR - Product information
-
-English (EN) (383.21 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/en/documents/product-information/flucelvax-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-734)
-
-български (BG) (427.38 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/bg/documents/product-information/flucelvax-epar-product-information_bg.pdf)
-
-español (ES) (591.77 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/es/documents/product-information/flucelvax-epar-product-information_es.pdf)
-
-čeština (CS) (407.8 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/cs/documents/product-information/flucelvax-epar-product-information_cs.pdf)
-
-dansk (DA) (397.21 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/da/documents/product-information/flucelvax-epar-product-information_da.pdf)
-
-Deutsch (DE) (502.22 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/de/documents/product-information/flucelvax-epar-product-information_de.pdf)
-
-eesti (ET) (486.46 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/et/documents/product-information/flucelvax-epar-product-information_et.pdf)
-
-ελληνικά (EL) (490.42 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/el/documents/product-information/flucelvax-epar-product-information_el.pdf)
-
-français (FR) (460.53 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/fr/documents/product-information/flucelvax-epar-product-information_fr.pdf)
-
-hrvatski (HR) (445.59 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/hr/documents/product-information/flucelvax-epar-product-information_hr.pdf)
-
-italiano (IT) (377.63 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/it/documents/product-information/flucelvax-epar-product-information_it.pdf)
-
-latviešu (LV) (439.31 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/lv/documents/product-information/flucelvax-epar-product-information_lv.pdf)
-
-lietuvių (LT) (422.92 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/lt/documents/product-information/flucelvax-epar-product-information_lt.pdf)
-
-magyar (HU) (426.16 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/hu/documents/product-information/flucelvax-epar-product-information_hu.pdf)
-
-Malti (MT) (458.16 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/mt/documents/product-information/flucelvax-epar-product-information_mt.pdf)
-
-Nederlands (NL) (520.84 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/nl/documents/product-information/flucelvax-epar-product-information_nl.pdf)
-
-polski (PL) (487.3 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/pl/documents/product-information/flucelvax-epar-product-information_pl.pdf)
-
-português (PT) (414.42 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/pt/documents/product-information/flucelvax-epar-product-information_pt.pdf)
-
-română (RO) (439.65 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/ro/documents/product-information/flucelvax-epar-product-information_ro.pdf)
-
-slovenčina (SK) (444.86 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/sk/documents/product-information/flucelvax-epar-product-information_sk.pdf)
-
-slovenščina (SL) (434.87 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/sl/documents/product-information/flucelvax-epar-product-information_sl.pdf)
-
-suomi (FI) (420.89 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/fi/documents/product-information/flucelvax-epar-product-information_fi.pdf)
-
-svenska (SV) (386.92 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/sv/documents/product-information/flucelvax-epar-product-information_sv.pdf)
-
-Íslenska (IS) (386.99 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/is/documents/product-information/flucelvax-epar-product-information_is.pdf)
-
-norsk (NO) (408.46 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/no/documents/product-information/flucelvax-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000349146
-
-15/07/2026
+##### Flucelvax : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/flucelvax-epar-product-information_en.pdf) (en) (PDF - 419.54 KB)
+
+**First published:** 28/11/2024 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/flucelvax-epar-product-information_bg.pdf) (bg) (PDF - 523.61 KB) **First published:** 28/11/2024 **Last updated:** 15/12/2026
+- [español Opens in a new window](/es/documents/product-information/flucelvax-epar-product-information_es.pdf) (es) (PDF - 512.4 KB) **First published:** 28/11/2024 **Last updated:** 15/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/flucelvax-epar-product-information_cs.pdf) (cs) (PDF - 455.08 KB) **First published:** 28/11/2024 **Last updated:** 15/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/flucelvax-epar-product-information_da.pdf) (da) (PDF - 401.47 KB) **First published:** 28/11/2024 **Last updated:** 15/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/flucelvax-epar-product-information_de.pdf) (de) (PDF - 462.87 KB) **First published:** 28/11/2024 **Last updated:** 15/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/flucelvax-epar-product-information_et.pdf) (et) (PDF - 408.61 KB) **First published:** 28/11/2024 **Last updated:** 15/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/flucelvax-epar-product-information_el.pdf) (el) (PDF - 538.71 KB) **First published:** 28/11/2024 **Last updated:** 15/12/2026
+- [français Opens in a new window](/fr/documents/product-information/flucelvax-epar-product-information_fr.pdf) (fr) (PDF - 465.6 KB) **First published:** 28/11/2024 **Last updated:** 15/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/flucelvax-epar-product-information_hr.pdf) (hr) (PDF - 494.49 KB) **First published:** 28/11/2024 **Last updated:** 15/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/flucelvax-epar-product-information_it.pdf) (it) (PDF - 420.6 KB) **First published:** 28/11/2024 **Last updated:** 15/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/flucelvax-epar-product-information_lv.pdf) (lv) (PDF - 424.59 KB) **First published:** 28/11/2024 **Last updated:** 15/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/flucelvax-epar-product-information_lt.pdf) (lt) (PDF - 468.82 KB) **First published:** 28/11/2024 **Last updated:** 15/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/flucelvax-epar-product-information_hu.pdf) (hu) (PDF - 479.96 KB) **First published:** 28/11/2024 **Last updated:** 15/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/flucelvax-epar-product-information_mt.pdf) (mt) (PDF - 494.01 KB) **First published:** 28/11/2024 **Last updated:** 15/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/flucelvax-epar-product-information_nl.pdf) (nl) (PDF - 421.24 KB) **First published:** 28/11/2024 **Last updated:** 15/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/flucelvax-epar-product-information_pl.pdf) (pl) (PDF - 472.29 KB) **First published:** 28/11/2024 **Last updated:** 15/12/2026
+- [português Opens in a new window](/pt/documents/product-information/flucelvax-epar-product-information_pt.pdf) (pt) (PDF - 455.17 KB) **First published:** 28/11/2024 **Last updated:** 15/12/2026
+- [română Opens in a new window](/ro/documents/product-information/flucelvax-epar-product-information_ro.pdf) (ro) (PDF - 444.9 KB) **First published:** 28/11/2024 **Last updated:** 15/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/flucelvax-epar-product-information_sk.pdf) (sk) (PDF - 505.59 KB) **First published:** 28/11/2024 **Last updated:** 15/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/flucelvax-epar-product-information_sl.pdf) (sl) (PDF - 438.74 KB) **First published:** 28/11/2024 **Last updated:** 15/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/flucelvax-epar-product-information_fi.pdf) (fi) (PDF - 468.92 KB) **First published:** 28/11/2024 **Last updated:** 15/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/flucelvax-epar-product-information_sv.pdf) (sv) (PDF - 443.46 KB) **First published:** 28/11/2024 **Last updated:** 15/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/flucelvax-epar-product-information_is.pdf) (is) (PDF - 391.25 KB) **First published:** 28/11/2024 **Last updated:** 15/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/flucelvax-epar-product-information_no.pdf) (no) (PDF - 447.45 KB) **First published:** 28/11/2024 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**PSUR/0000351126
+
+09/12/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .
-Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -439,166 +209,47 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Flucelvax : EPAR - All authorised presentations
+##### Flucelvax : EPAR - All authorised presentations
 
-English (EN) (20.07 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/en/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-442)
-
-български (BG) (50.42 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_en.pdf) (en) (PDF - 20.07 KB)
 
 **First published:** 28/11/2024 **Last updated:** 17/07/2026
 
-[View](/bg/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (45.02 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/es/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (45.78 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/cs/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (16.37 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/da/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (18.98 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/de/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (15.79 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/et/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (51.88 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/el/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (19.26 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/fr/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (45 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/hr/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (19.38 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/it/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (44.2 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/lv/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (46.42 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/lt/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (42.54 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/hu/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (47.81 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/mt/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (19.62 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/nl/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (43.27 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/pl/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (16.38 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/pt/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (43.87 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/ro/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (42.83 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/sk/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (36.21 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/sl/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (19.08 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/fi/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (16.29 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/sv/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (19.3 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/is/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (16.37 KB - PDF)
-
-**First published:** 28/11/2024 **Last updated:** 17/07/2026
-
-[View](/no/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 50.42 KB) **First published:** 28/11/2024 **Last updated:** 17/07/2026
+- [español Opens in a new window](/es/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_es.pdf) (es) (PDF - 45.02 KB) **First published:** 28/11/2024 **Last updated:** 17/07/2026
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 45.78 KB) **First published:** 28/11/2024 **Last updated:** 17/07/2026
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_da.pdf) (da) (PDF - 16.37 KB) **First published:** 28/11/2024 **Last updated:** 17/07/2026
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_de.pdf) (de) (PDF - 18.98 KB) **First published:** 28/11/2024 **Last updated:** 17/07/2026
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_et.pdf) (et) (PDF - 15.79 KB) **First published:** 28/11/2024 **Last updated:** 17/07/2026
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_el.pdf) (el) (PDF - 51.88 KB) **First published:** 28/11/2024 **Last updated:** 17/07/2026
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 19.26 KB) **First published:** 28/11/2024 **Last updated:** 17/07/2026
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 45 KB) **First published:** 28/11/2024 **Last updated:** 17/07/2026
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_it.pdf) (it) (PDF - 19.38 KB) **First published:** 28/11/2024 **Last updated:** 17/07/2026
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 44.2 KB) **First published:** 28/11/2024 **Last updated:** 17/07/2026
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 46.42 KB) **First published:** 28/11/2024 **Last updated:** 17/07/2026
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 42.54 KB) **First published:** 28/11/2024 **Last updated:** 17/07/2026
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 47.81 KB) **First published:** 28/11/2024 **Last updated:** 17/07/2026
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 19.62 KB) **First published:** 28/11/2024 **Last updated:** 17/07/2026
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 43.27 KB) **First published:** 28/11/2024 **Last updated:** 17/07/2026
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 16.38 KB) **First published:** 28/11/2024 **Last updated:** 17/07/2026
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 43.87 KB) **First published:** 28/11/2024 **Last updated:** 17/07/2026
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 42.83 KB) **First published:** 28/11/2024 **Last updated:** 17/07/2026
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 36.21 KB) **First published:** 28/11/2024 **Last updated:** 17/07/2026
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 19.08 KB) **First published:** 28/11/2024 **Last updated:** 17/07/2026
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 16.29 KB) **First published:** 28/11/2024 **Last updated:** 17/07/2026
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_is.pdf) (is) (PDF - 19.3 KB) **First published:** 28/11/2024 **Last updated:** 17/07/2026
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/flucelvax-epar-all-authorised-presentations_no.pdf) (no) (PDF - 16.37 KB) **First published:** 28/11/2024 **Last updated:** 17/07/2026
+
+Available translations: (24)
 
 ## Product details
 
 - **Name of medicine**
     - Flucelvax
 - **Active substance**
-        - A/Missouri/11/2025 (H1N1)pdm09-like strain (A/Tasmania/318/2025, CVR-351)
+    -   - A/Missouri/11/2025 (H1N1)pdm09-like strain (A/Tasmania/318/2025, CVR-351)
         - A/Darwin/1415/2025 (H3N2)-like strain (A/Tasmania/787/2025, CVR-388)
         - B/Pennsylvania/14/2025-like strain (B/Arizona/21/2025, wild type)
 - **International non-proprietary name (INN) or common name**
@@ -623,13 +274,15 @@ Flucelvax should be used in accordance with official recommendations.
 - **EMA product number**
     - EMEA/H/C/006532
 - **Marketing authorisation holder**
-    - Seqirus Netherlands B.V. Paasheuvelweg 28  1105 BJ Amsterdam  The Netherlands
+    - Seqirus Netherlands B.V. Paasheuvelweg 28  
+    1105 BJ Amsterdam  
+    The Netherlands
 - **Opinion adopted**
     - 17/10/2024
 - **Marketing authorisation issued**
     - 15/11/2024
 - **Revision**
-    - 4
+    - 5
 
 ## Assessment history
 
@@ -639,53 +292,49 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Flucelvax : EPAR - Procedural steps taken and scientific information after authorisation
+##### Flucelvax : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (201.15 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/flucelvax-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 207.75 KB)
 
-**First published:** 14/07/2025 **Last updated:** 17/07/2026
+**First published:** 14/07/2025 **Last updated:** 15/12/2026
 
-[View](/en/documents/procedural-steps-after/flucelvax-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Flucelvax : EPAR - Procedural steps taken and scientific information after the authorisation (archive)
 
-Flucelvax : EPAR - Procedural steps taken and scientific information after the authorisation (archive)
-
-English (EN) (143.91 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/flucelvax-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 143.91 KB)
 
 **First published:** 15/04/2025 **Last updated:** 14/07/2025
 
-[View](/en/documents/procedural-steps-after/flucelvax-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### Flucelvax-H-C-006532-II-0001 : EPAR - Assessment report - Variation
 
-Flucelvax-H-C-006532-II-0001 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/122377/2025
+**Reference number:**EMA/122377/2025
 
-English (EN) (1.04 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/flucelvax-h-c-006532-ii-0001-epar-assessment-report-variation_en.pdf) (en) (PDF - 1.04 MB)
 
 **First published:** 15/04/2025
 
-[View](/en/documents/variation-report/flucelvax-h-c-006532-ii-0001-epar-assessment-report-variation_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Flucelvax : EPAR - Public assessment report
+##### Flucelvax : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/511525/2024
+Adopted
 
-English (EN) (5.04 MB - PDF)
+**Reference number:**EMA/511525/2024
+
+[English Opens in a new window](/en/documents/assessment-report/flucelvax-epar-public-assessment-report_en.pdf) (en) (PDF - 5.04 MB)
 
 **First published:** 28/11/2024
 
-[View](/en/documents/assessment-report/flucelvax-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Flucelvax
 
-CHMP summary of positive opinion for Flucelvax
+Adopted
 
-Adopted Reference Number: EMA/CHMP/452597/2024
+**Reference number:**EMA/CHMP/452597/2024
 
-English (EN) (132.99 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-flucelvax_en.pdf) (en) (PDF - 132.99 KB)
 
 **First published:** 18/10/2024
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-flucelvax_en.pdf)
 
 ## News on Flucelvax
 
@@ -703,6 +352,6 @@ English (EN) (132.99 KB - PDF)
 
 **This page was last updated on**
 
-17/07/2026
+15/12/2026
 
 ## Share this page

@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-10-01 15:26:06
+document_datetime: 2026-12-14 17:40:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/epruvy.html
 document_name: epruvy.html
 version: success
-processing_time: 0.1390478
-conversion_datetime: 2026-10-04 16:21:56.207713
+processing_time: 0.1438617
+conversion_datetime: 2026-12-17 09:12:03.704275
 docling_version:
-  docling-serve: 1.36.0
-  docling-jobkit: 3.8.1
-  docling: 2.133.0
-  docling-core: 2.99.0
-  docling-ibm-models: 4.0.3
-  docling-parse: 7.22.1
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.1-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Epruvy (previously Ranibizumab Midas)
 
@@ -26,7 +26,7 @@ This medicine is authorised for use in the European Union
 
 ranibizumab
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -108,324 +108,94 @@ As for all medicines, data on the use of Ranibizumab Midas are continuously moni
 
 Ranibizumab Midas received a marketing authorisation valid throughout the EU on 19 September 2024.
 
-Ranibizumab Midas : EPAR - Medicine overview
+##### Ranibizumab Midas : EPAR - Medicine overview
 
-Reference Number: EMA/359392/2024
+**Reference number:**EMA/359392/2024
 
-English (EN) (146.23 KB - PDF)
-
-**First published:** 29/10/2024
-
-[View](/en/documents/overview/ranibizumab-midas-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-749)
-
-български (BG) (173.01 KB - PDF)
+[English Opens in a new window](/en/documents/overview/ranibizumab-midas-epar-medicine-overview_en.pdf) (en) (PDF - 146.23 KB)
 
 **First published:** 29/10/2024
 
-[View](/bg/documents/overview/ranibizumab-midas-epar-medicine-overview_bg.pdf)
-
-español (ES) (146.17 KB - PDF)
-
-**First published:** 29/10/2024
-
-[View](/es/documents/overview/ranibizumab-midas-epar-medicine-overview_es.pdf)
-
-čeština (CS) (169.37 KB - PDF)
-
-**First published:** 29/10/2024
-
-[View](/cs/documents/overview/ranibizumab-midas-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (147.28 KB - PDF)
-
-**First published:** 29/10/2024
-
-[View](/da/documents/overview/ranibizumab-midas-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (149.43 KB - PDF)
-
-**First published:** 29/10/2024
-
-[View](/de/documents/overview/ranibizumab-midas-epar-medicine-overview_de.pdf)
-
-eesti (ET) (143.55 KB - PDF)
-
-**First published:** 29/10/2024
-
-[View](/et/documents/overview/ranibizumab-midas-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (174.67 KB - PDF)
-
-**First published:** 29/10/2024
-
-[View](/el/documents/overview/ranibizumab-midas-epar-medicine-overview_el.pdf)
-
-français (FR) (148.11 KB - PDF)
-
-**First published:** 29/10/2024
-
-[View](/fr/documents/overview/ranibizumab-midas-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (169.91 KB - PDF)
-
-**First published:** 29/10/2024
-
-[View](/hr/documents/overview/ranibizumab-midas-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (145.25 KB - PDF)
-
-**First published:** 29/10/2024
-
-[View](/it/documents/overview/ranibizumab-midas-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (177.02 KB - PDF)
-
-**First published:** 29/10/2024
-
-[View](/lv/documents/overview/ranibizumab-midas-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (169.2 KB - PDF)
-
-**First published:** 29/10/2024
-
-[View](/lt/documents/overview/ranibizumab-midas-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (167.53 KB - PDF)
-
-**First published:** 29/10/2024
-
-[View](/hu/documents/overview/ranibizumab-midas-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (171.75 KB - PDF)
-
-**First published:** 29/10/2024
-
-[View](/mt/documents/overview/ranibizumab-midas-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (147.36 KB - PDF)
-
-**First published:** 29/10/2024
-
-[View](/nl/documents/overview/ranibizumab-midas-epar-medicine-overview_nl.pdf)
-
-polski (PL) (174.1 KB - PDF)
-
-**First published:** 29/10/2024
-
-[View](/pl/documents/overview/ranibizumab-midas-epar-medicine-overview_pl.pdf)
-
-português (PT) (146.73 KB - PDF)
-
-**First published:** 29/10/2024
-
-[View](/pt/documents/overview/ranibizumab-midas-epar-medicine-overview_pt.pdf)
-
-română (RO) (167.16 KB - PDF)
-
-**First published:** 29/10/2024
-
-[View](/ro/documents/overview/ranibizumab-midas-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (168.96 KB - PDF)
-
-**First published:** 29/10/2024
-
-[View](/sk/documents/overview/ranibizumab-midas-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (166.39 KB - PDF)
-
-**First published:** 29/10/2024
-
-[View](/sl/documents/overview/ranibizumab-midas-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (143.67 KB - PDF)
-
-**First published:** 29/10/2024
-
-[View](/fi/documents/overview/ranibizumab-midas-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (144.09 KB - PDF)
-
-**First published:** 29/10/2024
-
-[View](/sv/documents/overview/ranibizumab-midas-epar-medicine-overview_sv.pdf)
-
-Epruvy (previously Ranibizumab Midas) : EPAR - Risk management plan
-
-English (EN) (475.74 KB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/ranibizumab-midas-epar-medicine-overview_bg.pdf) (bg) (PDF - 173.01 KB) **First published:** 29/10/2024
+- [español Opens in a new window](/es/documents/overview/ranibizumab-midas-epar-medicine-overview_es.pdf) (es) (PDF - 146.17 KB) **First published:** 29/10/2024
+- [čeština Opens in a new window](/cs/documents/overview/ranibizumab-midas-epar-medicine-overview_cs.pdf) (cs) (PDF - 169.37 KB) **First published:** 29/10/2024
+- [dansk Opens in a new window](/da/documents/overview/ranibizumab-midas-epar-medicine-overview_da.pdf) (da) (PDF - 147.28 KB) **First published:** 29/10/2024
+- [Deutsch Opens in a new window](/de/documents/overview/ranibizumab-midas-epar-medicine-overview_de.pdf) (de) (PDF - 149.43 KB) **First published:** 29/10/2024
+- [eesti Opens in a new window](/et/documents/overview/ranibizumab-midas-epar-medicine-overview_et.pdf) (et) (PDF - 143.55 KB) **First published:** 29/10/2024
+- [ελληνικά Opens in a new window](/el/documents/overview/ranibizumab-midas-epar-medicine-overview_el.pdf) (el) (PDF - 174.67 KB) **First published:** 29/10/2024
+- [français Opens in a new window](/fr/documents/overview/ranibizumab-midas-epar-medicine-overview_fr.pdf) (fr) (PDF - 148.11 KB) **First published:** 29/10/2024
+- [hrvatski Opens in a new window](/hr/documents/overview/ranibizumab-midas-epar-medicine-overview_hr.pdf) (hr) (PDF - 169.91 KB) **First published:** 29/10/2024
+- [italiano Opens in a new window](/it/documents/overview/ranibizumab-midas-epar-medicine-overview_it.pdf) (it) (PDF - 145.25 KB) **First published:** 29/10/2024
+- [latviešu Opens in a new window](/lv/documents/overview/ranibizumab-midas-epar-medicine-overview_lv.pdf) (lv) (PDF - 177.02 KB) **First published:** 29/10/2024
+- [lietuvių Opens in a new window](/lt/documents/overview/ranibizumab-midas-epar-medicine-overview_lt.pdf) (lt) (PDF - 169.2 KB) **First published:** 29/10/2024
+- [magyar Opens in a new window](/hu/documents/overview/ranibizumab-midas-epar-medicine-overview_hu.pdf) (hu) (PDF - 167.53 KB) **First published:** 29/10/2024
+- [Malti Opens in a new window](/mt/documents/overview/ranibizumab-midas-epar-medicine-overview_mt.pdf) (mt) (PDF - 171.75 KB) **First published:** 29/10/2024
+- [Nederlands Opens in a new window](/nl/documents/overview/ranibizumab-midas-epar-medicine-overview_nl.pdf) (nl) (PDF - 147.36 KB) **First published:** 29/10/2024
+- [polski Opens in a new window](/pl/documents/overview/ranibizumab-midas-epar-medicine-overview_pl.pdf) (pl) (PDF - 174.1 KB) **First published:** 29/10/2024
+- [português Opens in a new window](/pt/documents/overview/ranibizumab-midas-epar-medicine-overview_pt.pdf) (pt) (PDF - 146.73 KB) **First published:** 29/10/2024
+- [română Opens in a new window](/ro/documents/overview/ranibizumab-midas-epar-medicine-overview_ro.pdf) (ro) (PDF - 167.16 KB) **First published:** 29/10/2024
+- [slovenčina Opens in a new window](/sk/documents/overview/ranibizumab-midas-epar-medicine-overview_sk.pdf) (sk) (PDF - 168.96 KB) **First published:** 29/10/2024
+- [slovenščina Opens in a new window](/sl/documents/overview/ranibizumab-midas-epar-medicine-overview_sl.pdf) (sl) (PDF - 166.39 KB) **First published:** 29/10/2024
+- [suomi Opens in a new window](/fi/documents/overview/ranibizumab-midas-epar-medicine-overview_fi.pdf) (fi) (PDF - 143.67 KB) **First published:** 29/10/2024
+- [svenska Opens in a new window](/sv/documents/overview/ranibizumab-midas-epar-medicine-overview_sv.pdf) (sv) (PDF - 144.09 KB) **First published:** 29/10/2024
+
+Available translations: (22)
+
+##### Epruvy (previously Ranibizumab Midas) : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/epruvy-previously-ranibizumab-midas-epar-risk-management-plan_en.pdf) (en) (PDF - 475.74 KB)
 
 **First published:** 29/10/2024 **Last updated:** 27/05/2025
 
-[View](/en/documents/rmp/epruvy-previously-ranibizumab-midas-epar-risk-management-plan_en.pdf)
-
 ## Product information
 
-Epruvy : EPAR - Product information
-
-English (EN) (1.81 MB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 01/10/2026
-
-[View](/en/documents/product-information/epruvy-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-954)
-
-български (BG) (1.94 MB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 01/10/2026
-
-[View](/bg/documents/product-information/epruvy-epar-product-information_bg.pdf)
-
-español (ES) (1.97 MB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 01/10/2026
-
-[View](/es/documents/product-information/epruvy-epar-product-information_es.pdf)
-
-čeština (CS) (1.81 MB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 01/10/2026
-
-[View](/cs/documents/product-information/epruvy-epar-product-information_cs.pdf)
-
-dansk (DA) (1.8 MB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 01/10/2026
-
-[View](/da/documents/product-information/epruvy-epar-product-information_da.pdf)
-
-Deutsch (DE) (1.94 MB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 01/10/2026
-
-[View](/de/documents/product-information/epruvy-epar-product-information_de.pdf)
-
-eesti (ET) (1.93 MB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 01/10/2026
-
-[View](/et/documents/product-information/epruvy-epar-product-information_et.pdf)
-
-ελληνικά (EL) (1.95 MB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 01/10/2026
-
-[View](/el/documents/product-information/epruvy-epar-product-information_el.pdf)
-
-français (FR) (2.08 MB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 01/10/2026
-
-[View](/fr/documents/product-information/epruvy-epar-product-information_fr.pdf)
-
-hrvatski (HR) (2.06 MB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 01/10/2026
-
-[View](/hr/documents/product-information/epruvy-epar-product-information_hr.pdf)
-
-italiano (IT) (1.96 MB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 01/10/2026
-
-[View](/it/documents/product-information/epruvy-epar-product-information_it.pdf)
-
-latviešu (LV) (2.04 MB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 01/10/2026
-
-[View](/lv/documents/product-information/epruvy-epar-product-information_lv.pdf)
-
-lietuvių (LT) (2.02 MB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 01/10/2026
-
-[View](/lt/documents/product-information/epruvy-epar-product-information_lt.pdf)
-
-magyar (HU) (2.06 MB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 01/10/2026
-
-[View](/hu/documents/product-information/epruvy-epar-product-information_hu.pdf)
-
-Malti (MT) (2.07 MB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 01/10/2026
-
-[View](/mt/documents/product-information/epruvy-epar-product-information_mt.pdf)
-
-Nederlands (NL) (1.96 MB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 01/10/2026
-
-[View](/nl/documents/product-information/epruvy-epar-product-information_nl.pdf)
-
-polski (PL) (2.01 MB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 01/10/2026
-
-[View](/pl/documents/product-information/epruvy-epar-product-information_pl.pdf)
-
-português (PT) (1.89 MB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 01/10/2026
-
-[View](/pt/documents/product-information/epruvy-epar-product-information_pt.pdf)
-
-română (RO) (1.96 MB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 01/10/2026
-
-[View](/ro/documents/product-information/epruvy-epar-product-information_ro.pdf)
-
-slovenčina (SK) (2.02 MB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 01/10/2026
-
-[View](/sk/documents/product-information/epruvy-epar-product-information_sk.pdf)
-
-slovenščina (SL) (2.01 MB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 01/10/2026
-
-[View](/sl/documents/product-information/epruvy-epar-product-information_sl.pdf)
-
-suomi (FI) (2 MB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 01/10/2026
-
-[View](/fi/documents/product-information/epruvy-epar-product-information_fi.pdf)
-
-svenska (SV) (1.9 MB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 01/10/2026
-
-[View](/sv/documents/product-information/epruvy-epar-product-information_sv.pdf)
-
-Íslenska (IS) (2.03 MB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 01/10/2026
-
-[View](/is/documents/product-information/epruvy-epar-product-information_is.pdf)
-
-norsk (NO) (1.93 MB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 01/10/2026
-
-[View](/no/documents/product-information/epruvy-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** PSUR/0000327906
-
-20/08/2026
+##### Epruvy : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/epruvy-epar-product-information_en.pdf) (en) (PDF - 1.51 MB)
+
+**First published:** 29/10/2024 **Last updated:** 14/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/epruvy-epar-product-information_bg.pdf) (bg) (PDF - 1.77 MB) **First published:** 29/10/2024 **Last updated:** 14/12/2026
+- [español Opens in a new window](/es/documents/product-information/epruvy-epar-product-information_es.pdf) (es) (PDF - 1.75 MB) **First published:** 29/10/2024 **Last updated:** 14/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/epruvy-epar-product-information_cs.pdf) (cs) (PDF - 1.96 MB) **First published:** 29/10/2024 **Last updated:** 14/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/epruvy-epar-product-information_da.pdf) (da) (PDF - 1.69 MB) **First published:** 29/10/2024 **Last updated:** 14/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/epruvy-epar-product-information_de.pdf) (de) (PDF - 1.69 MB) **First published:** 29/10/2024 **Last updated:** 14/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/epruvy-epar-product-information_et.pdf) (et) (PDF - 1.63 MB) **First published:** 29/10/2024 **Last updated:** 14/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/epruvy-epar-product-information_el.pdf) (el) (PDF - 2.05 MB) **First published:** 29/10/2024 **Last updated:** 14/12/2026
+- [français Opens in a new window](/fr/documents/product-information/epruvy-epar-product-information_fr.pdf) (fr) (PDF - 1.81 MB) **First published:** 29/10/2024 **Last updated:** 14/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/epruvy-epar-product-information_hr.pdf) (hr) (PDF - 1.92 MB) **First published:** 29/10/2024 **Last updated:** 14/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/epruvy-epar-product-information_it.pdf) (it) (PDF - 2.11 MB) **First published:** 29/10/2024 **Last updated:** 14/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/epruvy-epar-product-information_lv.pdf) (lv) (PDF - 1.98 MB) **First published:** 29/10/2024 **Last updated:** 14/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/epruvy-epar-product-information_lt.pdf) (lt) (PDF - 2.02 MB) **First published:** 29/10/2024 **Last updated:** 14/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/epruvy-epar-product-information_hu.pdf) (hu) (PDF - 1.9 MB) **First published:** 29/10/2024 **Last updated:** 14/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/epruvy-epar-product-information_mt.pdf) (mt) (PDF - 2.04 MB) **First published:** 29/10/2024 **Last updated:** 14/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/epruvy-epar-product-information_nl.pdf) (nl) (PDF - 1.81 MB) **First published:** 29/10/2024 **Last updated:** 14/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/epruvy-epar-product-information_pl.pdf) (pl) (PDF - 2.01 MB) **First published:** 29/10/2024 **Last updated:** 14/12/2026
+- [português Opens in a new window](/pt/documents/product-information/epruvy-epar-product-information_pt.pdf) (pt) (PDF - 1.7 MB) **First published:** 29/10/2024 **Last updated:** 14/12/2026
+- [română Opens in a new window](/ro/documents/product-information/epruvy-epar-product-information_ro.pdf) (ro) (PDF - 1.8 MB) **First published:** 29/10/2024 **Last updated:** 14/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/epruvy-epar-product-information_sk.pdf) (sk) (PDF - 1.74 MB) **First published:** 29/10/2024 **Last updated:** 14/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/epruvy-epar-product-information_sl.pdf) (sl) (PDF - 1.82 MB) **First published:** 29/10/2024 **Last updated:** 14/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/epruvy-epar-product-information_fi.pdf) (fi) (PDF - 1.71 MB) **First published:** 29/10/2024 **Last updated:** 14/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/epruvy-epar-product-information_sv.pdf) (sv) (PDF - 1.81 MB) **First published:** 29/10/2024 **Last updated:** 14/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/epruvy-epar-product-information_is.pdf) (is) (PDF - 1.79 MB) **First published:** 29/10/2024 **Last updated:** 14/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/epruvy-epar-product-information_no.pdf) (no) (PDF - 1.69 MB) **First published:** 29/10/2024 **Last updated:** 14/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000382968
+
+10/12/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
-Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -435,159 +205,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Epruvy : EPAR - All authorised presentations
+##### Epruvy : EPAR - All authorised presentations
 
-English (EN) (43.61 KB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 17/06/2025
-
-[View](/en/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-854)
-
-български (BG) (53.62 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_en.pdf) (en) (PDF - 43.61 KB)
 
 **First published:** 29/10/2024 **Last updated:** 17/06/2025
 
-[View](/bg/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (42.99 KB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 17/06/2025
-
-[View](/es/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (48.22 KB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 17/06/2025
-
-[View](/cs/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (45.99 KB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 17/06/2025
-
-[View](/da/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (46.18 KB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 17/06/2025
-
-[View](/de/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (41.36 KB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 17/06/2025
-
-[View](/et/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (47.67 KB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 17/06/2025
-
-[View](/el/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (44.39 KB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 17/06/2025
-
-[View](/fr/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (45.8 KB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 17/06/2025
-
-[View](/hr/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (43.06 KB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 17/06/2025
-
-[View](/it/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (47.42 KB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 17/06/2025
-
-[View](/lv/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (47.15 KB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 17/06/2025
-
-[View](/lt/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (47.48 KB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 17/06/2025
-
-[View](/hu/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (48.5 KB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 17/06/2025
-
-[View](/mt/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (41.97 KB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 17/06/2025
-
-[View](/nl/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (49.53 KB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 17/06/2025
-
-[View](/pl/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (44.54 KB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 17/06/2025
-
-[View](/pt/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (46.61 KB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 17/06/2025
-
-[View](/ro/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (47.08 KB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 17/06/2025
-
-[View](/sk/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (44.01 KB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 17/06/2025
-
-[View](/sl/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (40.6 KB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 17/06/2025
-
-[View](/fi/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (43.21 KB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 17/06/2025
-
-[View](/sv/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (44.36 KB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 17/06/2025
-
-[View](/is/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (45.72 KB - PDF)
-
-**First published:** 29/10/2024 **Last updated:** 17/06/2025
-
-[View](/no/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 53.62 KB) **First published:** 29/10/2024 **Last updated:** 17/06/2025
+- [español Opens in a new window](/es/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_es.pdf) (es) (PDF - 42.99 KB) **First published:** 29/10/2024 **Last updated:** 17/06/2025
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 48.22 KB) **First published:** 29/10/2024 **Last updated:** 17/06/2025
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_da.pdf) (da) (PDF - 45.99 KB) **First published:** 29/10/2024 **Last updated:** 17/06/2025
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_de.pdf) (de) (PDF - 46.18 KB) **First published:** 29/10/2024 **Last updated:** 17/06/2025
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_et.pdf) (et) (PDF - 41.36 KB) **First published:** 29/10/2024 **Last updated:** 17/06/2025
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_el.pdf) (el) (PDF - 47.67 KB) **First published:** 29/10/2024 **Last updated:** 17/06/2025
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 44.39 KB) **First published:** 29/10/2024 **Last updated:** 17/06/2025
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 45.8 KB) **First published:** 29/10/2024 **Last updated:** 17/06/2025
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_it.pdf) (it) (PDF - 43.06 KB) **First published:** 29/10/2024 **Last updated:** 17/06/2025
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 47.42 KB) **First published:** 29/10/2024 **Last updated:** 17/06/2025
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 47.15 KB) **First published:** 29/10/2024 **Last updated:** 17/06/2025
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 47.48 KB) **First published:** 29/10/2024 **Last updated:** 17/06/2025
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 48.5 KB) **First published:** 29/10/2024 **Last updated:** 17/06/2025
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 41.97 KB) **First published:** 29/10/2024 **Last updated:** 17/06/2025
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 49.53 KB) **First published:** 29/10/2024 **Last updated:** 17/06/2025
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 44.54 KB) **First published:** 29/10/2024 **Last updated:** 17/06/2025
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 46.61 KB) **First published:** 29/10/2024 **Last updated:** 17/06/2025
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 47.08 KB) **First published:** 29/10/2024 **Last updated:** 17/06/2025
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 44.01 KB) **First published:** 29/10/2024 **Last updated:** 17/06/2025
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 40.6 KB) **First published:** 29/10/2024 **Last updated:** 17/06/2025
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 43.21 KB) **First published:** 29/10/2024 **Last updated:** 17/06/2025
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_is.pdf) (is) (PDF - 44.36 KB) **First published:** 29/10/2024 **Last updated:** 17/06/2025
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/epruvy-epar-all-authorised-presentations_no.pdf) (no) (PDF - 45.72 KB) **First published:** 29/10/2024 **Last updated:** 17/06/2025
+
+Available translations: (24)
 
 ## Product details
 
@@ -598,7 +249,7 @@ norsk (NO) (45.72 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - ranibizumab
 - **Therapeutic area (MeSH)**
-        - Wet Macular Degeneration
+    -   - Wet Macular Degeneration
         - Macular Edema
         - Choroidal Neovascularization
         - Diabetes Complications
@@ -618,15 +269,17 @@ Treatment of neovascular (wet) age-related macular degeneration (AMD), visual im
 - **EMA product number**
     - EMEA/H/C/006528
 - **Biosimilar**
-    - This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323) .
+    - This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323).
 - **Marketing authorisation holder**
-    - Midas Pharma GmbH Rheinstr. 49  55218 Ingelheim  Germany
+    - Midas Pharma GmbH Rheinstr. 49  
+    55218 Ingelheim  
+    Germany
 - **Opinion adopted**
     - 25/07/2024
 - **Marketing authorisation issued**
     - 19/09/2024
 - **Revision**
-    - 5
+    - 6
 
 ## Assessment history
 
@@ -636,43 +289,39 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Epruvy : EPAR - Procedural steps taken and scientific information after the authorisation (archive)
+##### Epruvy : EPAR - Procedural steps taken and scientific information after the authorisation (archive)
 
-English (EN) (154.07 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/epruvy-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 154.07 KB)
 
 **First published:** 27/05/2025
 
-[View](/en/documents/procedural-steps-after/epruvy-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### Epruvy : EPAR - Procedural steps taken and scientific information after the authorisation
 
-Epruvy : EPAR - Procedural steps taken and scientific information after the authorisation
+[English Opens in a new window](/en/documents/procedural-steps-after/epruvy-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 167.88 KB)
 
-English (EN) (166.14 KB - PDF)
-
-**First published:** 06/02/2025 **Last updated:** 01/10/2026
-
-[View](/en/documents/procedural-steps-after/epruvy-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+**First published:** 06/02/2025 **Last updated:** 14/12/2026
 
 ### Initial marketing authorisation documents
 
-Ranibizumab Midas : EPAR - Public assessment report
+##### Ranibizumab Midas : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/371818/2024
+Adopted
 
-English (EN) (8.33 MB - PDF)
+**Reference number:**EMA/371818/2024
+
+[English Opens in a new window](/en/documents/assessment-report/ranibizumab-midas-epar-public-assessment-report_en.pdf) (en) (PDF - 8.33 MB)
 
 **First published:** 29/10/2024
 
-[View](/en/documents/assessment-report/ranibizumab-midas-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Ranibizumab Midas
 
-CHMP summary of positive opinion for Ranibizumab Midas
+Adopted
 
-Adopted Reference Number: EMA/CHMP/332433/2024
+**Reference number:**EMA/CHMP/332433/2024
 
-English (EN) (158.54 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-ranibizumab-midas_en.pdf) (en) (PDF - 158.54 KB)
 
 **First published:** 26/07/2024
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-ranibizumab-midas_en.pdf)
 
 ## News on Epruvy (previously Ranibizumab Midas)
 
@@ -682,6 +331,6 @@ English (EN) (158.54 KB - PDF)
 
 **This page was last updated on**
 
-01/10/2026
+14/12/2026
 
 ## Share this page

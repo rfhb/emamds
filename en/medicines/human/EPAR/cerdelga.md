@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-07-27 13:31:00
+document_datetime: 2026-12-15 12:18:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/cerdelga.html
 document_name: cerdelga.html
 version: success
-processing_time: 0.1498904
-conversion_datetime: 2026-07-28 13:02:21.453694
+processing_time: 0.158452
+conversion_datetime: 2026-12-17 09:09:14.462321
 docling_version:
-  docling-serve: 1.28.0
-  docling-jobkit: 3.1.0
-  docling: 2.115.0
-  docling-core: 2.88.0
-  docling-ibm-models: 3.13.3
-  docling-parse: 7.8.1
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.5.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Cerdelga
 
 [RSS](/en/individual-human-medicine.xml/66416)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 eliglustat
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -50,7 +50,7 @@ Cerdelga is a medicine used for the long-term treatment of type 1 Gaucher diseas
 
 Gaucher disease is a genetic condition, in which a fat called glucosylceramide (or glucocerebroside) builds up in the body, typically in the liver, spleen and bone. This causes symptoms such as anaemia (low levels of red blood cells), tiredness, easy bruising, an enlarged spleen and liver, and bone pain and fractures. The disease is caused by the lack of an enzyme responsible for breaking down fat.
 
-Gaucher disease is rare, and Cerdelga was designated an 'orphan medicine' (a medicine used in rare diseases) on 4 December 2007. Further information on the orphan designation can be found on the EMA [website](https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-07-514) .
+Gaucher disease is rare, and Cerdelga was designated an 'orphan medicine' (a medicine used in rare diseases) on 4 December 2007. Further information on the orphan designation can be found on the EMA [website](https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-07-514).
 
 Cerdelga contains the active substance eliglustat.
 
@@ -110,316 +110,91 @@ As for all medicines, data on the use of Cerdelga are continuously monitored. Si
 
 Cerdelga received a marketing authorisation valid throughout the EU on 19 January 2015.
 
-Cerdelga : EPAR - Medicine overview
+##### Cerdelga : EPAR - Medicine overview
 
-English (EN) (112.11 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/en/documents/overview/cerdelga-epar-medicine-overview_en.pdf)
-
-[Other languages (21)](#file-language-dropdown-222)
-
-български (BG) (137.14 KB - PDF)
+[English Opens in a new window](/en/documents/overview/cerdelga-epar-medicine-overview_en.pdf) (en) (PDF - 112.11 KB)
 
 **First published:** 13/02/2015 **Last updated:** 14/01/2025
 
-[View](/bg/documents/overview/cerdelga-epar-medicine-overview_bg.pdf)
+Available translations: (21)
 
-español (ES) (112.23 KB - PDF)
+- [български Opens in a new window](/bg/documents/overview/cerdelga-epar-medicine-overview_bg.pdf) (bg) (PDF - 137.14 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [español Opens in a new window](/es/documents/overview/cerdelga-epar-medicine-overview_es.pdf) (es) (PDF - 112.23 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [čeština Opens in a new window](/cs/documents/overview/cerdelga-epar-medicine-overview_cs.pdf) (cs) (PDF - 135.09 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [dansk Opens in a new window](/da/documents/overview/cerdelga-epar-medicine-overview_da.pdf) (da) (PDF - 110.27 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [Deutsch Opens in a new window](/de/documents/overview/cerdelga-epar-medicine-overview_de.pdf) (de) (PDF - 114.95 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [ελληνικά Opens in a new window](/el/documents/overview/cerdelga-epar-medicine-overview_el.pdf) (el) (PDF - 136.45 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [français Opens in a new window](/fr/documents/overview/cerdelga-epar-medicine-overview_fr.pdf) (fr) (PDF - 113.03 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [hrvatski Opens in a new window](/hr/documents/overview/cerdelga-epar-medicine-overview_hr.pdf) (hr) (PDF - 137.33 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [italiano Opens in a new window](/it/documents/overview/cerdelga-epar-medicine-overview_it.pdf) (it) (PDF - 109.56 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [latviešu Opens in a new window](/lv/documents/overview/cerdelga-epar-medicine-overview_lv.pdf) (lv) (PDF - 143.05 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [lietuvių Opens in a new window](/lt/documents/overview/cerdelga-epar-medicine-overview_lt.pdf) (lt) (PDF - 133.43 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [magyar Opens in a new window](/hu/documents/overview/cerdelga-epar-medicine-overview_hu.pdf) (hu) (PDF - 134.57 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [Malti Opens in a new window](/mt/documents/overview/cerdelga-epar-medicine-overview_mt.pdf) (mt) (PDF - 137.86 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [Nederlands Opens in a new window](/nl/documents/overview/cerdelga-epar-medicine-overview_nl.pdf) (nl) (PDF - 111.74 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [polski Opens in a new window](/pl/documents/overview/cerdelga-epar-medicine-overview_pl.pdf) (pl) (PDF - 138.23 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [português Opens in a new window](/pt/documents/overview/cerdelga-epar-medicine-overview_pt.pdf) (pt) (PDF - 103.3 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [română Opens in a new window](/ro/documents/overview/cerdelga-epar-medicine-overview_ro.pdf) (ro) (PDF - 133.48 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [slovenčina Opens in a new window](/sk/documents/overview/cerdelga-epar-medicine-overview_sk.pdf) (sk) (PDF - 134.9 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [slovenščina Opens in a new window](/sl/documents/overview/cerdelga-epar-medicine-overview_sl.pdf) (sl) (PDF - 132.35 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [suomi Opens in a new window](/fi/documents/overview/cerdelga-epar-medicine-overview_fi.pdf) (fi) (PDF - 109.71 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [svenska Opens in a new window](/sv/documents/overview/cerdelga-epar-medicine-overview_sv.pdf) (sv) (PDF - 110.9 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
 
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
+Available translations: (21)
 
-[View](/es/documents/overview/cerdelga-epar-medicine-overview_es.pdf)
+##### Cerdelga : EPAR - Risk management plan
 
-čeština (CS) (135.09 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/cs/documents/overview/cerdelga-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (110.27 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/da/documents/overview/cerdelga-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (114.95 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/de/documents/overview/cerdelga-epar-medicine-overview_de.pdf)
-
-ελληνικά (EL) (136.45 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/el/documents/overview/cerdelga-epar-medicine-overview_el.pdf)
-
-français (FR) (113.03 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/fr/documents/overview/cerdelga-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (137.33 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/hr/documents/overview/cerdelga-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (109.56 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/it/documents/overview/cerdelga-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (143.05 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/lv/documents/overview/cerdelga-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (133.43 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/lt/documents/overview/cerdelga-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (134.57 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/hu/documents/overview/cerdelga-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (137.86 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/mt/documents/overview/cerdelga-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (111.74 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/nl/documents/overview/cerdelga-epar-medicine-overview_nl.pdf)
-
-polski (PL) (138.23 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/pl/documents/overview/cerdelga-epar-medicine-overview_pl.pdf)
-
-português (PT) (103.3 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/pt/documents/overview/cerdelga-epar-medicine-overview_pt.pdf)
-
-română (RO) (133.48 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/ro/documents/overview/cerdelga-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (134.9 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/sk/documents/overview/cerdelga-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (132.35 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/sl/documents/overview/cerdelga-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (109.71 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/fi/documents/overview/cerdelga-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (110.9 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/sv/documents/overview/cerdelga-epar-medicine-overview_sv.pdf)
-
-Cerdelga : EPAR - Risk management plan
-
-English (EN) (1.32 MB - PDF)
+[English Opens in a new window](/en/documents/rmp/cerdelga-epar-risk-management-plan_en.pdf) (en) (PDF - 1.32 MB)
 
 **First published:** 13/02/2015 **Last updated:** 20/05/2026
 
-[View](/en/documents/rmp/cerdelga-epar-risk-management-plan_en.pdf)
-
 ## Product information
 
-Cerdelga : EPAR - Product Information
-
-English (EN) (575.75 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 27/07/2026
-
-[View](/en/documents/product-information/cerdelga-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-773)
-
-български (BG) (574.31 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 27/07/2026
-
-[View](/bg/documents/product-information/cerdelga-epar-product-information_bg.pdf)
-
-español (ES) (557.44 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 27/07/2026
-
-[View](/es/documents/product-information/cerdelga-epar-product-information_es.pdf)
-
-čeština (CS) (586.79 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 27/07/2026
-
-[View](/cs/documents/product-information/cerdelga-epar-product-information_cs.pdf)
-
-dansk (DA) (551.49 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 27/07/2026
-
-[View](/da/documents/product-information/cerdelga-epar-product-information_da.pdf)
-
-Deutsch (DE) (569.27 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 27/07/2026
-
-[View](/de/documents/product-information/cerdelga-epar-product-information_de.pdf)
-
-eesti (ET) (503.76 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 27/07/2026
-
-[View](/et/documents/product-information/cerdelga-epar-product-information_et.pdf)
-
-ελληνικά (EL) (677.43 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 27/07/2026
-
-[View](/el/documents/product-information/cerdelga-epar-product-information_el.pdf)
-
-français (FR) (583.76 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 27/07/2026
-
-[View](/fr/documents/product-information/cerdelga-epar-product-information_fr.pdf)
-
-hrvatski (HR) (633.49 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 27/07/2026
-
-[View](/hr/documents/product-information/cerdelga-epar-product-information_hr.pdf)
-
-italiano (IT) (564.59 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 27/07/2026
-
-[View](/it/documents/product-information/cerdelga-epar-product-information_it.pdf)
-
-latviešu (LV) (518.17 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 27/07/2026
-
-[View](/lv/documents/product-information/cerdelga-epar-product-information_lv.pdf)
-
-lietuvių (LT) (574.78 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 27/07/2026
-
-[View](/lt/documents/product-information/cerdelga-epar-product-information_lt.pdf)
-
-magyar (HU) (607.8 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 27/07/2026
-
-[View](/hu/documents/product-information/cerdelga-epar-product-information_hu.pdf)
-
-Malti (MT) (655.3 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 27/07/2026
-
-[View](/mt/documents/product-information/cerdelga-epar-product-information_mt.pdf)
-
-Nederlands (NL) (535.46 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 27/07/2026
-
-[View](/nl/documents/product-information/cerdelga-epar-product-information_nl.pdf)
-
-polski (PL) (608.21 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 27/07/2026
-
-[View](/pl/documents/product-information/cerdelga-epar-product-information_pl.pdf)
-
-português (PT) (650.9 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 27/07/2026
-
-[View](/pt/documents/product-information/cerdelga-epar-product-information_pt.pdf)
-
-română (RO) (572.08 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 27/07/2026
-
-[View](/ro/documents/product-information/cerdelga-epar-product-information_ro.pdf)
-
-slovenčina (SK) (594.68 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 27/07/2026
-
-[View](/sk/documents/product-information/cerdelga-epar-product-information_sk.pdf)
-
-slovenščina (SL) (588.1 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 27/07/2026
-
-[View](/sl/documents/product-information/cerdelga-epar-product-information_sl.pdf)
-
-suomi (FI) (546.85 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 27/07/2026
-
-[View](/fi/documents/product-information/cerdelga-epar-product-information_fi.pdf)
-
-svenska (SV) (533.76 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 27/07/2026
-
-[View](/sv/documents/product-information/cerdelga-epar-product-information_sv.pdf)
-
-Íslenska (IS) (547.76 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 27/07/2026
-
-[View](/is/documents/product-information/cerdelga-epar-product-information_is.pdf)
-
-norsk (NO) (564.55 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 27/07/2026
-
-[View](/no/documents/product-information/cerdelga-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000360142
-
-23/07/2026
+##### Cerdelga : EPAR - Product Information
+
+[English Opens in a new window](/en/documents/product-information/cerdelga-epar-product-information_en.pdf) (en) (PDF - 662.83 KB)
+
+**First published:** 13/02/2015 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/cerdelga-epar-product-information_bg.pdf) (bg) (PDF - 720.2 KB) **First published:** 13/02/2015 **Last updated:** 15/12/2026
+- [español Opens in a new window](/es/documents/product-information/cerdelga-epar-product-information_es.pdf) (es) (PDF - 544.96 KB) **First published:** 13/02/2015 **Last updated:** 15/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/cerdelga-epar-product-information_cs.pdf) (cs) (PDF - 817.85 KB) **First published:** 13/02/2015 **Last updated:** 15/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/cerdelga-epar-product-information_da.pdf) (da) (PDF - 655.13 KB) **First published:** 13/02/2015 **Last updated:** 15/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/cerdelga-epar-product-information_de.pdf) (de) (PDF - 633.7 KB) **First published:** 13/02/2015 **Last updated:** 15/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/cerdelga-epar-product-information_et.pdf) (et) (PDF - 453.12 KB) **First published:** 13/02/2015 **Last updated:** 15/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/cerdelga-epar-product-information_el.pdf) (el) (PDF - 753.71 KB) **First published:** 13/02/2015 **Last updated:** 15/12/2026
+- [français Opens in a new window](/fr/documents/product-information/cerdelga-epar-product-information_fr.pdf) (fr) (PDF - 645.99 KB) **First published:** 13/02/2015 **Last updated:** 15/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/cerdelga-epar-product-information_hr.pdf) (hr) (PDF - 742.46 KB) **First published:** 13/02/2015 **Last updated:** 15/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/cerdelga-epar-product-information_it.pdf) (it) (PDF - 424.34 KB) **First published:** 13/02/2015 **Last updated:** 15/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/cerdelga-epar-product-information_lv.pdf) (lv) (PDF - 578.07 KB) **First published:** 13/02/2015 **Last updated:** 15/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/cerdelga-epar-product-information_lt.pdf) (lt) (PDF - 544.41 KB) **First published:** 13/02/2015 **Last updated:** 15/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/cerdelga-epar-product-information_hu.pdf) (hu) (PDF - 764.35 KB) **First published:** 13/02/2015 **Last updated:** 15/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/cerdelga-epar-product-information_mt.pdf) (mt) (PDF - 873.86 KB) **First published:** 13/02/2015 **Last updated:** 15/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/cerdelga-epar-product-information_nl.pdf) (nl) (PDF - 675.99 KB) **First published:** 13/02/2015 **Last updated:** 15/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/cerdelga-epar-product-information_pl.pdf) (pl) (PDF - 750.1 KB) **First published:** 13/02/2015 **Last updated:** 15/12/2026
+- [português Opens in a new window](/pt/documents/product-information/cerdelga-epar-product-information_pt.pdf) (pt) (PDF - 900.87 KB) **First published:** 13/02/2015 **Last updated:** 15/12/2026
+- [română Opens in a new window](/ro/documents/product-information/cerdelga-epar-product-information_ro.pdf) (ro) (PDF - 616.15 KB) **First published:** 13/02/2015 **Last updated:** 15/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/cerdelga-epar-product-information_sk.pdf) (sk) (PDF - 614.95 KB) **First published:** 13/02/2015 **Last updated:** 15/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/cerdelga-epar-product-information_sl.pdf) (sl) (PDF - 765.79 KB) **First published:** 13/02/2015 **Last updated:** 15/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/cerdelga-epar-product-information_fi.pdf) (fi) (PDF - 766.59 KB) **First published:** 13/02/2015 **Last updated:** 15/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/cerdelga-epar-product-information_sv.pdf) (sv) (PDF - 756.69 KB) **First published:** 13/02/2015 **Last updated:** 15/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/cerdelga-epar-product-information_is.pdf) (is) (PDF - 750.09 KB) **First published:** 13/02/2015 **Last updated:** 15/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/cerdelga-epar-product-information_no.pdf) (no) (PDF - 760.32 KB) **First published:** 13/02/2015 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000361017
+
+12/11/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .
-Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -429,159 +204,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Cerdelga : EPAR - All Authorised presentations
+##### Cerdelga : EPAR - All Authorised presentations
 
-English (EN) (52.15 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/en/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-852)
-
-български (BG) (65.84 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_en.pdf) (en) (PDF - 52.15 KB)
 
 **First published:** 13/02/2015 **Last updated:** 14/01/2025
 
-[View](/bg/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (18.37 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/es/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (43.52 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/cs/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (55.81 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/da/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (43.82 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/de/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (19.5 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/et/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (64.48 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/el/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (76.98 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/fr/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (48.27 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/hr/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (72.97 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/it/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (45.39 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/lv/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (44.83 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/lt/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (49.54 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/hu/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (95.95 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/mt/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (35.84 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/nl/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (57.2 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/pl/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (17.41 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/pt/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (63.85 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/ro/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (56.56 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/sk/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (50.31 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/sl/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (50.6 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/fi/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (51.18 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/sv/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (47.78 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/is/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (54.99 KB - PDF)
-
-**First published:** 13/02/2015 **Last updated:** 14/01/2025
-
-[View](/no/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 65.84 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [español Opens in a new window](/es/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_es.pdf) (es) (PDF - 18.37 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 43.52 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_da.pdf) (da) (PDF - 55.81 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_de.pdf) (de) (PDF - 43.82 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_et.pdf) (et) (PDF - 19.5 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_el.pdf) (el) (PDF - 64.48 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 76.98 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 48.27 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_it.pdf) (it) (PDF - 72.97 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 45.39 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 44.83 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 49.54 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 95.95 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 35.84 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 57.2 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 17.41 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 63.85 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 56.56 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 50.31 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 50.6 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 51.18 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_is.pdf) (is) (PDF - 47.78 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/cerdelga-epar-all-authorised-presentations_no.pdf) (no) (PDF - 54.99 KB) **First published:** 13/02/2015 **Last updated:** 14/01/2025
+
+Available translations: (24)
 
 ## Product details
 
@@ -602,24 +258,32 @@ Other alimentary tract and metabolism products
 
 ### Therapeutic indication
 
-**Adults** Cerdelga is indicated for the long-term treatment of adult patients with Gaucher disease type 1 (GD1), who are CYP2D6 poor metabolisers (PMs), intermediate metabolisers (IMs) or extensive metabolisers (EMs). **Paediatric population (from 6 to &lt; 18 years of age) weighing ≥ 15 kg** Cerdelga is indicated for paediatric patients with GD1 who are 6 years and older with a minimum body weight of 15 kg, who are stable on enzyme replacement therapy (ERT), and who are CYP2D6 PMs, IMs or EMs.
+**Adults**
+
+Cerdelga is indicated for the long-term treatment of adult patients with Gaucher disease type 1 (GD1), who are CYP2D6 poor metabolisers (PMs), intermediate metabolisers (IMs) or extensive metabolisers (EMs).
+
+**Paediatric population (from 6 to &lt; 18 years of age) weighing ≥ 15 kg**
+
+Cerdelga is indicated for paediatric patients with GD1 who are 6 years and older with a minimum body weight of 15 kg, who are stable on enzyme replacement therapy (ERT), and who are CYP2D6 PMs, IMs or EMs.
 
 ## Authorisation details
 
 - **EMA product number**
     - EMEA/H/C/003724
 - **Additional monitoring**
-    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821) .
+    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
 - **Orphan**
-    - This medicine was designated an orphan medicine. This means that it was developed for use against a rare, life-threatening or chronically debilitating condition or, for economic reasons, it would be unlikely to have been developed without incentives. For more information, see [Orphan designation](/node/69983) .
+    - This medicine was designated an orphan medicine. This means that it was developed for use against a rare, life-threatening or chronically debilitating condition or, for economic reasons, it would be unlikely to have been developed without incentives. For more information, see [Orphan designation](/node/69983).
 - **Marketing authorisation holder**
-    - Sanofi B.V. Paasheuvelweg 25  1105 BP Amsterdam  Netherlands
+    - Sanofi B.V. Paasheuvelweg 25  
+    1105 BP Amsterdam  
+    Netherlands
 - **Opinion adopted**
     - 20/11/2014
 - **Marketing authorisation issued**
     - 19/01/2015
 - **Revision**
-    - 22
+    - 23
 
 ## Assessment history
 
@@ -629,63 +293,59 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Cerdelga : EPAR - Procedural steps taken and scientific information after authorisation
+##### Cerdelga : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (127.39 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/cerdelga-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 157.07 KB)
 
-**First published:** 16/05/2025 **Last updated:** 27/07/2026
+**First published:** 16/05/2025 **Last updated:** 15/12/2026
 
-[View](/en/documents/procedural-steps-after/cerdelga-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Cerdelga : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Cerdelga : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (204.7 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/cerdelga-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 204.7 KB)
 
 **First published:** 21/04/2015 **Last updated:** 16/05/2025
 
-[View](/en/documents/procedural-steps-after/cerdelga-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### Cerdelga-H-C-003724-X-0036-G : EPAR - Assessment Report - Variation
 
-Cerdelga-H-C-003724-X-0036-G : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/516361/2024
+**Reference number:**EMA/516361/2024
 
-English (EN) (1.27 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/cerdelga-h-c-003724-x-0036-g-epar-assessment-report-variation_en.pdf) (en) (PDF - 1.27 MB)
 
 **First published:** 14/01/2025
 
-[View](/en/documents/variation-report/cerdelga-h-c-003724-x-0036-g-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Cerdelga (X-36-G)
 
-CHMP post-authorisation summary of positive opinion for Cerdelga (X-36-G)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/477910/2024
+**Reference number:**EMA/CHMP/477910/2024
 
-English (EN) (147 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-cerdelga-x-36-g_en.pdf) (en) (PDF - 147 KB)
 
 **First published:** 18/10/2024
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-cerdelga-x-36-g_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Cerdelga : EPAR - Public assessment report
+##### Cerdelga : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/57549/2015
+Adopted
 
-English (EN) (745.5 KB - PDF)
+**Reference number:**EMA/57549/2015
+
+[English Opens in a new window](/en/documents/assessment-report/cerdelga-epar-public-assessment-report_en.pdf) (en) (PDF - 745.5 KB)
 
 **First published:** 13/02/2015 **Last updated:** 13/02/2015
 
-[View](/en/documents/assessment-report/cerdelga-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Cerdelga
 
-CHMP summary of positive opinion for Cerdelga
+Adopted
 
-Adopted Reference Number: EMA/CHMP/687220/2014
+**Reference number:**EMA/CHMP/687220/2014
 
-English (EN) (70.89 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-cerdelga_en.pdf) (en) (PDF - 70.89 KB)
 
 **First published:** 21/11/2014 **Last updated:** 21/11/2014
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-cerdelga_en.pdf)
 
 ## News on Cerdelga
 
@@ -711,6 +371,6 @@ English (EN) (70.89 KB - PDF)
 
 **This page was last updated on**
 
-27/07/2026
+15/12/2026
 
 ## Share this page

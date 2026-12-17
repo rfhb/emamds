@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-07-03 16:36:00
+document_datetime: 2026-12-14 16:36:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/retsevmo.html
 document_name: retsevmo.html
 version: success
-processing_time: 0.1842123
-conversion_datetime: 2026-07-04 13:02:31.066833
+processing_time: 0.1703669
+conversion_datetime: 2026-12-17 09:18:54.08532
 docling_version:
-  docling-serve: 1.26.0
-  docling-jobkit: 2.0.0
-  docling: 2.109.0
-  docling-core: 2.86.0
-  docling-ibm-models: 3.13.3
-  docling-parse: 7.5.0
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.5.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Retsevmo
 
 [RSS](/en/individual-human-medicine.xml/67411)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 selpercatinib
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -46,7 +46,7 @@ Page contents
 
 ## Overview
 
-Retsevmo is a cancer medicine for use in patients whose cancer is caused by certain changes in a gene called *RET* , leading to the production of abnormal RET proteins. It can be used for:
+Retsevmo is a cancer medicine for use in patients whose cancer is caused by certain changes in a gene called *RET*, leading to the production of abnormal RET proteins. It can be used for:
 
 - advanced non-small cell lung cancer (NSCLC) in adults not previously treated with a RET inhibitor;
 - advanced thyroid cancer in patients from 2 years of age in whom radioactive iodine (an element that is taken up by the thyroid gland and leads to thyroid cell death) has not worked or has stopped working;
@@ -127,324 +127,94 @@ As for all medicines, data on the use of Retsevmo are continuously monitored. Si
 
 Retsevmo received a conditional marketing authorisation valid throughout the EU on 11 February 2021.
 
-Retsevmo : EPAR - Medicine overview
+##### Retsevmo : EPAR - Medicine overview
 
-Reference Number: EMADOC-1829012207-49600
+**Reference number:**EMADOC-1829012207-49600
 
-English (EN) (162.5 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/en/documents/overview/retsevmo-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-2)
-
-български (BG) (179.08 KB - PDF)
+[English Opens in a new window](/en/documents/overview/retsevmo-epar-medicine-overview_en.pdf) (en) (PDF - 162.5 KB)
 
 **First published:** 23/04/2021 **Last updated:** 03/07/2026
 
-[View](/bg/documents/overview/retsevmo-epar-medicine-overview_bg.pdf)
+Available translations: (22)
 
-español (ES) (151.45 KB - PDF)
+- [български Opens in a new window](/bg/documents/overview/retsevmo-epar-medicine-overview_bg.pdf) (bg) (PDF - 179.08 KB) **First published:** 23/04/2021 **Last updated:** 03/07/2026
+- [español Opens in a new window](/es/documents/overview/retsevmo-epar-medicine-overview_es.pdf) (es) (PDF - 151.45 KB) **First published:** 23/04/2021 **Last updated:** 03/07/2026
+- [čeština Opens in a new window](/cs/documents/overview/retsevmo-epar-medicine-overview_cs.pdf) (cs) (PDF - 175.63 KB) **First published:** 23/04/2021 **Last updated:** 03/07/2026
+- [dansk Opens in a new window](/da/documents/overview/retsevmo-epar-medicine-overview_da.pdf) (da) (PDF - 151.36 KB) **First published:** 23/04/2021 **Last updated:** 03/07/2026
+- [Deutsch Opens in a new window](/de/documents/overview/retsevmo-epar-medicine-overview_de.pdf) (de) (PDF - 155.99 KB) **First published:** 23/04/2021 **Last updated:** 03/07/2026
+- [eesti Opens in a new window](/et/documents/overview/retsevmo-epar-medicine-overview_et.pdf) (et) (PDF - 147.69 KB) **First published:** 23/04/2021 **Last updated:** 03/07/2026
+- [ελληνικά Opens in a new window](/el/documents/overview/retsevmo-epar-medicine-overview_el.pdf) (el) (PDF - 183.58 KB) **First published:** 23/04/2021 **Last updated:** 03/07/2026
+- [français Opens in a new window](/fr/documents/overview/retsevmo-epar-medicine-overview_fr.pdf) (fr) (PDF - 153.21 KB) **First published:** 23/04/2021 **Last updated:** 03/07/2026
+- [hrvatski Opens in a new window](/hr/documents/overview/retsevmo-epar-medicine-overview_hr.pdf) (hr) (PDF - 173.64 KB) **First published:** 23/04/2021 **Last updated:** 03/07/2026
+- [italiano Opens in a new window](/it/documents/overview/retsevmo-epar-medicine-overview_it.pdf) (it) (PDF - 149.96 KB) **First published:** 23/04/2021 **Last updated:** 03/07/2026
+- [latviešu Opens in a new window](/lv/documents/overview/retsevmo-epar-medicine-overview_lv.pdf) (lv) (PDF - 181.29 KB) **First published:** 23/04/2021 **Last updated:** 03/07/2026
+- [lietuvių Opens in a new window](/lt/documents/overview/retsevmo-epar-medicine-overview_lt.pdf) (lt) (PDF - 173.37 KB) **First published:** 23/04/2021 **Last updated:** 03/07/2026
+- [magyar Opens in a new window](/hu/documents/overview/retsevmo-epar-medicine-overview_hu.pdf) (hu) (PDF - 177.32 KB) **First published:** 23/04/2021 **Last updated:** 03/07/2026
+- [Malti Opens in a new window](/mt/documents/overview/retsevmo-epar-medicine-overview_mt.pdf) (mt) (PDF - 177.07 KB) **First published:** 23/04/2021 **Last updated:** 03/07/2026
+- [Nederlands Opens in a new window](/nl/documents/overview/retsevmo-epar-medicine-overview_nl.pdf) (nl) (PDF - 152.68 KB) **First published:** 23/04/2021 **Last updated:** 03/07/2026
+- [polski Opens in a new window](/pl/documents/overview/retsevmo-epar-medicine-overview_pl.pdf) (pl) (PDF - 177.75 KB) **First published:** 23/04/2021 **Last updated:** 03/07/2026
+- [português Opens in a new window](/pt/documents/overview/retsevmo-epar-medicine-overview_pt.pdf) (pt) (PDF - 151.64 KB) **First published:** 23/04/2021 **Last updated:** 03/07/2026
+- [română Opens in a new window](/ro/documents/overview/retsevmo-epar-medicine-overview_ro.pdf) (ro) (PDF - 172.28 KB) **First published:** 23/04/2021 **Last updated:** 03/07/2026
+- [slovenčina Opens in a new window](/sk/documents/overview/retsevmo-epar-medicine-overview_sk.pdf) (sk) (PDF - 176.07 KB) **First published:** 23/04/2021 **Last updated:** 03/07/2026
+- [slovenščina Opens in a new window](/sl/documents/overview/retsevmo-epar-medicine-overview_sl.pdf) (sl) (PDF - 172.47 KB) **First published:** 23/04/2021 **Last updated:** 03/07/2026
+- [suomi Opens in a new window](/fi/documents/overview/retsevmo-epar-medicine-overview_fi.pdf) (fi) (PDF - 147.54 KB) **First published:** 23/04/2021 **Last updated:** 03/07/2026
+- [svenska Opens in a new window](/sv/documents/overview/retsevmo-epar-medicine-overview_sv.pdf) (sv) (PDF - 148.58 KB) **First published:** 23/04/2021 **Last updated:** 03/07/2026
 
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
+Available translations: (22)
 
-[View](/es/documents/overview/retsevmo-epar-medicine-overview_es.pdf)
+##### Retsevmo : EPAR - Risk management plan
 
-čeština (CS) (175.63 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/cs/documents/overview/retsevmo-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (151.36 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/da/documents/overview/retsevmo-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (155.99 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/de/documents/overview/retsevmo-epar-medicine-overview_de.pdf)
-
-eesti (ET) (147.69 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/et/documents/overview/retsevmo-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (183.58 KB - PDF)
+[English Opens in a new window](/en/documents/rmp/retsevmo-epar-risk-management-plan_en.pdf) (en) (PDF - 1.11 MB)
 
 **First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/el/documents/overview/retsevmo-epar-medicine-overview_el.pdf)
-
-français (FR) (153.21 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/fr/documents/overview/retsevmo-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (173.64 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/hr/documents/overview/retsevmo-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (149.96 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/it/documents/overview/retsevmo-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (181.29 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/lv/documents/overview/retsevmo-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (173.37 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/lt/documents/overview/retsevmo-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (177.32 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/hu/documents/overview/retsevmo-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (177.07 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/mt/documents/overview/retsevmo-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (152.68 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/nl/documents/overview/retsevmo-epar-medicine-overview_nl.pdf)
-
-polski (PL) (177.75 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/pl/documents/overview/retsevmo-epar-medicine-overview_pl.pdf)
-
-português (PT) (151.64 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/pt/documents/overview/retsevmo-epar-medicine-overview_pt.pdf)
-
-română (RO) (172.28 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/ro/documents/overview/retsevmo-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (176.07 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/sk/documents/overview/retsevmo-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (172.47 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/sl/documents/overview/retsevmo-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (147.54 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/fi/documents/overview/retsevmo-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (148.58 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/sv/documents/overview/retsevmo-epar-medicine-overview_sv.pdf)
-
-Retsevmo : EPAR - Risk management plan
-
-English (EN) (1.11 MB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/en/documents/rmp/retsevmo-epar-risk-management-plan_en.pdf)
 
 ## Product information
 
-Retsevmo : EPAR - Product information
-
-English (EN) (1.14 MB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/en/documents/product-information/retsevmo-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-60)
-
-български (BG) (1.25 MB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/bg/documents/product-information/retsevmo-epar-product-information_bg.pdf)
-
-español (ES) (1.23 MB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/es/documents/product-information/retsevmo-epar-product-information_es.pdf)
-
-čeština (CS) (1.44 MB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/cs/documents/product-information/retsevmo-epar-product-information_cs.pdf)
-
-dansk (DA) (1.27 MB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/da/documents/product-information/retsevmo-epar-product-information_da.pdf)
-
-Deutsch (DE) (1.36 MB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/de/documents/product-information/retsevmo-epar-product-information_de.pdf)
-
-eesti (ET) (1.15 MB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/et/documents/product-information/retsevmo-epar-product-information_et.pdf)
-
-ελληνικά (EL) (1.59 MB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/el/documents/product-information/retsevmo-epar-product-information_el.pdf)
-
-français (FR) (1.37 MB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/fr/documents/product-information/retsevmo-epar-product-information_fr.pdf)
-
-hrvatski (HR) (1.41 MB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/hr/documents/product-information/retsevmo-epar-product-information_hr.pdf)
-
-italiano (IT) (1.51 MB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/it/documents/product-information/retsevmo-epar-product-information_it.pdf)
-
-latviešu (LV) (1.35 MB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/lv/documents/product-information/retsevmo-epar-product-information_lv.pdf)
-
-lietuvių (LT) (1.42 MB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/lt/documents/product-information/retsevmo-epar-product-information_lt.pdf)
-
-magyar (HU) (1.31 MB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/hu/documents/product-information/retsevmo-epar-product-information_hu.pdf)
-
-Malti (MT) (1.45 MB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/mt/documents/product-information/retsevmo-epar-product-information_mt.pdf)
-
-Nederlands (NL) (1.23 MB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/nl/documents/product-information/retsevmo-epar-product-information_nl.pdf)
-
-polski (PL) (1.4 MB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/pl/documents/product-information/retsevmo-epar-product-information_pl.pdf)
-
-português (PT) (1.22 MB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/pt/documents/product-information/retsevmo-epar-product-information_pt.pdf)
-
-română (RO) (1.4 MB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/ro/documents/product-information/retsevmo-epar-product-information_ro.pdf)
-
-slovenčina (SK) (1.39 MB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/sk/documents/product-information/retsevmo-epar-product-information_sk.pdf)
-
-slovenščina (SL) (1.7 MB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/sl/documents/product-information/retsevmo-epar-product-information_sl.pdf)
-
-suomi (FI) (1.35 MB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/fi/documents/product-information/retsevmo-epar-product-information_fi.pdf)
-
-svenska (SV) (1.15 MB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/sv/documents/product-information/retsevmo-epar-product-information_sv.pdf)
-
-Íslenska (IS) (1.21 MB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/is/documents/product-information/retsevmo-epar-product-information_is.pdf)
-
-norsk (NO) (1.08 MB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 03/07/2026
-
-[View](/no/documents/product-information/retsevmo-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000282012
-
-04/06/2026
+##### Retsevmo : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/retsevmo-epar-product-information_en.pdf) (en) (PDF - 993.91 KB)
+
+**First published:** 23/04/2021 **Last updated:** 14/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/retsevmo-epar-product-information_bg.pdf) (bg) (PDF - 1.21 MB) **First published:** 23/04/2021 **Last updated:** 14/12/2026
+- [español Opens in a new window](/es/documents/product-information/retsevmo-epar-product-information_es.pdf) (es) (PDF - 1.03 MB) **First published:** 23/04/2021 **Last updated:** 14/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/retsevmo-epar-product-information_cs.pdf) (cs) (PDF - 1.44 MB) **First published:** 23/04/2021 **Last updated:** 14/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/retsevmo-epar-product-information_da.pdf) (da) (PDF - 1.31 MB) **First published:** 23/04/2021 **Last updated:** 14/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/retsevmo-epar-product-information_de.pdf) (de) (PDF - 1.33 MB) **First published:** 23/04/2021 **Last updated:** 14/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/retsevmo-epar-product-information_et.pdf) (et) (PDF - 1.17 MB) **First published:** 23/04/2021 **Last updated:** 14/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/retsevmo-epar-product-information_el.pdf) (el) (PDF - 1.38 MB) **First published:** 23/04/2021 **Last updated:** 14/12/2026
+- [français Opens in a new window](/fr/documents/product-information/retsevmo-epar-product-information_fr.pdf) (fr) (PDF - 1.16 MB) **First published:** 23/04/2021 **Last updated:** 14/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/retsevmo-epar-product-information_hr.pdf) (hr) (PDF - 1.39 MB) **First published:** 23/04/2021 **Last updated:** 14/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/retsevmo-epar-product-information_it.pdf) (it) (PDF - 1.31 MB) **First published:** 23/04/2021 **Last updated:** 14/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/retsevmo-epar-product-information_lv.pdf) (lv) (PDF - 1.33 MB) **First published:** 23/04/2021 **Last updated:** 14/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/retsevmo-epar-product-information_lt.pdf) (lt) (PDF - 1.43 MB) **First published:** 23/04/2021 **Last updated:** 14/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/retsevmo-epar-product-information_hu.pdf) (hu) (PDF - 1.27 MB) **First published:** 23/04/2021 **Last updated:** 14/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/retsevmo-epar-product-information_mt.pdf) (mt) (PDF - 1.4 MB) **First published:** 23/04/2021 **Last updated:** 14/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/retsevmo-epar-product-information_nl.pdf) (nl) (PDF - 1.06 MB) **First published:** 23/04/2021 **Last updated:** 14/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/retsevmo-epar-product-information_pl.pdf) (pl) (PDF - 1.37 MB) **First published:** 23/04/2021 **Last updated:** 14/12/2026
+- [português Opens in a new window](/pt/documents/product-information/retsevmo-epar-product-information_pt.pdf) (pt) (PDF - 1.22 MB) **First published:** 23/04/2021 **Last updated:** 14/12/2026
+- [română Opens in a new window](/ro/documents/product-information/retsevmo-epar-product-information_ro.pdf) (ro) (PDF - 1.81 MB) **First published:** 23/04/2021 **Last updated:** 14/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/retsevmo-epar-product-information_sk.pdf) (sk) (PDF - 1.39 MB) **First published:** 23/04/2021 **Last updated:** 14/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/retsevmo-epar-product-information_sl.pdf) (sl) (PDF - 1.79 MB) **First published:** 23/04/2021 **Last updated:** 14/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/retsevmo-epar-product-information_fi.pdf) (fi) (PDF - 1.33 MB) **First published:** 23/04/2021 **Last updated:** 14/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/retsevmo-epar-product-information_sv.pdf) (sv) (PDF - 1.15 MB) **First published:** 23/04/2021 **Last updated:** 14/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/retsevmo-epar-product-information_is.pdf) (is) (PDF - 1.25 MB) **First published:** 23/04/2021 **Last updated:** 14/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/retsevmo-epar-product-information_no.pdf) (no) (PDF - 1.27 MB) **First published:** 23/04/2021 **Last updated:** 14/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000366382
+
+22/10/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .
-Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -454,159 +224,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Retsevmo : EPAR - All authorised presentations
+##### Retsevmo : EPAR - All authorised presentations
 
-English (EN) (75.64 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 30/04/2025
-
-[View](/en/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-793)
-
-български (BG) (84.55 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_en.pdf) (en) (PDF - 75.64 KB)
 
 **First published:** 23/04/2021 **Last updated:** 30/04/2025
 
-[View](/bg/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (85.54 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 30/04/2025
-
-[View](/es/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (77.24 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 30/04/2025
-
-[View](/cs/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (72.5 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 30/04/2025
-
-[View](/da/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (79.44 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 30/04/2025
-
-[View](/de/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (85.65 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 30/04/2025
-
-[View](/et/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (98.4 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 30/04/2025
-
-[View](/el/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (82.95 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 30/04/2025
-
-[View](/fr/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (104.49 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 30/04/2025
-
-[View](/hr/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (77.97 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 30/04/2025
-
-[View](/it/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (104.87 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 30/04/2025
-
-[View](/lv/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (112.99 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 30/04/2025
-
-[View](/lt/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (99.83 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 30/04/2025
-
-[View](/hu/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (76.38 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 30/04/2025
-
-[View](/mt/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (79.93 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 30/04/2025
-
-[View](/nl/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (106.39 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 30/04/2025
-
-[View](/pl/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (87.42 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 30/04/2025
-
-[View](/pt/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (74.2 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 30/04/2025
-
-[View](/ro/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (102.88 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 30/04/2025
-
-[View](/sk/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (97.27 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 30/04/2025
-
-[View](/sl/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (89.34 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 30/04/2025
-
-[View](/fi/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (71.74 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 30/04/2025
-
-[View](/sv/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (75.09 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 30/04/2025
-
-[View](/is/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (70.31 KB - PDF)
-
-**First published:** 23/04/2021 **Last updated:** 30/04/2025
-
-[View](/no/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 84.55 KB) **First published:** 23/04/2021 **Last updated:** 30/04/2025
+- [español Opens in a new window](/es/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_es.pdf) (es) (PDF - 85.54 KB) **First published:** 23/04/2021 **Last updated:** 30/04/2025
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 77.24 KB) **First published:** 23/04/2021 **Last updated:** 30/04/2025
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_da.pdf) (da) (PDF - 72.5 KB) **First published:** 23/04/2021 **Last updated:** 30/04/2025
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_de.pdf) (de) (PDF - 79.44 KB) **First published:** 23/04/2021 **Last updated:** 30/04/2025
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_et.pdf) (et) (PDF - 85.65 KB) **First published:** 23/04/2021 **Last updated:** 30/04/2025
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_el.pdf) (el) (PDF - 98.4 KB) **First published:** 23/04/2021 **Last updated:** 30/04/2025
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 82.95 KB) **First published:** 23/04/2021 **Last updated:** 30/04/2025
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 104.49 KB) **First published:** 23/04/2021 **Last updated:** 30/04/2025
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_it.pdf) (it) (PDF - 77.97 KB) **First published:** 23/04/2021 **Last updated:** 30/04/2025
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 104.87 KB) **First published:** 23/04/2021 **Last updated:** 30/04/2025
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 112.99 KB) **First published:** 23/04/2021 **Last updated:** 30/04/2025
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 99.83 KB) **First published:** 23/04/2021 **Last updated:** 30/04/2025
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 76.38 KB) **First published:** 23/04/2021 **Last updated:** 30/04/2025
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 79.93 KB) **First published:** 23/04/2021 **Last updated:** 30/04/2025
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 106.39 KB) **First published:** 23/04/2021 **Last updated:** 30/04/2025
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 87.42 KB) **First published:** 23/04/2021 **Last updated:** 30/04/2025
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 74.2 KB) **First published:** 23/04/2021 **Last updated:** 30/04/2025
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 102.88 KB) **First published:** 23/04/2021 **Last updated:** 30/04/2025
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 97.27 KB) **First published:** 23/04/2021 **Last updated:** 30/04/2025
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 89.34 KB) **First published:** 23/04/2021 **Last updated:** 30/04/2025
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 71.74 KB) **First published:** 23/04/2021 **Last updated:** 30/04/2025
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_is.pdf) (is) (PDF - 75.09 KB) **First published:** 23/04/2021 **Last updated:** 30/04/2025
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/retsevmo-epar-all-authorised-presentations_no.pdf) (no) (PDF - 70.31 KB) **First published:** 23/04/2021 **Last updated:** 30/04/2025
+
+Available translations: (24)
 
 ## Product details
 
@@ -617,8 +268,9 @@ norsk (NO) (70.31 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - selpercatinib
 - **Therapeutic area (MeSH)**
-        - Carcinoma, Non-Small-Cell Lung
+    -   - Carcinoma, Non-Small-Cell Lung
         - Thyroid Neoplasms
+        - Cancer
 - **Anatomical therapeutic chemical (ATC) code**
     - L01EX22
 
@@ -643,13 +295,15 @@ Retsevmo as monotherapy is indicated for the treatment of adults and paediatric 
 - **EMA product number**
     - EMEA/H/C/005375
 - **Marketing authorisation holder**
-    - Eli Lilly Nederland B.V. Orteliuslaan 1000  3528 BD Utrecht  Netherlands
+    - Eli Lilly Nederland B.V. Orteliuslaan 1000  
+    3528 BD Utrecht  
+    Netherlands
 - **Opinion adopted**
     - 10/12/2020
 - **Marketing authorisation issued**
     - 11/02/2021
 - **Revision**
-    - 21
+    - 22
 
 ## Assessment history
 
@@ -659,163 +313,153 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Retsevmo : EPAR - Procedural steps taken and scientific information after the authorisation
+##### Retsevmo : EPAR - Procedural steps taken and scientific information after the authorisation
 
-English (EN) (186.01 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/retsevmo-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 140 KB)
 
-**First published:** 23/05/2025 **Last updated:** 03/07/2026
+**First published:** 23/05/2025 **Last updated:** 14/12/2026
 
-[View](/en/documents/procedural-steps-after/retsevmo-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Retsevmo : EPAR - Procedural steps taken and scientific information after the authorisation (archive)
 
-Retsevmo : EPAR - Procedural steps taken and scientific information after the authorisation (archive)
-
-English (EN) (221.63 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/retsevmo-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 221.63 KB)
 
 **First published:** 08/07/2021 **Last updated:** 23/05/2025
 
-[View](/en/documents/procedural-steps-after/retsevmo-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Retsevmo (VR/0000282012)
 
-CHMP post-authorisation summary of positive opinion for Retsevmo (VR/0000282012)
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-2992694
+**Reference number:**EMADOC-1700519818-2992694
 
-English (EN) (178.18 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-retsevmo-vr-0000282012_en.pdf) (en) (PDF - 178.18 KB)
 
 **First published:** 27/03/2026
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-retsevmo-vr-0000282012_en.pdf)
+##### Retsevmo-PSUSA-00010917-202505 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Retsevmo-PSUSA-00010917-202505 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMADOC-1700519818-2912670
 
-Reference Number: EMADOC-1700519818-2912670
-
-English (EN) (199.14 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/retsevmo-psusa-00010917-202505-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 199.14 KB)
 
 **First published:** 12/02/2026
 
-[View](/en/documents/scientific-conclusion/retsevmo-psusa-00010917-202505-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Retsevmo-H-C-005375-X-0031 : EPAR - Assessment report - Variation
 
-Retsevmo-H-C-005375-X-0031 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/94274/2025
+**Reference number:**EMA/94274/2025
 
-English (EN) (1.2 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/retsevmo-h-c-005375-x-0031-epar-assessment-report-variation_en.pdf) (en) (PDF - 1.2 MB)
 
 **First published:** 30/04/2025
 
-[View](/en/documents/variation-report/retsevmo-h-c-005375-x-0031-epar-assessment-report-variation_en.pdf)
+##### Retsevmo-H-C-005375-II-0022 : EPAR - Assessment report - Variation
 
-Retsevmo-H-C-005375-II-0022 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/CHMP/143891/2024
+**Reference number:**EMA/CHMP/143891/2024
 
-English (EN) (4.36 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/retsevmo-h-c-005375-ii-0022-epar-assessment-report-variation_en.pdf) (en) (PDF - 4.36 MB)
 
 **First published:** 28/05/2024 **Last updated:** 23/05/2025
 
-[View](/en/documents/variation-report/retsevmo-h-c-005375-ii-0022-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Retsevmo (II-22)
 
-CHMP post-authorisation summary of positive opinion for Retsevmo (II-22)
+Adopted
 
-Adopted Reference Number: EMA/297074/2023
+**Reference number:**EMA/297074/2023
 
-English (EN) (153.76 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-retsevmo-ii-22_en.pdf) (en) (PDF - 153.76 KB)
 
 **First published:** 22/03/2024
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-retsevmo-ii-22_en.pdf)
+##### Retsevmo-H-C-005375-II-0021 : EPAR - Assessment report - Extension
 
-Retsevmo-H-C-005375-II-0021 : EPAR - Assessment report - Extension
+**Reference number:**EMA/60663/2024
 
-Reference Number: EMA/60663/2024
-
-English (EN) (3.15 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/retsevmo-h-c-005375-ii-0021-epar-assessment-report-extension_en.pdf) (en) (PDF - 3.15 MB)
 
 **First published:** 14/03/2024
 
-[View](/en/documents/variation-report/retsevmo-h-c-005375-ii-0021-epar-assessment-report-extension_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Retsevmo (II-21)
 
-CHMP post-authorisation summary of positive opinion for Retsevmo (II-21)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/22212/2024
+**Reference number:**EMA/CHMP/22212/2024
 
-English (EN) (151.66 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-retsevmo-ii-21_en.pdf) (en) (PDF - 151.66 KB)
 
 **First published:** 26/01/2024
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-retsevmo-ii-21_en.pdf)
+##### Retsevmo-H-C-005375-II-0014-G : EPAR - Assessment Report - Variation
 
-Retsevmo-H-C-005375-II-0014-G : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/681951/2022
+**Reference number:**EMA/681951/2022
 
-English (EN) (2.14 MB - PDF)
-
-**First published:** 09/11/2022
-
-[View](/en/documents/variation-report/retsevmo-h-c-005375-ii-0014-g-epar-assessment-report-variation_en.pdf)
-
-Retsevmo-H-C-005375-II-0011 : EPAR - Assessment Report - Variation
-
-Adopted Reference Number: EMA/583379/2022
-
-English (EN) (3.77 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/retsevmo-h-c-005375-ii-0014-g-epar-assessment-report-variation_en.pdf) (en) (PDF - 2.14 MB)
 
 **First published:** 09/11/2022
 
-[View](/en/documents/variation-report/retsevmo-h-c-005375-ii-0011-epar-assessment-report-variation_en.pdf)
+##### Retsevmo-H-C-005375-II-0011 : EPAR - Assessment Report - Variation
 
-CHMP post-authorisation summary of positive opinion for Retsevmo (II-0014-G)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/654924/2022
+**Reference number:**EMA/583379/2022
 
-English (EN) (102.35 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/retsevmo-h-c-005375-ii-0011-epar-assessment-report-variation_en.pdf) (en) (PDF - 3.77 MB)
+
+**First published:** 09/11/2022
+
+##### CHMP post-authorisation summary of positive opinion for Retsevmo (II-0014-G)
+
+Adopted
+
+**Reference number:**EMA/CHMP/654924/2022
+
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-retsevmo-ii-0014-g_en.pdf) (en) (PDF - 102.35 KB)
 
 **First published:** 22/07/2022
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-retsevmo-ii-0014-g_en.pdf)
+##### CHMP post-authorisation summary of opinion for Retsevmo (II-11)
 
-CHMP post-authorisation summary of opinion for Retsevmo (II-11)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/219292/2022
+**Reference number:**EMA/CHMP/219292/2022
 
-English (EN) (108.93 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-opinion-retsevmo-ii-11_en.pdf) (en) (PDF - 108.93 KB)
 
 **First published:** 22/04/2022
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-opinion-retsevmo-ii-11_en.pdf)
+##### Retsevmo-H-C-PSUSA-00010917-202105 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Retsevmo-H-C-PSUSA-00010917-202105 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/34538/2022
 
-Reference Number: EMA/34538/2022
-
-English (EN) (116.51 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/retsevmo-h-c-psusa-00010917-202105-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 116.51 KB)
 
 **First published:** 14/03/2022
 
-[View](/en/documents/scientific-conclusion/retsevmo-h-c-psusa-00010917-202105-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Retsevmo : EPAR - Public assessment report
+##### Retsevmo : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/9037/2021
+Adopted
 
-English (EN) (3.63 MB - PDF)
+**Reference number:**EMA/9037/2021
+
+[English Opens in a new window](/en/documents/assessment-report/retsevmo-epar-public-assessment-report_en.pdf) (en) (PDF - 3.63 MB)
 
 **First published:** 23/04/2021
 
-[View](/en/documents/assessment-report/retsevmo-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Retsevmo
 
-CHMP summary of positive opinion for Retsevmo
+Adopted
 
-Adopted Reference Number: EMA//CHMP/664344/2020
+**Reference number:**EMA//CHMP/664344/2020
 
-English (EN) (112.47 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-retsevmo_en.pdf) (en) (PDF - 112.47 KB)
 
 **First published:** 11/12/2020
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-retsevmo_en.pdf)
 
 ## News on Retsevmo
 
@@ -849,6 +493,6 @@ English (EN) (112.47 KB - PDF)
 
 **This page was last updated on**
 
-03/07/2026
+14/12/2026
 
 ## Share this page

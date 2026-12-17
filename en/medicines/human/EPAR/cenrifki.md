@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-10-07 09:40:00
+document_datetime: 2026-12-15 16:16:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/cenrifki.html
 document_name: cenrifki.html
 version: success
-processing_time: 0.161676
-conversion_datetime: 2026-10-10 13:58:10.761634
+processing_time: 0.1425593
+conversion_datetime: 2026-12-17 09:08:58.43452
 docling_version:
-  docling-serve: 1.36.0
-  docling-jobkit: 3.8.1
-  docling: 2.137.0
-  docling-core: 2.101.1
-  docling-ibm-models: 4.0.3
-  docling-parse: 7.22.2
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.1-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Cenrifki
 
@@ -26,7 +26,7 @@ This medicine is authorised for use in the European Union
 
 tolebrutinib
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -109,324 +109,94 @@ As for all medicines, data on the use of Cenrifki are continuously monitored. Su
 
 Cenrifki received a marketing authorisation valid throughout the EU on 19-06-2026.
 
-Cenrifki : EPAR - Medicine overview
+##### Cenrifki : EPAR - Medicine overview
 
-Reference Number: EMA/124321/2026 Corr.
+**Reference number:**EMA/124321/2026 Corr.
 
-English (EN) (156.73 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 07/10/2026
-
-[View](/en/documents/overview/cenrifki-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-281)
-
-български (BG) (167.67 KB - PDF)
+[English Opens in a new window](/en/documents/overview/cenrifki-epar-medicine-overview_en.pdf) (en) (PDF - 156.73 KB)
 
 **First published:** 25/06/2026 **Last updated:** 07/10/2026
 
-[View](/bg/documents/overview/cenrifki-epar-medicine-overview_bg.pdf)
-
-español (ES) (155.34 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 07/10/2026
-
-[View](/es/documents/overview/cenrifki-epar-medicine-overview_es.pdf)
-
-čeština (CS) (163.83 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 07/10/2026
-
-[View](/cs/documents/overview/cenrifki-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (154.85 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 07/10/2026
-
-[View](/da/documents/overview/cenrifki-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (157.54 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 07/10/2026
-
-[View](/de/documents/overview/cenrifki-epar-medicine-overview_de.pdf)
-
-eesti (ET) (152.89 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 07/10/2026
-
-[View](/et/documents/overview/cenrifki-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (165.2 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 07/10/2026
-
-[View](/el/documents/overview/cenrifki-epar-medicine-overview_el.pdf)
-
-français (FR) (155.04 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 07/10/2026
-
-[View](/fr/documents/overview/cenrifki-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (165.92 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 07/10/2026
-
-[View](/hr/documents/overview/cenrifki-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (154.22 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 07/10/2026
-
-[View](/it/documents/overview/cenrifki-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (173.98 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 07/10/2026
-
-[View](/lv/documents/overview/cenrifki-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (167.72 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 07/10/2026
-
-[View](/lt/documents/overview/cenrifki-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (164.65 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 07/10/2026
-
-[View](/hu/documents/overview/cenrifki-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (168.5 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 07/10/2026
-
-[View](/mt/documents/overview/cenrifki-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (153.5 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 07/10/2026
-
-[View](/nl/documents/overview/cenrifki-epar-medicine-overview_nl.pdf)
-
-polski (PL) (168.25 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 07/10/2026
-
-[View](/pl/documents/overview/cenrifki-epar-medicine-overview_pl.pdf)
-
-português (PT) (155.68 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 07/10/2026
-
-[View](/pt/documents/overview/cenrifki-epar-medicine-overview_pt.pdf)
-
-română (RO) (164.23 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 07/10/2026
-
-[View](/ro/documents/overview/cenrifki-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (165.26 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 07/10/2026
-
-[View](/sk/documents/overview/cenrifki-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (162.72 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 07/10/2026
-
-[View](/sl/documents/overview/cenrifki-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (150.48 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 07/10/2026
-
-[View](/fi/documents/overview/cenrifki-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (153.3 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 07/10/2026
-
-[View](/sv/documents/overview/cenrifki-epar-medicine-overview_sv.pdf)
-
-Cenrifki : EPAR - Risk management plan
-
-English (EN) (1.42 MB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/cenrifki-epar-medicine-overview_bg.pdf) (bg) (PDF - 167.67 KB) **First published:** 25/06/2026 **Last updated:** 07/10/2026
+- [español Opens in a new window](/es/documents/overview/cenrifki-epar-medicine-overview_es.pdf) (es) (PDF - 155.34 KB) **First published:** 25/06/2026 **Last updated:** 07/10/2026
+- [čeština Opens in a new window](/cs/documents/overview/cenrifki-epar-medicine-overview_cs.pdf) (cs) (PDF - 163.83 KB) **First published:** 25/06/2026 **Last updated:** 07/10/2026
+- [dansk Opens in a new window](/da/documents/overview/cenrifki-epar-medicine-overview_da.pdf) (da) (PDF - 154.85 KB) **First published:** 25/06/2026 **Last updated:** 07/10/2026
+- [Deutsch Opens in a new window](/de/documents/overview/cenrifki-epar-medicine-overview_de.pdf) (de) (PDF - 157.54 KB) **First published:** 25/06/2026 **Last updated:** 07/10/2026
+- [eesti Opens in a new window](/et/documents/overview/cenrifki-epar-medicine-overview_et.pdf) (et) (PDF - 152.89 KB) **First published:** 25/06/2026 **Last updated:** 07/10/2026
+- [ελληνικά Opens in a new window](/el/documents/overview/cenrifki-epar-medicine-overview_el.pdf) (el) (PDF - 165.2 KB) **First published:** 25/06/2026 **Last updated:** 07/10/2026
+- [français Opens in a new window](/fr/documents/overview/cenrifki-epar-medicine-overview_fr.pdf) (fr) (PDF - 155.04 KB) **First published:** 25/06/2026 **Last updated:** 07/10/2026
+- [hrvatski Opens in a new window](/hr/documents/overview/cenrifki-epar-medicine-overview_hr.pdf) (hr) (PDF - 165.92 KB) **First published:** 25/06/2026 **Last updated:** 07/10/2026
+- [italiano Opens in a new window](/it/documents/overview/cenrifki-epar-medicine-overview_it.pdf) (it) (PDF - 154.22 KB) **First published:** 25/06/2026 **Last updated:** 07/10/2026
+- [latviešu Opens in a new window](/lv/documents/overview/cenrifki-epar-medicine-overview_lv.pdf) (lv) (PDF - 173.98 KB) **First published:** 25/06/2026 **Last updated:** 07/10/2026
+- [lietuvių Opens in a new window](/lt/documents/overview/cenrifki-epar-medicine-overview_lt.pdf) (lt) (PDF - 167.72 KB) **First published:** 25/06/2026 **Last updated:** 07/10/2026
+- [magyar Opens in a new window](/hu/documents/overview/cenrifki-epar-medicine-overview_hu.pdf) (hu) (PDF - 164.65 KB) **First published:** 25/06/2026 **Last updated:** 07/10/2026
+- [Malti Opens in a new window](/mt/documents/overview/cenrifki-epar-medicine-overview_mt.pdf) (mt) (PDF - 168.5 KB) **First published:** 25/06/2026 **Last updated:** 07/10/2026
+- [Nederlands Opens in a new window](/nl/documents/overview/cenrifki-epar-medicine-overview_nl.pdf) (nl) (PDF - 153.5 KB) **First published:** 25/06/2026 **Last updated:** 07/10/2026
+- [polski Opens in a new window](/pl/documents/overview/cenrifki-epar-medicine-overview_pl.pdf) (pl) (PDF - 168.25 KB) **First published:** 25/06/2026 **Last updated:** 07/10/2026
+- [português Opens in a new window](/pt/documents/overview/cenrifki-epar-medicine-overview_pt.pdf) (pt) (PDF - 155.68 KB) **First published:** 25/06/2026 **Last updated:** 07/10/2026
+- [română Opens in a new window](/ro/documents/overview/cenrifki-epar-medicine-overview_ro.pdf) (ro) (PDF - 164.23 KB) **First published:** 25/06/2026 **Last updated:** 07/10/2026
+- [slovenčina Opens in a new window](/sk/documents/overview/cenrifki-epar-medicine-overview_sk.pdf) (sk) (PDF - 165.26 KB) **First published:** 25/06/2026 **Last updated:** 07/10/2026
+- [slovenščina Opens in a new window](/sl/documents/overview/cenrifki-epar-medicine-overview_sl.pdf) (sl) (PDF - 162.72 KB) **First published:** 25/06/2026 **Last updated:** 07/10/2026
+- [suomi Opens in a new window](/fi/documents/overview/cenrifki-epar-medicine-overview_fi.pdf) (fi) (PDF - 150.48 KB) **First published:** 25/06/2026 **Last updated:** 07/10/2026
+- [svenska Opens in a new window](/sv/documents/overview/cenrifki-epar-medicine-overview_sv.pdf) (sv) (PDF - 153.3 KB) **First published:** 25/06/2026 **Last updated:** 07/10/2026
+
+Available translations: (22)
+
+##### Cenrifki : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/cenrifki-epar-risk-management-plan_en.pdf) (en) (PDF - 1.42 MB)
 
 **First published:** 25/06/2026
 
-[View](/en/documents/rmp/cenrifki-epar-risk-management-plan_en.pdf)
-
 ## Product information
 
-Cenrifki : EPAR - Product information
-
-English (EN) (604.8 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 21/08/2026
-
-[View](/en/documents/product-information/cenrifki-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-296)
-
-български (BG) (626.66 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 21/08/2026
-
-[View](/bg/documents/product-information/cenrifki-epar-product-information_bg.pdf)
-
-español (ES) (480.6 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 21/08/2026
-
-[View](/es/documents/product-information/cenrifki-epar-product-information_es.pdf)
-
-čeština (CS) (829.84 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 21/08/2026
-
-[View](/cs/documents/product-information/cenrifki-epar-product-information_cs.pdf)
-
-dansk (DA) (634.58 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 21/08/2026
-
-[View](/da/documents/product-information/cenrifki-epar-product-information_da.pdf)
-
-Deutsch (DE) (580.08 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 21/08/2026
-
-[View](/de/documents/product-information/cenrifki-epar-product-information_de.pdf)
-
-eesti (ET) (298.6 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 21/08/2026
-
-[View](/et/documents/product-information/cenrifki-epar-product-information_et.pdf)
-
-ελληνικά (EL) (638.81 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 21/08/2026
-
-[View](/el/documents/product-information/cenrifki-epar-product-information_el.pdf)
-
-français (FR) (900.44 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 21/08/2026
-
-[View](/fr/documents/product-information/cenrifki-epar-product-information_fr.pdf)
-
-hrvatski (HR) (493.53 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 21/08/2026
-
-[View](/hr/documents/product-information/cenrifki-epar-product-information_hr.pdf)
-
-italiano (IT) (738.68 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 21/08/2026
-
-[View](/it/documents/product-information/cenrifki-epar-product-information_it.pdf)
-
-latviešu (LV) (408.65 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 21/08/2026
-
-[View](/lv/documents/product-information/cenrifki-epar-product-information_lv.pdf)
-
-lietuvių (LT) (478.71 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 21/08/2026
-
-[View](/lt/documents/product-information/cenrifki-epar-product-information_lt.pdf)
-
-magyar (HU) (547.45 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 21/08/2026
-
-[View](/hu/documents/product-information/cenrifki-epar-product-information_hu.pdf)
-
-Malti (MT) (738.79 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 21/08/2026
-
-[View](/mt/documents/product-information/cenrifki-epar-product-information_mt.pdf)
-
-Nederlands (NL) (773.23 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 21/08/2026
-
-[View](/nl/documents/product-information/cenrifki-epar-product-information_nl.pdf)
-
-polski (PL) (727.6 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 21/08/2026
-
-[View](/pl/documents/product-information/cenrifki-epar-product-information_pl.pdf)
-
-português (PT) (671.42 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 21/08/2026
-
-[View](/pt/documents/product-information/cenrifki-epar-product-information_pt.pdf)
-
-română (RO) (837.41 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 21/08/2026
-
-[View](/ro/documents/product-information/cenrifki-epar-product-information_ro.pdf)
-
-slovenčina (SK) (617.9 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 21/08/2026
-
-[View](/sk/documents/product-information/cenrifki-epar-product-information_sk.pdf)
-
-slovenščina (SL) (717.71 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 21/08/2026
-
-[View](/sl/documents/product-information/cenrifki-epar-product-information_sl.pdf)
-
-suomi (FI) (576.21 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 21/08/2026
-
-[View](/fi/documents/product-information/cenrifki-epar-product-information_fi.pdf)
-
-svenska (SV) (620.07 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 21/08/2026
-
-[View](/sv/documents/product-information/cenrifki-epar-product-information_sv.pdf)
-
-Íslenska (IS) (647.91 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 21/08/2026
-
-[View](/is/documents/product-information/cenrifki-epar-product-information_is.pdf)
-
-norsk (NO) (574.41 KB - PDF)
-
-**First published:** 25/06/2026 **Last updated:** 21/08/2026
-
-[View](/no/documents/product-information/cenrifki-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000365570
-
-21/08/2026
+##### Cenrifki : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/cenrifki-epar-product-information_en.pdf) (en) (PDF - 716.88 KB)
+
+**First published:** 25/06/2026 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/cenrifki-epar-product-information_bg.pdf) (bg) (PDF - 685.38 KB) **First published:** 25/06/2026 **Last updated:** 15/12/2026
+- [español Opens in a new window](/es/documents/product-information/cenrifki-epar-product-information_es.pdf) (es) (PDF - 583.67 KB) **First published:** 25/06/2026 **Last updated:** 15/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/cenrifki-epar-product-information_cs.pdf) (cs) (PDF - 889.65 KB) **First published:** 25/06/2026 **Last updated:** 15/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/cenrifki-epar-product-information_da.pdf) (da) (PDF - 764.84 KB) **First published:** 25/06/2026 **Last updated:** 15/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/cenrifki-epar-product-information_de.pdf) (de) (PDF - 635.34 KB) **First published:** 25/06/2026 **Last updated:** 15/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/cenrifki-epar-product-information_et.pdf) (et) (PDF - 394.46 KB) **First published:** 25/06/2026 **Last updated:** 15/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/cenrifki-epar-product-information_el.pdf) (el) (PDF - 474.43 KB) **First published:** 25/06/2026 **Last updated:** 15/12/2026
+- [français Opens in a new window](/fr/documents/product-information/cenrifki-epar-product-information_fr.pdf) (fr) (PDF - 950.1 KB) **First published:** 25/06/2026 **Last updated:** 15/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/cenrifki-epar-product-information_hr.pdf) (hr) (PDF - 596.14 KB) **First published:** 25/06/2026 **Last updated:** 15/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/cenrifki-epar-product-information_it.pdf) (it) (PDF - 626.13 KB) **First published:** 25/06/2026 **Last updated:** 15/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/cenrifki-epar-product-information_lv.pdf) (lv) (PDF - 503.21 KB) **First published:** 25/06/2026 **Last updated:** 15/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/cenrifki-epar-product-information_lt.pdf) (lt) (PDF - 572.11 KB) **First published:** 25/06/2026 **Last updated:** 15/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/cenrifki-epar-product-information_hu.pdf) (hu) (PDF - 531.82 KB) **First published:** 25/06/2026 **Last updated:** 15/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/cenrifki-epar-product-information_mt.pdf) (mt) (PDF - 790.72 KB) **First published:** 25/06/2026 **Last updated:** 15/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/cenrifki-epar-product-information_nl.pdf) (nl) (PDF - 832.45 KB) **First published:** 25/06/2026 **Last updated:** 15/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/cenrifki-epar-product-information_pl.pdf) (pl) (PDF - 847.85 KB) **First published:** 25/06/2026 **Last updated:** 15/12/2026
+- [português Opens in a new window](/pt/documents/product-information/cenrifki-epar-product-information_pt.pdf) (pt) (PDF - 773.98 KB) **First published:** 25/06/2026 **Last updated:** 15/12/2026
+- [română Opens in a new window](/ro/documents/product-information/cenrifki-epar-product-information_ro.pdf) (ro) (PDF - 848.24 KB) **First published:** 25/06/2026 **Last updated:** 15/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/cenrifki-epar-product-information_sk.pdf) (sk) (PDF - 607.47 KB) **First published:** 25/06/2026 **Last updated:** 15/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/cenrifki-epar-product-information_sl.pdf) (sl) (PDF - 799.35 KB) **First published:** 25/06/2026 **Last updated:** 15/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/cenrifki-epar-product-information_fi.pdf) (fi) (PDF - 647.44 KB) **First published:** 25/06/2026 **Last updated:** 15/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/cenrifki-epar-product-information_sv.pdf) (sv) (PDF - 730.79 KB) **First published:** 25/06/2026 **Last updated:** 15/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/cenrifki-epar-product-information_is.pdf) (is) (PDF - 795.64 KB) **First published:** 25/06/2026 **Last updated:** 15/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/cenrifki-epar-product-information_no.pdf) (no) (PDF - 733.07 KB) **First published:** 25/06/2026 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000370295
+
+12/11/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
-Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -436,159 +206,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Cenrifki : EPAR - All authorised presentations
+##### Cenrifki : EPAR - All authorised presentations
 
-English (EN) (53.18 KB - PDF)
-
-**First published:** 25/06/2026
-
-[View](/en/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-336)
-
-български (BG) (92.4 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_en.pdf) (en) (PDF - 53.18 KB)
 
 **First published:** 25/06/2026
 
-[View](/bg/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (47.21 KB - PDF)
-
-**First published:** 25/06/2026
-
-[View](/es/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (59.84 KB - PDF)
-
-**First published:** 25/06/2026
-
-[View](/cs/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (51.5 KB - PDF)
-
-**First published:** 25/06/2026
-
-[View](/da/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (48.87 KB - PDF)
-
-**First published:** 25/06/2026
-
-[View](/de/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (22.58 KB - PDF)
-
-**First published:** 25/06/2026
-
-[View](/et/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (98.9 KB - PDF)
-
-**First published:** 25/06/2026
-
-[View](/el/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (31.53 KB - PDF)
-
-**First published:** 25/06/2026
-
-[View](/fr/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (50.4 KB - PDF)
-
-**First published:** 25/06/2026
-
-[View](/hr/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (53.22 KB - PDF)
-
-**First published:** 25/06/2026
-
-[View](/it/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (45.15 KB - PDF)
-
-**First published:** 25/06/2026
-
-[View](/lv/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (44.76 KB - PDF)
-
-**First published:** 25/06/2026
-
-[View](/lt/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (47.96 KB - PDF)
-
-**First published:** 25/06/2026
-
-[View](/hu/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (70.46 KB - PDF)
-
-**First published:** 25/06/2026
-
-[View](/mt/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (52.57 KB - PDF)
-
-**First published:** 25/06/2026
-
-[View](/nl/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (48.13 KB - PDF)
-
-**First published:** 25/06/2026
-
-[View](/pl/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (59.51 KB - PDF)
-
-**First published:** 25/06/2026
-
-[View](/pt/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (58.03 KB - PDF)
-
-**First published:** 25/06/2026
-
-[View](/ro/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (49.5 KB - PDF)
-
-**First published:** 25/06/2026
-
-[View](/sk/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (45.38 KB - PDF)
-
-**First published:** 25/06/2026
-
-[View](/sl/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (55.25 KB - PDF)
-
-**First published:** 25/06/2026
-
-[View](/fi/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (52.85 KB - PDF)
-
-**First published:** 25/06/2026
-
-[View](/sv/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (49.16 KB - PDF)
-
-**First published:** 25/06/2026
-
-[View](/is/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (47.41 KB - PDF)
-
-**First published:** 25/06/2026
-
-[View](/no/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 92.4 KB) **First published:** 25/06/2026
+- [español Opens in a new window](/es/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_es.pdf) (es) (PDF - 47.21 KB) **First published:** 25/06/2026
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 59.84 KB) **First published:** 25/06/2026
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_da.pdf) (da) (PDF - 51.5 KB) **First published:** 25/06/2026
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_de.pdf) (de) (PDF - 48.87 KB) **First published:** 25/06/2026
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_et.pdf) (et) (PDF - 22.58 KB) **First published:** 25/06/2026
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_el.pdf) (el) (PDF - 98.9 KB) **First published:** 25/06/2026
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 31.53 KB) **First published:** 25/06/2026
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 50.4 KB) **First published:** 25/06/2026
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_it.pdf) (it) (PDF - 53.22 KB) **First published:** 25/06/2026
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 45.15 KB) **First published:** 25/06/2026
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 44.76 KB) **First published:** 25/06/2026
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 47.96 KB) **First published:** 25/06/2026
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 70.46 KB) **First published:** 25/06/2026
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 52.57 KB) **First published:** 25/06/2026
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 48.13 KB) **First published:** 25/06/2026
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 59.51 KB) **First published:** 25/06/2026
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 58.03 KB) **First published:** 25/06/2026
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 49.5 KB) **First published:** 25/06/2026
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 45.38 KB) **First published:** 25/06/2026
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 55.25 KB) **First published:** 25/06/2026
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 52.85 KB) **First published:** 25/06/2026
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_is.pdf) (is) (PDF - 49.16 KB) **First published:** 25/06/2026
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/cenrifki-epar-all-authorised-presentations_no.pdf) (no) (PDF - 47.41 KB) **First published:** 25/06/2026
+
+Available translations: (24)
 
 ## Product details
 
@@ -616,15 +267,17 @@ Cenrifki is indicated for the treatment of adult patients with secondary progres
 - **EMA product number**
     - EMEA/H/C/006386
 - **Additional monitoring**
-    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821) .
+    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
 - **Marketing authorisation holder**
-    - Sanofi Winthrop Industrie 82 Avenue Raspail  94250 Gentilly  FRANCE
+    - Sanofi Winthrop Industrie 82 Avenue Raspail  
+    94250 Gentilly  
+    FRANCE
 - **Opinion adopted**
     - 23/04/2026
 - **Marketing authorisation issued**
     - 19/06/2026
 - **Revision**
-    - 1
+    - 2
 
 ## Assessment history
 
@@ -634,35 +287,33 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Cenrifki : EPAR - Procedural steps taken and scientific information after authorisation
+##### Cenrifki : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (171.17 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/cenrifki-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 148.42 KB)
 
-**First published:** 21/08/2026
-
-[View](/en/documents/procedural-steps-after/cenrifki-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+**First published:** 21/08/2026 **Last updated:** 15/12/2026
 
 ### Initial marketing authorisation documents
 
-Cenrifki : EPAR - Public assessment report
+##### Cenrifki : EPAR - Public assessment report
 
-Adopted Reference Number: EMADOC-1829012207-21436
+Adopted
 
-English (EN) (3.75 MB - PDF)
+**Reference number:**EMADOC-1829012207-21436
+
+[English Opens in a new window](/en/documents/assessment-report/cenrifki-epar-public-assessment-report_en.pdf) (en) (PDF - 3.75 MB)
 
 **First published:** 25/06/2026
 
-[View](/en/documents/assessment-report/cenrifki-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Cenrifki
 
-CHMP summary of positive opinion for Cenrifki
+Adopted
 
-Adopted Reference Number: EMADOC-1829012207-47809
+**Reference number:**EMADOC-1829012207-47809
 
-English (EN) (130.95 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-cenrifki_en.pdf) (en) (PDF - 130.95 KB)
 
 **First published:** 24/04/2026
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-cenrifki_en.pdf)
 
 ## News on Cenrifki
 
@@ -672,6 +323,6 @@ English (EN) (130.95 KB - PDF)
 
 **This page was last updated on**
 
-07/10/2026
+15/12/2026
 
 ## Share this page

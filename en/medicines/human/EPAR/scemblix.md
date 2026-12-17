@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-08-07 15:01:00
+document_datetime: 2026-12-14 09:10:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/scemblix.html
 document_name: scemblix.html
 version: success
-processing_time: 0.1504158
-conversion_datetime: 2026-08-10 20:48:10.727092
+processing_time: 0.165919
+conversion_datetime: 2026-12-17 09:19:54.593502
 docling_version:
-  docling-serve: 1.30.0
-  docling-jobkit: 3.3.1
-  docling: 2.119.0
-  docling-core: 2.91.0
-  docling-ibm-models: 3.13.3
-  docling-parse: 7.11.0
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.6.1-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Scemblix
 
 [RSS](/en/individual-human-medicine.xml/67592)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 asciminib
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -96,7 +96,7 @@ In people with the *T315I* mutation, the most frequent serious side effects (whi
 
 ### Why is Scemblix authorised in the EU?
 
-Scemblix has been shown to be more effective than other tyrosine kinase inhibitors at reducing the number of cells with the *BCR::ABL1* gene in adults with Ph+ CML in the chronic phase. It has also been found effective at a higher dose in people with chronic-phase Ph+ CML, whose cancer cells have a mutation called *T315I* . However, the study involving people with the *T315I* mutation only included a small number of patients and did not compare Scemblix with ponatinib, which was the approved treatment at the time of the study for patients with this mutation. It was therefore not possible to conclude on the effectiveness of Scemblix in patients with the *T315I* mutation who had not been previously treated with ponatinib.
+Scemblix has been shown to be more effective than other tyrosine kinase inhibitors at reducing the number of cells with the *BCR::ABL1* gene in adults with Ph+ CML in the chronic phase. It has also been found effective at a higher dose in people with chronic-phase Ph+ CML, whose cancer cells have a mutation called *T315I*. However, the study involving people with the *T315I* mutation only included a small number of patients and did not compare Scemblix with ponatinib, which was the approved treatment at the time of the study for patients with this mutation. It was therefore not possible to conclude on the effectiveness of Scemblix in patients with the *T315I* mutation who had not been previously treated with ponatinib.
 
 In terms of safety, the side effects with Scemblix in people without the *T315I* mutation are similar to those seen with other medicines of this class of medicines and are considered manageable. For patients with this mutation, who require a much higher dose of Scemblix than those without this mutation, there are limited safety data. However, the uncertainties about a potential increased risk of side effects with this higher dose are described in the product information, along with advice to healthcare professionals to consider close monitoring of these patients.
 
@@ -114,324 +114,94 @@ As for all medicines, data on the use of Scemblix are continuously monitored. Su
 
 Scemblix received a marketing authorisation valid throughout the EU on 25 August 2022.
 
-Scemblix : EPAR - Medicine overview
+##### Scemblix : EPAR - Medicine overview
 
-Reference Number: EMADOC-1829012207-33715
+**Reference number:**EMADOC-1829012207-33715
 
-English (EN) (157.63 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/en/documents/overview/scemblix-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-107)
-
-български (BG) (162.12 KB - PDF)
+[English Opens in a new window](/en/documents/overview/scemblix-epar-medicine-overview_en.pdf) (en) (PDF - 157.63 KB)
 
 **First published:** 07/09/2022 **Last updated:** 30/04/2026
 
-[View](/bg/documents/overview/scemblix-epar-medicine-overview_bg.pdf)
-
-español (ES) (143.73 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/es/documents/overview/scemblix-epar-medicine-overview_es.pdf)
-
-čeština (CS) (159.21 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/cs/documents/overview/scemblix-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (140.24 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/da/documents/overview/scemblix-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (144 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/de/documents/overview/scemblix-epar-medicine-overview_de.pdf)
-
-eesti (ET) (137.93 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/et/documents/overview/scemblix-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (167.93 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/el/documents/overview/scemblix-epar-medicine-overview_el.pdf)
-
-français (FR) (142.91 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/fr/documents/overview/scemblix-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (159.66 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/hr/documents/overview/scemblix-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (139.45 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/it/documents/overview/scemblix-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (167.78 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/lv/documents/overview/scemblix-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (161.29 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/lt/documents/overview/scemblix-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (162.49 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/hu/documents/overview/scemblix-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (162.99 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/mt/documents/overview/scemblix-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (140.04 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/nl/documents/overview/scemblix-epar-medicine-overview_nl.pdf)
-
-polski (PL) (163.61 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/pl/documents/overview/scemblix-epar-medicine-overview_pl.pdf)
-
-português (PT) (141.27 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/pt/documents/overview/scemblix-epar-medicine-overview_pt.pdf)
-
-română (RO) (156.47 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/ro/documents/overview/scemblix-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (158.31 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/sk/documents/overview/scemblix-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (157.74 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/sl/documents/overview/scemblix-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (139.12 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/fi/documents/overview/scemblix-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (138.44 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/sv/documents/overview/scemblix-epar-medicine-overview_sv.pdf)
-
-Scemblix : EPAR - Risk management plan
-
-English (EN) (1.7 MB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/en/documents/rmp/scemblix-epar-risk-management-plan_en.pdf)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/scemblix-epar-medicine-overview_bg.pdf) (bg) (PDF - 162.12 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [español Opens in a new window](/es/documents/overview/scemblix-epar-medicine-overview_es.pdf) (es) (PDF - 143.73 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [čeština Opens in a new window](/cs/documents/overview/scemblix-epar-medicine-overview_cs.pdf) (cs) (PDF - 159.21 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [dansk Opens in a new window](/da/documents/overview/scemblix-epar-medicine-overview_da.pdf) (da) (PDF - 140.24 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [Deutsch Opens in a new window](/de/documents/overview/scemblix-epar-medicine-overview_de.pdf) (de) (PDF - 144 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [eesti Opens in a new window](/et/documents/overview/scemblix-epar-medicine-overview_et.pdf) (et) (PDF - 137.93 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [ελληνικά Opens in a new window](/el/documents/overview/scemblix-epar-medicine-overview_el.pdf) (el) (PDF - 167.93 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [français Opens in a new window](/fr/documents/overview/scemblix-epar-medicine-overview_fr.pdf) (fr) (PDF - 142.91 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [hrvatski Opens in a new window](/hr/documents/overview/scemblix-epar-medicine-overview_hr.pdf) (hr) (PDF - 159.66 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [italiano Opens in a new window](/it/documents/overview/scemblix-epar-medicine-overview_it.pdf) (it) (PDF - 139.45 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [latviešu Opens in a new window](/lv/documents/overview/scemblix-epar-medicine-overview_lv.pdf) (lv) (PDF - 167.78 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [lietuvių Opens in a new window](/lt/documents/overview/scemblix-epar-medicine-overview_lt.pdf) (lt) (PDF - 161.29 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [magyar Opens in a new window](/hu/documents/overview/scemblix-epar-medicine-overview_hu.pdf) (hu) (PDF - 162.49 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [Malti Opens in a new window](/mt/documents/overview/scemblix-epar-medicine-overview_mt.pdf) (mt) (PDF - 162.99 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [Nederlands Opens in a new window](/nl/documents/overview/scemblix-epar-medicine-overview_nl.pdf) (nl) (PDF - 140.04 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [polski Opens in a new window](/pl/documents/overview/scemblix-epar-medicine-overview_pl.pdf) (pl) (PDF - 163.61 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [português Opens in a new window](/pt/documents/overview/scemblix-epar-medicine-overview_pt.pdf) (pt) (PDF - 141.27 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [română Opens in a new window](/ro/documents/overview/scemblix-epar-medicine-overview_ro.pdf) (ro) (PDF - 156.47 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [slovenčina Opens in a new window](/sk/documents/overview/scemblix-epar-medicine-overview_sk.pdf) (sk) (PDF - 158.31 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [slovenščina Opens in a new window](/sl/documents/overview/scemblix-epar-medicine-overview_sl.pdf) (sl) (PDF - 157.74 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [suomi Opens in a new window](/fi/documents/overview/scemblix-epar-medicine-overview_fi.pdf) (fi) (PDF - 139.12 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [svenska Opens in a new window](/sv/documents/overview/scemblix-epar-medicine-overview_sv.pdf) (sv) (PDF - 138.44 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+
+Available translations: (22)
+
+##### Scemblix : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/scemblix-epar-risk-management-plan_en.pdf) (en) (PDF - 1.76 MB)
+
+**First published:** 07/09/2022 **Last updated:** 14/12/2026
 
 ## Product information
 
-Scemblix : EPAR - Product Information
-
-English (EN) (561.21 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 07/08/2026
-
-[View](/en/documents/product-information/scemblix-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-967)
-
-български (BG) (746.85 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 07/08/2026
-
-[View](/bg/documents/product-information/scemblix-epar-product-information_bg.pdf)
-
-español (ES) (706.67 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 07/08/2026
-
-[View](/es/documents/product-information/scemblix-epar-product-information_es.pdf)
-
-čeština (CS) (690.86 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 07/08/2026
-
-[View](/cs/documents/product-information/scemblix-epar-product-information_cs.pdf)
-
-dansk (DA) (684.32 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 07/08/2026
-
-[View](/da/documents/product-information/scemblix-epar-product-information_da.pdf)
-
-Deutsch (DE) (690.8 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 07/08/2026
-
-[View](/de/documents/product-information/scemblix-epar-product-information_de.pdf)
-
-eesti (ET) (661.7 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 07/08/2026
-
-[View](/et/documents/product-information/scemblix-epar-product-information_et.pdf)
-
-ελληνικά (EL) (847.52 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 07/08/2026
-
-[View](/el/documents/product-information/scemblix-epar-product-information_el.pdf)
-
-français (FR) (725.46 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 07/08/2026
-
-[View](/fr/documents/product-information/scemblix-epar-product-information_fr.pdf)
-
-hrvatski (HR) (726.14 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 07/08/2026
-
-[View](/hr/documents/product-information/scemblix-epar-product-information_hr.pdf)
-
-italiano (IT) (661.27 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 07/08/2026
-
-[View](/it/documents/product-information/scemblix-epar-product-information_it.pdf)
-
-latviešu (LV) (706.04 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 07/08/2026
-
-[View](/lv/documents/product-information/scemblix-epar-product-information_lv.pdf)
-
-lietuvių (LT) (764.1 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 07/08/2026
-
-[View](/lt/documents/product-information/scemblix-epar-product-information_lt.pdf)
-
-magyar (HU) (717.67 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 07/08/2026
-
-[View](/hu/documents/product-information/scemblix-epar-product-information_hu.pdf)
-
-Malti (MT) (727.33 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 07/08/2026
-
-[View](/mt/documents/product-information/scemblix-epar-product-information_mt.pdf)
-
-Nederlands (NL) (656.36 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 07/08/2026
-
-[View](/nl/documents/product-information/scemblix-epar-product-information_nl.pdf)
-
-polski (PL) (714.92 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 07/08/2026
-
-[View](/pl/documents/product-information/scemblix-epar-product-information_pl.pdf)
-
-português (PT) (717.36 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 07/08/2026
-
-[View](/pt/documents/product-information/scemblix-epar-product-information_pt.pdf)
-
-română (RO) (704.59 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 07/08/2026
-
-[View](/ro/documents/product-information/scemblix-epar-product-information_ro.pdf)
-
-slovenčina (SK) (738.56 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 07/08/2026
-
-[View](/sk/documents/product-information/scemblix-epar-product-information_sk.pdf)
-
-slovenščina (SL) (734.62 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 07/08/2026
-
-[View](/sl/documents/product-information/scemblix-epar-product-information_sl.pdf)
-
-suomi (FI) (655.07 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 07/08/2026
-
-[View](/fi/documents/product-information/scemblix-epar-product-information_fi.pdf)
-
-svenska (SV) (668.36 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 07/08/2026
-
-[View](/sv/documents/product-information/scemblix-epar-product-information_sv.pdf)
-
-Íslenska (IS) (679.73 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 07/08/2026
-
-[View](/is/documents/product-information/scemblix-epar-product-information_is.pdf)
-
-norsk (NO) (633.06 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 07/08/2026
-
-[View](/no/documents/product-information/scemblix-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000356235
-
-31/07/2026
+##### Scemblix : EPAR - Product Information
+
+[English Opens in a new window](/en/documents/product-information/scemblix-epar-product-information_en.pdf) (en) (PDF - 552.76 KB)
+
+**First published:** 07/09/2022 **Last updated:** 14/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/scemblix-epar-product-information_bg.pdf) (bg) (PDF - 743.43 KB) **First published:** 07/09/2022 **Last updated:** 14/12/2026
+- [español Opens in a new window](/es/documents/product-information/scemblix-epar-product-information_es.pdf) (es) (PDF - 692.07 KB) **First published:** 07/09/2022 **Last updated:** 14/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/scemblix-epar-product-information_cs.pdf) (cs) (PDF - 680.49 KB) **First published:** 07/09/2022 **Last updated:** 14/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/scemblix-epar-product-information_da.pdf) (da) (PDF - 668.77 KB) **First published:** 07/09/2022 **Last updated:** 14/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/scemblix-epar-product-information_de.pdf) (de) (PDF - 672.84 KB) **First published:** 07/09/2022 **Last updated:** 14/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/scemblix-epar-product-information_et.pdf) (et) (PDF - 649.41 KB) **First published:** 07/09/2022 **Last updated:** 14/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/scemblix-epar-product-information_el.pdf) (el) (PDF - 836.64 KB) **First published:** 07/09/2022 **Last updated:** 14/12/2026
+- [français Opens in a new window](/fr/documents/product-information/scemblix-epar-product-information_fr.pdf) (fr) (PDF - 706.02 KB) **First published:** 07/09/2022 **Last updated:** 14/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/scemblix-epar-product-information_hr.pdf) (hr) (PDF - 703.59 KB) **First published:** 07/09/2022 **Last updated:** 14/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/scemblix-epar-product-information_it.pdf) (it) (PDF - 643.77 KB) **First published:** 07/09/2022 **Last updated:** 14/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/scemblix-epar-product-information_lv.pdf) (lv) (PDF - 691.25 KB) **First published:** 07/09/2022 **Last updated:** 14/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/scemblix-epar-product-information_lt.pdf) (lt) (PDF - 751.58 KB) **First published:** 07/09/2022 **Last updated:** 14/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/scemblix-epar-product-information_hu.pdf) (hu) (PDF - 702.13 KB) **First published:** 07/09/2022 **Last updated:** 14/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/scemblix-epar-product-information_mt.pdf) (mt) (PDF - 711.49 KB) **First published:** 07/09/2022 **Last updated:** 14/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/scemblix-epar-product-information_nl.pdf) (nl) (PDF - 641.86 KB) **First published:** 07/09/2022 **Last updated:** 14/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/scemblix-epar-product-information_pl.pdf) (pl) (PDF - 701.34 KB) **First published:** 07/09/2022 **Last updated:** 14/12/2026
+- [português Opens in a new window](/pt/documents/product-information/scemblix-epar-product-information_pt.pdf) (pt) (PDF - 696.35 KB) **First published:** 07/09/2022 **Last updated:** 14/12/2026
+- [română Opens in a new window](/ro/documents/product-information/scemblix-epar-product-information_ro.pdf) (ro) (PDF - 491.33 KB) **First published:** 07/09/2022 **Last updated:** 14/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/scemblix-epar-product-information_sk.pdf) (sk) (PDF - 717.9 KB) **First published:** 07/09/2022 **Last updated:** 14/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/scemblix-epar-product-information_sl.pdf) (sl) (PDF - 714.64 KB) **First published:** 07/09/2022 **Last updated:** 14/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/scemblix-epar-product-information_fi.pdf) (fi) (PDF - 639.73 KB) **First published:** 07/09/2022 **Last updated:** 14/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/scemblix-epar-product-information_sv.pdf) (sv) (PDF - 634.37 KB) **First published:** 07/09/2022 **Last updated:** 14/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/scemblix-epar-product-information_is.pdf) (is) (PDF - 668.9 KB) **First published:** 07/09/2022 **Last updated:** 14/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/scemblix-epar-product-information_no.pdf) (no) (PDF - 620.25 KB) **First published:** 07/09/2022 **Last updated:** 14/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000342126
+
+29/10/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .
-Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -441,159 +211,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Scemblix : EPAR - All authorised presentations
+##### Scemblix : EPAR - All authorised presentations
 
-English (EN) (69.46 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/en/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-868)
-
-български (BG) (80.4 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_en.pdf) (en) (PDF - 69.46 KB)
 
 **First published:** 07/09/2022 **Last updated:** 30/04/2026
 
-[View](/bg/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (83.35 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/es/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (75.89 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/cs/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (72.64 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/da/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (73.91 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/de/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (72 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/et/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (78.67 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/el/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (73.43 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/fr/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (71.65 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/hr/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (70.12 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/it/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (75.99 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/lv/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (76.44 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/lt/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (77.12 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/hu/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (76.83 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/mt/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (69.13 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/nl/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (74.46 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/pl/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (73.22 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/pt/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (75.11 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/ro/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (75.11 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/sk/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (76.04 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/sl/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (69.68 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/fi/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (72.75 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/sv/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (75.08 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/is/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (73.54 KB - PDF)
-
-**First published:** 07/09/2022 **Last updated:** 30/04/2026
-
-[View](/no/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 80.4 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [español Opens in a new window](/es/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_es.pdf) (es) (PDF - 83.35 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 75.89 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_da.pdf) (da) (PDF - 72.64 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_de.pdf) (de) (PDF - 73.91 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_et.pdf) (et) (PDF - 72 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_el.pdf) (el) (PDF - 78.67 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 73.43 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 71.65 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_it.pdf) (it) (PDF - 70.12 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 75.99 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 76.44 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 77.12 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 76.83 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 69.13 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 74.46 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 73.22 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 75.11 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 75.11 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 76.04 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 69.68 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 72.75 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_is.pdf) (is) (PDF - 75.08 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/scemblix-epar-all-authorised-presentations_no.pdf) (no) (PDF - 73.54 KB) **First published:** 07/09/2022 **Last updated:** 30/04/2026
+
+Available translations: (24)
 
 ## Product details
 
@@ -623,17 +274,22 @@ Scemblix is indicated for the treatment of adult patients with Ph+ CML-CP with t
 - **EMA product number**
     - EMEA/H/C/005605
 - **Additional monitoring**
-    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821) .
+    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
 - **Orphan**
-    - This medicine was designated an orphan medicine. This means that it was developed for use against a rare, life-threatening or chronically debilitating condition or, for economic reasons, it would be unlikely to have been developed without incentives. For more information, see [Orphan designation](/node/69983) .
+    - This medicine was designated an orphan medicine. This means that it was developed for use against a rare, life-threatening or chronically debilitating condition or, for economic reasons, it would be unlikely to have been developed without incentives. For more information, see [Orphan designation](/node/69983).
 - **Marketing authorisation holder**
-    - Novartis Europharm Limited Vista Building  Elm Park  Merrion Road  Dublin 4  D04 A9N6  Ireland
+    - Novartis Europharm Limited Vista Building  
+    Elm Park  
+    Merrion Road  
+    Dublin 4  
+    D04 A9N6  
+    Ireland
 - **Opinion adopted**
     - 23/06/2022
 - **Marketing authorisation issued**
     - 25/08/2022
 - **Revision**
-    - 16
+    - 17
 
 ## Assessment history
 
@@ -643,133 +299,123 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Scemblix : EPAR - Procedural steps taken and scientific information after authorisation
+##### Scemblix : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (220.73 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/scemblix-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 229.01 KB)
 
-**First published:** 22/04/2025 **Last updated:** 07/08/2026
+**First published:** 22/04/2025 **Last updated:** 14/12/2026
 
-[View](/en/documents/procedural-steps-after/scemblix-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Scemblix : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Scemblix : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (149.51 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/scemblix-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 149.51 KB)
 
 **First published:** 15/12/2022 **Last updated:** 08/12/2025
 
-[View](/en/documents/procedural-steps-after/scemblix-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### Scemblix-X-0000256688 : EPAR - Assessment report - Variation
 
-Scemblix-X-0000256688 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-2995203
+**Reference number:**EMADOC-1700519818-2995203
 
-English (EN) (2.38 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/scemblix-x-0000256688-epar-assessment-report-variation_en.pdf) (en) (PDF - 2.38 MB)
 
 **First published:** 30/04/2026
 
-[View](/en/documents/variation-report/scemblix-x-0000256688-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Scemblix (X/0000256688)
 
-CHMP post-authorisation summary of positive opinion for Scemblix (X/0000256688)
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-2935903
+**Reference number:**EMADOC-1700519818-2935903
 
-English (EN) (134.69 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-scemblix-x-0000256688_en.pdf) (en) (PDF - 134.69 KB)
 
 **First published:** 27/02/2026
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-scemblix-x-0000256688_en.pdf)
+##### Scemblix : Orphan maintenance assessment report (post authorisation)
 
-Scemblix : Orphan maintenance assessment report (post authorisation)
+**Reference number:**EMADOC-360526170-2697193
 
-Reference Number: EMADOC-360526170-2697193
-
-English (EN) (388.79 KB - PDF)
+[English Opens in a new window](/en/documents/orphan-maintenance-report-post/scemblix-orphan-maintenance-assessment-report-post-authorisation_en.pdf) (en) (PDF - 388.79 KB)
 
 **First published:** 08/12/2025
 
-[View](/en/documents/orphan-maintenance-report-post/scemblix-orphan-maintenance-assessment-report-post-authorisation_en.pdf)
+##### Scemblix-VR-0000265010 : EPAR - Assessment report - Variation
 
-Scemblix-VR-0000265010 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-2475374
+**Reference number:**EMADOC-1700519818-2475374
 
-English (EN) (6.43 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/scemblix-vr-0000265010-epar-assessment-report-variation_en.pdf) (en) (PDF - 6.43 MB)
 
 **First published:** 08/12/2025
 
-[View](/en/documents/variation-report/scemblix-vr-0000265010-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Scemblix (II-EMAVR0000265010)
 
-CHMP post-authorisation summary of positive opinion for Scemblix (II-EMAVR0000265010)
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-2475296
+**Reference number:**EMADOC-1700519818-2475296
 
-English (EN) (123.42 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-scemblix-ii-emavr0000265010_en.pdf) (en) (PDF - 123.42 KB)
 
 **First published:** 17/10/2025
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-scemblix-ii-emavr0000265010_en.pdf)
+##### Scemblix-PAM-0000244440 (H-C-005605-P46) : EPAR - Assessment report
 
-Scemblix-PAM-0000244440 (H-C-005605-P46) : EPAR - Assessment report
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-1838283
+**Reference number:**EMADOC-1700519818-1838283
 
-English (EN) (357.45 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/scemblix-pam-0000244440-h-c-005605-p46-epar-assessment-report_en.pdf) (en) (PDF - 357.45 KB)
 
 **First published:** 22/04/2025
 
-[View](/en/documents/variation-report/scemblix-pam-0000244440-h-c-005605-p46-epar-assessment-report_en.pdf)
+##### Scemblix-H-C-PSUSA-00011008-202310 : EPAR - Scientific conclusions and grounds recommending the variation to the terms of the marketing authorisation
 
-Scemblix-H-C-PSUSA-00011008-202310 : EPAR - Scientific conclusions and grounds recommending the variation to the terms of the marketing authorisation
+**Reference number:**EMA/236201/2024
 
-Reference Number: EMA/236201/2024
-
-English (EN) (124.74 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/scemblix-h-c-psusa-00011008-202310-epar-scientific-conclusions-grounds-recommending-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 124.74 KB)
 
 **First published:** 08/08/2024
 
-[View](/en/documents/scientific-conclusion/scemblix-h-c-psusa-00011008-202310-epar-scientific-conclusions-grounds-recommending-variation-terms-marketing-authorisation_en.pdf)
+##### Scemblix-H-C-PSUSA-00011008-202210 EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation(s)
 
-Scemblix-H-C-PSUSA-00011008-202210 EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation(s)
+**Reference number:**EMA/348807/2023
 
-Reference Number: EMA/348807/2023
-
-English (EN) (127.12 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/scemblix-h-c-psusa-00011008-202210-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisations_en.pdf) (en) (PDF - 127.12 KB)
 
 **First published:** 22/09/2023
 
-[View](/en/documents/scientific-conclusion/scemblix-h-c-psusa-00011008-202210-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisations_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Scemblix : EPAR - Orphan Maintenance Assessment Report
+##### Scemblix : EPAR - Orphan Maintenance Assessment Report
 
-Adopted Reference Number: EMA/OD/0000068920
+Adopted
 
-English (EN) (2.63 MB - PDF)
+**Reference number:**EMA/OD/0000068920
 
-**First published:** 07/09/2022
-
-[View](/en/documents/orphan-maintenance-report/scemblix-epar-orphan-maintenance-assessment-report_en.pdf)
-
-Scemblix : EPAR - Public Assessment Report
-
-Adopted Reference Number: EMA/CHMP/634238/2022
-
-English (EN) (3.35 MB - PDF)
+[English Opens in a new window](/en/documents/orphan-maintenance-report/scemblix-epar-orphan-maintenance-assessment-report_en.pdf) (en) (PDF - 2.63 MB)
 
 **First published:** 07/09/2022
 
-[View](/en/documents/assessment-report/scemblix-epar-public-assessment-report_en.pdf)
+##### Scemblix : EPAR - Public Assessment Report
 
-CHMP summary of positive opinion for Scemblix
+Adopted
 
-Adopted Reference Number: EMA/CHMP/587767/2022
+**Reference number:**EMA/CHMP/634238/2022
 
-English (EN) (128.5 KB - PDF)
+[English Opens in a new window](/en/documents/assessment-report/scemblix-epar-public-assessment-report_en.pdf) (en) (PDF - 3.35 MB)
+
+**First published:** 07/09/2022
+
+##### CHMP summary of positive opinion for Scemblix
+
+Adopted
+
+**Reference number:**EMA/CHMP/587767/2022
+
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-scemblix_en.pdf) (en) (PDF - 128.5 KB)
 
 **First published:** 24/06/2022
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-scemblix_en.pdf)
 
 ## News on Scemblix
 
@@ -791,6 +437,6 @@ English (EN) (128.5 KB - PDF)
 
 **This page was last updated on**
 
-07/08/2026
+14/12/2026
 
 ## Share this page

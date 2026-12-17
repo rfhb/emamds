@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-07-30 13:40:00
+document_datetime: 2026-12-14 11:33:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/mayzent.html
 document_name: mayzent.html
 version: success
-processing_time: 0.3520533
-conversion_datetime: 2026-08-01 11:35:39.375556
+processing_time: 0.1532524
+conversion_datetime: 2026-12-17 09:15:12.777266
 docling_version:
-  docling-serve: 1.29.0
-  docling-jobkit: 3.2.0
-  docling: 2.117.0
-  docling-core: 2.89.0
-  docling-ibm-models: 3.13.3
-  docling-parse: 7.8.1
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.6-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Mayzent
 
 [RSS](/en/individual-human-medicine.xml/67272)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 siponimod
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -104,324 +104,94 @@ As for all medicines, data on the use of Mayzent are continuously monitored. Sid
 
 Mayzent received a marketing authorisation valid throughout the EU on 13 January 2020.
 
-Mayzent : EPAR - Medicine overview
+##### Mayzent : EPAR - Medicine overview
 
-Reference Number: EMA/629863/2019
+**Reference number:**EMA/629863/2019
 
-English (EN) (120.12 KB - PDF)
-
-**First published:** 23/01/2020
-
-[View](/en/documents/overview/mayzent-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-756)
-
-български (BG) (143.5 KB - PDF)
+[English Opens in a new window](/en/documents/overview/mayzent-epar-medicine-overview_en.pdf) (en) (PDF - 120.12 KB)
 
 **First published:** 23/01/2020
 
-[View](/bg/documents/overview/mayzent-epar-medicine-overview_bg.pdf)
-
-español (ES) (119.22 KB - PDF)
-
-**First published:** 23/01/2020
-
-[View](/es/documents/overview/mayzent-epar-medicine-overview_es.pdf)
-
-čeština (CS) (140.57 KB - PDF)
-
-**First published:** 23/01/2020
-
-[View](/cs/documents/overview/mayzent-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (117.93 KB - PDF)
-
-**First published:** 23/01/2020
-
-[View](/da/documents/overview/mayzent-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (121.97 KB - PDF)
-
-**First published:** 23/01/2020
-
-[View](/de/documents/overview/mayzent-epar-medicine-overview_de.pdf)
-
-eesti (ET) (107.12 KB - PDF)
-
-**First published:** 23/01/2020
-
-[View](/et/documents/overview/mayzent-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (143.75 KB - PDF)
-
-**First published:** 23/01/2020
-
-[View](/el/documents/overview/mayzent-epar-medicine-overview_el.pdf)
-
-français (FR) (120.39 KB - PDF)
-
-**First published:** 23/01/2020
-
-[View](/fr/documents/overview/mayzent-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (140.95 KB - PDF)
-
-**First published:** 23/01/2020
-
-[View](/hr/documents/overview/mayzent-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (117.88 KB - PDF)
-
-**First published:** 23/01/2020
-
-[View](/it/documents/overview/mayzent-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (150.98 KB - PDF)
-
-**First published:** 23/01/2020
-
-[View](/lv/documents/overview/mayzent-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (140.77 KB - PDF)
-
-**First published:** 23/01/2020
-
-[View](/lt/documents/overview/mayzent-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (140.16 KB - PDF)
-
-**First published:** 23/01/2020
-
-[View](/hu/documents/overview/mayzent-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (142.91 KB - PDF)
-
-**First published:** 23/01/2020
-
-[View](/mt/documents/overview/mayzent-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (117.98 KB - PDF)
-
-**First published:** 23/01/2020
-
-[View](/nl/documents/overview/mayzent-epar-medicine-overview_nl.pdf)
-
-polski (PL) (142.74 KB - PDF)
-
-**First published:** 23/01/2020
-
-[View](/pl/documents/overview/mayzent-epar-medicine-overview_pl.pdf)
-
-português (PT) (119.84 KB - PDF)
-
-**First published:** 23/01/2020
-
-[View](/pt/documents/overview/mayzent-epar-medicine-overview_pt.pdf)
-
-română (RO) (139.64 KB - PDF)
-
-**First published:** 23/01/2020
-
-[View](/ro/documents/overview/mayzent-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (139.71 KB - PDF)
-
-**First published:** 23/01/2020
-
-[View](/sk/documents/overview/mayzent-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (138.77 KB - PDF)
-
-**First published:** 23/01/2020
-
-[View](/sl/documents/overview/mayzent-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (116.37 KB - PDF)
-
-**First published:** 23/01/2020
-
-[View](/fi/documents/overview/mayzent-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (117.42 KB - PDF)
-
-**First published:** 23/01/2020
-
-[View](/sv/documents/overview/mayzent-epar-medicine-overview_sv.pdf)
-
-Mayzent : EPAR - Risk management plan
-
-English (EN) (3.21 MB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 24/11/2025
-
-[View](/en/documents/rmp/mayzent-epar-risk-management-plan_en.pdf)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/mayzent-epar-medicine-overview_bg.pdf) (bg) (PDF - 143.5 KB) **First published:** 23/01/2020
+- [español Opens in a new window](/es/documents/overview/mayzent-epar-medicine-overview_es.pdf) (es) (PDF - 119.22 KB) **First published:** 23/01/2020
+- [čeština Opens in a new window](/cs/documents/overview/mayzent-epar-medicine-overview_cs.pdf) (cs) (PDF - 140.57 KB) **First published:** 23/01/2020
+- [dansk Opens in a new window](/da/documents/overview/mayzent-epar-medicine-overview_da.pdf) (da) (PDF - 117.93 KB) **First published:** 23/01/2020
+- [Deutsch Opens in a new window](/de/documents/overview/mayzent-epar-medicine-overview_de.pdf) (de) (PDF - 121.97 KB) **First published:** 23/01/2020
+- [eesti Opens in a new window](/et/documents/overview/mayzent-epar-medicine-overview_et.pdf) (et) (PDF - 107.12 KB) **First published:** 23/01/2020
+- [ελληνικά Opens in a new window](/el/documents/overview/mayzent-epar-medicine-overview_el.pdf) (el) (PDF - 143.75 KB) **First published:** 23/01/2020
+- [français Opens in a new window](/fr/documents/overview/mayzent-epar-medicine-overview_fr.pdf) (fr) (PDF - 120.39 KB) **First published:** 23/01/2020
+- [hrvatski Opens in a new window](/hr/documents/overview/mayzent-epar-medicine-overview_hr.pdf) (hr) (PDF - 140.95 KB) **First published:** 23/01/2020
+- [italiano Opens in a new window](/it/documents/overview/mayzent-epar-medicine-overview_it.pdf) (it) (PDF - 117.88 KB) **First published:** 23/01/2020
+- [latviešu Opens in a new window](/lv/documents/overview/mayzent-epar-medicine-overview_lv.pdf) (lv) (PDF - 150.98 KB) **First published:** 23/01/2020
+- [lietuvių Opens in a new window](/lt/documents/overview/mayzent-epar-medicine-overview_lt.pdf) (lt) (PDF - 140.77 KB) **First published:** 23/01/2020
+- [magyar Opens in a new window](/hu/documents/overview/mayzent-epar-medicine-overview_hu.pdf) (hu) (PDF - 140.16 KB) **First published:** 23/01/2020
+- [Malti Opens in a new window](/mt/documents/overview/mayzent-epar-medicine-overview_mt.pdf) (mt) (PDF - 142.91 KB) **First published:** 23/01/2020
+- [Nederlands Opens in a new window](/nl/documents/overview/mayzent-epar-medicine-overview_nl.pdf) (nl) (PDF - 117.98 KB) **First published:** 23/01/2020
+- [polski Opens in a new window](/pl/documents/overview/mayzent-epar-medicine-overview_pl.pdf) (pl) (PDF - 142.74 KB) **First published:** 23/01/2020
+- [português Opens in a new window](/pt/documents/overview/mayzent-epar-medicine-overview_pt.pdf) (pt) (PDF - 119.84 KB) **First published:** 23/01/2020
+- [română Opens in a new window](/ro/documents/overview/mayzent-epar-medicine-overview_ro.pdf) (ro) (PDF - 139.64 KB) **First published:** 23/01/2020
+- [slovenčina Opens in a new window](/sk/documents/overview/mayzent-epar-medicine-overview_sk.pdf) (sk) (PDF - 139.71 KB) **First published:** 23/01/2020
+- [slovenščina Opens in a new window](/sl/documents/overview/mayzent-epar-medicine-overview_sl.pdf) (sl) (PDF - 138.77 KB) **First published:** 23/01/2020
+- [suomi Opens in a new window](/fi/documents/overview/mayzent-epar-medicine-overview_fi.pdf) (fi) (PDF - 116.37 KB) **First published:** 23/01/2020
+- [svenska Opens in a new window](/sv/documents/overview/mayzent-epar-medicine-overview_sv.pdf) (sv) (PDF - 117.42 KB) **First published:** 23/01/2020
+
+Available translations: (22)
+
+##### Mayzent : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/mayzent-epar-risk-management-plan_en.pdf) (en) (PDF - 1.43 MB)
+
+**First published:** 23/01/2020 **Last updated:** 14/12/2026
 
 ## Product information
 
-Mayzent : EPAR - Product information
-
-English (EN) (1.24 MB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 30/07/2026
-
-[View](/en/documents/product-information/mayzent-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-295)
-
-български (BG) (1.67 MB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 30/07/2026
-
-[View](/bg/documents/product-information/mayzent-epar-product-information_bg.pdf)
-
-español (ES) (1.57 MB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 30/07/2026
-
-[View](/es/documents/product-information/mayzent-epar-product-information_es.pdf)
-
-čeština (CS) (1.65 MB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 30/07/2026
-
-[View](/cs/documents/product-information/mayzent-epar-product-information_cs.pdf)
-
-dansk (DA) (1.55 MB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 30/07/2026
-
-[View](/da/documents/product-information/mayzent-epar-product-information_da.pdf)
-
-Deutsch (DE) (1.61 MB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 30/07/2026
-
-[View](/de/documents/product-information/mayzent-epar-product-information_de.pdf)
-
-eesti (ET) (1.87 MB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 30/07/2026
-
-[View](/et/documents/product-information/mayzent-epar-product-information_et.pdf)
-
-ελληνικά (EL) (1.74 MB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 30/07/2026
-
-[View](/el/documents/product-information/mayzent-epar-product-information_el.pdf)
-
-français (FR) (1.73 MB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 30/07/2026
-
-[View](/fr/documents/product-information/mayzent-epar-product-information_fr.pdf)
-
-hrvatski (HR) (1.65 MB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 30/07/2026
-
-[View](/hr/documents/product-information/mayzent-epar-product-information_hr.pdf)
-
-italiano (IT) (1.61 MB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 30/07/2026
-
-[View](/it/documents/product-information/mayzent-epar-product-information_it.pdf)
-
-latviešu (LV) (1.56 MB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 30/07/2026
-
-[View](/lv/documents/product-information/mayzent-epar-product-information_lv.pdf)
-
-lietuvių (LT) (1.6 MB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 30/07/2026
-
-[View](/lt/documents/product-information/mayzent-epar-product-information_lt.pdf)
-
-magyar (HU) (1.63 MB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 30/07/2026
-
-[View](/hu/documents/product-information/mayzent-epar-product-information_hu.pdf)
-
-Malti (MT) (1.76 MB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 30/07/2026
-
-[View](/mt/documents/product-information/mayzent-epar-product-information_mt.pdf)
-
-Nederlands (NL) (1.6 MB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 30/07/2026
-
-[View](/nl/documents/product-information/mayzent-epar-product-information_nl.pdf)
-
-polski (PL) (1.7 MB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 30/07/2026
-
-[View](/pl/documents/product-information/mayzent-epar-product-information_pl.pdf)
-
-português (PT) (1.69 MB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 30/07/2026
-
-[View](/pt/documents/product-information/mayzent-epar-product-information_pt.pdf)
-
-română (RO) (1.69 MB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 30/07/2026
-
-[View](/ro/documents/product-information/mayzent-epar-product-information_ro.pdf)
-
-slovenčina (SK) (1.77 MB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 30/07/2026
-
-[View](/sk/documents/product-information/mayzent-epar-product-information_sk.pdf)
-
-slovenščina (SL) (1.63 MB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 30/07/2026
-
-[View](/sl/documents/product-information/mayzent-epar-product-information_sl.pdf)
-
-suomi (FI) (1.53 MB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 30/07/2026
-
-[View](/fi/documents/product-information/mayzent-epar-product-information_fi.pdf)
-
-svenska (SV) (1.51 MB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 30/07/2026
-
-[View](/sv/documents/product-information/mayzent-epar-product-information_sv.pdf)
-
-Íslenska (IS) (1.65 MB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 30/07/2026
-
-[View](/is/documents/product-information/mayzent-epar-product-information_is.pdf)
-
-norsk (NO) (1.56 MB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 30/07/2026
-
-[View](/no/documents/product-information/mayzent-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000338609
-
-04/06/2026
+##### Mayzent : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/mayzent-epar-product-information_en.pdf) (en) (PDF - 1.22 MB)
+
+**First published:** 23/01/2020 **Last updated:** 14/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/mayzent-epar-product-information_bg.pdf) (bg) (PDF - 1.65 MB) **First published:** 23/01/2020 **Last updated:** 14/12/2026
+- [español Opens in a new window](/es/documents/product-information/mayzent-epar-product-information_es.pdf) (es) (PDF - 1.56 MB) **First published:** 23/01/2020 **Last updated:** 14/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/mayzent-epar-product-information_cs.pdf) (cs) (PDF - 1.63 MB) **First published:** 23/01/2020 **Last updated:** 14/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/mayzent-epar-product-information_da.pdf) (da) (PDF - 1.54 MB) **First published:** 23/01/2020 **Last updated:** 14/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/mayzent-epar-product-information_de.pdf) (de) (PDF - 1.6 MB) **First published:** 23/01/2020 **Last updated:** 14/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/mayzent-epar-product-information_et.pdf) (et) (PDF - 1.84 MB) **First published:** 23/01/2020 **Last updated:** 14/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/mayzent-epar-product-information_el.pdf) (el) (PDF - 1.73 MB) **First published:** 23/01/2020 **Last updated:** 14/12/2026
+- [français Opens in a new window](/fr/documents/product-information/mayzent-epar-product-information_fr.pdf) (fr) (PDF - 1.71 MB) **First published:** 23/01/2020 **Last updated:** 14/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/mayzent-epar-product-information_hr.pdf) (hr) (PDF - 1.64 MB) **First published:** 23/01/2020 **Last updated:** 14/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/mayzent-epar-product-information_it.pdf) (it) (PDF - 1.62 MB) **First published:** 23/01/2020 **Last updated:** 14/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/mayzent-epar-product-information_lv.pdf) (lv) (PDF - 1.54 MB) **First published:** 23/01/2020 **Last updated:** 14/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/mayzent-epar-product-information_lt.pdf) (lt) (PDF - 1.59 MB) **First published:** 23/01/2020 **Last updated:** 14/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/mayzent-epar-product-information_hu.pdf) (hu) (PDF - 1.62 MB) **First published:** 23/01/2020 **Last updated:** 14/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/mayzent-epar-product-information_mt.pdf) (mt) (PDF - 1.71 MB) **First published:** 23/01/2020 **Last updated:** 14/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/mayzent-epar-product-information_nl.pdf) (nl) (PDF - 746.04 KB) **First published:** 23/01/2020 **Last updated:** 14/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/mayzent-epar-product-information_pl.pdf) (pl) (PDF - 1.71 MB) **First published:** 23/01/2020 **Last updated:** 14/12/2026
+- [português Opens in a new window](/pt/documents/product-information/mayzent-epar-product-information_pt.pdf) (pt) (PDF - 1.69 MB) **First published:** 23/01/2020 **Last updated:** 14/12/2026
+- [română Opens in a new window](/ro/documents/product-information/mayzent-epar-product-information_ro.pdf) (ro) (PDF - 1.67 MB) **First published:** 23/01/2020 **Last updated:** 14/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/mayzent-epar-product-information_sk.pdf) (sk) (PDF - 1.74 MB) **First published:** 23/01/2020 **Last updated:** 14/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/mayzent-epar-product-information_sl.pdf) (sl) (PDF - 1.62 MB) **First published:** 23/01/2020 **Last updated:** 14/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/mayzent-epar-product-information_fi.pdf) (fi) (PDF - 1.52 MB) **First published:** 23/01/2020 **Last updated:** 14/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/mayzent-epar-product-information_sv.pdf) (sv) (PDF - 1.52 MB) **First published:** 23/01/2020 **Last updated:** 14/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/mayzent-epar-product-information_is.pdf) (is) (PDF - 1.63 MB) **First published:** 23/01/2020 **Last updated:** 14/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/mayzent-epar-product-information_no.pdf) (no) (PDF - 1.56 MB) **First published:** 23/01/2020 **Last updated:** 14/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000317924
+
+29/10/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .
-Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -431,159 +201,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Mayzent : EPAR - All authorised presentations
+##### Mayzent : EPAR - All authorised presentations
 
-English (EN) (93.93 KB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 18/02/2022
-
-[View](/en/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-193)
-
-български (BG) (103.15 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_en.pdf) (en) (PDF - 93.93 KB)
 
 **First published:** 23/01/2020 **Last updated:** 18/02/2022
 
-[View](/bg/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (94.21 KB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 18/02/2022
-
-[View](/es/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (97.96 KB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 18/02/2022
-
-[View](/cs/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (94.61 KB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 18/02/2022
-
-[View](/da/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (95.72 KB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 18/02/2022
-
-[View](/de/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (94.28 KB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 18/02/2022
-
-[View](/et/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (100.27 KB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 18/02/2022
-
-[View](/el/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (94.87 KB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 18/02/2022
-
-[View](/fr/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (95.72 KB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 18/02/2022
-
-[View](/hr/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (94.15 KB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 18/02/2022
-
-[View](/it/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (98.58 KB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 18/02/2022
-
-[View](/lv/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (99.18 KB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 18/02/2022
-
-[View](/lt/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (99.24 KB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 18/02/2022
-
-[View](/hu/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (98.84 KB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 18/02/2022
-
-[View](/mt/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (93.07 KB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 18/02/2022
-
-[View](/nl/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (98.96 KB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 18/02/2022
-
-[View](/pl/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (94.92 KB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 18/02/2022
-
-[View](/pt/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (96.75 KB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 18/02/2022
-
-[View](/ro/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (98.97 KB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 18/02/2022
-
-[View](/sk/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (92.97 KB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 18/02/2022
-
-[View](/sl/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (93.35 KB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 18/02/2022
-
-[View](/fi/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (94.64 KB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 18/02/2022
-
-[View](/sv/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (96.09 KB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 18/02/2022
-
-[View](/is/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (94.94 KB - PDF)
-
-**First published:** 23/01/2020 **Last updated:** 18/02/2022
-
-[View](/no/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 103.15 KB) **First published:** 23/01/2020 **Last updated:** 18/02/2022
+- [español Opens in a new window](/es/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_es.pdf) (es) (PDF - 94.21 KB) **First published:** 23/01/2020 **Last updated:** 18/02/2022
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 97.96 KB) **First published:** 23/01/2020 **Last updated:** 18/02/2022
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_da.pdf) (da) (PDF - 94.61 KB) **First published:** 23/01/2020 **Last updated:** 18/02/2022
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_de.pdf) (de) (PDF - 95.72 KB) **First published:** 23/01/2020 **Last updated:** 18/02/2022
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_et.pdf) (et) (PDF - 94.28 KB) **First published:** 23/01/2020 **Last updated:** 18/02/2022
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_el.pdf) (el) (PDF - 100.27 KB) **First published:** 23/01/2020 **Last updated:** 18/02/2022
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 94.87 KB) **First published:** 23/01/2020 **Last updated:** 18/02/2022
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 95.72 KB) **First published:** 23/01/2020 **Last updated:** 18/02/2022
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_it.pdf) (it) (PDF - 94.15 KB) **First published:** 23/01/2020 **Last updated:** 18/02/2022
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 98.58 KB) **First published:** 23/01/2020 **Last updated:** 18/02/2022
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 99.18 KB) **First published:** 23/01/2020 **Last updated:** 18/02/2022
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 99.24 KB) **First published:** 23/01/2020 **Last updated:** 18/02/2022
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 98.84 KB) **First published:** 23/01/2020 **Last updated:** 18/02/2022
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 93.07 KB) **First published:** 23/01/2020 **Last updated:** 18/02/2022
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 98.96 KB) **First published:** 23/01/2020 **Last updated:** 18/02/2022
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 94.92 KB) **First published:** 23/01/2020 **Last updated:** 18/02/2022
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 96.75 KB) **First published:** 23/01/2020 **Last updated:** 18/02/2022
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 98.97 KB) **First published:** 23/01/2020 **Last updated:** 18/02/2022
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 92.97 KB) **First published:** 23/01/2020 **Last updated:** 18/02/2022
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 93.35 KB) **First published:** 23/01/2020 **Last updated:** 18/02/2022
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 94.64 KB) **First published:** 23/01/2020 **Last updated:** 18/02/2022
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_is.pdf) (is) (PDF - 96.09 KB) **First published:** 23/01/2020 **Last updated:** 18/02/2022
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/mayzent-epar-all-authorised-presentations_no.pdf) (no) (PDF - 94.94 KB) **First published:** 23/01/2020 **Last updated:** 18/02/2022
+
+Available translations: (24)
 
 ## Product details
 
@@ -611,13 +262,18 @@ Mayzent is indicated for the treatment of adult patients with secondary progress
 - **EMA product number**
     - EMEA/H/C/004712
 - **Marketing authorisation holder**
-    - Novartis Europharm Limited Vista Building  Elm Park  Merrion Road  Dublin 4  Ireland
+    - Novartis Europharm Limited Vista Building  
+    Elm Park  
+    Merrion Road  
+    Dublin 4  
+    D04 A9N6  
+    Ireland
 - **Opinion adopted**
     - 14/11/2019
 - **Marketing authorisation issued**
     - 13/01/2020
 - **Revision**
-    - 21
+    - 22
 
 ## Assessment history
 
@@ -627,103 +283,89 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Mayzent : EPAR - Procedural steps taken and scientific information after authorisation
+##### Mayzent : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (144.92 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/mayzent-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 171.23 KB)
 
-**First published:** 15/10/2025 **Last updated:** 30/07/2026
+**First published:** 15/10/2025 **Last updated:** 14/12/2026
 
-[View](/en/documents/procedural-steps-after/mayzent-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Mayzent : EPAR - Procedural steps taken and scientific information after authorisation (archived)
 
-Mayzent : EPAR - Procedural steps taken and scientific information after authorisation (archived)
-
-English (EN) (204.06 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/mayzent-epar-procedural-steps-taken-scientific-information-after-authorisation-archived_en.pdf) (en) (PDF - 204.06 KB)
 
 **First published:** 24/03/2020 **Last updated:** 06/05/2025
 
-[View](/en/documents/procedural-steps-after/mayzent-epar-procedural-steps-taken-scientific-information-after-authorisation-archived_en.pdf)
+##### Mayzent-H-C-PSUSA-00010818-202403 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Mayzent-H-C-PSUSA-00010818-202403 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/512741/2024
 
-Reference Number: EMA/512741/2024
-
-English (EN) (130.74 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/mayzent-h-c-psusa-00010818-202403-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 130.74 KB)
 
 **First published:** 17/01/2025
 
-[View](/en/documents/scientific-conclusion/mayzent-h-c-psusa-00010818-202403-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Mayzent-PSUSA-00010818-202303 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Mayzent-PSUSA-00010818-202303 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/484731/2023
 
-Reference Number: EMA/484731/2023
-
-English (EN) (149.91 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/mayzent-psusa-00010818-202303-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 149.91 KB)
 
 **First published:** 08/01/2024
 
-[View](/en/documents/scientific-conclusion/mayzent-psusa-00010818-202303-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Mayzent-PSUSA-00010818-202203 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Mayzent-PSUSA-00010818-202203 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/856981/2022
 
-Reference Number: EMA/856981/2022
-
-English (EN) (126.55 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/mayzent-psusa-00010818-202203-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 126.55 KB)
 
 **First published:** 31/01/2023
 
-[View](/en/documents/scientific-conclusion/mayzent-psusa-00010818-202203-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Mayzent-PSUSA-00010818-202109: EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Mayzent-PSUSA-00010818-202109: EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/260476/2022
 
-Reference Number: EMA/260476/2022
-
-English (EN) (145.93 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/mayzent-psusa-00010818-202109-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 145.93 KB)
 
 **First published:** 25/07/2022
 
-[View](/en/documents/scientific-conclusion/mayzent-psusa-00010818-202109-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Mayzent-H-C-4712-X-07 : EPAR - Assessment report - Variation
 
-Mayzent-H-C-4712-X-07 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/CHMP/11848/2022
+**Reference number:**EMA/CHMP/11848/2022
 
-English (EN) (544.79 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/mayzent-h-c-4712-x-07-epar-assessment-report-variation_en.pdf) (en) (PDF - 544.79 KB)
 
 **First published:** 18/02/2022
 
-[View](/en/documents/variation-report/mayzent-h-c-4712-x-07-epar-assessment-report-variation_en.pdf)
+##### Mayzent-PSUSA-00010818-202003: EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Mayzent-PSUSA-00010818-202003: EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/666450/2020
 
-Reference Number: EMA/666450/2020
-
-English (EN) (131.25 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/mayzent-psusa-00010818-202003-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 131.25 KB)
 
 **First published:** 14/01/2021
 
-[View](/en/documents/scientific-conclusion/mayzent-psusa-00010818-202003-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Mayzent : EPAR - Public assessment report
+##### Mayzent : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/CHMP/652767/2019
+Adopted
 
-English (EN) (3.3 MB - PDF)
+**Reference number:**EMA/CHMP/652767/2019
+
+[English Opens in a new window](/en/documents/assessment-report/mayzent-epar-public-assessment-report_en.pdf) (en) (PDF - 3.3 MB)
 
 **First published:** 23/01/2020
 
-[View](/en/documents/assessment-report/mayzent-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Mayzent
 
-CHMP summary of positive opinion for Mayzent
+Adopted
 
-Adopted Reference Number: EMA/CHMP/596356/2019
+**Reference number:**EMA/CHMP/596356/2019
 
-English (EN) (67.99 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-mayzent_en.pdf-0) (en) (PDF - 67.99 KB)
 
 **First published:** 15/11/2019
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-mayzent_en.pdf-0)
 
 ## News on Mayzent
 
@@ -740,6 +382,6 @@ English (EN) (67.99 KB - PDF)
 
 **This page was last updated on**
 
-30/07/2026
+14/12/2026
 
 ## Share this page

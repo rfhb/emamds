@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-11-09 17:10:00
+document_datetime: 2026-12-15 17:26:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/ayvakyt.html
 document_name: ayvakyt.html
 version: success
-processing_time: 0.1792869
-conversion_datetime: 2026-11-20 19:11:39.260596
+processing_time: 0.1752692
+conversion_datetime: 2026-12-17 09:07:36.453167
 docling_version:
-  docling-serve: 1.38.2
-  docling-jobkit: 3.9.1
-  docling: 2.151.1
-  docling-core: 2.108.0
-  docling-ibm-models: 4.0.4
-  docling-parse: 7.27.0
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.3-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Ayvakyt
 
@@ -128,324 +128,94 @@ As for all medicines, data on the use of Ayvakyt are continuously monitored. Sid
 
 Ayvakyt received a conditional marketing authorisation valid throughout the EU on 24 September 2020.
 
-Ayvakyt : EPAR - Medicine overview
+##### Ayvakyt : EPAR - Medicine overview
 
-Reference Number: EMA/68210/2022
+**Reference number:**EMA/68210/2022
 
-English (EN) (124.53 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 06/02/2024
-
-[View](/en/documents/overview/ayvakyt-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-365)
-
-български (BG) (141.24 KB - PDF)
+[English Opens in a new window](/en/documents/overview/ayvakyt-epar-medicine-overview_en.pdf) (en) (PDF - 124.53 KB)
 
 **First published:** 30/09/2020 **Last updated:** 06/02/2024
 
-[View](/bg/documents/overview/ayvakyt-epar-medicine-overview_bg.pdf)
-
-español (ES) (114.64 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 06/02/2024
-
-[View](/es/documents/overview/ayvakyt-epar-medicine-overview_es.pdf)
-
-čeština (CS) (140.83 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 06/02/2024
-
-[View](/cs/documents/overview/ayvakyt-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (112.8 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 06/02/2024
-
-[View](/da/documents/overview/ayvakyt-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (118.07 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 06/02/2024
-
-[View](/de/documents/overview/ayvakyt-epar-medicine-overview_de.pdf)
-
-eesti (ET) (122.42 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 06/02/2024
-
-[View](/et/documents/overview/ayvakyt-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (142.78 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 06/02/2024
-
-[View](/el/documents/overview/ayvakyt-epar-medicine-overview_el.pdf)
-
-français (FR) (117.59 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 06/02/2024
-
-[View](/fr/documents/overview/ayvakyt-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (139.86 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 06/02/2024
-
-[View](/hr/documents/overview/ayvakyt-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (114.82 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 06/02/2024
-
-[View](/it/documents/overview/ayvakyt-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (147.64 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 06/02/2024
-
-[View](/lv/documents/overview/ayvakyt-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (142.11 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 06/02/2024
-
-[View](/lt/documents/overview/ayvakyt-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (142.11 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 06/02/2024
-
-[View](/hu/documents/overview/ayvakyt-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (143.4 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 06/02/2024
-
-[View](/mt/documents/overview/ayvakyt-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (114.33 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 06/02/2024
-
-[View](/nl/documents/overview/ayvakyt-epar-medicine-overview_nl.pdf)
-
-polski (PL) (143.33 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 06/02/2024
-
-[View](/pl/documents/overview/ayvakyt-epar-medicine-overview_pl.pdf)
-
-português (PT) (114.68 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 06/02/2024
-
-[View](/pt/documents/overview/ayvakyt-epar-medicine-overview_pt.pdf)
-
-română (RO) (138.44 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 06/02/2024
-
-[View](/ro/documents/overview/ayvakyt-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (139.33 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 06/02/2024
-
-[View](/sk/documents/overview/ayvakyt-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (139.22 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 06/02/2024
-
-[View](/sl/documents/overview/ayvakyt-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (112.31 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 06/02/2024
-
-[View](/fi/documents/overview/ayvakyt-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (112.88 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 06/02/2024
-
-[View](/sv/documents/overview/ayvakyt-epar-medicine-overview_sv.pdf)
-
-Ayvakyt : EPAR - Risk management plan
-
-English (EN) (1.51 MB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/ayvakyt-epar-medicine-overview_bg.pdf) (bg) (PDF - 141.24 KB) **First published:** 30/09/2020 **Last updated:** 06/02/2024
+- [español Opens in a new window](/es/documents/overview/ayvakyt-epar-medicine-overview_es.pdf) (es) (PDF - 114.64 KB) **First published:** 30/09/2020 **Last updated:** 06/02/2024
+- [čeština Opens in a new window](/cs/documents/overview/ayvakyt-epar-medicine-overview_cs.pdf) (cs) (PDF - 140.83 KB) **First published:** 30/09/2020 **Last updated:** 06/02/2024
+- [dansk Opens in a new window](/da/documents/overview/ayvakyt-epar-medicine-overview_da.pdf) (da) (PDF - 112.8 KB) **First published:** 30/09/2020 **Last updated:** 06/02/2024
+- [Deutsch Opens in a new window](/de/documents/overview/ayvakyt-epar-medicine-overview_de.pdf) (de) (PDF - 118.07 KB) **First published:** 30/09/2020 **Last updated:** 06/02/2024
+- [eesti Opens in a new window](/et/documents/overview/ayvakyt-epar-medicine-overview_et.pdf) (et) (PDF - 122.42 KB) **First published:** 30/09/2020 **Last updated:** 06/02/2024
+- [ελληνικά Opens in a new window](/el/documents/overview/ayvakyt-epar-medicine-overview_el.pdf) (el) (PDF - 142.78 KB) **First published:** 30/09/2020 **Last updated:** 06/02/2024
+- [français Opens in a new window](/fr/documents/overview/ayvakyt-epar-medicine-overview_fr.pdf) (fr) (PDF - 117.59 KB) **First published:** 30/09/2020 **Last updated:** 06/02/2024
+- [hrvatski Opens in a new window](/hr/documents/overview/ayvakyt-epar-medicine-overview_hr.pdf) (hr) (PDF - 139.86 KB) **First published:** 30/09/2020 **Last updated:** 06/02/2024
+- [italiano Opens in a new window](/it/documents/overview/ayvakyt-epar-medicine-overview_it.pdf) (it) (PDF - 114.82 KB) **First published:** 30/09/2020 **Last updated:** 06/02/2024
+- [latviešu Opens in a new window](/lv/documents/overview/ayvakyt-epar-medicine-overview_lv.pdf) (lv) (PDF - 147.64 KB) **First published:** 30/09/2020 **Last updated:** 06/02/2024
+- [lietuvių Opens in a new window](/lt/documents/overview/ayvakyt-epar-medicine-overview_lt.pdf) (lt) (PDF - 142.11 KB) **First published:** 30/09/2020 **Last updated:** 06/02/2024
+- [magyar Opens in a new window](/hu/documents/overview/ayvakyt-epar-medicine-overview_hu.pdf) (hu) (PDF - 142.11 KB) **First published:** 30/09/2020 **Last updated:** 06/02/2024
+- [Malti Opens in a new window](/mt/documents/overview/ayvakyt-epar-medicine-overview_mt.pdf) (mt) (PDF - 143.4 KB) **First published:** 30/09/2020 **Last updated:** 06/02/2024
+- [Nederlands Opens in a new window](/nl/documents/overview/ayvakyt-epar-medicine-overview_nl.pdf) (nl) (PDF - 114.33 KB) **First published:** 30/09/2020 **Last updated:** 06/02/2024
+- [polski Opens in a new window](/pl/documents/overview/ayvakyt-epar-medicine-overview_pl.pdf) (pl) (PDF - 143.33 KB) **First published:** 30/09/2020 **Last updated:** 06/02/2024
+- [português Opens in a new window](/pt/documents/overview/ayvakyt-epar-medicine-overview_pt.pdf) (pt) (PDF - 114.68 KB) **First published:** 30/09/2020 **Last updated:** 06/02/2024
+- [română Opens in a new window](/ro/documents/overview/ayvakyt-epar-medicine-overview_ro.pdf) (ro) (PDF - 138.44 KB) **First published:** 30/09/2020 **Last updated:** 06/02/2024
+- [slovenčina Opens in a new window](/sk/documents/overview/ayvakyt-epar-medicine-overview_sk.pdf) (sk) (PDF - 139.33 KB) **First published:** 30/09/2020 **Last updated:** 06/02/2024
+- [slovenščina Opens in a new window](/sl/documents/overview/ayvakyt-epar-medicine-overview_sl.pdf) (sl) (PDF - 139.22 KB) **First published:** 30/09/2020 **Last updated:** 06/02/2024
+- [suomi Opens in a new window](/fi/documents/overview/ayvakyt-epar-medicine-overview_fi.pdf) (fi) (PDF - 112.31 KB) **First published:** 30/09/2020 **Last updated:** 06/02/2024
+- [svenska Opens in a new window](/sv/documents/overview/ayvakyt-epar-medicine-overview_sv.pdf) (sv) (PDF - 112.88 KB) **First published:** 30/09/2020 **Last updated:** 06/02/2024
+
+Available translations: (22)
+
+##### Ayvakyt : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/ayvakyt-epar-risk-management-plan_en.pdf) (en) (PDF - 1.51 MB)
 
 **First published:** 30/09/2020 **Last updated:** 09/01/2026
 
-[View](/en/documents/rmp/ayvakyt-epar-risk-management-plan_en.pdf)
-
 ## Product information
 
-Ayvakyt : EPAR - Product information
-
-English (EN) (718.8 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 09/11/2026
-
-[View](/en/documents/product-information/ayvakyt-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-404)
-
-български (BG) (896.36 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 09/11/2026
-
-[View](/bg/documents/product-information/ayvakyt-epar-product-information_bg.pdf)
-
-español (ES) (747.77 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 09/11/2026
-
-[View](/es/documents/product-information/ayvakyt-epar-product-information_es.pdf)
-
-čeština (CS) (838.64 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 09/11/2026
-
-[View](/cs/documents/product-information/ayvakyt-epar-product-information_cs.pdf)
-
-dansk (DA) (723.01 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 09/11/2026
-
-[View](/da/documents/product-information/ayvakyt-epar-product-information_da.pdf)
-
-Deutsch (DE) (779.51 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 09/11/2026
-
-[View](/de/documents/product-information/ayvakyt-epar-product-information_de.pdf)
-
-eesti (ET) (762.14 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 09/11/2026
-
-[View](/et/documents/product-information/ayvakyt-epar-product-information_et.pdf)
-
-ελληνικά (EL) (968.28 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 09/11/2026
-
-[View](/el/documents/product-information/ayvakyt-epar-product-information_el.pdf)
-
-français (FR) (811.23 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 09/11/2026
-
-[View](/fr/documents/product-information/ayvakyt-epar-product-information_fr.pdf)
-
-hrvatski (HR) (828.06 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 09/11/2026
-
-[View](/hr/documents/product-information/ayvakyt-epar-product-information_hr.pdf)
-
-italiano (IT) (751.77 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 09/11/2026
-
-[View](/it/documents/product-information/ayvakyt-epar-product-information_it.pdf)
-
-latviešu (LV) (855.23 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 09/11/2026
-
-[View](/lv/documents/product-information/ayvakyt-epar-product-information_lv.pdf)
-
-lietuvių (LT) (836.21 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 09/11/2026
-
-[View](/lt/documents/product-information/ayvakyt-epar-product-information_lt.pdf)
-
-magyar (HU) (922.55 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 09/11/2026
-
-[View](/hu/documents/product-information/ayvakyt-epar-product-information_hu.pdf)
-
-Malti (MT) (871.15 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 09/11/2026
-
-[View](/mt/documents/product-information/ayvakyt-epar-product-information_mt.pdf)
-
-Nederlands (NL) (718.16 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 09/11/2026
-
-[View](/nl/documents/product-information/ayvakyt-epar-product-information_nl.pdf)
-
-polski (PL) (933.88 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 09/11/2026
-
-[View](/pl/documents/product-information/ayvakyt-epar-product-information_pl.pdf)
-
-português (PT) (746.89 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 09/11/2026
-
-[View](/pt/documents/product-information/ayvakyt-epar-product-information_pt.pdf)
-
-română (RO) (842.95 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 09/11/2026
-
-[View](/ro/documents/product-information/ayvakyt-epar-product-information_ro.pdf)
-
-slovenčina (SK) (909.24 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 09/11/2026
-
-[View](/sk/documents/product-information/ayvakyt-epar-product-information_sk.pdf)
-
-slovenščina (SL) (856.36 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 09/11/2026
-
-[View](/sl/documents/product-information/ayvakyt-epar-product-information_sl.pdf)
-
-suomi (FI) (771.91 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 09/11/2026
-
-[View](/fi/documents/product-information/ayvakyt-epar-product-information_fi.pdf)
-
-svenska (SV) (756.39 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 09/11/2026
-
-[View](/sv/documents/product-information/ayvakyt-epar-product-information_sv.pdf)
-
-Íslenska (IS) (701 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 09/11/2026
-
-[View](/is/documents/product-information/ayvakyt-epar-product-information_is.pdf)
-
-norsk (NO) (700.41 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 09/11/2026
-
-[View](/no/documents/product-information/ayvakyt-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:**VR/0000343110
-
-24/09/2026
+##### Ayvakyt : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/ayvakyt-epar-product-information_en.pdf) (en) (PDF - 1.36 MB)
+
+**First published:** 30/09/2020 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/ayvakyt-epar-product-information_bg.pdf) (bg) (PDF - 957.12 KB) **First published:** 30/09/2020 **Last updated:** 15/12/2026
+- [español Opens in a new window](/es/documents/product-information/ayvakyt-epar-product-information_es.pdf) (es) (PDF - 802.55 KB) **First published:** 30/09/2020 **Last updated:** 15/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/ayvakyt-epar-product-information_cs.pdf) (cs) (PDF - 906.31 KB) **First published:** 30/09/2020 **Last updated:** 15/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/ayvakyt-epar-product-information_da.pdf) (da) (PDF - 760.23 KB) **First published:** 30/09/2020 **Last updated:** 15/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/ayvakyt-epar-product-information_de.pdf) (de) (PDF - 832.71 KB) **First published:** 30/09/2020 **Last updated:** 15/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/ayvakyt-epar-product-information_et.pdf) (et) (PDF - 788.84 KB) **First published:** 30/09/2020 **Last updated:** 15/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/ayvakyt-epar-product-information_el.pdf) (el) (PDF - 1.2 MB) **First published:** 30/09/2020 **Last updated:** 15/12/2026
+- [français Opens in a new window](/fr/documents/product-information/ayvakyt-epar-product-information_fr.pdf) (fr) (PDF - 830.55 KB) **First published:** 30/09/2020 **Last updated:** 15/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/ayvakyt-epar-product-information_hr.pdf) (hr) (PDF - 884.28 KB) **First published:** 30/09/2020 **Last updated:** 15/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/ayvakyt-epar-product-information_it.pdf) (it) (PDF - 815.03 KB) **First published:** 30/09/2020 **Last updated:** 15/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/ayvakyt-epar-product-information_lv.pdf) (lv) (PDF - 923.17 KB) **First published:** 30/09/2020 **Last updated:** 15/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/ayvakyt-epar-product-information_lt.pdf) (lt) (PDF - 896.24 KB) **First published:** 30/09/2020 **Last updated:** 15/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/ayvakyt-epar-product-information_hu.pdf) (hu) (PDF - 995.92 KB) **First published:** 30/09/2020 **Last updated:** 15/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/ayvakyt-epar-product-information_mt.pdf) (mt) (PDF - 952.93 KB) **First published:** 30/09/2020 **Last updated:** 15/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/ayvakyt-epar-product-information_nl.pdf) (nl) (PDF - 784.29 KB) **First published:** 30/09/2020 **Last updated:** 15/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/ayvakyt-epar-product-information_pl.pdf) (pl) (PDF - 1000.97 KB) **First published:** 30/09/2020 **Last updated:** 15/12/2026
+- [português Opens in a new window](/pt/documents/product-information/ayvakyt-epar-product-information_pt.pdf) (pt) (PDF - 799.9 KB) **First published:** 30/09/2020 **Last updated:** 15/12/2026
+- [română Opens in a new window](/ro/documents/product-information/ayvakyt-epar-product-information_ro.pdf) (ro) (PDF - 936.91 KB) **First published:** 30/09/2020 **Last updated:** 15/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/ayvakyt-epar-product-information_sk.pdf) (sk) (PDF - 959.83 KB) **First published:** 30/09/2020 **Last updated:** 15/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/ayvakyt-epar-product-information_sl.pdf) (sl) (PDF - 916.71 KB) **First published:** 30/09/2020 **Last updated:** 15/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/ayvakyt-epar-product-information_fi.pdf) (fi) (PDF - 790.7 KB) **First published:** 30/09/2020 **Last updated:** 15/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/ayvakyt-epar-product-information_sv.pdf) (sv) (PDF - 783.17 KB) **First published:** 30/09/2020 **Last updated:** 15/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/ayvakyt-epar-product-information_is.pdf) (is) (PDF - 742.86 KB) **First published:** 30/09/2020 **Last updated:** 15/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/ayvakyt-epar-product-information_no.pdf) (no) (PDF - 771.83 KB) **First published:** 30/09/2020 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**T/0000380207
+
+09/12/2026
 
 icon globe
 
 <!-- image -->
 
 This medicine's product information is available in all **official EU languages**.  
-Select 'available languages' to access the language you need.
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -455,159 +225,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Ayvakyt : EPAR - All authorised presentations
+##### Ayvakyt : EPAR - All authorised presentations
 
-English (EN) (26.91 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 18/05/2022
-
-[View](/en/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-719)
-
-български (BG) (61.33 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_en.pdf) (en) (PDF - 26.91 KB)
 
 **First published:** 30/09/2020 **Last updated:** 18/05/2022
 
-[View](/bg/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (27.75 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 18/05/2022
-
-[View](/es/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (36.06 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 18/05/2022
-
-[View](/cs/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (27.06 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 18/05/2022
-
-[View](/da/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (27.04 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 18/05/2022
-
-[View](/de/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (27.59 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 18/05/2022
-
-[View](/et/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (50.62 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 18/05/2022
-
-[View](/el/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (25.44 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 18/05/2022
-
-[View](/fr/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (45.06 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 18/05/2022
-
-[View](/hr/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (27.59 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 18/05/2022
-
-[View](/it/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (48.2 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 18/05/2022
-
-[View](/lv/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (47.72 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 18/05/2022
-
-[View](/lt/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (35.54 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 18/05/2022
-
-[View](/hu/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (44.39 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 18/05/2022
-
-[View](/mt/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (27.02 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 18/05/2022
-
-[View](/nl/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (36.93 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 18/05/2022
-
-[View](/pl/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (27.5 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 18/05/2022
-
-[View](/pt/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (46.37 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 18/05/2022
-
-[View](/ro/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (54.03 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 18/05/2022
-
-[View](/sk/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (35.31 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 18/05/2022
-
-[View](/sl/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (27.06 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 18/05/2022
-
-[View](/fi/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (17.88 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 18/05/2022
-
-[View](/sv/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (26.84 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 18/05/2022
-
-[View](/is/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (27.06 KB - PDF)
-
-**First published:** 30/09/2020 **Last updated:** 18/05/2022
-
-[View](/no/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 61.33 KB) **First published:** 30/09/2020 **Last updated:** 18/05/2022
+- [español Opens in a new window](/es/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_es.pdf) (es) (PDF - 27.75 KB) **First published:** 30/09/2020 **Last updated:** 18/05/2022
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 36.06 KB) **First published:** 30/09/2020 **Last updated:** 18/05/2022
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_da.pdf) (da) (PDF - 27.06 KB) **First published:** 30/09/2020 **Last updated:** 18/05/2022
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_de.pdf) (de) (PDF - 27.04 KB) **First published:** 30/09/2020 **Last updated:** 18/05/2022
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_et.pdf) (et) (PDF - 27.59 KB) **First published:** 30/09/2020 **Last updated:** 18/05/2022
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_el.pdf) (el) (PDF - 50.62 KB) **First published:** 30/09/2020 **Last updated:** 18/05/2022
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 25.44 KB) **First published:** 30/09/2020 **Last updated:** 18/05/2022
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 45.06 KB) **First published:** 30/09/2020 **Last updated:** 18/05/2022
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_it.pdf) (it) (PDF - 27.59 KB) **First published:** 30/09/2020 **Last updated:** 18/05/2022
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 48.2 KB) **First published:** 30/09/2020 **Last updated:** 18/05/2022
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 47.72 KB) **First published:** 30/09/2020 **Last updated:** 18/05/2022
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 35.54 KB) **First published:** 30/09/2020 **Last updated:** 18/05/2022
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 44.39 KB) **First published:** 30/09/2020 **Last updated:** 18/05/2022
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 27.02 KB) **First published:** 30/09/2020 **Last updated:** 18/05/2022
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 36.93 KB) **First published:** 30/09/2020 **Last updated:** 18/05/2022
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 27.5 KB) **First published:** 30/09/2020 **Last updated:** 18/05/2022
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 46.37 KB) **First published:** 30/09/2020 **Last updated:** 18/05/2022
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 54.03 KB) **First published:** 30/09/2020 **Last updated:** 18/05/2022
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 35.31 KB) **First published:** 30/09/2020 **Last updated:** 18/05/2022
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 27.06 KB) **First published:** 30/09/2020 **Last updated:** 18/05/2022
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 17.88 KB) **First published:** 30/09/2020 **Last updated:** 18/05/2022
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_is.pdf) (is) (PDF - 26.84 KB) **First published:** 30/09/2020 **Last updated:** 18/05/2022
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/ayvakyt-epar-all-authorised-presentations_no.pdf) (no) (PDF - 27.06 KB) **First published:** 30/09/2020 **Last updated:** 18/05/2022
+
+Available translations: (24)
 
 ## Product details
 
@@ -652,15 +303,16 @@ AYVAKYT is indicated for the treatment of adult patients with indolent systemic 
 - **Orphan**
     - This medicine was designated an orphan medicine. This means that it was developed for use against a rare, life-threatening or chronically debilitating condition or, for economic reasons, it would be unlikely to have been developed without incentives. For more information, see [Orphan designation](/node/69983).
 - **Marketing authorisation holder**
-    - Blueprint Medicines (Netherlands) B.V. Gustav Mahlerplein 2  
-1082MA Amsterdam  
-Netherlands
+    - Sanofi-Aventis Ireland Limited 18 River Walk  
+    Citywest Business Campus  
+    D24 VK33 - Dublin 24  
+    Ireland
 - **Opinion adopted**
     - 23/07/2020
 - **Marketing authorisation issued**
     - 24/09/2020
 - **Revision**
-    - 13
+    - 14
 
 ## Assessment history
 
@@ -670,123 +322,119 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Ayvakyt : EPAR - Procedural steps taken and scientific information after authorisation
+##### Ayvakyt : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (155.66 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/ayvakyt-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 177.13 KB)
 
-**First published:** 09/01/2026 **Last updated:** 09/11/2026
+**First published:** 09/01/2026 **Last updated:** 15/12/2026
 
-[View](/en/documents/procedural-steps-after/ayvakyt-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Ayvakyt : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Ayvakyt : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (209.74 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/ayvakyt-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 209.74 KB)
 
 **First published:** 06/11/2020 **Last updated:** 06/08/2025
 
-[View](/en/documents/procedural-steps-after/ayvakyt-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### Ayvakyt-VR-0000348944 : EPAR - Assessment report
 
-Ayvakyt-VR-0000348944 : EPAR - Assessment report
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-3265018
+**Reference number:**EMADOC-1700519818-3265018
 
-English (EN) (3.52 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/ayvakyt-vr-0000348944-epar-assessment-report_en.pdf) (en) (PDF - 3.52 MB)
 
 **First published:** 29/10/2026
 
-[View](/en/documents/variation-report/ayvakyt-vr-0000348944-epar-assessment-report_en.pdf)
+##### Ayvakyt : Orphan maintenance assessment report (post authorisation) (II-23)
 
-Ayvakyt : Orphan maintenance assessment report (post authorisation) (II-23)
+Adopted
 
-Adopted Reference Number: EMA/OD/0000127063
+**Reference number:**EMA/OD/0000127063
 
-English (EN) (252.24 KB - PDF)
-
-**First published:** 06/02/2024
-
-[View](/en/documents/orphan-maintenance-report-post/ayvakyt-orphan-maintenance-assessment-report-post-authorisation-ii-23_en.pdf)
-
-Ayvakyt-H-C-005208-II-0023 : EPAR - Assessment report - Variation
-
-Adopted Reference Number: EMA/548651/2023
-
-English (EN) (9.05 MB - PDF)
+[English Opens in a new window](/en/documents/orphan-maintenance-report-post/ayvakyt-orphan-maintenance-assessment-report-post-authorisation-ii-23_en.pdf) (en) (PDF - 252.24 KB)
 
 **First published:** 06/02/2024
 
-[View](/en/documents/variation-report/ayvakyt-h-c-005208-ii-0023-epar-assessment-report-variation_en.pdf)
+##### Ayvakyt-H-C-005208-II-0023 : EPAR - Assessment report - Variation
 
-CHMP summary of positive opinion for Ayvakyt (II-23)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/495432/2023
+**Reference number:**EMA/548651/2023
 
-English (EN) (125.7 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/ayvakyt-h-c-005208-ii-0023-epar-assessment-report-variation_en.pdf) (en) (PDF - 9.05 MB)
+
+**First published:** 06/02/2024
+
+##### CHMP summary of positive opinion for Ayvakyt (II-23)
+
+Adopted
+
+**Reference number:**EMA/CHMP/495432/2023
+
+[English Opens in a new window](/en/documents/smop/chmp-summary-positive-opinion-ayvakyt-ii-23_en.pdf) (en) (PDF - 125.7 KB)
 
 **First published:** 10/11/2023
 
-[View](/en/documents/smop/chmp-summary-positive-opinion-ayvakyt-ii-23_en.pdf)
+##### Ayvakyt : Orphan maintenance assessment report (post authorisation) (X-04-G)
 
-Ayvakyt : Orphan maintenance assessment report (post authorisation) (X-04-G)
+Adopted
 
-Adopted Reference Number: EMA/OD/0000071880
+**Reference number:**EMA/OD/0000071880
 
-English (EN) (1.68 MB - PDF)
-
-**First published:** 18/05/2022
-
-[View](/en/documents/orphan-maintenance-report-post/ayvakyt-orphan-maintenance-assessment-report-post-authorisation-x-04-g_en.pdf)
-
-Ayvakyt-H-C-005208-X-0004-G : EPAR - Assessment Report - Variation
-
-Adopted Reference Number: EMA/CHMP/135619/2022
-
-English (EN) (3.8 MB - PDF)
+[English Opens in a new window](/en/documents/orphan-maintenance-report-post/ayvakyt-orphan-maintenance-assessment-report-post-authorisation-x-04-g_en.pdf) (en) (PDF - 1.68 MB)
 
 **First published:** 18/05/2022
 
-[View](/en/documents/variation-report/ayvakyt-h-c-005208-x-0004-g-epar-assessment-report-variation_en.pdf)
+##### Ayvakyt-H-C-005208-X-0004-G : EPAR - Assessment Report - Variation
 
-CHMP post-authorisation summary of positive opinion for Ayvakyt (X-04-G)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/40668/2022
+**Reference number:**EMA/CHMP/135619/2022
 
-English (EN) (136.83 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/ayvakyt-h-c-005208-x-0004-g-epar-assessment-report-variation_en.pdf) (en) (PDF - 3.8 MB)
+
+**First published:** 18/05/2022
+
+##### CHMP post-authorisation summary of positive opinion for Ayvakyt (X-04-G)
+
+Adopted
+
+**Reference number:**EMA/CHMP/40668/2022
+
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-ayvakyt-x-04-g_en.pdf) (en) (PDF - 136.83 KB)
 
 **First published:** 28/01/2022
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-ayvakyt-x-04-g_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Ayvakyt : EPAR - Public assessment report
+##### Ayvakyt : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/451735/2020
+Adopted
 
-English (EN) (6.29 MB - PDF)
+**Reference number:**EMA/451735/2020
 
-**First published:** 30/09/2020
-
-[View](/en/documents/assessment-report/ayvakyt-epar-public-assessment-report_en.pdf)
-
-Ayvakyt : Orphan maintenance assessment report (initial authorisation)
-
-Adopted Reference Number: EMADOC-1700519818-499131
-
-English (EN) (355.43 KB - PDF)
+[English Opens in a new window](/en/documents/assessment-report/ayvakyt-epar-public-assessment-report_en.pdf) (en) (PDF - 6.29 MB)
 
 **First published:** 30/09/2020
 
-[View](/en/documents/orphan-maintenance-report/ayvakyt-orphan-maintenance-assessment-report-initial-authorisation_en.pdf)
+##### Ayvakyt : Orphan maintenance assessment report (initial authorisation)
 
-CHMP summary of positive opinion for Ayvakyt
+Adopted
 
-Adopted Reference Number: EMA/CHMP/392892/2020
+**Reference number:**EMADOC-1700519818-499131
 
-English (EN) (148.57 KB - PDF)
+[English Opens in a new window](/en/documents/orphan-maintenance-report/ayvakyt-orphan-maintenance-assessment-report-initial-authorisation_en.pdf) (en) (PDF - 355.43 KB)
+
+**First published:** 30/09/2020
+
+##### CHMP summary of positive opinion for Ayvakyt
+
+Adopted
+
+**Reference number:**EMA/CHMP/392892/2020
+
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-ayvakyt_en.pdf) (en) (PDF - 148.57 KB)
 
 **First published:** 24/07/2020
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-ayvakyt_en.pdf)
 
 ## News on Ayvakyt
 
@@ -811,6 +459,6 @@ English (EN) (148.57 KB - PDF)
 
 **This page was last updated on**
 
-09/11/2026
+15/12/2026
 
 ## Share this page

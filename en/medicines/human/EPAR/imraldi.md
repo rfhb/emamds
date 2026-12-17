@@ -1,106 +1,32 @@
 ---
-document_datetime: 2026-02-04 12:00:00
+document_datetime: 2026-12-15 16:12:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/imraldi.html
 document_name: imraldi.html
 version: success
-processing_time: 0.0997634
-conversion_datetime: 2026-02-09 22:09:59.92948
+processing_time: 0.1534295
+conversion_datetime: 2026-12-17 09:13:28.410792
 docling_version:
-  docling-serve: 1.12.0
-  docling-jobkit: 1.10.1
-  docling: 2.72.0
-  docling-core: 2.63.0
-  docling-ibm-models: 3.11.0
-  docling-parse: 4.7.3
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
-# Search
-
-- [Medicines](/en/medicines)
-    - [Find medicine](/en/medicines)
-    - [Therapeutic areas: latest updates](/en/medicines/therapeutic-areas-latest-updates)
-    - [Download medicine data](/en/medicines/download-medicine-data)
-    - [What we publish on medicines and when](/en/medicines/what-we-publish-medicines-when)
-    - [Medicines under evaluation](/en/medicines/medicines-human-use-under-evaluation)
-    - [National registers](/en/medicines/national-registers-authorised-medicines)
-- [Human regulatory](/en/human-regulatory-overview)
-    - [Overview](/en/human-regulatory-overview)
-    - [Research and development](/en/human-regulatory-overview/research-development)
-    - [Marketing authorisation](/en/human-regulatory-overview/marketing-authorisation)
-    - [Post-authorisation](/en/human-regulatory-overview/post-authorisation)
-    - [Medical devices](/en/human-regulatory-overview/medical-devices)
-    - [Herbal products](/en/human-regulatory-overview/herbal-medicinal-products)
-- [Veterinary regulatory](/en/veterinary-regulatory-overview)
-    - [Overview](/en/veterinary-regulatory-overview)
-    - [Research and development](/en/veterinary-regulatory-overview/research-development-veterinary-medicines)
-    - [Marketing authorisation](/en/veterinary-regulatory-overview/marketing-authorisation-veterinary-medicines)
-    - [Post-authorisation](/en/veterinary-regulatory-overview/post-authorisation-veterinary-medicines)
-- [Committees](/en/committees)
-    - [Overview](/en/committees)
-    - [How the committees work](/en/committees/how-committees-work)
-    - [CHMP](/en/committees/committee-medicinal-products-human-use-chmp)
-    - [CVMP](/en/committees/committee-veterinary-medicinal-products-cvmp)
-    - [PRAC](/en/committees/pharmacovigilance-risk-assessment-committee-prac)
-    - [COMP](/en/committees/committee-orphan-medicinal-products-comp)
-    - [HMPC](/en/committees/committee-herbal-medicinal-products-hmpc)
-    - [CAT](/en/committees/committee-advanced-therapies-cat)
-    - [PDCO](/en/committees/paediatric-committee-pdco)
-    - [Working parties and other groups](/en/committees/working-parties-other-groups)
-- [News &amp; events](/en/news-events)
-    - [Overview](/en/news-events)
-    - [News](/en/news)
-    - [Events](/en/events/upcoming-events)
-    - [What's new](/en/news-events/whats-new)
-    - [Committee highlights](/en/news-events/committee-highlights)
-    - [Publications](/en/news-and-events/publications)
-    - [Press and social media](/en/news-events/press-social-media)
-    - [Podcast: Inside EMA](/en/news-events/podcast-inside-ema)
-    - [Open consultations](/en/news-events/open-consultations)
-    - [RSS feeds](/en/news-events/rss-feeds)
-- [Partners &amp; networks](/en/partners-networks)
-    - [Overview](/en/partners-networks)
-    - [EU partners](/en/partners-networks/eu-partners)
-    - [International activities](/en/partners-networks/international-activities)
-    - [Patients and consumers](/en/partners-networks/patients-consumers)
-    - [Healthcare professionals](/en/partners-networks/healthcare-professionals)
-    - [Academia](/en/partners-networks/academia)
-    - [Pharmaceutical industry](/en/partners-networks/pharmaceutical-industry)
-    - [Networks](/en/partners-networks/networks)
-    - [Health technology assessment bodies](/en/partners-networks/health-technology-assessment-bodies)
-    - [One Health approach](/en/partners-networks/one-health-approach)
-    - [Animal health practitioners](/en/partners-networks/animal-health-practitioners)
-    - [One substance - one assessment](/en/partners-networks/one-substance-one-assessment-osoa-eu-collaboration-chemicals-related-data)
-- [About us](/en/about-us)
-    - [Overview](/en/about-us)
-    - [What we do](/en/about-us/what-we-do)
-    - [Who we are](/en/about-us/who-we-are)
-    - [How we work](/en/about-us/how-we-work)
-    - [Fees](/en/about-us/fees-payable-european-medicines-agency)
-    - [Support to SMEs](/en/about-us/support-smes)
-    - [Annual reports and work programmes](/en/about-us/annual-reports-work-programmes)
-    - [History of EMA](/en/about-us/history-ema)
-    - [Careers](/en/about-us/careers)
-    - [Procurement](/en/about-us/procurement-grants)
-    - [Glossaries](/en/about-us/glossaries)
-    - [About this website](/en/about-us/about-website)
-    - [Data protection and privacy](/en/about-us/data-protection-privacy-ema)
-    - [Contacts](/en/about-us/contacts-european-medicines-agency)
-
-1. [Home](/en/homepage)
-2. [Medicines](https://www.ema.europa.eu/en/medicines)
-3. Imraldi
-
 # Imraldi
 
 [RSS](/en/individual-human-medicine.xml/65637)
 
-##### Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
-adalimumab Medicine Human Authorised
+adalimumab
+
+MedicineHumanAuthorised
 
 Page contents
 
@@ -129,7 +55,7 @@ Expand section
 
 Collapse section
 
-## What is Imraldi and what is it used for?
+### What is Imraldi and what is it used for?
 
 Imraldi is a medicine that acts on the immune system and is used to treat the following conditions:
 
@@ -147,7 +73,7 @@ Imraldi is mostly used in adults when their conditions are severe, moderately se
 
 Imraldi contains the active substance adalimumab and is a 'biosimilar medicine'. This means that Imraldi is highly similar to a biological medicine (also known as the 'reference medicine') that is already authorised in the European Union (EU). The reference medicine for Imraldi is Humira.
 
-## How is Imraldi used?
+### How is Imraldi used?
 
 Imraldi can only be obtained with a prescription and treatment should be started and supervised by specialist doctors experienced in the diagnosis and treatment of the conditions for which it is authorised. Eye specialists treating uveitis with Imraldi should also take advice from doctors who have experience of using the medicine.
 
@@ -155,11 +81,11 @@ The medicine is available as a solution for injection under the skin in a pre-fi
 
 For information on the doses to be used for each condition and other information on the use of Imraldi, see the package leaflet.
 
-## How does Imraldi work?
+### How does Imraldi work?
 
 The active substance in Imraldi, adalimumab, is a monoclonal antibody (a type of protein) that has been designed to recognise and attach to a chemical messenger in the body called tumour necrosis factor (TNF). This messenger is involved in causing inflammation and is found at high levels in patients with the diseases that Imraldi is used to treat. By attaching to TNF, adalimumab blocks its activity, thereby reducing inflammation and other symptoms of the diseases.
 
-## What benefits of Imraldi have been shown in studies?
+### What benefits of Imraldi have been shown in studies?
 
 Laboratory studies comparing Imraldi with Humira have shown that the active substance in Imraldi is highly similar to that in Humira in terms of structure, purity and biological activity. Studies have also shown that giving Imraldi produces similar levels of the active substance in the body to giving Humira.
 
@@ -167,7 +93,7 @@ In addition, a main study involving 544 patients with moderate or severe rheumat
 
 Because Imraldi is a biosimilar medicine, the studies on effectiveness and safety of adalimumab carried out with Humira do not all need to be repeated for Imraldi.
 
-## What are the risks associated with Imraldi?
+### What are the risks associated with Imraldi?
 
 The most common side effects with adalimumab (seen in more than 1 patient in 10) are infections in the nose and throat and sinuses, injection site reactions (redness, itching, bleeding, pain or swelling), headache and muscle and bone pain.
 
@@ -177,535 +103,105 @@ Other rare serious side effects (which may affect up to 1 in 1,000 people) inclu
 
 Imraldi must not be used in patients with active tuberculosis or other severe infections, or in patients with moderate to severe heart failure (an inability of the heart to pump enough blood around the body). For the full list of side effects and restrictions with Imraldi, see the package leaflet.
 
-## Why is Imraldi approved?
+### Why is Imraldi approved?
 
 The European Medicines Agency decided that, in accordance with EU requirements for biosimilar medicines, Imraldi has a highly similar structure, purity and biological activity to Humira and is distributed in the body in the same way.
 
 In addition, a study in rheumatoid arthritis has shown that the effects of the medicine are equivalent to those of Humira in this condition. All these data were considered sufficient to conclude that Imraldi will behave in the same way as Humira in terms of effectiveness and safety in its approved uses. Therefore, the Agency's view was that, as for Humira, the benefit outweighs the identified risk, and it recommended that Imraldi be given marketing authorisation.
 
-## What measures are being taken to ensure the safe and effective use of Imraldi?
+### What measures are being taken to ensure the safe and effective use of Imraldi?
 
 The company that markets Imraldi must provide educational packs for doctors who prescribe the medicine. These packs will include information on the safety of the medicine. An alert card will also be given to patients.
 
 Recommendations and precautions to be followed by healthcare professionals and patients for the safe and effective use of Imraldi have also been included in the summary of product characteristics and the package leaflet.
 
-## Other information about Imraldi
+### Other information about Imraldi
 
 The European Commission granted a marketing authorisation valid throughout the European Union for Imraldi on 24 August 2017.
 
 For more information about treatment with Imraldi, read the package leaflet (also part of the EPAR) or contact your doctor or pharmacist.
 
-Imraldi : EPAR - Summary for the public
+##### Imraldi : EPAR - Summary for the public
 
-Reference Number: EMA/404744/2017
+**Reference number:**EMA/404744/2017
 
-English (EN) (84.33 KB - PDF)
+[English Opens in a new window](/en/documents/overview/imraldi-epar-summary-public_en.pdf) (en) (PDF - 84.33 KB)
 
-**First published:** 31/08/2017
+**First published:** 31/08/2017 **Last updated:** 31/08/2017
 
-**Last updated:** 31/08/2017
+Available translations: (15)
 
-[View](/en/documents/overview/imraldi-epar-summary-public_en.pdf)
+- [български Opens in a new window](/bg/documents/overview/imraldi-epar-summary-public_bg.pdf) (bg) (PDF - 116.07 KB) **First published:** 31/08/2017 **Last updated:** 31/08/2017
+- [español Opens in a new window](/es/documents/overview/imraldi-epar-summary-public_es.pdf) (es) (PDF - 85.93 KB) **First published:** 31/08/2017 **Last updated:** 31/08/2017
+- [čeština Opens in a new window](/cs/documents/overview/imraldi-epar-summary-public_cs.pdf) (cs) (PDF - 113.39 KB) **First published:** 31/08/2017 **Last updated:** 31/08/2017
+- [dansk Opens in a new window](/da/documents/overview/imraldi-epar-summary-public_da.pdf) (da) (PDF - 83.56 KB) **First published:** 31/08/2017 **Last updated:** 31/08/2017
+- [Deutsch Opens in a new window](/de/documents/overview/imraldi-epar-summary-public_de.pdf) (de) (PDF - 87.72 KB) **First published:** 31/08/2017 **Last updated:** 31/08/2017
+- [eesti Opens in a new window](/et/documents/overview/imraldi-epar-summary-public_et.pdf) (et) (PDF - 82.72 KB) **First published:** 31/08/2017 **Last updated:** 31/08/2017
+- [ελληνικά Opens in a new window](/el/documents/overview/imraldi-epar-summary-public_el.pdf) (el) (PDF - 117.71 KB) **First published:** 31/08/2017 **Last updated:** 31/08/2017
+- [français Opens in a new window](/fr/documents/overview/imraldi-epar-summary-public_fr.pdf) (fr) (PDF - 86.63 KB) **First published:** 31/08/2017 **Last updated:** 31/08/2017
+- [hrvatski Opens in a new window](/hr/documents/overview/imraldi-epar-summary-public_hr.pdf) (hr) (PDF - 105.14 KB) **First published:** 31/08/2017 **Last updated:** 31/08/2017
+- [italiano Opens in a new window](/it/documents/overview/imraldi-epar-summary-public_it.pdf) (it) (PDF - 84.57 KB) **First published:** 31/08/2017 **Last updated:** 31/08/2017
+- [latviešu Opens in a new window](/lv/documents/overview/imraldi-epar-summary-public_lv.pdf) (lv) (PDF - 107.26 KB) **First published:** 31/08/2017 **Last updated:** 31/08/2017
+- [lietuvių Opens in a new window](/lt/documents/overview/imraldi-epar-summary-public_lt.pdf) (lt) (PDF - 109.99 KB) **First published:** 31/08/2017 **Last updated:** 31/08/2017
+- [magyar Opens in a new window](/hu/documents/overview/imraldi-epar-summary-public_hu.pdf) (hu) (PDF - 107.19 KB) **First published:** 31/08/2017 **Last updated:** 31/08/2017
+- [Malti Opens in a new window](/mt/documents/overview/imraldi-epar-summary-public_mt.pdf) (mt) (PDF - 111.75 KB) **First published:** 31/08/2017 **Last updated:** 31/08/2017
+- [suomi Opens in a new window](/fi/documents/overview/imraldi-epar-summary-public_fi.pdf) (fi) (PDF - 83.32 KB) **First published:** 31/08/2017 **Last updated:** 31/08/2017
 
-[Other languages (15)](#file-language-dropdown-785)
+Available translations: (15)
 
-български (BG) (116.07 KB - PDF)
+##### Imraldi : EPAR - Risk-management-plan
 
-**First published:**
+[English Opens in a new window](/en/documents/rmp/imraldi-epar-risk-management-plan_en.pdf) (en) (PDF - 875.62 KB)
 
-31/08/2017
-
-**Last updated:**
-
-31/08/2017
-
-[View](/bg/documents/overview/imraldi-epar-summary-public_bg.pdf)
-
-español (ES) (85.93 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-31/08/2017
-
-[View](/es/documents/overview/imraldi-epar-summary-public_es.pdf)
-
-čeština (CS) (113.39 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-31/08/2017
-
-[View](/cs/documents/overview/imraldi-epar-summary-public_cs.pdf)
-
-dansk (DA) (83.56 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-31/08/2017
-
-[View](/da/documents/overview/imraldi-epar-summary-public_da.pdf)
-
-Deutsch (DE) (87.72 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-31/08/2017
-
-[View](/de/documents/overview/imraldi-epar-summary-public_de.pdf)
-
-eesti keel (ET) (82.72 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-31/08/2017
-
-[View](/et/documents/overview/imraldi-epar-summary-public_et.pdf)
-
-ελληνικά (EL) (117.71 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-31/08/2017
-
-[View](/el/documents/overview/imraldi-epar-summary-public_el.pdf)
-
-français (FR) (86.63 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-31/08/2017
-
-[View](/fr/documents/overview/imraldi-epar-summary-public_fr.pdf)
-
-hrvatski (HR) (105.14 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-31/08/2017
-
-[View](/hr/documents/overview/imraldi-epar-summary-public_hr.pdf)
-
-italiano (IT) (84.57 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-31/08/2017
-
-[View](/it/documents/overview/imraldi-epar-summary-public_it.pdf)
-
-latviešu valoda (LV) (107.26 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-31/08/2017
-
-[View](/lv/documents/overview/imraldi-epar-summary-public_lv.pdf)
-
-lietuvių kalba (LT) (109.99 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-31/08/2017
-
-[View](/lt/documents/overview/imraldi-epar-summary-public_lt.pdf)
-
-magyar (HU) (107.19 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-31/08/2017
-
-[View](/hu/documents/overview/imraldi-epar-summary-public_hu.pdf)
-
-Malti (MT) (111.75 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-31/08/2017
-
-[View](/mt/documents/overview/imraldi-epar-summary-public_mt.pdf)
-
-Suomi (FI) (83.32 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-31/08/2017
-
-[View](/fi/documents/overview/imraldi-epar-summary-public_fi.pdf)
-
-Imraldi : EPAR - Risk-management-plan
-
-English (EN) (824.27 KB - PDF)
-
-**First published:** 04/02/2026
-
-[View](/en/documents/rmp/imraldi-epar-risk-management-plan_en.pdf)
+**First published:** 04/02/2026 **Last updated:** 15/12/2026
 
 ## Product information
 
-Imraldi : EPAR - Product Information
-
-English (EN) (3.14 MB - PDF)
-
-**First published:** 31/08/2017
-
-**Last updated:** 13/03/2025
-
-[View](/en/documents/product-information/imraldi-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-279)
-
-български (BG) (3.75 MB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-13/03/2025
-
-[View](/bg/documents/product-information/imraldi-epar-product-information_bg.pdf)
-
-español (ES) (3.45 MB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-13/03/2025
-
-[View](/es/documents/product-information/imraldi-epar-product-information_es.pdf)
-
-čeština (CS) (3.28 MB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-13/03/2025
-
-[View](/cs/documents/product-information/imraldi-epar-product-information_cs.pdf)
-
-dansk (DA) (3.35 MB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-13/03/2025
-
-[View](/da/documents/product-information/imraldi-epar-product-information_da.pdf)
-
-Deutsch (DE) (3.51 MB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-13/03/2025
-
-[View](/de/documents/product-information/imraldi-epar-product-information_de.pdf)
-
-eesti keel (ET) (3.22 MB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-13/03/2025
-
-[View](/et/documents/product-information/imraldi-epar-product-information_et.pdf)
-
-ελληνικά (EL) (3.92 MB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-13/03/2025
-
-[View](/el/documents/product-information/imraldi-epar-product-information_el.pdf)
-
-français (FR) (3.16 MB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-13/03/2025
-
-[View](/fr/documents/product-information/imraldi-epar-product-information_fr.pdf)
-
-hrvatski (HR) (3.6 MB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-13/03/2025
-
-[View](/hr/documents/product-information/imraldi-epar-product-information_hr.pdf)
-
-íslenska (IS) (3.27 MB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-13/03/2025
-
-[View](/is/documents/product-information/imraldi-epar-product-information_is.pdf)
-
-italiano (IT) (3.19 MB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-13/03/2025
-
-[View](/it/documents/product-information/imraldi-epar-product-information_it.pdf)
-
-latviešu valoda (LV) (3.73 MB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-13/03/2025
-
-[View](/lv/documents/product-information/imraldi-epar-product-information_lv.pdf)
-
-lietuvių kalba (LT) (3.61 MB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-13/03/2025
-
-[View](/lt/documents/product-information/imraldi-epar-product-information_lt.pdf)
-
-magyar (HU) (3.55 MB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-13/03/2025
-
-[View](/hu/documents/product-information/imraldi-epar-product-information_hu.pdf)
-
-Malti (MT) (3.85 MB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-13/03/2025
-
-[View](/mt/documents/product-information/imraldi-epar-product-information_mt.pdf)
-
-Nederlands (NL) (3.41 MB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-13/03/2025
-
-[View](/nl/documents/product-information/imraldi-epar-product-information_nl.pdf)
-
-norsk (NO) (2.86 MB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-13/03/2025
-
-[View](/no/documents/product-information/imraldi-epar-product-information_no.pdf)
-
-polski (PL) (3.82 MB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-13/03/2025
-
-[View](/pl/documents/product-information/imraldi-epar-product-information_pl.pdf)
-
-português (PT) (3.1 MB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-13/03/2025
-
-[View](/pt/documents/product-information/imraldi-epar-product-information_pt.pdf)
-
-română (RO) (3.9 MB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-13/03/2025
-
-[View](/ro/documents/product-information/imraldi-epar-product-information_ro.pdf)
-
-slovenčina (SK) (3.51 MB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-13/03/2025
-
-[View](/sk/documents/product-information/imraldi-epar-product-information_sk.pdf)
-
-slovenščina (SL) (3.46 MB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-13/03/2025
-
-[View](/sl/documents/product-information/imraldi-epar-product-information_sl.pdf)
-
-Suomi (FI) (3.3 MB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-13/03/2025
-
-[View](/fi/documents/product-information/imraldi-epar-product-information_fi.pdf)
-
-svenska (SV) (3.19 MB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-13/03/2025
-
-[View](/sv/documents/product-information/imraldi-epar-product-information_sv.pdf)
-
-**Latest procedure affecting product information:** VR/0000282472 15/01/2026
+##### Imraldi : EPAR - Product Information
+
+[English Opens in a new window](/en/documents/product-information/imraldi-epar-product-information_en.pdf) (en) (PDF - 2.63 MB)
+
+**First published:** 31/08/2017 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/imraldi-epar-product-information_bg.pdf) (bg) (PDF - 3.15 MB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [español Opens in a new window](/es/documents/product-information/imraldi-epar-product-information_es.pdf) (es) (PDF - 2.89 MB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/imraldi-epar-product-information_cs.pdf) (cs) (PDF - 2.94 MB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/imraldi-epar-product-information_da.pdf) (da) (PDF - 2.72 MB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/imraldi-epar-product-information_de.pdf) (de) (PDF - 2.86 MB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/imraldi-epar-product-information_et.pdf) (et) (PDF - 2.63 MB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/imraldi-epar-product-information_el.pdf) (el) (PDF - 3.37 MB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [français Opens in a new window](/fr/documents/product-information/imraldi-epar-product-information_fr.pdf) (fr) (PDF - 2.82 MB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/imraldi-epar-product-information_hr.pdf) (hr) (PDF - 3.06 MB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/imraldi-epar-product-information_it.pdf) (it) (PDF - 2.81 MB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/imraldi-epar-product-information_lv.pdf) (lv) (PDF - 3.09 MB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/imraldi-epar-product-information_lt.pdf) (lt) (PDF - 2.95 MB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/imraldi-epar-product-information_hu.pdf) (hu) (PDF - 3.23 MB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/imraldi-epar-product-information_mt.pdf) (mt) (PDF - 3.82 MB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/imraldi-epar-product-information_nl.pdf) (nl) (PDF - 2.75 MB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/imraldi-epar-product-information_pl.pdf) (pl) (PDF - 3.23 MB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [português Opens in a new window](/pt/documents/product-information/imraldi-epar-product-information_pt.pdf) (pt) (PDF - 2.76 MB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [română Opens in a new window](/ro/documents/product-information/imraldi-epar-product-information_ro.pdf) (ro) (PDF - 3.41 MB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/imraldi-epar-product-information_sk.pdf) (sk) (PDF - 3.01 MB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/imraldi-epar-product-information_sl.pdf) (sl) (PDF - 2.97 MB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/imraldi-epar-product-information_fi.pdf) (fi) (PDF - 2.79 MB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/imraldi-epar-product-information_sv.pdf) (sv) (PDF - 2.75 MB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/imraldi-epar-product-information_is.pdf) (is) (PDF - 2.64 MB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/imraldi-epar-product-information_no.pdf) (no) (PDF - 2.57 MB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**X/0000321285
+
+09/12/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** . Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -715,321 +211,61 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Imraldi : EPAR - All Authorised presentations
-
-English (EN) (170.56 KB - PDF)
-
-**First published:** 31/08/2017
-
-**Last updated:** 01/06/2022
-
-[View](/en/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-744)
-
-български (BG) (116.8 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-01/06/2022
-
-[View](/bg/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (77.16 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-01/06/2022
-
-[View](/es/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (79.14 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-01/06/2022
-
-[View](/cs/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (52.76 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-01/06/2022
-
-[View](/da/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (53.94 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-01/06/2022
-
-[View](/de/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_de.pdf)
-
-eesti keel (ET) (49.74 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-01/06/2022
-
-[View](/et/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (72.87 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-01/06/2022
-
-[View](/el/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (74.53 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-01/06/2022
-
-[View](/fr/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (114.25 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-01/06/2022
-
-[View](/hr/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_hr.pdf)
-
-íslenska (IS) (76.14 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-01/06/2022
-
-[View](/is/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_is.pdf)
-
-italiano (IT) (53.01 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-01/06/2022
-
-[View](/it/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_it.pdf)
-
-latviešu valoda (LV) (74.51 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-01/06/2022
-
-[View](/lv/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių kalba (LT) (77.14 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-01/06/2022
-
-[View](/lt/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (76.34 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-01/06/2022
-
-[View](/hu/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (81.63 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-01/06/2022
-
-[View](/mt/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (50.8 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-01/06/2022
-
-[View](/nl/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_nl.pdf)
-
-norsk (NO) (51.76 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-01/06/2022
-
-[View](/no/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_no.pdf)
-
-polski (PL) (78.88 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-01/06/2022
-
-[View](/pl/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (55.36 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-01/06/2022
-
-[View](/pt/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (73.54 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-01/06/2022
-
-[View](/ro/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (76.84 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-01/06/2022
-
-[View](/sk/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (74.88 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-01/06/2022
-
-[View](/sl/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_sl.pdf)
-
-Suomi (FI) (49.48 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-01/06/2022
-
-[View](/fi/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (51.68 KB - PDF)
-
-**First published:**
-
-31/08/2017
-
-**Last updated:**
-
-01/06/2022
-
-[View](/sv/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_sv.pdf)
+##### Imraldi : EPAR - All Authorised presentations
+
+[English Opens in a new window](/en/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_en.pdf) (en) (PDF - 165.2 KB)
+
+**First published:** 31/08/2017 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 73.43 KB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [español Opens in a new window](/es/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_es.pdf) (es) (PDF - 72.71 KB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 72.39 KB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_da.pdf) (da) (PDF - 50.32 KB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_de.pdf) (de) (PDF - 50.75 KB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_et.pdf) (et) (PDF - 47.28 KB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_el.pdf) (el) (PDF - 68.36 KB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 70.5 KB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 89.31 KB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_it.pdf) (it) (PDF - 49.91 KB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 68.81 KB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 70.57 KB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 71.13 KB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 76.33 KB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 48.96 KB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 73.85 KB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 52.61 KB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 68.65 KB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 71.92 KB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 72.25 KB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 47 KB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 49.48 KB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_is.pdf) (is) (PDF - 72.25 KB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/imraldi-epar-all-authorised-presentations_no.pdf) (no) (PDF - 50.73 KB) **First published:** 31/08/2017 **Last updated:** 15/12/2026
+
+Available translations: (24)
 
 ## Product details
 
-Name of medicine Imraldi Active substance adalimumab International non-proprietary name (INN) or common name adalimumab Therapeutic area (MeSH)
-
-- Spondylitis, Ankylosing
-- Arthritis, Rheumatoid
-- Uveitis
-- Colitis, Ulcerative
-- Psoriasis
-- Arthritis, Psoriatic
-- Crohn Disease
-- Hidradenitis Suppurativa
-- Arthritis
-
-Anatomical therapeutic chemical (ATC) code L04AB04
+- **Name of medicine**
+    - Imraldi
+- **Active substance**
+    - adalimumab
+- **International non-proprietary name (INN) or common name**
+    - adalimumab
+- **Therapeutic area (MeSH)**
+    -   - Spondylitis, Ankylosing
+        - Arthritis, Rheumatoid
+        - Uveitis
+        - Colitis, Ulcerative
+        - Psoriasis
+        - Arthritis, Psoriatic
+        - Crohn Disease
+        - Hidradenitis Suppurativa
+        - Arthritis
+- **Anatomical therapeutic chemical (ATC) code**
+    - L04AB04
 
 ### Pharmacotherapeutic group
 
@@ -1112,19 +348,20 @@ Imraldi is indicated for the treatment of paediatric chronic non-infectious ante
 
 ## Authorisation details
 
-EMA product number EMEA/H/C/004279
-
-Biosimilar
-
-This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323) .
-
-Marketing authorisation holder
-
-Samsung Bioepis NL B.V.
-
-Olof Palmestraat 10 2616 LR Delft The Netherlands
-
-Opinion adopted 21/06/2017 Marketing authorisation issued 24/08/2017 Revision 25
+- **EMA product number**
+    - EMEA/H/C/004279
+- **Biosimilar**
+    - This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323).
+- **Marketing authorisation holder**
+    - Samsung Bioepis NL B.V. Olof Palmestraat 10  
+    2616 LR Delft  
+    The Netherlands
+- **Opinion adopted**
+    - 21/06/2017
+- **Marketing authorisation issued**
+    - 24/08/2017
+- **Revision**
+    - 26
 
 ## Assessment history
 
@@ -1132,84 +369,68 @@ Expand section
 
 Collapse section
 
-## Changes since initial authorisation of medicine
+### Changes since initial authorisation of medicine
 
-Imraldi : EPAR - Procedural steps taken and scientific information after authorisation
+##### Imraldi : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (162.86 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/imraldi-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 179.72 KB)
 
-**First published:** 13/03/2025
+**First published:** 13/03/2025 **Last updated:** 15/12/2026
 
-**Last updated:** 04/02/2026
+##### Imraldi : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-[View](/en/documents/procedural-steps-after/imraldi-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+[English Opens in a new window](/en/documents/procedural-steps-after/imraldi-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 263.88 KB)
 
-Imraldi : EPAR - Procedural steps taken and scientific information after authorisation (archive)
+**First published:** 05/02/2018 **Last updated:** 15/12/2026
 
-English (EN) (192.18 KB - PDF)
-
-**First published:** 05/02/2018
-
-**Last updated:** 13/03/2025
-
-[View](/en/documents/procedural-steps-after/imraldi-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
-
-Imraldi-H-C-004279-X-0019-G : EPAR - Assessment Report - Extension
+##### Imraldi-H-C-004279-X-0019-G : EPAR - Assessment Report - Extension
 
 Adopted
 
-Reference Number: EMA/399654/2019
+**Reference number:**EMA/399654/2019
 
-English (EN) (244.62 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/imraldi-h-c-004279-x-0019-g-epar-assessment-report-extension_en.pdf) (en) (PDF - 244.62 KB)
 
 **First published:** 12/09/2019
 
-[View](/en/documents/variation-report/imraldi-h-c-004279-x-0019-g-epar-assessment-report-extension_en.pdf)
+### Initial marketing authorisation documents
 
-## Initial marketing authorisation documents
+##### Imraldi : EPAR - Public assessment report
 
-Imraldi : EPAR - Public assessment report
+**Reference number:**EMA/CHMP/559383/2017
 
-Reference Number: EMA/CHMP/559383/2017
+[English Opens in a new window](/en/documents/assessment-report/imraldi-epar-public-assessment-report_en.pdf) (en) (PDF - 3.65 MB)
 
-English (EN) (3.65 MB - PDF)
+**First published:** 31/08/2017 **Last updated:** 31/08/2017
 
-**First published:** 31/08/2017
-
-**Last updated:** 31/08/2017
-
-[View](/en/documents/assessment-report/imraldi-epar-public-assessment-report_en.pdf)
-
-CHMP summary of positive opinion for Imraldi
+##### CHMP summary of positive opinion for Imraldi
 
 Adopted
 
-Reference Number: EMA/358372/2017
+**Reference number:**EMA/358372/2017
 
-English (EN) (92.49 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-imraldi_en.pdf) (en) (PDF - 92.49 KB)
 
-**First published:** 23/06/2017
+**First published:** 23/06/2017 **Last updated:** 23/06/2017
 
-**Last updated:** 23/06/2017
+## News on Imraldi
 
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-imraldi_en.pdf)
+[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 19-22 June 2017](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-19-22-june-2017)
 
-#### News on Imraldi
+23/06/2017
 
-[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 19-22 June 2017](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-19-22-june-2017) 23/06/2017
-
-#### Related content
+## Related content
 
 - [Biosimilar medicines](/en/human-regulatory/overview/biosimilar-medicines)
 
-#### Topics
+## Topics
 
-- [Biosimilars](https://www.ema.europa.eu/en/search?f%5B0%5D=ema_search_topics%3A45)
-- [Medicines](https://www.ema.europa.eu/en/search?f%5B0%5D=ema_search_topics%3A61)
-- [Paediatrics](https://www.ema.europa.eu/en/search?f%5B0%5D=ema_search_topics%3A65)
+- [Biosimilars](https://www.ema.europa.eu/en/search?f%5B0%5D=topics%3A45)
+- [Medicines](https://www.ema.europa.eu/en/search?f%5B0%5D=topics%3A61)
+- [Paediatrics](https://www.ema.europa.eu/en/search?f%5B0%5D=topics%3A65)
 
-**This page was last updated on** 04/02/2026
+**This page was last updated on**
+
+15/12/2026
 
 ## Share this page
-
-[Back to top](#main-content)

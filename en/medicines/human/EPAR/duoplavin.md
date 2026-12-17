@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-09-15 15:10:00
+document_datetime: 2026-12-15 11:57:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/duoplavin.html
 document_name: duoplavin.html
 version: success
-processing_time: 0.1506012
-conversion_datetime: 2026-09-17 20:49:43.810905
+processing_time: 0.1859247
+conversion_datetime: 2026-12-17 09:09:46.991225
 docling_version:
-  docling-serve: 1.34.0
-  docling-jobkit: 3.7.0
-  docling: 2.128.0
-  docling-core: 2.97.0
-  docling-ibm-models: 4.0.2
-  docling-parse: 7.20.0
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # DuoPlavin
 
 [RSS](/en/individual-human-medicine.xml/67115)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 clopidogrel / acetylsalicylic acid
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -107,324 +107,94 @@ As for all medicines, data on the use of DuoPlavin are continuously monitored. S
 
 DuoPlavin received a marketing authorisation valid throughout the EU on 14 March 2010.
 
-DuoPlavin : EPAR - Medicine Overview
+##### DuoPlavin : EPAR - Medicine Overview
 
-Reference Number: EMA/886716/2022
+**Reference number:**EMA/886716/2022
 
-English (EN) (117.78 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 16/02/2023
-
-[View](/en/documents/overview/duoplavin-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-633)
-
-български (BG) (129.59 KB - PDF)
+[English Opens in a new window](/en/documents/overview/duoplavin-epar-medicine-overview_en.pdf) (en) (PDF - 117.78 KB)
 
 **First published:** 31/03/2010 **Last updated:** 16/02/2023
 
-[View](/bg/documents/overview/duoplavin-epar-medicine-overview_bg.pdf)
-
-español (ES) (116.74 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 16/02/2023
-
-[View](/es/documents/overview/duoplavin-epar-medicine-overview_es.pdf)
-
-čeština (CS) (124.06 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 16/02/2023
-
-[View](/cs/documents/overview/duoplavin-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (117.17 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 16/02/2023
-
-[View](/da/documents/overview/duoplavin-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (120.78 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 16/02/2023
-
-[View](/de/documents/overview/duoplavin-epar-medicine-overview_de.pdf)
-
-eesti (ET) (103.92 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 16/02/2023
-
-[View](/et/documents/overview/duoplavin-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (129.65 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 16/02/2023
-
-[View](/el/documents/overview/duoplavin-epar-medicine-overview_el.pdf)
-
-français (FR) (121.93 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 16/02/2023
-
-[View](/fr/documents/overview/duoplavin-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (119.72 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 16/02/2023
-
-[View](/hr/documents/overview/duoplavin-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (117.19 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 16/02/2023
-
-[View](/it/documents/overview/duoplavin-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (130.49 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 16/02/2023
-
-[View](/lv/documents/overview/duoplavin-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (121.43 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 16/02/2023
-
-[View](/lt/documents/overview/duoplavin-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (121.02 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 16/02/2023
-
-[View](/hu/documents/overview/duoplavin-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (125.07 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 16/02/2023
-
-[View](/mt/documents/overview/duoplavin-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (118.38 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 16/02/2023
-
-[View](/nl/documents/overview/duoplavin-epar-medicine-overview_nl.pdf)
-
-polski (PL) (122.04 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 16/02/2023
-
-[View](/pl/documents/overview/duoplavin-epar-medicine-overview_pl.pdf)
-
-português (PT) (117.52 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 16/02/2023
-
-[View](/pt/documents/overview/duoplavin-epar-medicine-overview_pt.pdf)
-
-română (RO) (118.75 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 16/02/2023
-
-[View](/ro/documents/overview/duoplavin-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (122.87 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 16/02/2023
-
-[View](/sk/documents/overview/duoplavin-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (118.37 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 16/02/2023
-
-[View](/sl/documents/overview/duoplavin-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (113.57 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 16/02/2023
-
-[View](/fi/documents/overview/duoplavin-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (113.95 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 16/02/2023
-
-[View](/sv/documents/overview/duoplavin-epar-medicine-overview_sv.pdf)
-
-DuoPlavin : EPAR - Risk management plan summary
-
-English (EN) (150.92 KB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/duoplavin-epar-medicine-overview_bg.pdf) (bg) (PDF - 129.59 KB) **First published:** 31/03/2010 **Last updated:** 16/02/2023
+- [español Opens in a new window](/es/documents/overview/duoplavin-epar-medicine-overview_es.pdf) (es) (PDF - 116.74 KB) **First published:** 31/03/2010 **Last updated:** 16/02/2023
+- [čeština Opens in a new window](/cs/documents/overview/duoplavin-epar-medicine-overview_cs.pdf) (cs) (PDF - 124.06 KB) **First published:** 31/03/2010 **Last updated:** 16/02/2023
+- [dansk Opens in a new window](/da/documents/overview/duoplavin-epar-medicine-overview_da.pdf) (da) (PDF - 117.17 KB) **First published:** 31/03/2010 **Last updated:** 16/02/2023
+- [Deutsch Opens in a new window](/de/documents/overview/duoplavin-epar-medicine-overview_de.pdf) (de) (PDF - 120.78 KB) **First published:** 31/03/2010 **Last updated:** 16/02/2023
+- [eesti Opens in a new window](/et/documents/overview/duoplavin-epar-medicine-overview_et.pdf) (et) (PDF - 103.92 KB) **First published:** 31/03/2010 **Last updated:** 16/02/2023
+- [ελληνικά Opens in a new window](/el/documents/overview/duoplavin-epar-medicine-overview_el.pdf) (el) (PDF - 129.65 KB) **First published:** 31/03/2010 **Last updated:** 16/02/2023
+- [français Opens in a new window](/fr/documents/overview/duoplavin-epar-medicine-overview_fr.pdf) (fr) (PDF - 121.93 KB) **First published:** 31/03/2010 **Last updated:** 16/02/2023
+- [hrvatski Opens in a new window](/hr/documents/overview/duoplavin-epar-medicine-overview_hr.pdf) (hr) (PDF - 119.72 KB) **First published:** 31/03/2010 **Last updated:** 16/02/2023
+- [italiano Opens in a new window](/it/documents/overview/duoplavin-epar-medicine-overview_it.pdf) (it) (PDF - 117.19 KB) **First published:** 31/03/2010 **Last updated:** 16/02/2023
+- [latviešu Opens in a new window](/lv/documents/overview/duoplavin-epar-medicine-overview_lv.pdf) (lv) (PDF - 130.49 KB) **First published:** 31/03/2010 **Last updated:** 16/02/2023
+- [lietuvių Opens in a new window](/lt/documents/overview/duoplavin-epar-medicine-overview_lt.pdf) (lt) (PDF - 121.43 KB) **First published:** 31/03/2010 **Last updated:** 16/02/2023
+- [magyar Opens in a new window](/hu/documents/overview/duoplavin-epar-medicine-overview_hu.pdf) (hu) (PDF - 121.02 KB) **First published:** 31/03/2010 **Last updated:** 16/02/2023
+- [Malti Opens in a new window](/mt/documents/overview/duoplavin-epar-medicine-overview_mt.pdf) (mt) (PDF - 125.07 KB) **First published:** 31/03/2010 **Last updated:** 16/02/2023
+- [Nederlands Opens in a new window](/nl/documents/overview/duoplavin-epar-medicine-overview_nl.pdf) (nl) (PDF - 118.38 KB) **First published:** 31/03/2010 **Last updated:** 16/02/2023
+- [polski Opens in a new window](/pl/documents/overview/duoplavin-epar-medicine-overview_pl.pdf) (pl) (PDF - 122.04 KB) **First published:** 31/03/2010 **Last updated:** 16/02/2023
+- [português Opens in a new window](/pt/documents/overview/duoplavin-epar-medicine-overview_pt.pdf) (pt) (PDF - 117.52 KB) **First published:** 31/03/2010 **Last updated:** 16/02/2023
+- [română Opens in a new window](/ro/documents/overview/duoplavin-epar-medicine-overview_ro.pdf) (ro) (PDF - 118.75 KB) **First published:** 31/03/2010 **Last updated:** 16/02/2023
+- [slovenčina Opens in a new window](/sk/documents/overview/duoplavin-epar-medicine-overview_sk.pdf) (sk) (PDF - 122.87 KB) **First published:** 31/03/2010 **Last updated:** 16/02/2023
+- [slovenščina Opens in a new window](/sl/documents/overview/duoplavin-epar-medicine-overview_sl.pdf) (sl) (PDF - 118.37 KB) **First published:** 31/03/2010 **Last updated:** 16/02/2023
+- [suomi Opens in a new window](/fi/documents/overview/duoplavin-epar-medicine-overview_fi.pdf) (fi) (PDF - 113.57 KB) **First published:** 31/03/2010 **Last updated:** 16/02/2023
+- [svenska Opens in a new window](/sv/documents/overview/duoplavin-epar-medicine-overview_sv.pdf) (sv) (PDF - 113.95 KB) **First published:** 31/03/2010 **Last updated:** 16/02/2023
+
+Available translations: (22)
+
+##### DuoPlavin : EPAR - Risk management plan summary
+
+[English Opens in a new window](/en/documents/rmp-summary/duoplavin-epar-risk-management-plan-summary_en.pdf) (en) (PDF - 150.92 KB)
 
 **First published:** 16/02/2023
 
-[View](/en/documents/rmp-summary/duoplavin-epar-risk-management-plan-summary_en.pdf)
-
 ## Product information
 
-DuoPlavin : EPAR - Product Information
-
-English (EN) (435.95 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 11/06/2026
-
-[View](/en/documents/product-information/duoplavin-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-392)
-
-български (BG) (757.19 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 11/06/2026
-
-[View](/bg/documents/product-information/duoplavin-epar-product-information_bg.pdf)
-
-español (ES) (440.28 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 11/06/2026
-
-[View](/es/documents/product-information/duoplavin-epar-product-information_es.pdf)
-
-čeština (CS) (446.94 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 11/06/2026
-
-[View](/cs/documents/product-information/duoplavin-epar-product-information_cs.pdf)
-
-dansk (DA) (562.09 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 11/06/2026
-
-[View](/da/documents/product-information/duoplavin-epar-product-information_da.pdf)
-
-Deutsch (DE) (522.98 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 11/06/2026
-
-[View](/de/documents/product-information/duoplavin-epar-product-information_de.pdf)
-
-eesti (ET) (396.4 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 11/06/2026
-
-[View](/et/documents/product-information/duoplavin-epar-product-information_et.pdf)
-
-ελληνικά (EL) (674.82 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 11/06/2026
-
-[View](/el/documents/product-information/duoplavin-epar-product-information_el.pdf)
-
-français (FR) (596.7 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 11/06/2026
-
-[View](/fr/documents/product-information/duoplavin-epar-product-information_fr.pdf)
-
-hrvatski (HR) (524.85 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 11/06/2026
-
-[View](/hr/documents/product-information/duoplavin-epar-product-information_hr.pdf)
-
-italiano (IT) (525.08 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 11/06/2026
-
-[View](/it/documents/product-information/duoplavin-epar-product-information_it.pdf)
-
-latviešu (LV) (480.53 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 11/06/2026
-
-[View](/lv/documents/product-information/duoplavin-epar-product-information_lv.pdf)
-
-lietuvių (LT) (483.24 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 11/06/2026
-
-[View](/lt/documents/product-information/duoplavin-epar-product-information_lt.pdf)
-
-magyar (HU) (679.05 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 11/06/2026
-
-[View](/hu/documents/product-information/duoplavin-epar-product-information_hu.pdf)
-
-Malti (MT) (1019.09 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 11/06/2026
-
-[View](/mt/documents/product-information/duoplavin-epar-product-information_mt.pdf)
-
-Nederlands (NL) (518.36 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 11/06/2026
-
-[View](/nl/documents/product-information/duoplavin-epar-product-information_nl.pdf)
-
-polski (PL) (684.25 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 11/06/2026
-
-[View](/pl/documents/product-information/duoplavin-epar-product-information_pl.pdf)
-
-português (PT) (409.82 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 11/06/2026
-
-[View](/pt/documents/product-information/duoplavin-epar-product-information_pt.pdf)
-
-română (RO) (590.89 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 11/06/2026
-
-[View](/ro/documents/product-information/duoplavin-epar-product-information_ro.pdf)
-
-slovenčina (SK) (666.9 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 11/06/2026
-
-[View](/sk/documents/product-information/duoplavin-epar-product-information_sk.pdf)
-
-slovenščina (SL) (573.59 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 11/06/2026
-
-[View](/sl/documents/product-information/duoplavin-epar-product-information_sl.pdf)
-
-suomi (FI) (585.95 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 11/06/2026
-
-[View](/fi/documents/product-information/duoplavin-epar-product-information_fi.pdf)
-
-svenska (SV) (606.51 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 11/06/2026
-
-[View](/sv/documents/product-information/duoplavin-epar-product-information_sv.pdf)
-
-Íslenska (IS) (622.79 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 11/06/2026
-
-[View](/is/documents/product-information/duoplavin-epar-product-information_is.pdf)
-
-norsk (NO) (654.57 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 11/06/2026
-
-[View](/no/documents/product-information/duoplavin-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000295727
-
-27/04/2026
+##### DuoPlavin : EPAR - Product Information
+
+[English Opens in a new window](/en/documents/product-information/duoplavin-epar-product-information_en.pdf) (en) (PDF - 328.03 KB)
+
+**First published:** 31/03/2010 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/duoplavin-epar-product-information_bg.pdf) (bg) (PDF - 668.42 KB) **First published:** 31/03/2010 **Last updated:** 15/12/2026
+- [español Opens in a new window](/es/documents/product-information/duoplavin-epar-product-information_es.pdf) (es) (PDF - 385.47 KB) **First published:** 31/03/2010 **Last updated:** 15/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/duoplavin-epar-product-information_cs.pdf) (cs) (PDF - 673.04 KB) **First published:** 31/03/2010 **Last updated:** 15/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/duoplavin-epar-product-information_da.pdf) (da) (PDF - 560.01 KB) **First published:** 31/03/2010 **Last updated:** 15/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/duoplavin-epar-product-information_de.pdf) (de) (PDF - 496.94 KB) **First published:** 31/03/2010 **Last updated:** 15/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/duoplavin-epar-product-information_et.pdf) (et) (PDF - 344.43 KB) **First published:** 31/03/2010 **Last updated:** 15/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/duoplavin-epar-product-information_el.pdf) (el) (PDF - 679.68 KB) **First published:** 31/03/2010 **Last updated:** 15/12/2026
+- [français Opens in a new window](/fr/documents/product-information/duoplavin-epar-product-information_fr.pdf) (fr) (PDF - 598.2 KB) **First published:** 31/03/2010 **Last updated:** 15/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/duoplavin-epar-product-information_hr.pdf) (hr) (PDF - 491.37 KB) **First published:** 31/03/2010 **Last updated:** 15/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/duoplavin-epar-product-information_it.pdf) (it) (PDF - 477.43 KB) **First published:** 31/03/2010 **Last updated:** 15/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/duoplavin-epar-product-information_lv.pdf) (lv) (PDF - 432.75 KB) **First published:** 31/03/2010 **Last updated:** 15/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/duoplavin-epar-product-information_lt.pdf) (lt) (PDF - 430.91 KB) **First published:** 31/03/2010 **Last updated:** 15/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/duoplavin-epar-product-information_hu.pdf) (hu) (PDF - 609.74 KB) **First published:** 31/03/2010 **Last updated:** 15/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/duoplavin-epar-product-information_mt.pdf) (mt) (PDF - 639.21 KB) **First published:** 31/03/2010 **Last updated:** 15/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/duoplavin-epar-product-information_nl.pdf) (nl) (PDF - 529.64 KB) **First published:** 31/03/2010 **Last updated:** 15/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/duoplavin-epar-product-information_pl.pdf) (pl) (PDF - 650.55 KB) **First published:** 31/03/2010 **Last updated:** 15/12/2026
+- [português Opens in a new window](/pt/documents/product-information/duoplavin-epar-product-information_pt.pdf) (pt) (PDF - 562.65 KB) **First published:** 31/03/2010 **Last updated:** 15/12/2026
+- [română Opens in a new window](/ro/documents/product-information/duoplavin-epar-product-information_ro.pdf) (ro) (PDF - 587.81 KB) **First published:** 31/03/2010 **Last updated:** 15/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/duoplavin-epar-product-information_sk.pdf) (sk) (PDF - 568.81 KB) **First published:** 31/03/2010 **Last updated:** 15/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/duoplavin-epar-product-information_sl.pdf) (sl) (PDF - 503.11 KB) **First published:** 31/03/2010 **Last updated:** 15/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/duoplavin-epar-product-information_fi.pdf) (fi) (PDF - 506.44 KB) **First published:** 31/03/2010 **Last updated:** 15/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/duoplavin-epar-product-information_sv.pdf) (sv) (PDF - 524.6 KB) **First published:** 31/03/2010 **Last updated:** 15/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/duoplavin-epar-product-information_is.pdf) (is) (PDF - 521.59 KB) **First published:** 31/03/2010 **Last updated:** 15/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/duoplavin-epar-product-information_no.pdf) (no) (PDF - 564.1 KB) **First published:** 31/03/2010 **Last updated:** 15/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000384091
+
+11/12/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
-Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -434,172 +204,53 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-DuoPlavin : EPAR - All Authorised presentations
+##### DuoPlavin : EPAR - All Authorised presentations
 
-English (EN) (25.95 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 28/09/2010
-
-[View](/en/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-444)
-
-български (BG) (101.53 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_en.pdf) (en) (PDF - 25.95 KB)
 
 **First published:** 31/03/2010 **Last updated:** 28/09/2010
 
-[View](/bg/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (90.31 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 28/09/2010
-
-[View](/es/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (111.66 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 28/09/2010
-
-[View](/cs/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (101.42 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 28/09/2010
-
-[View](/da/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (102.85 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 28/09/2010
-
-[View](/de/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (101.95 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 28/09/2010
-
-[View](/et/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (94.12 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 28/09/2010
-
-[View](/el/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (35.31 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 28/09/2010
-
-[View](/fr/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (129 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 28/09/2010
-
-[View](/hr/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (34.79 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 28/09/2010
-
-[View](/it/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (123 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 28/09/2010
-
-[View](/lv/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (120 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 28/09/2010
-
-[View](/lt/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (113.4 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 28/09/2010
-
-[View](/hu/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (94.59 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 28/09/2010
-
-[View](/mt/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (100.61 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 28/09/2010
-
-[View](/nl/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (66.9 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 28/09/2010
-
-[View](/pl/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (26.49 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 28/09/2010
-
-[View](/pt/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (116.2 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 28/09/2010
-
-[View](/ro/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (110.35 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 28/09/2010
-
-[View](/sk/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (64.49 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 28/09/2010
-
-[View](/sl/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (98.38 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 28/09/2010
-
-[View](/fi/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (100.28 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 28/09/2010
-
-[View](/sv/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (30.69 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 28/09/2010
-
-[View](/is/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (102 KB - PDF)
-
-**First published:** 31/03/2010 **Last updated:** 28/09/2010
-
-[View](/no/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 101.53 KB) **First published:** 31/03/2010 **Last updated:** 28/09/2010
+- [español Opens in a new window](/es/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_es.pdf) (es) (PDF - 90.31 KB) **First published:** 31/03/2010 **Last updated:** 28/09/2010
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 111.66 KB) **First published:** 31/03/2010 **Last updated:** 28/09/2010
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_da.pdf) (da) (PDF - 101.42 KB) **First published:** 31/03/2010 **Last updated:** 28/09/2010
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_de.pdf) (de) (PDF - 102.85 KB) **First published:** 31/03/2010 **Last updated:** 28/09/2010
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_et.pdf) (et) (PDF - 101.95 KB) **First published:** 31/03/2010 **Last updated:** 28/09/2010
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_el.pdf) (el) (PDF - 94.12 KB) **First published:** 31/03/2010 **Last updated:** 28/09/2010
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 35.31 KB) **First published:** 31/03/2010 **Last updated:** 28/09/2010
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 129 KB) **First published:** 31/03/2010 **Last updated:** 28/09/2010
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_it.pdf) (it) (PDF - 34.79 KB) **First published:** 31/03/2010 **Last updated:** 28/09/2010
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 123 KB) **First published:** 31/03/2010 **Last updated:** 28/09/2010
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 120 KB) **First published:** 31/03/2010 **Last updated:** 28/09/2010
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 113.4 KB) **First published:** 31/03/2010 **Last updated:** 28/09/2010
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 94.59 KB) **First published:** 31/03/2010 **Last updated:** 28/09/2010
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 100.61 KB) **First published:** 31/03/2010 **Last updated:** 28/09/2010
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 66.9 KB) **First published:** 31/03/2010 **Last updated:** 28/09/2010
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 26.49 KB) **First published:** 31/03/2010 **Last updated:** 28/09/2010
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 116.2 KB) **First published:** 31/03/2010 **Last updated:** 28/09/2010
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 110.35 KB) **First published:** 31/03/2010 **Last updated:** 28/09/2010
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 64.49 KB) **First published:** 31/03/2010 **Last updated:** 28/09/2010
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 98.38 KB) **First published:** 31/03/2010 **Last updated:** 28/09/2010
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 100.28 KB) **First published:** 31/03/2010 **Last updated:** 28/09/2010
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_is.pdf) (is) (PDF - 30.69 KB) **First published:** 31/03/2010 **Last updated:** 28/09/2010
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/duoplavin-epar-all-authorised-presentations_no.pdf) (no) (PDF - 102 KB) **First published:** 31/03/2010 **Last updated:** 28/09/2010
+
+Available translations: (24)
 
 ## Product details
 
 - **Name of medicine**
     - DuoPlavin
 - **Active substance**
-        - clopidogrel
+    -   - clopidogrel
         - acetylsalicylic acid
 - **International non-proprietary name (INN) or common name**
-        - clopidogrel
+    -   - clopidogrel
         - acetylsalicylic acid
 - **Therapeutic area (MeSH)**
-        - Acute Coronary Syndrome
+    -   - Acute Coronary Syndrome
         - Myocardial Infarction
 - **Anatomical therapeutic chemical (ATC) code**
     - B01AC30
@@ -622,13 +273,15 @@ For further information please refer to section 5.1.
 - **EMA product number**
     - EMEA/H/C/001143
 - **Marketing authorisation holder**
-    - Sanofi Winthrop Industrie 82 Avenue Raspail  94250 Gentilly  FRANCE
+    - Sanofi Winthrop Industrie 82 Avenue Raspail  
+    94250 Gentilly  
+    FRANCE
 - **Opinion adopted**
     - 17/12/2009
 - **Marketing authorisation issued**
     - 14/03/2010
 - **Revision**
-    - 32
+    - 33
 
 ## Assessment history
 
@@ -638,61 +291,55 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-DuoPlavin : EPAR - Procedural steps taken and scientific information after authorisation
+##### DuoPlavin : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (145.92 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/duoplavin-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 156.03 KB)
 
-**First published:** 11/06/2026
+**First published:** 11/06/2026 **Last updated:** 15/12/2026
 
-[View](/en/documents/procedural-steps-after/duoplavin-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### DuoPlavin : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-DuoPlavin : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (228.42 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/duoplavin-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 228.42 KB)
 
 **First published:** 28/09/2010 **Last updated:** 11/06/2026
 
-[View](/en/documents/procedural-steps-after/duoplavin-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### DuoPlavin-H-C-xxxx-WS-2150 : EPAR - Assessment Report - Variation
 
-DuoPlavin-H-C-xxxx-WS-2150 : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/55817/2023
+**Reference number:**EMA/55817/2023
 
-English (EN) (1.66 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/duoplavin-h-c-xxxx-ws-2150-epar-assessment-report-variation_en.pdf) (en) (PDF - 1.66 MB)
 
 **First published:** 16/02/2023
 
-[View](/en/documents/variation-report/duoplavin-h-c-xxxx-ws-2150-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for DuoPlavin (WS-2150)
 
-CHMP post-authorisation summary of positive opinion for DuoPlavin (WS-2150)
+Adopted
 
-Adopted Reference Number: EMA/862229/2022
+**Reference number:**EMA/862229/2022
 
-English (EN) (111.09 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-duoplavin-ws-2150_en.pdf) (en) (PDF - 111.09 KB)
 
 **First published:** 11/11/2022
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-duoplavin-ws-2150_en.pdf)
-
 ### Initial marketing authorisation documents
 
-DuoPlavin : EPAR - Public assessment report
+##### DuoPlavin : EPAR - Public assessment report
 
-English (EN) (514.86 KB - PDF)
+[English Opens in a new window](/en/documents/assessment-report/duoplavin-epar-public-assessment-report_en.pdf) (en) (PDF - 514.86 KB)
 
 **First published:** 31/03/2010 **Last updated:** 31/03/2010
 
-[View](/en/documents/assessment-report/duoplavin-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Duoplavin
 
-CHMP summary of positive opinion for Duoplavin
+Adopted
 
-Adopted Reference Number: EMA/CHMP/831262/2009
+**Reference number:**EMA/CHMP/831262/2009
 
-English (EN) (33.64 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-duoplavin_en.pdf) (en) (PDF - 33.64 KB)
 
 **First published:** 17/12/2009 **Last updated:** 17/12/2009
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-duoplavin_en.pdf)
 
 ## News on DuoPlavin
 
@@ -704,16 +351,43 @@ English (EN) (33.64 KB - PDF)
 
 The approved product information for this medicine is available below showing the changes since the previous procedure affecting the product information. The same document without tracked changes is above under 'Product information'.
 
-DuoPlavin : EPAR - Product information - tracked changes
+##### DuoPlavin : EPAR - Product information - tracked changes
 
-English (EN) (177.98 KB - DOCX)
+[English Opens in a new window](/en/documents/product-information-tracked-changes/duoplavin-epar-product-information-tracked-changes_en.docx) (en) (DOCX - 155.49 KB)
 
-**First published:** 15/09/2026
+**First published:** 15/09/2026 **Last updated:** 15/12/2026
 
-[View](/en/documents/product-information-tracked-changes/duoplavin-epar-product-information-tracked-changes_en.docx)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information-tracked-changes/duoplavin-epar-product-information-tracked-changes_bg.docx) (bg) (DOCX - 182.36 KB) **First published:** 15/09/2026 **Last updated:** 15/12/2026
+- [español Opens in a new window](/es/documents/product-information-tracked-changes/duoplavin-epar-product-information-tracked-changes_es.docx) (es) (DOCX - 150.42 KB) **First published:** 15/09/2026 **Last updated:** 15/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information-tracked-changes/duoplavin-epar-product-information-tracked-changes_cs.docx) (cs) (DOCX - 160.86 KB) **First published:** 15/09/2026 **Last updated:** 15/12/2026
+- [dansk Opens in a new window](/da/documents/product-information-tracked-changes/duoplavin-epar-product-information-tracked-changes_da.docx) (da) (DOCX - 149.81 KB) **First published:** 15/09/2026 **Last updated:** 15/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information-tracked-changes/duoplavin-epar-product-information-tracked-changes_de.docx) (de) (DOCX - 184.14 KB) **First published:** 15/09/2026 **Last updated:** 15/12/2026
+- [eesti Opens in a new window](/et/documents/product-information-tracked-changes/duoplavin-epar-product-information-tracked-changes_et.docx) (et) (DOCX - 146.35 KB) **First published:** 15/09/2026 **Last updated:** 15/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information-tracked-changes/duoplavin-epar-product-information-tracked-changes_el.docx) (el) (DOCX - 195.79 KB) **First published:** 15/09/2026 **Last updated:** 15/12/2026
+- [français Opens in a new window](/fr/documents/product-information-tracked-changes/duoplavin-epar-product-information-tracked-changes_fr.docx) (fr) (DOCX - 130.23 KB) **First published:** 15/09/2026 **Last updated:** 15/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information-tracked-changes/duoplavin-epar-product-information-tracked-changes_hr.docx) (hr) (DOCX - 169.54 KB) **First published:** 15/09/2026 **Last updated:** 15/12/2026
+- [italiano Opens in a new window](/it/documents/product-information-tracked-changes/duoplavin-epar-product-information-tracked-changes_it.docx) (it) (DOCX - 162.57 KB) **First published:** 15/09/2026 **Last updated:** 15/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information-tracked-changes/duoplavin-epar-product-information-tracked-changes_lv.docx) (lv) (DOCX - 129.42 KB) **First published:** 15/09/2026 **Last updated:** 15/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information-tracked-changes/duoplavin-epar-product-information-tracked-changes_lt.docx) (lt) (DOCX - 134.22 KB) **First published:** 15/09/2026 **Last updated:** 15/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information-tracked-changes/duoplavin-epar-product-information-tracked-changes_hu.docx) (hu) (DOCX - 160.87 KB) **First published:** 15/09/2026 **Last updated:** 15/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information-tracked-changes/duoplavin-epar-product-information-tracked-changes_mt.docx) (mt) (DOCX - 167.6 KB) **First published:** 15/09/2026 **Last updated:** 15/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information-tracked-changes/duoplavin-epar-product-information-tracked-changes_nl.docx) (nl) (DOCX - 134.65 KB) **First published:** 15/09/2026 **Last updated:** 15/12/2026
+- [polski Opens in a new window](/pl/documents/product-information-tracked-changes/duoplavin-epar-product-information-tracked-changes_pl.docx) (pl) (DOCX - 142.05 KB) **First published:** 15/09/2026 **Last updated:** 15/12/2026
+- [português Opens in a new window](/pt/documents/product-information-tracked-changes/duoplavin-epar-product-information-tracked-changes_pt.docx) (pt) (DOCX - 132.24 KB) **First published:** 15/09/2026 **Last updated:** 15/12/2026
+- [română Opens in a new window](/ro/documents/product-information-tracked-changes/duoplavin-epar-product-information-tracked-changes_ro.docx) (ro) (DOCX - 162.71 KB) **First published:** 15/09/2026 **Last updated:** 15/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information-tracked-changes/duoplavin-epar-product-information-tracked-changes_sk.docx) (sk) (DOCX - 165.44 KB) **First published:** 15/09/2026 **Last updated:** 15/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information-tracked-changes/duoplavin-epar-product-information-tracked-changes_sl.docx) (sl) (DOCX - 142.16 KB) **First published:** 15/09/2026 **Last updated:** 15/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information-tracked-changes/duoplavin-epar-product-information-tracked-changes_fi.doc) (fi) (DOC - 128.59 KB) **First published:** 15/09/2026 **Last updated:** 15/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information-tracked-changes/duoplavin-epar-product-information-tracked-changes_sv.doc) (sv) (DOC - 135.62 KB) **First published:** 15/09/2026 **Last updated:** 15/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information-tracked-changes/duoplavin-epar-product-information-tracked-changes_is.docx) (is) (DOCX - 148.01 KB) **First published:** 15/09/2026 **Last updated:** 15/12/2026
+- [norsk Opens in a new window](/no/documents/product-information-tracked-changes/duoplavin-epar-product-information-tracked-changes_no.docx) (no) (DOCX - 139.92 KB) **First published:** 15/09/2026 **Last updated:** 15/12/2026
+
+Available translations: (24)
 
 **This page was last updated on**
 
-15/09/2026
+15/12/2026
 
 ## Share this page

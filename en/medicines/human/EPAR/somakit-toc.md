@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-08-28 08:57:00
+document_datetime: 2026-12-21 13:01:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/somakit-toc.html
 document_name: somakit-toc.html
 version: success
-processing_time: 0.1554875
-conversion_datetime: 2026-09-02 22:31:26.217282
+processing_time: 0.1682593
+conversion_datetime: 2026-12-23 10:26:59.837403
 docling_version:
-  docling-serve: 1.32.0
-  docling-jobkit: 3.5.0
-  docling: 2.124.0
-  docling-core: 2.93.0
-  docling-ibm-models: 4.0.1
-  docling-parse: 7.16.0
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.6.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # SomaKit TOC
 
 [RSS](/en/individual-human-medicine.xml/66169)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 edotreotide
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -38,7 +38,7 @@ Page contents
 - [Authorisation details](#authorisation-details)
 - [Assessment history](#assessment-history)
 - [News on SomaKit TOC](#news-on)
-- [More information on SomaKit TOC](#related-medicines)
+- [More information on SomaKit TOC](#more-information-on-somakit-toc-92660)
 - [Topics](#topics)
 
 - Application under evaluation
@@ -103,313 +103,83 @@ The European Commission granted a marketing authorisation valid throughout the E
 
 For more information about treatment with SomaKit TOC, read the package leaflet (also part of the EPAR) or contact your doctor or pharmacist.
 
-SomaKit TOC : EPAR - Summary for the public
+##### SomaKit TOC : EPAR - Summary for the public
 
-English (EN) (77.63 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/en/documents/overview/somakit-toc-epar-summary-public_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-722)
-
-български (BG) (105.74 KB - PDF)
+[English Opens in a new window](/en/documents/overview/somakit-toc-epar-summary-public_en.pdf) (en) (PDF - 77.63 KB)
 
 **First published:** 20/02/2017 **Last updated:** 20/02/2017
 
-[View](/bg/documents/overview/somakit-toc-epar-summary-public_bg.pdf)
-
-español (ES) (76.5 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/es/documents/overview/somakit-toc-epar-summary-public_es.pdf)
-
-čeština (CS) (103.09 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/cs/documents/overview/somakit-toc-epar-summary-public_cs.pdf)
-
-dansk (DA) (76.28 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/da/documents/overview/somakit-toc-epar-summary-public_da.pdf)
-
-Deutsch (DE) (77.52 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/de/documents/overview/somakit-toc-epar-summary-public_de.pdf)
-
-eesti (ET) (75.78 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/et/documents/overview/somakit-toc-epar-summary-public_et.pdf)
-
-ελληνικά (EL) (106.78 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/el/documents/overview/somakit-toc-epar-summary-public_el.pdf)
-
-français (FR) (78.5 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/fr/documents/overview/somakit-toc-epar-summary-public_fr.pdf)
-
-hrvatski (HR) (96.93 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/hr/documents/overview/somakit-toc-epar-summary-public_hr.pdf)
-
-italiano (IT) (77.01 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/it/documents/overview/somakit-toc-epar-summary-public_it.pdf)
-
-latviešu (LV) (98.41 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/lv/documents/overview/somakit-toc-epar-summary-public_lv.pdf)
-
-lietuvių (LT) (101.58 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/lt/documents/overview/somakit-toc-epar-summary-public_lt.pdf)
-
-magyar (HU) (98.72 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/hu/documents/overview/somakit-toc-epar-summary-public_hu.pdf)
-
-Malti (MT) (104.96 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/mt/documents/overview/somakit-toc-epar-summary-public_mt.pdf)
-
-Nederlands (NL) (77.85 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/nl/documents/overview/somakit-toc-epar-summary-public_nl.pdf)
-
-polski (PL) (105.9 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/pl/documents/overview/somakit-toc-epar-summary-public_pl.pdf)
-
-português (PT) (77.15 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/pt/documents/overview/somakit-toc-epar-summary-public_pt.pdf)
-
-română (RO) (99.25 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/ro/documents/overview/somakit-toc-epar-summary-public_ro.pdf)
-
-slovenčina (SK) (102.67 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/sk/documents/overview/somakit-toc-epar-summary-public_sk.pdf)
-
-slovenščina (SL) (98.29 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/sl/documents/overview/somakit-toc-epar-summary-public_sl.pdf)
-
-suomi (FI) (77.82 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/fi/documents/overview/somakit-toc-epar-summary-public_fi.pdf)
-
-svenska (SV) (78.28 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/sv/documents/overview/somakit-toc-epar-summary-public_sv.pdf)
-
-SomaKit TOC : EPAR - Risk management plan summary
-
-English (EN) (54.47 KB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/somakit-toc-epar-summary-public_bg.pdf) (bg) (PDF - 105.74 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [español Opens in a new window](/es/documents/overview/somakit-toc-epar-summary-public_es.pdf) (es) (PDF - 76.5 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [čeština Opens in a new window](/cs/documents/overview/somakit-toc-epar-summary-public_cs.pdf) (cs) (PDF - 103.09 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [dansk Opens in a new window](/da/documents/overview/somakit-toc-epar-summary-public_da.pdf) (da) (PDF - 76.28 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [Deutsch Opens in a new window](/de/documents/overview/somakit-toc-epar-summary-public_de.pdf) (de) (PDF - 77.52 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [eesti Opens in a new window](/et/documents/overview/somakit-toc-epar-summary-public_et.pdf) (et) (PDF - 75.78 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [ελληνικά Opens in a new window](/el/documents/overview/somakit-toc-epar-summary-public_el.pdf) (el) (PDF - 106.78 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [français Opens in a new window](/fr/documents/overview/somakit-toc-epar-summary-public_fr.pdf) (fr) (PDF - 78.5 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [hrvatski Opens in a new window](/hr/documents/overview/somakit-toc-epar-summary-public_hr.pdf) (hr) (PDF - 96.93 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [italiano Opens in a new window](/it/documents/overview/somakit-toc-epar-summary-public_it.pdf) (it) (PDF - 77.01 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [latviešu Opens in a new window](/lv/documents/overview/somakit-toc-epar-summary-public_lv.pdf) (lv) (PDF - 98.41 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [lietuvių Opens in a new window](/lt/documents/overview/somakit-toc-epar-summary-public_lt.pdf) (lt) (PDF - 101.58 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [magyar Opens in a new window](/hu/documents/overview/somakit-toc-epar-summary-public_hu.pdf) (hu) (PDF - 98.72 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [Malti Opens in a new window](/mt/documents/overview/somakit-toc-epar-summary-public_mt.pdf) (mt) (PDF - 104.96 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [Nederlands Opens in a new window](/nl/documents/overview/somakit-toc-epar-summary-public_nl.pdf) (nl) (PDF - 77.85 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [polski Opens in a new window](/pl/documents/overview/somakit-toc-epar-summary-public_pl.pdf) (pl) (PDF - 105.9 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [português Opens in a new window](/pt/documents/overview/somakit-toc-epar-summary-public_pt.pdf) (pt) (PDF - 77.15 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [română Opens in a new window](/ro/documents/overview/somakit-toc-epar-summary-public_ro.pdf) (ro) (PDF - 99.25 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [slovenčina Opens in a new window](/sk/documents/overview/somakit-toc-epar-summary-public_sk.pdf) (sk) (PDF - 102.67 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [slovenščina Opens in a new window](/sl/documents/overview/somakit-toc-epar-summary-public_sl.pdf) (sl) (PDF - 98.29 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [suomi Opens in a new window](/fi/documents/overview/somakit-toc-epar-summary-public_fi.pdf) (fi) (PDF - 77.82 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [svenska Opens in a new window](/sv/documents/overview/somakit-toc-epar-summary-public_sv.pdf) (sv) (PDF - 78.28 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+
+Available translations: (22)
+
+##### SomaKit TOC : EPAR - Risk management plan summary
+
+[English Opens in a new window](/en/documents/rmp-summary/somakit-toc-epar-risk-management-plan-summary_en.pdf) (en) (PDF - 54.47 KB)
 
 **First published:** 07/03/2023
 
-[View](/en/documents/rmp-summary/somakit-toc-epar-risk-management-plan-summary_en.pdf)
-
 ## Product information
 
-SomaKit TOC : EPAR - Product Information
+##### SomaKit TOC : EPAR - Product Information
 
-English (EN) (449.2 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 28/08/2026
-
-[View](/en/documents/product-information/somakit-toc-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-921)
-
-български (BG) (567.12 KB - PDF)
+[English Opens in a new window](/en/documents/product-information/somakit-toc-epar-product-information_en.pdf) (en) (PDF - 449.2 KB)
 
 **First published:** 20/02/2017 **Last updated:** 28/08/2026
 
-[View](/bg/documents/product-information/somakit-toc-epar-product-information_bg.pdf)
-
-español (ES) (482.18 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 28/08/2026
-
-[View](/es/documents/product-information/somakit-toc-epar-product-information_es.pdf)
-
-čeština (CS) (511.06 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 28/08/2026
-
-[View](/cs/documents/product-information/somakit-toc-epar-product-information_cs.pdf)
-
-dansk (DA) (493.45 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 28/08/2026
-
-[View](/da/documents/product-information/somakit-toc-epar-product-information_da.pdf)
-
-Deutsch (DE) (560.24 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 28/08/2026
-
-[View](/de/documents/product-information/somakit-toc-epar-product-information_de.pdf)
-
-eesti (ET) (475.46 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 28/08/2026
-
-[View](/et/documents/product-information/somakit-toc-epar-product-information_et.pdf)
-
-ελληνικά (EL) (541.29 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 28/08/2026
-
-[View](/el/documents/product-information/somakit-toc-epar-product-information_el.pdf)
-
-français (FR) (515.68 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 28/08/2026
-
-[View](/fr/documents/product-information/somakit-toc-epar-product-information_fr.pdf)
-
-hrvatski (HR) (515.94 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 28/08/2026
-
-[View](/hr/documents/product-information/somakit-toc-epar-product-information_hr.pdf)
-
-italiano (IT) (492.16 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 28/08/2026
-
-[View](/it/documents/product-information/somakit-toc-epar-product-information_it.pdf)
-
-latviešu (LV) (518.72 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 28/08/2026
-
-[View](/lv/documents/product-information/somakit-toc-epar-product-information_lv.pdf)
-
-lietuvių (LT) (496.18 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 28/08/2026
-
-[View](/lt/documents/product-information/somakit-toc-epar-product-information_lt.pdf)
-
-magyar (HU) (540.09 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 28/08/2026
-
-[View](/hu/documents/product-information/somakit-toc-epar-product-information_hu.pdf)
-
-Malti (MT) (662.81 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 28/08/2026
-
-[View](/mt/documents/product-information/somakit-toc-epar-product-information_mt.pdf)
-
-Nederlands (NL) (479.98 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 28/08/2026
-
-[View](/nl/documents/product-information/somakit-toc-epar-product-information_nl.pdf)
-
-polski (PL) (510.68 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 28/08/2026
-
-[View](/pl/documents/product-information/somakit-toc-epar-product-information_pl.pdf)
-
-português (PT) (512.63 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 28/08/2026
-
-[View](/pt/documents/product-information/somakit-toc-epar-product-information_pt.pdf)
-
-română (RO) (525.81 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 28/08/2026
-
-[View](/ro/documents/product-information/somakit-toc-epar-product-information_ro.pdf)
-
-slovenčina (SK) (540.91 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 28/08/2026
-
-[View](/sk/documents/product-information/somakit-toc-epar-product-information_sk.pdf)
-
-slovenščina (SL) (495.24 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 28/08/2026
-
-[View](/sl/documents/product-information/somakit-toc-epar-product-information_sl.pdf)
-
-suomi (FI) (500.67 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 28/08/2026
-
-[View](/fi/documents/product-information/somakit-toc-epar-product-information_fi.pdf)
-
-svenska (SV) (473.77 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 28/08/2026
-
-[View](/sv/documents/product-information/somakit-toc-epar-product-information_sv.pdf)
-
-Íslenska (IS) (477.26 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 28/08/2026
-
-[View](/is/documents/product-information/somakit-toc-epar-product-information_is.pdf)
-
-norsk (NO) (503.33 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 28/08/2026
-
-[View](/no/documents/product-information/somakit-toc-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** N/0000369647
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/somakit-toc-epar-product-information_bg.pdf) (bg) (PDF - 567.12 KB) **First published:** 20/02/2017 **Last updated:** 28/08/2026
+- [español Opens in a new window](/es/documents/product-information/somakit-toc-epar-product-information_es.pdf) (es) (PDF - 482.18 KB) **First published:** 20/02/2017 **Last updated:** 28/08/2026
+- [čeština Opens in a new window](/cs/documents/product-information/somakit-toc-epar-product-information_cs.pdf) (cs) (PDF - 511.06 KB) **First published:** 20/02/2017 **Last updated:** 28/08/2026
+- [dansk Opens in a new window](/da/documents/product-information/somakit-toc-epar-product-information_da.pdf) (da) (PDF - 493.45 KB) **First published:** 20/02/2017 **Last updated:** 28/08/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/somakit-toc-epar-product-information_de.pdf) (de) (PDF - 560.24 KB) **First published:** 20/02/2017 **Last updated:** 28/08/2026
+- [eesti Opens in a new window](/et/documents/product-information/somakit-toc-epar-product-information_et.pdf) (et) (PDF - 475.46 KB) **First published:** 20/02/2017 **Last updated:** 28/08/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/somakit-toc-epar-product-information_el.pdf) (el) (PDF - 541.29 KB) **First published:** 20/02/2017 **Last updated:** 28/08/2026
+- [français Opens in a new window](/fr/documents/product-information/somakit-toc-epar-product-information_fr.pdf) (fr) (PDF - 515.68 KB) **First published:** 20/02/2017 **Last updated:** 28/08/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/somakit-toc-epar-product-information_hr.pdf) (hr) (PDF - 515.94 KB) **First published:** 20/02/2017 **Last updated:** 28/08/2026
+- [italiano Opens in a new window](/it/documents/product-information/somakit-toc-epar-product-information_it.pdf) (it) (PDF - 492.16 KB) **First published:** 20/02/2017 **Last updated:** 28/08/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/somakit-toc-epar-product-information_lv.pdf) (lv) (PDF - 518.72 KB) **First published:** 20/02/2017 **Last updated:** 28/08/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/somakit-toc-epar-product-information_lt.pdf) (lt) (PDF - 496.18 KB) **First published:** 20/02/2017 **Last updated:** 28/08/2026
+- [magyar Opens in a new window](/hu/documents/product-information/somakit-toc-epar-product-information_hu.pdf) (hu) (PDF - 540.09 KB) **First published:** 20/02/2017 **Last updated:** 28/08/2026
+- [Malti Opens in a new window](/mt/documents/product-information/somakit-toc-epar-product-information_mt.pdf) (mt) (PDF - 662.81 KB) **First published:** 20/02/2017 **Last updated:** 28/08/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/somakit-toc-epar-product-information_nl.pdf) (nl) (PDF - 479.98 KB) **First published:** 20/02/2017 **Last updated:** 28/08/2026
+- [polski Opens in a new window](/pl/documents/product-information/somakit-toc-epar-product-information_pl.pdf) (pl) (PDF - 510.68 KB) **First published:** 20/02/2017 **Last updated:** 28/08/2026
+- [português Opens in a new window](/pt/documents/product-information/somakit-toc-epar-product-information_pt.pdf) (pt) (PDF - 512.63 KB) **First published:** 20/02/2017 **Last updated:** 28/08/2026
+- [română Opens in a new window](/ro/documents/product-information/somakit-toc-epar-product-information_ro.pdf) (ro) (PDF - 525.81 KB) **First published:** 20/02/2017 **Last updated:** 28/08/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/somakit-toc-epar-product-information_sk.pdf) (sk) (PDF - 540.91 KB) **First published:** 20/02/2017 **Last updated:** 28/08/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/somakit-toc-epar-product-information_sl.pdf) (sl) (PDF - 495.24 KB) **First published:** 20/02/2017 **Last updated:** 28/08/2026
+- [suomi Opens in a new window](/fi/documents/product-information/somakit-toc-epar-product-information_fi.pdf) (fi) (PDF - 500.67 KB) **First published:** 20/02/2017 **Last updated:** 28/08/2026
+- [svenska Opens in a new window](/sv/documents/product-information/somakit-toc-epar-product-information_sv.pdf) (sv) (PDF - 473.77 KB) **First published:** 20/02/2017 **Last updated:** 28/08/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/somakit-toc-epar-product-information_is.pdf) (is) (PDF - 477.26 KB) **First published:** 20/02/2017 **Last updated:** 28/08/2026
+- [norsk Opens in a new window](/no/documents/product-information/somakit-toc-epar-product-information_no.pdf) (no) (PDF - 503.33 KB) **First published:** 20/02/2017 **Last updated:** 28/08/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**N/0000369647
 
 27/08/2026
 
@@ -417,8 +187,8 @@ icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
-Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -428,159 +198,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-SomaKit TOC : EPAR - All Authorised presentations
+##### SomaKit TOC : EPAR - All Authorised presentations
 
-English (EN) (13.26 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/en/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-615)
-
-български (BG) (35 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_en.pdf) (en) (PDF - 13.26 KB)
 
 **First published:** 20/02/2017 **Last updated:** 20/02/2017
 
-[View](/bg/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (10.99 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/es/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (29.42 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/cs/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (11.05 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/da/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (11.29 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/de/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (11.17 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/et/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (33.09 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/el/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (12.09 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/fr/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (25.89 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/hr/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (11.23 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/it/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (27.83 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/lv/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (27.77 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/lt/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (17.47 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/hu/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (31.21 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/mt/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (10.84 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/nl/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (30.5 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/pl/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (11.23 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/pt/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (28.24 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/ro/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (27.56 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/sk/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (17.58 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/sl/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (10.81 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/fi/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (10.87 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/sv/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (11.19 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/is/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (10.95 KB - PDF)
-
-**First published:** 20/02/2017 **Last updated:** 20/02/2017
-
-[View](/no/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 35 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [español Opens in a new window](/es/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_es.pdf) (es) (PDF - 10.99 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 29.42 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_da.pdf) (da) (PDF - 11.05 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_de.pdf) (de) (PDF - 11.29 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_et.pdf) (et) (PDF - 11.17 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_el.pdf) (el) (PDF - 33.09 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 12.09 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 25.89 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_it.pdf) (it) (PDF - 11.23 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 27.83 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 27.77 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 17.47 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 31.21 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 10.84 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 30.5 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 11.23 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 28.24 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 27.56 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 17.58 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 10.81 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 10.87 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_is.pdf) (is) (PDF - 11.19 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/somakit-toc-epar-all-authorised-presentations_no.pdf) (no) (PDF - 10.95 KB) **First published:** 20/02/2017 **Last updated:** 20/02/2017
+
+Available translations: (24)
 
 ## Product details
 
@@ -591,7 +242,7 @@ norsk (NO) (10.95 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - edotreotide
 - **Therapeutic area (MeSH)**
-        - Neuroendocrine Tumors
+    -   - Neuroendocrine Tumors
         - Radionuclide Imaging
 - **Anatomical therapeutic chemical (ATC) code**
     - V09IX
@@ -610,10 +261,13 @@ After radiolabelling with gallium (68Ga) chloride solution, the solution of gall
 
 - **EMA product number**
     - EMEA/H/C/004140
-- **Orphan**
-    - This medicine was designated an orphan medicine. This means that it was developed for use against a rare, life-threatening or chronically debilitating condition or, for economic reasons, it would be unlikely to have been developed without incentives. For more information, see [Orphan designation](/node/69983) .
 - **Marketing authorisation holder**
-    - Novartis Europharm Limited Vista Building  Elm Park  Merrion Road  Dublin 4  D04 A9N6  Ireland
+    - Novartis Europharm Limited Vista Building  
+    Elm Park  
+    Merrion Road  
+    Dublin 4  
+    D04 A9N6  
+    Ireland
 - **Opinion adopted**
     - 15/09/2016
 - **Marketing authorisation issued**
@@ -629,71 +283,59 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-SomaKit TOC : EPAR - Procedural steps taken and scientific information after authorisation
+##### SomaKit TOC : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (151.48 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/somakit-toc-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 151.48 KB)
 
 **First published:** 04/03/2025 **Last updated:** 28/08/2026
 
-[View](/en/documents/procedural-steps-after/somakit-toc-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### SomaKit TOC : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-SomaKit TOC : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (139.31 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/somakit-toc-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 139.31 KB)
 
 **First published:** 04/05/2017 **Last updated:** 04/03/2025
 
-[View](/en/documents/procedural-steps-after/somakit-toc-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### SomaKit TOC-H-C-PSUSA-00010552-202112 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-SomaKit TOC-H-C-PSUSA-00010552-202112 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/846899/2022
 
-Reference Number: EMA/846899/2022
-
-English (EN) (127.59 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/somakit-toc-h-c-psusa-00010552-202112-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 127.59 KB)
 
 **First published:** 25/10/2022
 
-[View](/en/documents/scientific-conclusion/somakit-toc-h-c-psusa-00010552-202112-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### SomaKit TOC-H-C-PSUSA-00010552-202012 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-SomaKit TOC-H-C-PSUSA-00010552-202012 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/567225/2021
 
-Reference Number: EMA/567225/2021
-
-English (EN) (122.36 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/somakit-toc-h-c-psusa-00010552-202012-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 122.36 KB)
 
 **First published:** 06/10/2021
 
-[View](/en/documents/scientific-conclusion/somakit-toc-h-c-psusa-00010552-202012-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### SomaKit TOC-H-C-PSUSA-00010552-201906 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-SomaKit TOC-H-C-PSUSA-00010552-201906 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/CHMP/100704/2020
 
-Reference Number: EMA/CHMP/100704/2020
-
-English (EN) (142.19 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/somakit-toc-h-c-psusa-00010552-201906-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 142.19 KB)
 
 **First published:** 08/04/2020
 
-[View](/en/documents/scientific-conclusion/somakit-toc-h-c-psusa-00010552-201906-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
-
 ### Initial marketing authorisation documents
 
-SomaKit TOC : EPAR - Public assessment report
+##### SomaKit TOC : EPAR - Public assessment report
 
-English (EN) (1.58 MB - PDF)
+[English Opens in a new window](/en/documents/assessment-report/somakit-toc-epar-public-assessment-report_en.pdf) (en) (PDF - 1.58 MB)
 
 **First published:** 20/02/2017 **Last updated:** 20/02/2017
 
-[View](/en/documents/assessment-report/somakit-toc-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for SomaKit TOC
 
-CHMP summary of positive opinion for SomaKit TOC
+Adopted
 
-Adopted Reference Number: EMA/603784/2016
+**Reference number:**EMA/603784/2016
 
-English (EN) (76.77 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-somakit-toc_en.pdf) (en) (PDF - 76.77 KB)
 
 **First published:** 14/10/2016 **Last updated:** 14/10/2016
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-somakit-toc_en.pdf)
 
 ## News on SomaKit TOC
 
@@ -705,14 +347,14 @@ English (EN) (76.77 KB - PDF)
 
 ## More information on SomaKit TOC
 
-- [EU/3/15/1450 - orphan designation for diagnosis of gastro-entero-pancreatic neuroendocrine tumours](/en/medicines/human/orphan-designations/eu-3-15-1450)
+This product is no longer an orphan medicine. It was originally [designated an orphan medicine](https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-15-1450) on 19 March 2015. SomaKit TOC was withdrawn from the Community register of orphan medicinal products in December 2026 at the end of the 10-year period of market exclusivity.
 
 ## Topics
 
-- [Medicines](https://www.ema.europa.eu/en/search?f%5B0%5D=ema_search_topics%3A61)
+- [Medicines](https://www.ema.europa.eu/en/search?f%5B0%5D=topics%3A61)
 
 **This page was last updated on**
 
-28/08/2026
+21/12/2026
 
 ## Share this page

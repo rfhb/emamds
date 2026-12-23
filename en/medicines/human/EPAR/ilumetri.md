@@ -1,108 +1,32 @@
 ---
-document_datetime: 2026-05-07 16:00:00
+document_datetime: 2026-12-17 13:52:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/ilumetri.html
 document_name: ilumetri.html
 version: success
-processing_time: 0.2437031
-conversion_datetime: 2026-05-10 12:51:20.680917
+processing_time: 0.1472708
+conversion_datetime: 2026-12-23 10:21:51.387167
 docling_version:
-  docling-serve: 1.17.0
-  docling-jobkit: 1.18.0
-  docling: 2.92.0
-  docling-core: 2.74.1
-  docling-ibm-models: 3.13.2
-  docling-parse: 5.10.1
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.4.1-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
-# Search
-
-- [Medicines](/en/medicines)
-    - [Find medicine](/en/medicines)
-    - [Therapeutic areas: latest updates](/en/medicines/therapeutic-areas-latest-updates)
-    - [Download medicine data](/en/medicines/download-medicine-data)
-    - [What we publish on medicines and when](/en/medicines/what-we-publish-medicines-when)
-    - [Medicines under evaluation](/en/medicines/medicines-human-use-under-evaluation)
-    - [National registers](/en/medicines/national-registers-authorised-medicines)
-- [Human regulatory](/en/human-regulatory-overview)
-    - [Overview](/en/human-regulatory-overview)
-    - [Research and development](/en/human-regulatory-overview/research-development)
-    - [Marketing authorisation](/en/human-regulatory-overview/marketing-authorisation)
-    - [Post-authorisation](/en/human-regulatory-overview/post-authorisation)
-    - [Medical devices](/en/human-regulatory-overview/medical-devices)
-    - [Herbal products](/en/human-regulatory-overview/herbal-medicinal-products)
-- [Veterinary regulatory](/en/veterinary-regulatory-overview)
-    - [Overview](/en/veterinary-regulatory-overview)
-    - [Research and development](/en/veterinary-regulatory-overview/research-development-veterinary-medicines)
-    - [Marketing authorisation](/en/veterinary-regulatory-overview/marketing-authorisation-veterinary-medicines)
-    - [Post-authorisation](/en/veterinary-regulatory-overview/post-authorisation-veterinary-medicines)
-- [Committees](/en/committees)
-    - [Overview](/en/committees)
-    - [How the committees work](/en/committees/how-committees-work)
-    - [CHMP](/en/committees/committee-medicinal-products-human-use-chmp)
-    - [CVMP](/en/committees/committee-veterinary-medicinal-products-cvmp)
-    - [PRAC](/en/committees/pharmacovigilance-risk-assessment-committee-prac)
-    - [COMP](/en/committees/committee-orphan-medicinal-products-comp)
-    - [HMPC](/en/committees/committee-herbal-medicinal-products-hmpc)
-    - [CAT](/en/committees/committee-advanced-therapies-cat)
-    - [PDCO](/en/committees/paediatric-committee-pdco)
-    - [Working parties and other groups](/en/committees/working-parties-other-groups)
-- [News &amp; events](/en/news-events)
-    - [Overview](/en/news-events)
-    - [News](/en/news)
-    - [Events](/en/events/upcoming-events)
-    - [What's new](/en/news-events/whats-new)
-    - [Committee highlights](/en/news-events/committee-highlights)
-    - [Publications](/en/news-and-events/publications)
-    - [Press and social media](/en/news-events/press-social-media)
-    - [Podcast: Inside EMA](/en/news-events/podcast-inside-ema)
-    - [EMA Campaigns](/en/news-events/ema-campaigns)
-    - [Open consultations](/en/news-events/open-consultations)
-    - [RSS feeds](/en/news-events/rss-feeds)
-- [Partners &amp; networks](/en/partners-networks)
-    - [Overview](/en/partners-networks)
-    - [EU partners](/en/partners-networks/eu-partners)
-    - [International activities](/en/partners-networks/international-activities)
-    - [Patients and consumers](/en/partners-networks/patients-consumers)
-    - [Healthcare professionals](/en/partners-networks/healthcare-professionals)
-    - [Academia](/en/partners-networks/academia)
-    - [Pharmaceutical industry](/en/partners-networks/pharmaceutical-industry)
-    - [Networks](/en/partners-networks/networks)
-    - [Health technology assessment bodies](/en/partners-networks/health-technology-assessment-bodies)
-    - [One Health approach](/en/partners-networks/one-health-approach)
-    - [Animal health practitioners](/en/partners-networks/animal-health-practitioners)
-    - [One substance - one assessment](/en/partners-networks/one-substance-one-assessment-osoa-eu-collaboration-chemicals-related-data)
-- [About us](/en/about-us)
-    - [Overview](/en/about-us)
-    - [What we do](/en/about-us/what-we-do)
-    - [Who we are](/en/about-us/who-we-are)
-    - [How we work](/en/about-us/how-we-work)
-    - [Fees](/en/about-us/fees-payable-european-medicines-agency)
-    - [Support to SMEs](/en/about-us/support-smes)
-    - [Annual reports and work programmes](/en/about-us/annual-reports-work-programmes)
-    - [History of EMA](/en/about-us/history-ema)
-    - [Careers](/en/about-us/careers)
-    - [Procurement](/en/about-us/procurement-grants)
-    - [About this website](/en/about-us/about-website)
-    - [Data protection and privacy](/en/about-us/data-protection-privacy-ema)
-    - [Contacts](/en/about-us/contacts-european-medicines-agency)
-
-1. [Home](/en/homepage)
-2. [Medicines](https://www.ema.europa.eu/en/medicines)
-3. Ilumetri
-
 # Ilumetri
 
 [RSS](/en/individual-human-medicine.xml/65598)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 tildrakizumab
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -131,7 +55,7 @@ Expand section
 
 Collapse section
 
-## How is Ilumetri used?
+### How is Ilumetri used?
 
 Ilumetri can only be obtained with a prescription and should be used under the supervision of a doctor experienced in diagnosing and treating plaque psoriasis.
 
@@ -141,11 +65,11 @@ After training, patients may inject Ilumetri themselves if the doctor considers 
 
 For more information about using Ilumetri, see the package leaflet or contact your doctor or pharmacist.
 
-## How does Ilumetri work?
+### How does Ilumetri work?
 
 The active substance in Ilumetri, tildrakizumab, is a monoclonal antibody (a type of protein) which is designed to attach to interleukin 23 and block its activity. Interleukin 23 is a substance that controls the growth and maturation of some types of T cells. These T cells, which are part of the immune system (the body's natural defences), are involved in causing inflammation that is linked to the development of plaque psoriasis. By blocking the action of interleukin 23, Ilumetri reduces inflammation and symptoms associated with the disease.
 
-## What benefits of Ilumetri have been shown in studies?
+### What benefits of Ilumetri have been shown in studies?
 
 Two main studies involving adults found Ilumetri effective for treating moderate to severe plaque psoriasis in patients for whom treatments applied to the skin did not work well enough.
 
@@ -153,335 +77,105 @@ The first study involving 771 patients compared Ilumetri with placebo (a dummy t
 
 The second study involving 1,090 patients compared Ilumetri with placebo and with etanercept (another psoriasis medicine). After 12 weeks, 61% and 66% of patients given 100 mg and 200 mg Ilumetri respectively had at least 75% improvement in severity compared with 48% of those given etanercept and 6% given placebo. Of those given Ilumetri, 55% (for 100 mg) and 59% (for 200 mg) had almost complete skin clearance compared with 48% given etanercept and 5% given placebo.
 
-## What are the risks associated with Ilumetri?
+### What are the risks associated with Ilumetri?
 
 The most common side effects with Ilumetri are upper respiratory tract (nose and throat) infections (which may affect more than 1 in 10 people). Headache, gastroenteritis (diarrhoea and vomiting), nausea (feeling sick), diarrhoea, pain at the site of the injection and back pain may affect up to 1 in 10 people.
 
 Ilumetri must not be used in patients who have a serious ongoing infection such as tuberculosis. For the full list of side effects and restrictions with Ilumetri, see the package leaflet.
 
-## Why is Ilumetri authorised in the EU?
+### Why is Ilumetri authorised in the EU?
 
 Ilumetri is effective in treating psoriasis and some patients can experience total clearing of their psoriasis. Patients do not experience many side effects. Information on the use of Ilumetri in the long term is limited and studies are ongoing. The European Medicines Agency decided that Ilumetri's benefits are greater than its risks and it can be authorised for use in the EU.
 
-## What measures are being taken to ensure the safe and effective use of Ilumetri?
+### What measures are being taken to ensure the safe and effective use of Ilumetri?
 
 Recommendations and precautions to be followed by healthcare professionals and patients for the safe and effective use of Ilumetri have been included in the summary of product characteristics and the package leaflet.
 
 As for all medicines, data on the use of Ilumetri are continuously monitored. Side effects reported with Ilumetri are carefully evaluated and any necessary action taken to protect patients.
 
-## Other information about Ilumetri
+### Other information about Ilumetri
 
 Ilumetri received a marketing authorisation valid throughout the EU on 17 September 2018.
 
-Ilumetri : EPAR - Medicine overview
+##### Ilumetri : EPAR - Medicine overview
 
-Reference Number: EMA/621733/2018
+**Reference number:**EMA/621733/2018
 
-English (EN) (74.73 KB - PDF)
-
-**First published:** 09/10/2018
-
-[View](/en/documents/overview/ilumetri-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-121)
-
-български (BG) (102.83 KB - PDF)
+[English Opens in a new window](/en/documents/overview/ilumetri-epar-medicine-overview_en.pdf) (en) (PDF - 74.73 KB)
 
 **First published:** 09/10/2018
 
-[View](/bg/documents/overview/ilumetri-epar-medicine-overview_bg.pdf)
-
-español (ES) (75.13 KB - PDF)
-
-**First published:** 09/10/2018
-
-[View](/es/documents/overview/ilumetri-epar-medicine-overview_es.pdf)
-
-čeština (CS) (100.2 KB - PDF)
-
-**First published:** 09/10/2018
-
-[View](/cs/documents/overview/ilumetri-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (73.2 KB - PDF)
-
-**First published:** 09/10/2018
-
-[View](/da/documents/overview/ilumetri-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (76.1 KB - PDF)
-
-**First published:** 09/10/2018
-
-[View](/de/documents/overview/ilumetri-epar-medicine-overview_de.pdf)
-
-eesti keel (ET) (73.24 KB - PDF)
-
-**First published:** 09/10/2018
-
-[View](/et/documents/overview/ilumetri-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (103.11 KB - PDF)
-
-**First published:** 09/10/2018
-
-[View](/el/documents/overview/ilumetri-epar-medicine-overview_el.pdf)
-
-français (FR) (75.8 KB - PDF)
-
-**First published:** 09/10/2018
-
-[View](/fr/documents/overview/ilumetri-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (93.88 KB - PDF)
-
-**First published:** 09/10/2018
-
-[View](/hr/documents/overview/ilumetri-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (74.42 KB - PDF)
-
-**First published:** 09/10/2018
-
-[View](/it/documents/overview/ilumetri-epar-medicine-overview_it.pdf)
-
-latviešu valoda (LV) (97.17 KB - PDF)
-
-**First published:** 09/10/2018
-
-[View](/lv/documents/overview/ilumetri-epar-medicine-overview_lv.pdf)
-
-lietuvių kalba (LT) (96.94 KB - PDF)
-
-**First published:** 09/10/2018
-
-[View](/lt/documents/overview/ilumetri-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (93.17 KB - PDF)
-
-**First published:** 09/10/2018
-
-[View](/hu/documents/overview/ilumetri-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (98.77 KB - PDF)
-
-**First published:** 09/10/2018
-
-[View](/mt/documents/overview/ilumetri-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (74.18 KB - PDF)
-
-**First published:** 09/10/2018
-
-[View](/nl/documents/overview/ilumetri-epar-medicine-overview_nl.pdf)
-
-polski (PL) (99.53 KB - PDF)
-
-**First published:** 09/10/2018
-
-[View](/pl/documents/overview/ilumetri-epar-medicine-overview_pl.pdf)
-
-português (PT) (74.95 KB - PDF)
-
-**First published:** 09/10/2018
-
-[View](/pt/documents/overview/ilumetri-epar-medicine-overview_pt.pdf)
-
-română (RO) (97.25 KB - PDF)
-
-**First published:** 09/10/2018
-
-[View](/ro/documents/overview/ilumetri-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (98.94 KB - PDF)
-
-**First published:** 09/10/2018
-
-[View](/sk/documents/overview/ilumetri-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (93.28 KB - PDF)
-
-**First published:** 09/10/2018
-
-[View](/sl/documents/overview/ilumetri-epar-medicine-overview_sl.pdf)
-
-Suomi (FI) (73.13 KB - PDF)
-
-**First published:** 09/10/2018
-
-[View](/fi/documents/overview/ilumetri-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (73.6 KB - PDF)
-
-**First published:** 09/10/2018
-
-[View](/sv/documents/overview/ilumetri-epar-medicine-overview_sv.pdf)
-
-Ilumetri : EPAR - Risk management plan
-
-English (EN) (2.27 MB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 23/07/2024
-
-[View](/en/documents/rmp-summary/ilumetri-epar-risk-management-plan_en.pdf)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/ilumetri-epar-medicine-overview_bg.pdf) (bg) (PDF - 102.83 KB) **First published:** 09/10/2018
+- [español Opens in a new window](/es/documents/overview/ilumetri-epar-medicine-overview_es.pdf) (es) (PDF - 75.13 KB) **First published:** 09/10/2018
+- [čeština Opens in a new window](/cs/documents/overview/ilumetri-epar-medicine-overview_cs.pdf) (cs) (PDF - 100.2 KB) **First published:** 09/10/2018
+- [dansk Opens in a new window](/da/documents/overview/ilumetri-epar-medicine-overview_da.pdf) (da) (PDF - 73.2 KB) **First published:** 09/10/2018
+- [Deutsch Opens in a new window](/de/documents/overview/ilumetri-epar-medicine-overview_de.pdf) (de) (PDF - 76.1 KB) **First published:** 09/10/2018
+- [eesti Opens in a new window](/et/documents/overview/ilumetri-epar-medicine-overview_et.pdf) (et) (PDF - 73.24 KB) **First published:** 09/10/2018
+- [ελληνικά Opens in a new window](/el/documents/overview/ilumetri-epar-medicine-overview_el.pdf) (el) (PDF - 103.11 KB) **First published:** 09/10/2018
+- [français Opens in a new window](/fr/documents/overview/ilumetri-epar-medicine-overview_fr.pdf) (fr) (PDF - 75.8 KB) **First published:** 09/10/2018
+- [hrvatski Opens in a new window](/hr/documents/overview/ilumetri-epar-medicine-overview_hr.pdf) (hr) (PDF - 93.88 KB) **First published:** 09/10/2018
+- [italiano Opens in a new window](/it/documents/overview/ilumetri-epar-medicine-overview_it.pdf) (it) (PDF - 74.42 KB) **First published:** 09/10/2018
+- [latviešu Opens in a new window](/lv/documents/overview/ilumetri-epar-medicine-overview_lv.pdf) (lv) (PDF - 97.17 KB) **First published:** 09/10/2018
+- [lietuvių Opens in a new window](/lt/documents/overview/ilumetri-epar-medicine-overview_lt.pdf) (lt) (PDF - 96.94 KB) **First published:** 09/10/2018
+- [magyar Opens in a new window](/hu/documents/overview/ilumetri-epar-medicine-overview_hu.pdf) (hu) (PDF - 93.17 KB) **First published:** 09/10/2018
+- [Malti Opens in a new window](/mt/documents/overview/ilumetri-epar-medicine-overview_mt.pdf) (mt) (PDF - 98.77 KB) **First published:** 09/10/2018
+- [Nederlands Opens in a new window](/nl/documents/overview/ilumetri-epar-medicine-overview_nl.pdf) (nl) (PDF - 74.18 KB) **First published:** 09/10/2018
+- [polski Opens in a new window](/pl/documents/overview/ilumetri-epar-medicine-overview_pl.pdf) (pl) (PDF - 99.53 KB) **First published:** 09/10/2018
+- [português Opens in a new window](/pt/documents/overview/ilumetri-epar-medicine-overview_pt.pdf) (pt) (PDF - 74.95 KB) **First published:** 09/10/2018
+- [română Opens in a new window](/ro/documents/overview/ilumetri-epar-medicine-overview_ro.pdf) (ro) (PDF - 97.25 KB) **First published:** 09/10/2018
+- [slovenčina Opens in a new window](/sk/documents/overview/ilumetri-epar-medicine-overview_sk.pdf) (sk) (PDF - 98.94 KB) **First published:** 09/10/2018
+- [slovenščina Opens in a new window](/sl/documents/overview/ilumetri-epar-medicine-overview_sl.pdf) (sl) (PDF - 93.28 KB) **First published:** 09/10/2018
+- [suomi Opens in a new window](/fi/documents/overview/ilumetri-epar-medicine-overview_fi.pdf) (fi) (PDF - 73.13 KB) **First published:** 09/10/2018
+- [svenska Opens in a new window](/sv/documents/overview/ilumetri-epar-medicine-overview_sv.pdf) (sv) (PDF - 73.6 KB) **First published:** 09/10/2018
+
+Available translations: (22)
+
+##### Ilumetri : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp-summary/ilumetri-epar-risk-management-plan_en.pdf) (en) (PDF - 792.61 KB)
+
+**First published:** 09/10/2018 **Last updated:** 17/12/2026
 
 ## Product information
 
-Ilumetri : EPAR - Product Information
+##### Ilumetri : EPAR - Product Information
 
-English (EN) (1.91 MB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 07/05/2026
-
-[View](/en/documents/product-information/ilumetri-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-469)
-
-български (BG) (2.03 MB - PDF)
+[English Opens in a new window](/en/documents/product-information/ilumetri-epar-product-information_en.pdf) (en) (PDF - 1.91 MB)
 
 **First published:** 09/10/2018 **Last updated:** 07/05/2026
 
-[View](/bg/documents/product-information/ilumetri-epar-product-information_bg.pdf)
-
-español (ES) (2.03 MB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 07/05/2026
-
-[View](/es/documents/product-information/ilumetri-epar-product-information_es.pdf)
-
-čeština (CS) (2.27 MB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 07/05/2026
-
-[View](/cs/documents/product-information/ilumetri-epar-product-information_cs.pdf)
-
-dansk (DA) (1.85 MB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 07/05/2026
-
-[View](/da/documents/product-information/ilumetri-epar-product-information_da.pdf)
-
-Deutsch (DE) (2.16 MB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 07/05/2026
-
-[View](/de/documents/product-information/ilumetri-epar-product-information_de.pdf)
-
-eesti keel (ET) (1.85 MB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 07/05/2026
-
-[View](/et/documents/product-information/ilumetri-epar-product-information_et.pdf)
-
-ελληνικά (EL) (2.21 MB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 07/05/2026
-
-[View](/el/documents/product-information/ilumetri-epar-product-information_el.pdf)
-
-français (FR) (1.95 MB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 07/05/2026
-
-[View](/fr/documents/product-information/ilumetri-epar-product-information_fr.pdf)
-
-hrvatski (HR) (1.93 MB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 07/05/2026
-
-[View](/hr/documents/product-information/ilumetri-epar-product-information_hr.pdf)
-
-íslenska (IS) (1.84 MB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 07/05/2026
-
-[View](/is/documents/product-information/ilumetri-epar-product-information_is.pdf)
-
-italiano (IT) (2.23 MB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 07/05/2026
-
-[View](/it/documents/product-information/ilumetri-epar-product-information_it.pdf)
-
-latviešu valoda (LV) (2.07 MB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 07/05/2026
-
-[View](/lv/documents/product-information/ilumetri-epar-product-information_lv.pdf)
-
-lietuvių kalba (LT) (1.99 MB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 07/05/2026
-
-[View](/lt/documents/product-information/ilumetri-epar-product-information_lt.pdf)
-
-magyar (HU) (1.93 MB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 07/05/2026
-
-[View](/hu/documents/product-information/ilumetri-epar-product-information_hu.pdf)
-
-Malti (MT) (2.23 MB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 07/05/2026
-
-[View](/mt/documents/product-information/ilumetri-epar-product-information_mt.pdf)
-
-Nederlands (NL) (2.03 MB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 07/05/2026
-
-[View](/nl/documents/product-information/ilumetri-epar-product-information_nl.pdf)
-
-norsk (NO) (1.8 MB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 07/05/2026
-
-[View](/no/documents/product-information/ilumetri-epar-product-information_no.pdf)
-
-polski (PL) (2.13 MB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 07/05/2026
-
-[View](/pl/documents/product-information/ilumetri-epar-product-information_pl.pdf)
-
-português (PT) (1.93 MB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 07/05/2026
-
-[View](/pt/documents/product-information/ilumetri-epar-product-information_pt.pdf)
-
-română (RO) (1.96 MB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 07/05/2026
-
-[View](/ro/documents/product-information/ilumetri-epar-product-information_ro.pdf)
-
-slovenčina (SK) (1.97 MB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 07/05/2026
-
-[View](/sk/documents/product-information/ilumetri-epar-product-information_sk.pdf)
-
-slovenščina (SL) (1.9 MB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 07/05/2026
-
-[View](/sl/documents/product-information/ilumetri-epar-product-information_sl.pdf)
-
-Suomi (FI) (2.16 MB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 07/05/2026
-
-[View](/fi/documents/product-information/ilumetri-epar-product-information_fi.pdf)
-
-svenska (SV) (1.89 MB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 07/05/2026
-
-[View](/sv/documents/product-information/ilumetri-epar-product-information_sv.pdf)
-
-**Latest procedure affecting product information:** VR/0000261769
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/ilumetri-epar-product-information_bg.pdf) (bg) (PDF - 2.03 MB) **First published:** 09/10/2018 **Last updated:** 07/05/2026
+- [español Opens in a new window](/es/documents/product-information/ilumetri-epar-product-information_es.pdf) (es) (PDF - 2.03 MB) **First published:** 09/10/2018 **Last updated:** 07/05/2026
+- [čeština Opens in a new window](/cs/documents/product-information/ilumetri-epar-product-information_cs.pdf) (cs) (PDF - 2.27 MB) **First published:** 09/10/2018 **Last updated:** 07/05/2026
+- [dansk Opens in a new window](/da/documents/product-information/ilumetri-epar-product-information_da.pdf) (da) (PDF - 1.85 MB) **First published:** 09/10/2018 **Last updated:** 07/05/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/ilumetri-epar-product-information_de.pdf) (de) (PDF - 2.16 MB) **First published:** 09/10/2018 **Last updated:** 07/05/2026
+- [eesti Opens in a new window](/et/documents/product-information/ilumetri-epar-product-information_et.pdf) (et) (PDF - 1.85 MB) **First published:** 09/10/2018 **Last updated:** 07/05/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/ilumetri-epar-product-information_el.pdf) (el) (PDF - 2.21 MB) **First published:** 09/10/2018 **Last updated:** 07/05/2026
+- [français Opens in a new window](/fr/documents/product-information/ilumetri-epar-product-information_fr.pdf) (fr) (PDF - 1.95 MB) **First published:** 09/10/2018 **Last updated:** 07/05/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/ilumetri-epar-product-information_hr.pdf) (hr) (PDF - 1.93 MB) **First published:** 09/10/2018 **Last updated:** 07/05/2026
+- [italiano Opens in a new window](/it/documents/product-information/ilumetri-epar-product-information_it.pdf) (it) (PDF - 2.23 MB) **First published:** 09/10/2018 **Last updated:** 07/05/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/ilumetri-epar-product-information_lv.pdf) (lv) (PDF - 2.07 MB) **First published:** 09/10/2018 **Last updated:** 07/05/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/ilumetri-epar-product-information_lt.pdf) (lt) (PDF - 1.99 MB) **First published:** 09/10/2018 **Last updated:** 07/05/2026
+- [magyar Opens in a new window](/hu/documents/product-information/ilumetri-epar-product-information_hu.pdf) (hu) (PDF - 1.93 MB) **First published:** 09/10/2018 **Last updated:** 07/05/2026
+- [Malti Opens in a new window](/mt/documents/product-information/ilumetri-epar-product-information_mt.pdf) (mt) (PDF - 2.23 MB) **First published:** 09/10/2018 **Last updated:** 07/05/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/ilumetri-epar-product-information_nl.pdf) (nl) (PDF - 2.03 MB) **First published:** 09/10/2018 **Last updated:** 07/05/2026
+- [polski Opens in a new window](/pl/documents/product-information/ilumetri-epar-product-information_pl.pdf) (pl) (PDF - 2.13 MB) **First published:** 09/10/2018 **Last updated:** 07/05/2026
+- [português Opens in a new window](/pt/documents/product-information/ilumetri-epar-product-information_pt.pdf) (pt) (PDF - 1.93 MB) **First published:** 09/10/2018 **Last updated:** 07/05/2026
+- [română Opens in a new window](/ro/documents/product-information/ilumetri-epar-product-information_ro.pdf) (ro) (PDF - 1.96 MB) **First published:** 09/10/2018 **Last updated:** 07/05/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/ilumetri-epar-product-information_sk.pdf) (sk) (PDF - 1.97 MB) **First published:** 09/10/2018 **Last updated:** 07/05/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/ilumetri-epar-product-information_sl.pdf) (sl) (PDF - 1.9 MB) **First published:** 09/10/2018 **Last updated:** 07/05/2026
+- [suomi Opens in a new window](/fi/documents/product-information/ilumetri-epar-product-information_fi.pdf) (fi) (PDF - 2.16 MB) **First published:** 09/10/2018 **Last updated:** 07/05/2026
+- [svenska Opens in a new window](/sv/documents/product-information/ilumetri-epar-product-information_sv.pdf) (sv) (PDF - 1.89 MB) **First published:** 09/10/2018 **Last updated:** 07/05/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/ilumetri-epar-product-information_is.pdf) (is) (PDF - 1.84 MB) **First published:** 09/10/2018 **Last updated:** 07/05/2026
+- [norsk Opens in a new window](/no/documents/product-information/ilumetri-epar-product-information_no.pdf) (no) (PDF - 1.8 MB) **First published:** 09/10/2018 **Last updated:** 07/05/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000261769
 
 05/06/2025
 
@@ -489,7 +183,8 @@ icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** . Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -499,181 +194,53 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Ilumetri : EPAR - All Authorised presentations
+##### Ilumetri : EPAR - All Authorised presentations
 
-English (EN) (97.36 KB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 23/07/2024
-
-[View](/en/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-26)
-
-български (BG) (96.54 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_en.pdf) (en) (PDF - 97.36 KB)
 
 **First published:** 09/10/2018 **Last updated:** 23/07/2024
 
-[View](/bg/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (80.86 KB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 23/07/2024
-
-[View](/es/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (100.75 KB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 23/07/2024
-
-[View](/cs/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (83.46 KB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 23/07/2024
-
-[View](/da/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (81.62 KB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 23/07/2024
-
-[View](/de/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_de.pdf)
-
-eesti keel (ET) (85.07 KB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 23/07/2024
-
-[View](/et/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (93.03 KB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 23/07/2024
-
-[View](/el/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (81.44 KB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 23/07/2024
-
-[View](/fr/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (98.19 KB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 23/07/2024
-
-[View](/hr/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_hr.pdf)
-
-íslenska (IS) (93.55 KB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 23/07/2024
-
-[View](/is/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_is.pdf)
-
-italiano (IT) (89.41 KB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 23/07/2024
-
-[View](/it/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_it.pdf)
-
-latviešu valoda (LV) (90.51 KB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 23/07/2024
-
-[View](/lv/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių kalba (LT) (90.24 KB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 23/07/2024
-
-[View](/lt/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (103.29 KB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 23/07/2024
-
-[View](/hu/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (101.18 KB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 23/07/2024
-
-[View](/mt/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (85.37 KB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 23/07/2024
-
-[View](/nl/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_nl.pdf)
-
-norsk (NO) (115.19 KB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 23/07/2024
-
-[View](/no/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_no.pdf)
-
-polski (PL) (96.4 KB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 23/07/2024
-
-[View](/pl/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (90.09 KB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 23/07/2024
-
-[View](/pt/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (107.32 KB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 23/07/2024
-
-[View](/ro/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (93.64 KB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 23/07/2024
-
-[View](/sk/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (80.17 KB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 23/07/2024
-
-[View](/sl/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_sl.pdf)
-
-Suomi (FI) (79.21 KB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 23/07/2024
-
-[View](/fi/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (100.55 KB - PDF)
-
-**First published:** 09/10/2018 **Last updated:** 23/07/2024
-
-[View](/sv/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_sv.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 96.54 KB) **First published:** 09/10/2018 **Last updated:** 23/07/2024
+- [español Opens in a new window](/es/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_es.pdf) (es) (PDF - 80.86 KB) **First published:** 09/10/2018 **Last updated:** 23/07/2024
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 100.75 KB) **First published:** 09/10/2018 **Last updated:** 23/07/2024
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_da.pdf) (da) (PDF - 83.46 KB) **First published:** 09/10/2018 **Last updated:** 23/07/2024
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_de.pdf) (de) (PDF - 81.62 KB) **First published:** 09/10/2018 **Last updated:** 23/07/2024
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_et.pdf) (et) (PDF - 85.07 KB) **First published:** 09/10/2018 **Last updated:** 23/07/2024
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_el.pdf) (el) (PDF - 93.03 KB) **First published:** 09/10/2018 **Last updated:** 23/07/2024
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 81.44 KB) **First published:** 09/10/2018 **Last updated:** 23/07/2024
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 98.19 KB) **First published:** 09/10/2018 **Last updated:** 23/07/2024
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_it.pdf) (it) (PDF - 89.41 KB) **First published:** 09/10/2018 **Last updated:** 23/07/2024
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 90.51 KB) **First published:** 09/10/2018 **Last updated:** 23/07/2024
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 90.24 KB) **First published:** 09/10/2018 **Last updated:** 23/07/2024
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 103.29 KB) **First published:** 09/10/2018 **Last updated:** 23/07/2024
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 101.18 KB) **First published:** 09/10/2018 **Last updated:** 23/07/2024
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 85.37 KB) **First published:** 09/10/2018 **Last updated:** 23/07/2024
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 96.4 KB) **First published:** 09/10/2018 **Last updated:** 23/07/2024
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 90.09 KB) **First published:** 09/10/2018 **Last updated:** 23/07/2024
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 107.32 KB) **First published:** 09/10/2018 **Last updated:** 23/07/2024
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 93.64 KB) **First published:** 09/10/2018 **Last updated:** 23/07/2024
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 80.17 KB) **First published:** 09/10/2018 **Last updated:** 23/07/2024
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 79.21 KB) **First published:** 09/10/2018 **Last updated:** 23/07/2024
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 100.55 KB) **First published:** 09/10/2018 **Last updated:** 23/07/2024
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_is.pdf) (is) (PDF - 93.55 KB) **First published:** 09/10/2018 **Last updated:** 23/07/2024
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/ilumetri-epar-all-authorised-presentations_no.pdf) (no) (PDF - 115.19 KB) **First published:** 09/10/2018 **Last updated:** 23/07/2024
+
+Available translations: (24)
 
 ## Product details
 
-Name of medicine
-
-Ilumetri
-
-Active substance
-
-tildrakizumab
-
-International non-proprietary name (INN) or common name
-
-tildrakizumab
-
-Therapeutic area (MeSH)
-
-Psoriasis
-
-Anatomical therapeutic chemical (ATC) code
-
-L04AC
+- **Name of medicine**
+    - Ilumetri
+- **Active substance**
+    - tildrakizumab
+- **International non-proprietary name (INN) or common name**
+    - tildrakizumab
+- **Therapeutic area (MeSH)**
+    - Psoriasis
+- **Anatomical therapeutic chemical (ATC) code**
+    - L04AC
 
 ### Pharmacotherapeutic group
 
@@ -686,27 +253,18 @@ Ilumetri is indicated for the treatment of adults with moderate to severe plaque
 
 ## Authorisation details
 
-EMA product number
-
-EMEA/H/C/004514
-
-Marketing authorisation holder
-
-Almirall, S.A.
-
-Ronda General Mitre, 151
-
-Opinion adopted
-
-25/07/2018
-
-Marketing authorisation issued
-
-17/09/2018
-
-Revision
-
-15
+- **EMA product number**
+    - EMEA/H/C/004514
+- **Marketing authorisation holder**
+    - Almirall, S.A. Ronda General Mitre, 151  
+    ES-08022 Barcelona  
+    Spain
+- **Opinion adopted**
+    - 25/07/2018
+- **Marketing authorisation issued**
+    - 17/09/2018
+- **Revision**
+    - 17
 
 ## Assessment history
 
@@ -714,45 +272,41 @@ Expand section
 
 Collapse section
 
-## Changes since initial authorisation of medicine
+### Changes since initial authorisation of medicine
 
-Ilumetri : EPAR - Procedural steps taken and scientific information after authorisation
+##### Ilumetri : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (151.39 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/ilumetri-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 191.43 KB)
 
-**First published:** 16/07/2025 **Last updated:** 07/05/2026
+**First published:** 16/07/2025 **Last updated:** 17/12/2026
 
-[View](/en/documents/procedural-steps-after/ilumetri-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Ilumetri : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Ilumetri : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (213.91 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/ilumetri-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 213.91 KB)
 
 **First published:** 16/04/2019 **Last updated:** 16/07/2025
 
-[View](/en/documents/procedural-steps-after/ilumetri-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+### Initial marketing authorisation documents
 
-## Initial marketing authorisation documents
+##### Ilumetri : EPAR - Public assessment report
 
-Ilumetri : EPAR - Public assessment report
+Adopted
 
-Adopted Reference Number: EMA/CHMP/664213/2018
+**Reference number:**EMA/CHMP/664213/2018
 
-English (EN) (5.98 MB - PDF)
+[English Opens in a new window](/en/documents/assessment-report/ilumetri-epar-public-assessment-report_en.pdf) (en) (PDF - 5.98 MB)
 
 **First published:** 09/10/2018
 
-[View](/en/documents/assessment-report/ilumetri-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Ilumetri
 
-CHMP summary of positive opinion for Ilumetri
+Adopted
 
-Adopted Reference Number: EMA/CHMP/464222/2018
+**Reference number:**EMA/CHMP/464222/2018
 
-English (EN) (67.52 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-ilumetri_en.pdf) (en) (PDF - 67.52 KB)
 
 **First published:** 27/07/2018 **Last updated:** 27/07/2018
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-ilumetri_en.pdf)
 
 ## News on Ilumetri
 
@@ -768,10 +322,10 @@ English (EN) (67.52 KB - PDF)
 
 ## Topics
 
-- [Medicines](https://www.ema.europa.eu/en/search?f%5B0%5D=ema_search_topics%3A61)
+- [Medicines](https://www.ema.europa.eu/en/search?f%5B0%5D=topics%3A61)
 
 **This page was last updated on**
 
-07/05/2026
+17/12/2026
 
 ## Share this page

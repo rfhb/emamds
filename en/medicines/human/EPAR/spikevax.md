@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-10-30 14:54:00
+document_datetime: 2026-12-18 11:16:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/spikevax.html
 document_name: spikevax.html
 version: success
-processing_time: 0.5877032
-conversion_datetime: 2026-11-09 13:09:44.494034
+processing_time: 0.3108212
+conversion_datetime: 2026-12-23 10:27:16.363935
 docling_version:
-  docling-serve: 1.38.2
-  docling-jobkit: 3.9.1
-  docling: 2.149.0
-  docling-core: 2.106.0
-  docling-ibm-models: 4.0.4
-  docling-parse: 7.25.0
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Spikevax (previously COVID-19 Vaccine Moderna)
 
@@ -214,313 +214,83 @@ The 'Assessment history' section contains a complete list of developments since 
 
 The 'News' section contains information on manufacturing changes before 2022.
 
-Spikevax (previously COVID-19 Vaccine Moderna): EPAR - Medicine overview
+##### Spikevax (previously COVID-19 Vaccine Moderna): EPAR - Medicine overview
 
-Reference Number: EMADOC-1829012207-27805
+**Reference number:**EMADOC-1829012207-27805
 
-English (EN) (176.54 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 14/10/2026
-
-[View](/en/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-218)
-
-български (BG) (199.95 KB - PDF)
+[English Opens in a new window](/en/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_en.pdf) (en) (PDF - 176.54 KB)
 
 **First published:** 20/01/2021 **Last updated:** 14/10/2026
 
-[View](/bg/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_bg.pdf)
-
-español (ES) (176.51 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 14/10/2026
-
-[View](/es/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_es.pdf)
-
-čeština (CS) (199.68 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 14/10/2026
-
-[View](/cs/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (171.86 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 14/10/2026
-
-[View](/da/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (179.83 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 14/10/2026
-
-[View](/de/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_de.pdf)
-
-eesti (ET) (171.05 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 14/10/2026
-
-[View](/et/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (203.42 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 14/10/2026
-
-[View](/el/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_el.pdf)
-
-français (FR) (177.96 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 14/10/2026
-
-[View](/fr/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (193.55 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 14/10/2026
-
-[View](/hr/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (174.23 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 14/10/2026
-
-[View](/it/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (208.26 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 14/10/2026
-
-[View](/lv/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (192.81 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 14/10/2026
-
-[View](/lt/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (194.53 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 14/10/2026
-
-[View](/hu/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (202.6 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 14/10/2026
-
-[View](/mt/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (174.99 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 14/10/2026
-
-[View](/nl/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_nl.pdf)
-
-polski (PL) (197.27 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 14/10/2026
-
-[View](/pl/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_pl.pdf)
-
-português (PT) (175.34 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 14/10/2026
-
-[View](/pt/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_pt.pdf)
-
-română (RO) (190.54 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 14/10/2026
-
-[View](/ro/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (200.4 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 14/10/2026
-
-[View](/sk/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (191.32 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 14/10/2026
-
-[View](/sl/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (172.08 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 14/10/2026
-
-[View](/fi/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (170.87 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 14/10/2026
-
-[View](/sv/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_sv.pdf)
-
-Spikevax (previously COVID-19 Vaccine Moderna): EPAR - Risk-management-plan
-
-English (EN) (1.68 MB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_bg.pdf) (bg) (PDF - 199.95 KB) **First published:** 20/01/2021 **Last updated:** 14/10/2026
+- [español Opens in a new window](/es/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_es.pdf) (es) (PDF - 176.51 KB) **First published:** 20/01/2021 **Last updated:** 14/10/2026
+- [čeština Opens in a new window](/cs/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_cs.pdf) (cs) (PDF - 199.68 KB) **First published:** 20/01/2021 **Last updated:** 14/10/2026
+- [dansk Opens in a new window](/da/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_da.pdf) (da) (PDF - 171.86 KB) **First published:** 20/01/2021 **Last updated:** 14/10/2026
+- [Deutsch Opens in a new window](/de/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_de.pdf) (de) (PDF - 179.83 KB) **First published:** 20/01/2021 **Last updated:** 14/10/2026
+- [eesti Opens in a new window](/et/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_et.pdf) (et) (PDF - 171.05 KB) **First published:** 20/01/2021 **Last updated:** 14/10/2026
+- [ελληνικά Opens in a new window](/el/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_el.pdf) (el) (PDF - 203.42 KB) **First published:** 20/01/2021 **Last updated:** 14/10/2026
+- [français Opens in a new window](/fr/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_fr.pdf) (fr) (PDF - 177.96 KB) **First published:** 20/01/2021 **Last updated:** 14/10/2026
+- [hrvatski Opens in a new window](/hr/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_hr.pdf) (hr) (PDF - 193.55 KB) **First published:** 20/01/2021 **Last updated:** 14/10/2026
+- [italiano Opens in a new window](/it/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_it.pdf) (it) (PDF - 174.23 KB) **First published:** 20/01/2021 **Last updated:** 14/10/2026
+- [latviešu Opens in a new window](/lv/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_lv.pdf) (lv) (PDF - 208.26 KB) **First published:** 20/01/2021 **Last updated:** 14/10/2026
+- [lietuvių Opens in a new window](/lt/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_lt.pdf) (lt) (PDF - 192.81 KB) **First published:** 20/01/2021 **Last updated:** 14/10/2026
+- [magyar Opens in a new window](/hu/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_hu.pdf) (hu) (PDF - 194.53 KB) **First published:** 20/01/2021 **Last updated:** 14/10/2026
+- [Malti Opens in a new window](/mt/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_mt.pdf) (mt) (PDF - 202.6 KB) **First published:** 20/01/2021 **Last updated:** 14/10/2026
+- [Nederlands Opens in a new window](/nl/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_nl.pdf) (nl) (PDF - 174.99 KB) **First published:** 20/01/2021 **Last updated:** 14/10/2026
+- [polski Opens in a new window](/pl/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_pl.pdf) (pl) (PDF - 197.27 KB) **First published:** 20/01/2021 **Last updated:** 14/10/2026
+- [português Opens in a new window](/pt/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_pt.pdf) (pt) (PDF - 175.34 KB) **First published:** 20/01/2021 **Last updated:** 14/10/2026
+- [română Opens in a new window](/ro/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_ro.pdf) (ro) (PDF - 190.54 KB) **First published:** 20/01/2021 **Last updated:** 14/10/2026
+- [slovenčina Opens in a new window](/sk/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_sk.pdf) (sk) (PDF - 200.4 KB) **First published:** 20/01/2021 **Last updated:** 14/10/2026
+- [slovenščina Opens in a new window](/sl/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_sl.pdf) (sl) (PDF - 191.32 KB) **First published:** 20/01/2021 **Last updated:** 14/10/2026
+- [suomi Opens in a new window](/fi/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_fi.pdf) (fi) (PDF - 172.08 KB) **First published:** 20/01/2021 **Last updated:** 14/10/2026
+- [svenska Opens in a new window](/sv/documents/overview/spikevax-previously-covid-19-vaccine-moderna-epar-medicine-overview_sv.pdf) (sv) (PDF - 170.87 KB) **First published:** 20/01/2021 **Last updated:** 14/10/2026
+
+Available translations: (22)
+
+##### Spikevax (previously COVID-19 Vaccine Moderna): EPAR - Risk-management-plan
+
+[English Opens in a new window](/en/documents/rmp/spikevax-previously-covid-19-vaccine-moderna-epar-risk-management-plan_en.pdf) (en) (PDF - 1.68 MB)
 
 **First published:** 20/01/2021 **Last updated:** 30/10/2026
 
-[View](/en/documents/rmp/spikevax-previously-covid-19-vaccine-moderna-epar-risk-management-plan_en.pdf)
-
 ## Product information
 
-Spikevax : EPAR - Product information
+##### Spikevax : EPAR - Product information
 
-English (EN) (1.32 MB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 29/10/2026
-
-[View](/en/documents/product-information/spikevax-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-489)
-
-български (BG) (1.66 MB - PDF)
+[English Opens in a new window](/en/documents/product-information/spikevax-epar-product-information_en.pdf) (en) (PDF - 1.32 MB)
 
 **First published:** 20/01/2021 **Last updated:** 29/10/2026
 
-[View](/bg/documents/product-information/spikevax-epar-product-information_bg.pdf)
-
-español (ES) (1.38 MB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 29/10/2026
-
-[View](/es/documents/product-information/spikevax-epar-product-information_es.pdf)
-
-čeština (CS) (1.35 MB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 29/10/2026
-
-[View](/cs/documents/product-information/spikevax-epar-product-information_cs.pdf)
-
-dansk (DA) (1.35 MB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 29/10/2026
-
-[View](/da/documents/product-information/spikevax-epar-product-information_da.pdf)
-
-Deutsch (DE) (1.51 MB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 29/10/2026
-
-[View](/de/documents/product-information/spikevax-epar-product-information_de.pdf)
-
-eesti (ET) (1.25 MB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 29/10/2026
-
-[View](/et/documents/product-information/spikevax-epar-product-information_et.pdf)
-
-ελληνικά (EL) (1.65 MB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 29/10/2026
-
-[View](/el/documents/product-information/spikevax-epar-product-information_el.pdf)
-
-français (FR) (1.64 MB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 29/10/2026
-
-[View](/fr/documents/product-information/spikevax-epar-product-information_fr.pdf)
-
-hrvatski (HR) (1.48 MB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 29/10/2026
-
-[View](/hr/documents/product-information/spikevax-epar-product-information_hr.pdf)
-
-italiano (IT) (1.25 MB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 29/10/2026
-
-[View](/it/documents/product-information/spikevax-epar-product-information_it.pdf)
-
-latviešu (LV) (1.44 MB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 29/10/2026
-
-[View](/lv/documents/product-information/spikevax-epar-product-information_lv.pdf)
-
-lietuvių (LT) (1.66 MB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 29/10/2026
-
-[View](/lt/documents/product-information/spikevax-epar-product-information_lt.pdf)
-
-magyar (HU) (1.69 MB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 29/10/2026
-
-[View](/hu/documents/product-information/spikevax-epar-product-information_hu.pdf)
-
-Malti (MT) (1.63 MB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 29/10/2026
-
-[View](/mt/documents/product-information/spikevax-epar-product-information_mt.pdf)
-
-Nederlands (NL) (1.29 MB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 29/10/2026
-
-[View](/nl/documents/product-information/spikevax-epar-product-information_nl.pdf)
-
-polski (PL) (1.79 MB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 29/10/2026
-
-[View](/pl/documents/product-information/spikevax-epar-product-information_pl.pdf)
-
-português (PT) (1.46 MB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 29/10/2026
-
-[View](/pt/documents/product-information/spikevax-epar-product-information_pt.pdf)
-
-română (RO) (1.66 MB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 29/10/2026
-
-[View](/ro/documents/product-information/spikevax-epar-product-information_ro.pdf)
-
-slovenčina (SK) (1.65 MB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 29/10/2026
-
-[View](/sk/documents/product-information/spikevax-epar-product-information_sk.pdf)
-
-slovenščina (SL) (1.44 MB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 29/10/2026
-
-[View](/sl/documents/product-information/spikevax-epar-product-information_sl.pdf)
-
-suomi (FI) (1.41 MB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 29/10/2026
-
-[View](/fi/documents/product-information/spikevax-epar-product-information_fi.pdf)
-
-svenska (SV) (1.34 MB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 29/10/2026
-
-[View](/sv/documents/product-information/spikevax-epar-product-information_sv.pdf)
-
-Íslenska (IS) (1.34 MB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 29/10/2026
-
-[View](/is/documents/product-information/spikevax-epar-product-information_is.pdf)
-
-norsk (NO) (1.38 MB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 29/10/2026
-
-[View](/no/documents/product-information/spikevax-epar-product-information_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/spikevax-epar-product-information_bg.pdf) (bg) (PDF - 1.66 MB) **First published:** 20/01/2021 **Last updated:** 29/10/2026
+- [español Opens in a new window](/es/documents/product-information/spikevax-epar-product-information_es.pdf) (es) (PDF - 1.38 MB) **First published:** 20/01/2021 **Last updated:** 29/10/2026
+- [čeština Opens in a new window](/cs/documents/product-information/spikevax-epar-product-information_cs.pdf) (cs) (PDF - 1.35 MB) **First published:** 20/01/2021 **Last updated:** 29/10/2026
+- [dansk Opens in a new window](/da/documents/product-information/spikevax-epar-product-information_da.pdf) (da) (PDF - 1.35 MB) **First published:** 20/01/2021 **Last updated:** 29/10/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/spikevax-epar-product-information_de.pdf) (de) (PDF - 1.51 MB) **First published:** 20/01/2021 **Last updated:** 29/10/2026
+- [eesti Opens in a new window](/et/documents/product-information/spikevax-epar-product-information_et.pdf) (et) (PDF - 1.25 MB) **First published:** 20/01/2021 **Last updated:** 29/10/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/spikevax-epar-product-information_el.pdf) (el) (PDF - 1.65 MB) **First published:** 20/01/2021 **Last updated:** 29/10/2026
+- [français Opens in a new window](/fr/documents/product-information/spikevax-epar-product-information_fr.pdf) (fr) (PDF - 1.64 MB) **First published:** 20/01/2021 **Last updated:** 29/10/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/spikevax-epar-product-information_hr.pdf) (hr) (PDF - 1.48 MB) **First published:** 20/01/2021 **Last updated:** 29/10/2026
+- [italiano Opens in a new window](/it/documents/product-information/spikevax-epar-product-information_it.pdf) (it) (PDF - 1.25 MB) **First published:** 20/01/2021 **Last updated:** 29/10/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/spikevax-epar-product-information_lv.pdf) (lv) (PDF - 1.44 MB) **First published:** 20/01/2021 **Last updated:** 29/10/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/spikevax-epar-product-information_lt.pdf) (lt) (PDF - 1.66 MB) **First published:** 20/01/2021 **Last updated:** 29/10/2026
+- [magyar Opens in a new window](/hu/documents/product-information/spikevax-epar-product-information_hu.pdf) (hu) (PDF - 1.69 MB) **First published:** 20/01/2021 **Last updated:** 29/10/2026
+- [Malti Opens in a new window](/mt/documents/product-information/spikevax-epar-product-information_mt.pdf) (mt) (PDF - 1.63 MB) **First published:** 20/01/2021 **Last updated:** 29/10/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/spikevax-epar-product-information_nl.pdf) (nl) (PDF - 1.29 MB) **First published:** 20/01/2021 **Last updated:** 29/10/2026
+- [polski Opens in a new window](/pl/documents/product-information/spikevax-epar-product-information_pl.pdf) (pl) (PDF - 1.79 MB) **First published:** 20/01/2021 **Last updated:** 29/10/2026
+- [português Opens in a new window](/pt/documents/product-information/spikevax-epar-product-information_pt.pdf) (pt) (PDF - 1.46 MB) **First published:** 20/01/2021 **Last updated:** 29/10/2026
+- [română Opens in a new window](/ro/documents/product-information/spikevax-epar-product-information_ro.pdf) (ro) (PDF - 1.66 MB) **First published:** 20/01/2021 **Last updated:** 29/10/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/spikevax-epar-product-information_sk.pdf) (sk) (PDF - 1.65 MB) **First published:** 20/01/2021 **Last updated:** 29/10/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/spikevax-epar-product-information_sl.pdf) (sl) (PDF - 1.44 MB) **First published:** 20/01/2021 **Last updated:** 29/10/2026
+- [suomi Opens in a new window](/fi/documents/product-information/spikevax-epar-product-information_fi.pdf) (fi) (PDF - 1.41 MB) **First published:** 20/01/2021 **Last updated:** 29/10/2026
+- [svenska Opens in a new window](/sv/documents/product-information/spikevax-epar-product-information_sv.pdf) (sv) (PDF - 1.34 MB) **First published:** 20/01/2021 **Last updated:** 29/10/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/spikevax-epar-product-information_is.pdf) (is) (PDF - 1.34 MB) **First published:** 20/01/2021 **Last updated:** 29/10/2026
+- [norsk Opens in a new window](/no/documents/product-information/spikevax-epar-product-information_no.pdf) (no) (PDF - 1.38 MB) **First published:** 20/01/2021 **Last updated:** 29/10/2026
+
+Available translations: (24)
 
 **Latest procedure affecting product information:**VR/0000371918
 
@@ -531,7 +301,7 @@ icon globe
 <!-- image -->
 
 This medicine's product information is available in all **official EU languages**.  
-Select 'available languages' to access the language you need.
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -541,159 +311,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Spikevax : EPAR - All authorised presentations
+##### Spikevax : EPAR - All authorised presentations
 
-English (EN) (108.43 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 06/08/2026
-
-[View](/en/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-172)
-
-български (BG) (154.86 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_en.pdf) (en) (PDF - 108.43 KB)
 
 **First published:** 20/01/2021 **Last updated:** 06/08/2026
 
-[View](/bg/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (116.67 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 06/08/2026
-
-[View](/es/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (139.9 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 06/08/2026
-
-[View](/cs/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (111.51 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 06/08/2026
-
-[View](/da/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (120.29 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 06/08/2026
-
-[View](/de/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (116.39 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 06/08/2026
-
-[View](/et/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (152.71 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 06/08/2026
-
-[View](/el/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (143.62 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 06/08/2026
-
-[View](/fr/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (145.69 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 06/08/2026
-
-[View](/hr/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (108.25 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 06/08/2026
-
-[View](/it/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (143.78 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 06/08/2026
-
-[View](/lv/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (171.95 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 06/08/2026
-
-[View](/lt/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (142.74 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 06/08/2026
-
-[View](/hu/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (156.86 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 06/08/2026
-
-[View](/mt/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (109.13 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 06/08/2026
-
-[View](/nl/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (144.4 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 06/08/2026
-
-[View](/pl/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (120.06 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 06/08/2026
-
-[View](/pt/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (150.03 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 06/08/2026
-
-[View](/ro/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (149.07 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 06/08/2026
-
-[View](/sk/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (153.08 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 06/08/2026
-
-[View](/sl/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (108.95 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 06/08/2026
-
-[View](/fi/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (107.64 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 06/08/2026
-
-[View](/sv/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (122.99 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 06/08/2026
-
-[View](/is/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (120.41 KB - PDF)
-
-**First published:** 20/01/2021 **Last updated:** 06/08/2026
-
-[View](/no/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 154.86 KB) **First published:** 20/01/2021 **Last updated:** 06/08/2026
+- [español Opens in a new window](/es/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_es.pdf) (es) (PDF - 116.67 KB) **First published:** 20/01/2021 **Last updated:** 06/08/2026
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 139.9 KB) **First published:** 20/01/2021 **Last updated:** 06/08/2026
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_da.pdf) (da) (PDF - 111.51 KB) **First published:** 20/01/2021 **Last updated:** 06/08/2026
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_de.pdf) (de) (PDF - 120.29 KB) **First published:** 20/01/2021 **Last updated:** 06/08/2026
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_et.pdf) (et) (PDF - 116.39 KB) **First published:** 20/01/2021 **Last updated:** 06/08/2026
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_el.pdf) (el) (PDF - 152.71 KB) **First published:** 20/01/2021 **Last updated:** 06/08/2026
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 143.62 KB) **First published:** 20/01/2021 **Last updated:** 06/08/2026
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 145.69 KB) **First published:** 20/01/2021 **Last updated:** 06/08/2026
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_it.pdf) (it) (PDF - 108.25 KB) **First published:** 20/01/2021 **Last updated:** 06/08/2026
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 143.78 KB) **First published:** 20/01/2021 **Last updated:** 06/08/2026
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 171.95 KB) **First published:** 20/01/2021 **Last updated:** 06/08/2026
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 142.74 KB) **First published:** 20/01/2021 **Last updated:** 06/08/2026
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 156.86 KB) **First published:** 20/01/2021 **Last updated:** 06/08/2026
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 109.13 KB) **First published:** 20/01/2021 **Last updated:** 06/08/2026
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 144.4 KB) **First published:** 20/01/2021 **Last updated:** 06/08/2026
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 120.06 KB) **First published:** 20/01/2021 **Last updated:** 06/08/2026
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 150.03 KB) **First published:** 20/01/2021 **Last updated:** 06/08/2026
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 149.07 KB) **First published:** 20/01/2021 **Last updated:** 06/08/2026
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 153.08 KB) **First published:** 20/01/2021 **Last updated:** 06/08/2026
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 108.95 KB) **First published:** 20/01/2021 **Last updated:** 06/08/2026
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 107.64 KB) **First published:** 20/01/2021 **Last updated:** 06/08/2026
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_is.pdf) (is) (PDF - 122.99 KB) **First published:** 20/01/2021 **Last updated:** 06/08/2026
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/spikevax-epar-all-authorised-presentations_no.pdf) (no) (PDF - 120.41 KB) **First published:** 20/01/2021 **Last updated:** 06/08/2026
+
+Available translations: (24)
 
 ## Product details
 
@@ -736,8 +387,8 @@ Spikevax XFG is indicated for active immunisation to prevent COVID 19 caused by 
     - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
 - **Marketing authorisation holder**
     - Moderna Biotech Spain, S.L. C/ Julián Camarillo nº 31  
-28037 Madrid  
-Spain
+    28037 Madrid  
+    Spain
 - **Opinion adopted**
     - 04/01/2021
 - **Marketing authorisation issued**
@@ -753,605 +404,541 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Spikevax : EPAR - Procedural steps taken and scientific information after authorisation
+##### Spikevax : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (220.8 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/spikevax-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 220.8 KB)
 
 **First published:** 16/04/2025 **Last updated:** 30/10/2026
 
-[View](/en/documents/procedural-steps-after/spikevax-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Spikevax (previously COVID-19 Vaccine Moderna): EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Spikevax (previously COVID-19 Vaccine Moderna): EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (517.36 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/spikevax-previously-covid-19-vaccine-moderna-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 517.36 KB)
 
 **First published:** 23/03/2021 **Last updated:** 05/05/2025
 
-[View](/en/documents/procedural-steps-after/spikevax-previously-covid-19-vaccine-moderna-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### Spikevax-VR-0000335829 : EPAR - Assessment report - Variation
 
-Spikevax-VR-0000335829 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-3009772
+**Reference number:**EMADOC-1700519818-3009772
 
-English (EN) (1.22 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/spikevax-vr-0000335829-epar-assessment-report-variation_en.pdf) (en) (PDF - 1.22 MB)
 
 **First published:** 30/10/2026
 
-[View](/en/documents/variation-report/spikevax-vr-0000335829-epar-assessment-report-variation_en.pdf)
+##### Spikevax-VR-0000264109 : EPAR - Assessment report - Variation
 
-Spikevax-VR-0000264109 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-2079527
+**Reference number:**EMADOC-1700519818-2079527
 
-English (EN) (845.75 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/spikevax-vr-0000264109-epar-assessment-report-variation_en.pdf) (en) (PDF - 845.75 KB)
 
 **First published:** 24/02/2026
 
-[View](/en/documents/variation-report/spikevax-vr-0000264109-epar-assessment-report-variation_en.pdf)
+##### Spikevax-PAM-0000291853 : EPAR - Assessment report
 
-Spikevax-PAM-0000291853 : EPAR - Assessment report
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-2360320
+**Reference number:**EMADOC-1700519818-2360320
 
-English (EN) (1.47 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/spikevax-pam-0000291853-epar-assessment-report_en.pdf) (en) (PDF - 1.47 MB)
 
 **First published:** 19/11/2025
 
-[View](/en/documents/variation-report/spikevax-pam-0000291853-epar-assessment-report_en.pdf)
+##### Spikevax-VR-0000272245 : EPAR - Assessment report - Variation
 
-Spikevax-VR-0000272245 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-2137510
+**Reference number:**EMADOC-1700519818-2137510
 
-English (EN) (532.33 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/spikevax-vr-0000272245-epar-assessment-report-variation_en.pdf) (en) (PDF - 532.33 KB)
 
 **First published:** 14/08/2025
 
-[View](/en/documents/variation-report/spikevax-vr-0000272245-epar-assessment-report-variation_en.pdf)
+##### Spikevax-VR-0000245103 : EPAR - Assessment report - Variation
 
-Spikevax-VR-0000245103 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-1857217
+**Reference number:**EMADOC-1700519818-1857217
 
-English (EN) (1.55 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/spikevax-vr-0000245103-epar-assessment-report-variation_en.pdf) (en) (PDF - 1.55 MB)
 
 **First published:** 16/04/2025
 
-[View](/en/documents/variation-report/spikevax-vr-0000245103-epar-assessment-report-variation_en.pdf)
+##### Spikevax (previously COVID-19 Vaccine Moderna)-H-C-5791-II-0149 : EPAR - Assessment Report - Variation
 
-Spikevax (previously COVID-19 Vaccine Moderna)-H-C-5791-II-0149 : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/87565/2025
+**Reference number:**EMA/87565/2025
 
-English (EN) (2.65 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-5791-ii-0149-epar-assessment-report-variation_en.pdf) (en) (PDF - 2.65 MB)
 
 **First published:** 10/03/2025
 
-[View](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-5791-ii-0149-epar-assessment-report-variation_en.pdf)
+##### Spikevax (previously COVID-19 Vaccine Moderna)-H-C-005791-P46-136 : EPAR - Assessment Report
 
-Spikevax (previously COVID-19 Vaccine Moderna)-H-C-005791-P46-136 : EPAR - Assessment Report
+**Reference number:**EMA/372442/2024
 
-Reference Number: EMA/372442/2024
-
-English (EN) (8.27 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-005791-p46-136-epar-assessment-report_en.pdf) (en) (PDF - 8.27 MB)
 
 **First published:** 14/08/2024
 
-[View](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-005791-p46-136-epar-assessment-report_en.pdf)
+##### Spikevax (previously COVID-19 Vaccine Moderna)-H-C-005791-II-0111-G : EPAR - Assessment report - Variation
 
-Spikevax (previously COVID-19 Vaccine Moderna)-H-C-005791-II-0111-G : EPAR - Assessment report - Variation
+Draft
 
-Draft Reference Number: EMA/429527/2023
+**Reference number:**EMA/429527/2023
 
-English (EN) (2.92 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-005791-ii-0111-g-epar-assessment-report-variation_en.pdf) (en) (PDF - 2.92 MB)
 
 **First published:** 21/11/2023
 
-[View](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-005791-ii-0111-g-epar-assessment-report-variation_en.pdf)
+##### Spikevax (previously COVID-19 Vaccine Moderna)-H/C/PSUSA/00010897/202212: EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Spikevax (previously COVID-19 Vaccine Moderna)-H/C/PSUSA/00010897/202212: EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/371629/2023
 
-Reference Number: EMA/371629/2023
-
-English (EN) (146.95 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/spikevax-previously-covid-19-vaccine-moderna-h-c-psusa-00010897-202212-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 146.95 KB)
 
 **First published:** 07/09/2023
 
-[View](/en/documents/scientific-conclusion/spikevax-previously-covid-19-vaccine-moderna-h-c-psusa-00010897-202212-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Spikevax (previously COVID-19 Vaccine Moderna)-H-C-005791-II-0104-G : EPAR - Assessment Report - Variation
 
-Spikevax (previously COVID-19 Vaccine Moderna)-H-C-005791-II-0104-G : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/384132/2023
+**Reference number:**EMA/384132/2023
 
-English (EN) (2.35 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-005791-ii-0104-g-epar-assessment-report-variation_en.pdf) (en) (PDF - 2.35 MB)
 
 **First published:** 06/09/2023
 
-[View](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-005791-ii-0104-g-epar-assessment-report-variation_en.pdf)
-
-CHMP post-authorisation summary of positive opinion for Spikevax (II-104-G)
+##### CHMP post-authorisation summary of positive opinion for Spikevax (II-104-G)
 
 Adopted
 
-English (EN) (110.22 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-spikevax-ii-104-g_en.pdf) (en) (PDF - 110.22 KB)
 
 **First published:** 21/07/2023
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-spikevax-ii-104-g_en.pdf)
+##### Spikevax (previously COVID-19 Vaccine Moderna)-H-C-005791-II-0097-G : EPAR - Assessment Report - Variation
 
-Spikevax (previously COVID-19 Vaccine Moderna)-H-C-005791-II-0097-G : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/230596/2023
+**Reference number:**EMA/230596/2023
 
-English (EN) (3.58 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-005791-ii-0097-g-epar-assessment-report-variation_en.pdf) (en) (PDF - 3.58 MB)
 
 **First published:** 31/05/2023
 
-[View](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-005791-ii-0097-g-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Spikevax (II-97-G)
 
-CHMP post-authorisation summary of positive opinion for Spikevax (II-97-G)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/181335/2023
+**Reference number:**EMA/CHMP/181335/2023
 
-English (EN) (127.79 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-spikevax-ii-97-g_en.pdf) (en) (PDF - 127.79 KB)
 
 **First published:** 26/04/2023
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-spikevax-ii-97-g_en.pdf)
+##### Spikevax (previously COVID-19 Vaccine Moderna)-H-C-005791-II-0083-G : EPAR - Assessment Report - Variation
 
-Spikevax (previously COVID-19 Vaccine Moderna)-H-C-005791-II-0083-G : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/3578/2023
+**Reference number:**EMA/3578/2023
 
-English (EN) (5.56 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-005791-ii-0083-g-epar-assessment-report-variation_en.pdf) (en) (PDF - 5.56 MB)
 
 **First published:** 09/02/2023
 
-[View](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-005791-ii-0083-g-epar-assessment-report-variation_en.pdf)
+##### Spikevax (previously COVID-19 Vaccine Moderna)-H-C-005791-II-0075-G : EPAR - Assessment Report - Variation
 
-Spikevax (previously COVID-19 Vaccine Moderna)-H-C-005791-II-0075-G : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/896245/2022
+**Reference number:**EMA/896245/2022
 
-English (EN) (9.67 MB - PDF)
-
-**First published:** 16/12/2022
-
-[View](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-005791-ii-0075-g-epar-assessment-report-variation_en.pdf)
-
-CHMP post-authorisation summary of opinion for Spikevax (II-83-G)
-
-Adopted Reference Number: EMA/CHMP/931797/2022
-
-English (EN) (123.33 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-005791-ii-0075-g-epar-assessment-report-variation_en.pdf) (en) (PDF - 9.67 MB)
 
 **First published:** 16/12/2022
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-opinion-spikevax-ii-83-g_en.pdf)
+##### CHMP post-authorisation summary of opinion for Spikevax (II-83-G)
 
-Spikevax (previously COVID-19 Vaccine Moderna)-H-C-005791-II-0057 : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/686295/2022
+**Reference number:**EMA/CHMP/931797/2022
 
-English (EN) (13.68 MB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-opinion-spikevax-ii-83-g_en.pdf) (en) (PDF - 123.33 KB)
+
+**First published:** 16/12/2022
+
+##### Spikevax (previously COVID-19 Vaccine Moderna)-H-C-005791-II-0057 : EPAR - Assessment Report - Variation
+
+Adopted
+
+**Reference number:**EMA/686295/2022
+
+[English Opens in a new window](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-005791-ii-0057-epar-assessment-report-variation_en.pdf) (en) (PDF - 13.68 MB)
 
 **First published:** 13/12/2022
 
-[View](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-005791-ii-0057-epar-assessment-report-variation_en.pdf)
+##### Spikevax (previously COVID-19 Vaccine Moderna)-H-C-005791-II-0067 : EPAR - Assessment Report - Variation
 
-Spikevax (previously COVID-19 Vaccine Moderna)-H-C-005791-II-0067 : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/895850/2022
+**Reference number:**EMA/895850/2022
 
-English (EN) (7.8 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-005791-ii-0067-epar-assessment-report-variation_en.pdf) (en) (PDF - 7.8 MB)
 
 **First published:** 28/11/2022
 
-[View](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-005791-ii-0067-epar-assessment-report-variation_en.pdf)
+##### Spikevax (previously COVID-19 Vaccine Moderna)-H-C-5791-II-84-G : EPAR - Assessment Report - Variation
 
-Spikevax (previously COVID-19 Vaccine Moderna)-H-C-5791-II-84-G : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/884918/2022
+**Reference number:**EMA/884918/2022
 
-English (EN) (1.52 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-5791-ii-84-g-epar-assessment-report-variation_en.pdf) (en) (PDF - 1.52 MB)
 
 **First published:** 23/11/2022
 
-[View](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-5791-ii-84-g-epar-assessment-report-variation_en.pdf)
+##### Spikevax (previously COVID-19 Vaccine Moderna)-H-C-5791-R-0074: EPAR - Assessment report - Renewal
 
-Spikevax (previously COVID-19 Vaccine Moderna)-H-C-5791-R-0074: EPAR - Assessment report - Renewal
+Adopted
 
-Adopted Reference Number: EMA/850007/2022
+**Reference number:**EMA/850007/2022
 
-English (EN) (750.23 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-5791-r-0074-epar-assessment-report-renewal_en.pdf) (en) (PDF - 750.23 KB)
 
 **First published:** 28/10/2022
 
-[View](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-5791-r-0074-epar-assessment-report-renewal_en.pdf)
+##### Spikevax (previously COVID-19 Vaccine Moderna)-H-C-PSUSA-00010897-202112: EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Spikevax (previously COVID-19 Vaccine Moderna)-H-C-PSUSA-00010897-202112: EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/708151/2022
 
-Reference Number: EMA/708151/2022
-
-English (EN) (119.05 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/spikevax-previously-covid-19-vaccine-moderna-h-c-psusa-00010897-202112-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 119.05 KB)
 
 **First published:** 25/08/2022
 
-[View](/en/documents/scientific-conclusion/spikevax-previously-covid-19-vaccine-moderna-h-c-psusa-00010897-202112-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Spikevax (previously COVID-19 Vaccine Moderna)-H-C-5791-II-41 : EPAR - Assessment Report - Variation
 
-Spikevax (previously COVID-19 Vaccine Moderna)-H-C-5791-II-41 : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/137337/2022 - Rev.1
+**Reference number:**EMA/137337/2022 - Rev.1
 
-English (EN) (3.38 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-5791-ii-41-epar-assessment-report-variation_en.pdf) (en) (PDF - 3.38 MB)
 
 **First published:** 19/04/2022
 
-[View](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-5791-ii-41-epar-assessment-report-variation_en.pdf)
+##### Spikevax (previously COVID-19 Vaccine Moderna)-H-C-5791-II-42 : EPAR - Assessment Report - Variation
 
-Spikevax (previously COVID-19 Vaccine Moderna)-H-C-5791-II-42 : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/137482/2022
+**Reference number:**EMA/137482/2022
 
-English (EN) (6.38 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-5791-ii-42-epar-assessment-report-variation_en.pdf) (en) (PDF - 6.38 MB)
 
 **First published:** 25/03/2022
 
-[View](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-5791-ii-42-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of opinion for Spikevax (II-41)
 
-CHMP post-authorisation summary of opinion for Spikevax (II-41)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/70705/2022
+**Reference number:**EMA/CHMP/70705/2022
 
-English (EN) (125.13 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-opinion-spikevax-ii-41_en.pdf) (en) (PDF - 125.13 KB)
 
 **First published:** 24/02/2022
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-opinion-spikevax-ii-41_en.pdf)
+##### Spikevax (previously COVID-19 Vaccine Moderna)-H-C-PSUSA-00010897-202106: EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Spikevax (previously COVID-19 Vaccine Moderna)-H-C-PSUSA-00010897-202106: EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/104540/2022
 
-Reference Number: EMA/104540/2022
-
-English (EN) (120.15 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/spikevax-previously-covid-19-vaccine-moderna-h-c-psusa-00010897-202106-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 120.15 KB)
 
 **First published:** 16/02/2022
 
-[View](/en/documents/scientific-conclusion/spikevax-previously-covid-19-vaccine-moderna-h-c-psusa-00010897-202106-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Spikevax (previously COVID-19 Vaccine Moderna)-H-C-5791-II-34 : EPAR - Assessment Report - Variation
 
-Spikevax (previously COVID-19 Vaccine Moderna)-H-C-5791-II-34 : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/618924/2021
+**Reference number:**EMA/618924/2021
 
-English (EN) (15.87 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-5791-ii-34-epar-assessment-report-variation_en.pdf) (en) (PDF - 15.87 MB)
 
 **First published:** 26/11/2021
 
-[View](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-5791-ii-34-epar-assessment-report-variation_en.pdf)
+##### Spikevax (previously COVID-19 Vaccine Moderna)-H-C-5791-II-31 : EPAR - Assessment Report - Variation
 
-Spikevax (previously COVID-19 Vaccine Moderna)-H-C-5791-II-31 : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/572648/2021
+**Reference number:**EMA/572648/2021
 
-English (EN) (1.1 MB - PDF)
-
-**First published:** 29/10/2021
-
-[View](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-5791-ii-31-epar-assessment-report-variation_en.pdf)
-
-Spikevax (previously COVID-19 Vaccine Moderna)-H-C-5791-R-0025: EPAR - Assessment report - Renewal
-
-Adopted Reference Number: EMA/571969/2021
-
-English (EN) (587.34 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-5791-ii-31-epar-assessment-report-variation_en.pdf) (en) (PDF - 1.1 MB)
 
 **First published:** 29/10/2021
 
-[View](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-5791-r-0025-epar-assessment-report-renewal_en.pdf)
+##### Spikevax (previously COVID-19 Vaccine Moderna)-H-C-5791-R-0025: EPAR - Assessment report - Renewal
 
-Spikevax (previously COVID-19 Vaccine Moderna)-H-C-5791-II-0021 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/439844/2021
+**Reference number:**EMA/571969/2021
 
-English (EN) (2.67 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-5791-r-0025-epar-assessment-report-renewal_en.pdf) (en) (PDF - 587.34 KB)
+
+**First published:** 29/10/2021
+
+##### Spikevax (previously COVID-19 Vaccine Moderna)-H-C-5791-II-0021 : EPAR - Assessment report - Variation
+
+Adopted
+
+**Reference number:**EMA/439844/2021
+
+[English Opens in a new window](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-5791-ii-0021-epar-assessment-report-variation_en.pdf) (en) (PDF - 2.67 MB)
 
 **First published:** 09/08/2021
 
-[View](/en/documents/variation-report/spikevax-previously-covid-19-vaccine-moderna-h-c-5791-ii-0021-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Spikevax (II-21)
 
-CHMP post-authorisation summary of positive opinion for Spikevax (II-21)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/325680/2021
+**Reference number:**EMA/CHMP/325680/2021
 
-English (EN) (125.84 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-spikevax-ii-21_en.pdf) (en) (PDF - 125.84 KB)
 
 **First published:** 23/07/2021
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-spikevax-ii-21_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Spikevax (previously COVID-19 Vaccine Moderna) : EPAR - Public assessment report
+##### Spikevax (previously COVID-19 Vaccine Moderna) : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/15689/2021
+Adopted
 
-English (EN) (3.24 MB - PDF)
+**Reference number:**EMA/15689/2021
+
+[English Opens in a new window](/en/documents/assessment-report/spikevax-previously-covid-19-vaccine-moderna-epar-public-assessment-report_en.pdf) (en) (PDF - 3.24 MB)
 
 **First published:** 20/01/2021
 
-[View](/en/documents/assessment-report/spikevax-previously-covid-19-vaccine-moderna-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for COVID-19 Vaccine Moderna
 
-CHMP summary of positive opinion for COVID-19 Vaccine Moderna
+Adopted
 
-Adopted Reference Number: EMA/704372/2020
+**Reference number:**EMA/704372/2020
 
-English (EN) (133.41 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-covid-19-vaccine-moderna_en.pdf) (en) (PDF - 133.41 KB)
 
 **First published:** 06/01/2021
 
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-covid-19-vaccine-moderna_en.pdf)
-
 ## Safety updates
 
-Spikevax : Periodic safety update report assessment 18 December 2023 - 17 December 2024
+##### Spikevax : Periodic safety update report assessment 18 December 2023 - 17 December 2024
 
 Adopted
 
-English (EN) (68.87 MB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/spikevax-periodic-safety-update-report-assessment-18-december-2023-17-december-2024_en.pdf) (en) (PDF - 68.87 MB)
 
 **First published:** 14/10/2025
 
-[View](/en/documents/covid-19-vaccine-safety-update/spikevax-periodic-safety-update-report-assessment-18-december-2023-17-december-2024_en.pdf)
-
-Spikevax : Periodic safety update report assessment 18 June 2023 to 17 December 2023
+##### Spikevax : Periodic safety update report assessment 18 June 2023 to 17 December 2023
 
 Adopted
 
-English (EN) (31.35 MB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/spikevax-periodic-safety-update-report-assessment-18-june-2023-17-december-2023_en.pdf) (en) (PDF - 31.35 MB)
 
 **First published:** 05/09/2024
 
-[View](/en/documents/covid-19-vaccine-safety-update/spikevax-periodic-safety-update-report-assessment-18-june-2023-17-december-2023_en.pdf)
+##### COVID-19 vaccines - Safety update: 14 July 2022
 
-COVID-19 vaccines - Safety update: 14 July 2022
+Adopted
 
-Adopted Reference Number: Rev. 1
+**Reference number:**Rev. 1
 
-English (EN) (263.34 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-14-july-2022_en.pdf) (en) (PDF - 263.34 KB)
 
 **First published:** 14/07/2022 **Last updated:** 09/08/2024
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-14-july-2022_en.pdf)
-
-COVID-19 vaccines - Safety update: 8 September 2022
+##### COVID-19 vaccines - Safety update: 8 September 2022
 
 Adopted
 
-English (EN) (257.73 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-8-september-2022_en.pdf) (en) (PDF - 257.73 KB)
 
 **First published:** 08/09/2022 **Last updated:** 09/08/2024
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-8-september-2022_en.pdf)
-
-COVID-19 vaccines - Safety update: 17 March 2022
+##### COVID-19 vaccines - Safety update: 17 March 2022
 
 Adopted
 
-English (EN) (237.65 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-17-march-2022_en.pdf) (en) (PDF - 237.65 KB)
 
 **First published:** 17/03/2022 **Last updated:** 09/08/2024
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-17-march-2022_en.pdf)
-
-COVID-19 vaccines - Safety update: 6 October 2022
+##### COVID-19 vaccines - Safety update: 6 October 2022
 
 Adopted
 
-English (EN) (237.46 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-6-october-2022_en.pdf) (en) (PDF - 237.46 KB)
 
 **First published:** 06/10/2022 **Last updated:** 09/08/2024
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-6-october-2022_en.pdf)
-
-COVID-19 vaccines - Safety update: 8 December 2022
+##### COVID-19 vaccines - Safety update: 8 December 2022
 
 Adopted
 
-English (EN) (239.73 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-8-december-2022_en.pdf) (en) (PDF - 239.73 KB)
 
 **First published:** 08/12/2022 **Last updated:** 09/08/2024
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-8-december-2022_en.pdf)
-
-COVID-19 vaccines - Safety update: 10 November 2022
+##### COVID-19 vaccines - Safety update: 10 November 2022
 
 Adopted
 
-English (EN) (254.94 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-10-november-2022_en.pdf) (en) (PDF - 254.94 KB)
 
 **First published:** 10/11/2022 **Last updated:** 09/08/2024
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-10-november-2022_en.pdf)
-
-COVID-19 vaccines - Safety update: 12 May 2022
+##### COVID-19 vaccines - Safety update: 12 May 2022
 
 Adopted
 
-English (EN) (214.22 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-12-may-2022_en.pdf) (en) (PDF - 214.22 KB)
 
 **First published:** 12/05/2022 **Last updated:** 09/08/2024
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-12-may-2022_en.pdf)
-
-COVID-19 vaccines - Safety update: 13 April 2022
+##### COVID-19 vaccines - Safety update: 13 April 2022
 
 Adopted
 
-English (EN) (228.5 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-13-april-2022_en.pdf) (en) (PDF - 228.5 KB)
 
 **First published:** 13/04/2022 **Last updated:** 09/08/2024
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-13-april-2022_en.pdf)
-
-COVID-19 vaccines - Safety update: 17 February 2022
+##### COVID-19 vaccines - Safety update: 17 February 2022
 
 Adopted
 
-English (EN) (226.15 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-17-february-2022_en.pdf) (en) (PDF - 226.15 KB)
 
 **First published:** 17/02/2022 **Last updated:** 09/08/2024
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-17-february-2022_en.pdf)
-
-COVID-19 vaccines - Safety update: 17 June 2022
+##### COVID-19 vaccines - Safety update: 17 June 2022
 
 Adopted
 
-English (EN) (249.16 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-17-june-2022_en.pdf) (en) (PDF - 249.16 KB)
 
 **First published:** 17/06/2022 **Last updated:** 09/08/2024
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-17-june-2022_en.pdf)
-
-COVID-19 vaccines - Safety update: 20 January 2022
+##### COVID-19 vaccines - Safety update: 20 January 2022
 
 Adopted
 
-English (EN) (251.15 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-20-january-2022_en.pdf) (en) (PDF - 251.15 KB)
 
 **First published:** 20/01/2022 **Last updated:** 09/08/2024
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccines-safety-update-20-january-2022_en.pdf)
-
-Spikevax : Periodic safety update report assessment 18 December 2022 to 17 June 2023
+##### Spikevax : Periodic safety update report assessment 18 December 2022 to 17 June 2023
 
 Adopted
 
-English (EN) (53.49 MB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/spikevax-periodic-safety-update-report-assessment-18-december-2022-17-june-2023_en.pdf) (en) (PDF - 53.49 MB)
 
 **First published:** 26/03/2024
 
-[View](/en/documents/covid-19-vaccine-safety-update/spikevax-periodic-safety-update-report-assessment-18-december-2022-17-june-2023_en.pdf)
-
-Spikevax : Periodic safety update report assessment 19 June 2022 to 17 December 2022
+##### Spikevax : Periodic safety update report assessment 19 June 2022 to 17 December 2022
 
 Adopted
 
-English (EN) (19.29 MB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/spikevax-periodic-safety-update-report-assessment-19-june-2022-17-december-2022_en.pdf) (en) (PDF - 19.29 MB)
 
 **First published:** 21/12/2023
 
-[View](/en/documents/covid-19-vaccine-safety-update/spikevax-periodic-safety-update-report-assessment-19-june-2022-17-december-2022_en.pdf)
-
-COVID-19 vaccine safety update for Spikevax (previously COVID-19 Vaccine Moderna): 9 December 2021
+##### COVID-19 vaccine safety update for Spikevax (previously COVID-19 Vaccine Moderna): 9 December 2021
 
 Adopted
 
-English (EN) (193.92 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-spikevax-previously-covid-19-vaccine-moderna-9-december-2021_en.pdf) (en) (PDF - 193.92 KB)
 
 **First published:** 09/12/2021
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-spikevax-previously-covid-19-vaccine-moderna-9-december-2021_en.pdf)
-
-COVID-19 vaccine safety update for Spikevax (previously COVID-19 Vaccine Moderna): 11 November 2021
+##### COVID-19 vaccine safety update for Spikevax (previously COVID-19 Vaccine Moderna): 11 November 2021
 
 Adopted
 
-English (EN) (90.72 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-spikevax-previously-covid-19-vaccine-moderna-11-november-2021_en.pdf) (en) (PDF - 90.72 KB)
 
 **First published:** 11/11/2021
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-spikevax-previously-covid-19-vaccine-moderna-11-november-2021_en.pdf)
-
-COVID-19 vaccine safety update for Spikevax (previously COVID-19 Vaccine Moderna): 6 October 2021
+##### COVID-19 vaccine safety update for Spikevax (previously COVID-19 Vaccine Moderna): 6 October 2021
 
 Adopted
 
-English (EN) (115.36 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-spikevax-previously-covid-19-vaccine-moderna-6-october-2021_en.pdf) (en) (PDF - 115.36 KB)
 
 **First published:** 06/10/2021
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-spikevax-previously-covid-19-vaccine-moderna-6-october-2021_en.pdf)
-
-COVID-19 vaccine safety update for Spikevax (previously COVID-19 Vaccine Moderna): 8 September 2021
+##### COVID-19 vaccine safety update for Spikevax (previously COVID-19 Vaccine Moderna): 8 September 2021
 
 Adopted
 
-English (EN) (111.73 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-spikevax-previously-covid-19-vaccine-moderna-8-september-2021_en.pdf) (en) (PDF - 111.73 KB)
 
 **First published:** 08/09/2021
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-spikevax-previously-covid-19-vaccine-moderna-8-september-2021_en.pdf)
-
-COVID-19 vaccine safety update for Spikevax (previously COVID-19 Vaccine Moderna): 11 August 2021
+##### COVID-19 vaccine safety update for Spikevax (previously COVID-19 Vaccine Moderna): 11 August 2021
 
 Adopted
 
-English (EN) (90.01 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-spikevax-previously-covid-19-vaccine-moderna-11-august-2021_en.pdf) (en) (PDF - 90.01 KB)
 
 **First published:** 11/08/2021
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-spikevax-previously-covid-19-vaccine-moderna-11-august-2021_en.pdf)
-
-COVID-19 vaccine safety update for Spikevax (previously COVID-19 Vaccine Moderna): 14 July 2021
+##### COVID-19 vaccine safety update for Spikevax (previously COVID-19 Vaccine Moderna): 14 July 2021
 
 Adopted
 
-English (EN) (100.36 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-spikevax-previously-covid-19-vaccine-moderna-14-july-2021_en.pdf) (en) (PDF - 100.36 KB)
 
 **First published:** 14/07/2021
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-spikevax-previously-covid-19-vaccine-moderna-14-july-2021_en.pdf)
-
-COVID-19 vaccine safety update for Spikevax (previously COVID-19 Vaccine Moderna): 18 June 2021
+##### COVID-19 vaccine safety update for Spikevax (previously COVID-19 Vaccine Moderna): 18 June 2021
 
 Adopted
 
-English (EN) (171.58 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-spikevax-previously-covid-19-vaccine-moderna-18-june-2021_en.pdf) (en) (PDF - 171.58 KB)
 
 **First published:** 18/06/2021
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-spikevax-previously-covid-19-vaccine-moderna-18-june-2021_en.pdf)
-
-COVID-19 vaccine safety update for Spikevax (previously COVID-19 Vaccine Moderna): 11 May 2021
+##### COVID-19 vaccine safety update for Spikevax (previously COVID-19 Vaccine Moderna): 11 May 2021
 
 Adopted
 
-English (EN) (83.58 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-spikevax-previously-covid-19-vaccine-moderna-11-may-2021_en.pdf) (en) (PDF - 83.58 KB)
 
 **First published:** 12/05/2021
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-spikevax-previously-covid-19-vaccine-moderna-11-may-2021_en.pdf)
-
-COVID-19 vaccine safety update for Spikevax (previously COVID-19 Vaccine Moderna): 29 March 2021
+##### COVID-19 vaccine safety update for Spikevax (previously COVID-19 Vaccine Moderna): 29 March 2021
 
 Adopted
 
-English (EN) (167.03 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-spikevax-previously-covid-19-vaccine-moderna-29-march-2021_en.pdf) (en) (PDF - 167.03 KB)
 
 **First published:** 30/03/2021
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-spikevax-previously-covid-19-vaccine-moderna-29-march-2021_en.pdf)
-
-COVID-19 vaccine safety update for Spikevax (previously COVID-19 Vaccine Moderna): 4 March 2021
+##### COVID-19 vaccine safety update for Spikevax (previously COVID-19 Vaccine Moderna): 4 March 2021
 
 Adopted
 
-English (EN) (84.83 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-spikevax-previously-covid-19-vaccine-moderna-4-march-2021_en.pdf) (en) (PDF - 84.83 KB)
 
 **First published:** 04/03/2021
 
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-spikevax-previously-covid-19-vaccine-moderna-4-march-2021_en.pdf)
-
-COVID-19 vaccine safety update for Spikevax (previously COVID-19 Vaccine Moderna): 5 February 2021
+##### COVID-19 vaccine safety update for Spikevax (previously COVID-19 Vaccine Moderna): 5 February 2021
 
 Adopted
 
-English (EN) (189.9 KB - PDF)
+[English Opens in a new window](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-spikevax-previously-covid-19-vaccine-moderna-5-february-2021_en.pdf) (en) (PDF - 189.9 KB)
 
 **First published:** 05/02/2021
-
-[View](/en/documents/covid-19-vaccine-safety-update/covid-19-vaccine-safety-update-spikevax-previously-covid-19-vaccine-moderna-5-february-2021_en.pdf)
 
 ## News on Spikevax (previously COVID-19 Vaccine Moderna)
 
@@ -1537,35 +1124,35 @@ English (EN) (189.9 KB - PDF)
 
 ## Signal assessment report
 
-Signal assessment report on myocarditis and pericarditis with Spikevax (previously COVID-19 Vaccine Moderna) - COVID-19 mRNA vaccine (nucleosidemodified)
+##### Signal assessment report on myocarditis and pericarditis with Spikevax (previously COVID-19 Vaccine Moderna) - COVID-19 mRNA vaccine (nucleosidemodified)
 
-Adopted Reference Number: EMA/PRAC/759618/2021
+Adopted
 
-English (EN) (1.37 MB - PDF)
+**Reference number:**EMA/PRAC/759618/2021
+
+[English Opens in a new window](/en/documents/prac-recommendation/signal-assessment-report-myocarditis-and-pericarditis-spikevax-previously-covid-19-vaccine-moderna-covid-19-mrna-vaccine-nucleosidemodified_en.pdf) (en) (PDF - 1.37 MB)
 
 **First published:** 19/01/2022
 
-[View](/en/documents/prac-recommendation/signal-assessment-report-myocarditis-and-pericarditis-spikevax-previously-covid-19-vaccine-moderna-covid-19-mrna-vaccine-nucleosidemodified_en.pdf)
+##### Signal assessment report on myocarditis and pericarditis with Spikevax (previously COVID-19 Vaccine Moderna)
 
-Signal assessment report on myocarditis and pericarditis with Spikevax (previously COVID-19 Vaccine Moderna)
+Adopted
 
-Adopted Reference Number: EMA/PRAC/326194/2021
+**Reference number:**EMA/PRAC/326194/2021
 
-English (EN) (2.6 MB - PDF)
+[English Opens in a new window](/en/documents/prac-recommendation/signal-assessment-report-myocarditis-and-pericarditis-spikevax-previously-covid-19-vaccine-moderna_en.pdf) (en) (PDF - 2.6 MB)
 
 **First published:** 17/09/2021
 
-[View](/en/documents/prac-recommendation/signal-assessment-report-myocarditis-and-pericarditis-spikevax-previously-covid-19-vaccine-moderna_en.pdf)
+##### Signal assessment on heavy menstrual bleeding with COVID-19 mRNA vaccine (Spikevax)
 
-Signal assessment on heavy menstrual bleeding with COVID-19 mRNA vaccine (Spikevax)
+Adopted
 
-Adopted Reference Number: EMA/PRAC/897385/2022
+**Reference number:**EMA/PRAC/897385/2022
 
-English (EN) (1.17 MB - PDF)
+[English Opens in a new window](/en/documents/prac-recommendation/signal-assessment-heavy-menstrual-bleeding-covid-19-mrna-vaccine-spikevax_en.pdf) (en) (PDF - 1.17 MB)
 
 **First published:** 03/02/2023
-
-[View](/en/documents/prac-recommendation/signal-assessment-heavy-menstrual-bleeding-covid-19-mrna-vaccine-spikevax_en.pdf)
 
 ## Exceptional transparency measures
 
@@ -1611,161 +1198,125 @@ Documents published within the scope of the exceptional transparency measures th
 
 **Module 2.3 quality overall summary**
 
-Spikevax : Module 2.3.P drug product
+##### Spikevax : Module 2.3.P drug product
 
-English (EN) (1.44 MB - ZIP)
+[English Opens in a new window](/en/documents/other/spikevax-module-23p-drug-product_en.zip) (en) (ZIP - 2.35 MB)
 
-**First published:** 30/10/2026
+**First published:** 30/10/2026 **Last updated:** 18/12/2026
 
-[View](/en/documents/other/spikevax-module-23p-drug-product_en.zip)
+##### Spikevax : Module 2.3.S drug substance
 
-Spikevax : Module 2.3.S drug substance
-
-English (EN) (45.1 MB - ZIP)
+[English Opens in a new window](/en/documents/other/spikevax-module-23-quality-overall-summary_en.zip) (en) (ZIP - 45.1 MB)
 
 **First published:** 30/01/2026 **Last updated:** 30/09/2026
 
-[View](/en/documents/other/spikevax-module-23-quality-overall-summary_en.zip)
+##### Spikevax : Module 2.3.R regional information
 
-Spikevax : Module 2.3.R regional information
-
-English (EN) (691.69 KB - ZIP)
+[English Opens in a new window](/en/documents/other/spikevax-module-23r-regional-information_en.zip) (en) (ZIP - 691.69 KB)
 
 **First published:** 30/10/2026
 
-[View](/en/documents/other/spikevax-module-23r-regional-information_en.zip)
-
 **Module 2.4 non-clinical overview**
 
-Spikevax : Module 2.4 non-clinical overview
+##### Spikevax : Module 2.4 non-clinical overview
 
-English (EN) (8.94 MB - ZIP)
+[English Opens in a new window](/en/documents/other/spikevax-module-24-non-clinical-overview_en.zip) (en) (ZIP - 8.94 MB)
 
 **First published:** 09/10/2025
 
-[View](/en/documents/other/spikevax-module-24-non-clinical-overview_en.zip)
-
 **Module 2.6 non-clinical summary**
 
-Spikevax : Module 2.6 non-clinical summary
+##### Spikevax : Module 2.6 non-clinical summary
 
-English (EN) (29.91 MB - ZIP)
+[English Opens in a new window](/en/documents/other/spikevax-module-26-non-clinical-summary_en.zip) (en) (ZIP - 29.91 MB)
 
 **First published:** 28/11/2025
 
-[View](/en/documents/other/spikevax-module-26-non-clinical-summary_en.zip)
-
 **Module 3.2 Body of quality data**
 
-Spikevax : 3.2.P Drug product
+##### Spikevax : 3.2.P Drug product
 
-English (EN) (70.76 MB - ZIP)
+[English Opens in a new window](/en/documents/other/spikevax-32p-drug-product_en.zip) (en) (ZIP - 70.76 MB)
 
 **First published:** 20/08/2025
-
-[View](/en/documents/other/spikevax-32p-drug-product_en.zip)
 
 **Module 4.2 study reports**
 
 Additional sub-modules to be added in due course
 
-Spikevax : Module 4.2.2.3 distribution
+##### Spikevax : Module 4.2.2.3 distribution
 
-English (EN) (802.84 KB - ZIP)
-
-**First published:** 30/06/2025
-
-[View](/en/documents/other/spikevax-module-4223-distribution_en.zip)
-
-Spikevax : Module 4.2.3.2 repeat-dose toxicity (in order by species, by route, by duration; including supportive toxicokinetics evaluations)
-
-English (EN) (8.29 MB - ZIP)
+[English Opens in a new window](/en/documents/other/spikevax-module-4223-distribution_en.zip) (en) (ZIP - 802.84 KB)
 
 **First published:** 30/06/2025
 
-[View](/en/documents/other/spikevax-module-4232-repeat-dose-toxicity-order-species-route-duration-including-supportive-toxicokinetics-evaluations_en.zip)
+##### Spikevax : Module 4.2.3.2 repeat-dose toxicity (in order by species, by route, by duration; including supportive toxicokinetics evaluations)
 
-Spikevax : Module 4.2.3.3.1 in vitro
-
-English (EN) (1.54 MB - ZIP)
+[English Opens in a new window](/en/documents/other/spikevax-module-4232-repeat-dose-toxicity-order-species-route-duration-including-supportive-toxicokinetics-evaluations_en.zip) (en) (ZIP - 8.29 MB)
 
 **First published:** 30/06/2025
 
-[View](/en/documents/other/spikevax-module-42331-vitro_en.zip)
+##### Spikevax : Module 4.2.3.3.1 in vitro
 
-Spikevax : Module 4.2.3.3.2 in vivo (including supportive toxicokinetics evaluations)
-
-English (EN) (1.92 MB - ZIP)
+[English Opens in a new window](/en/documents/other/spikevax-module-42331-vitro_en.zip) (en) (ZIP - 1.54 MB)
 
 **First published:** 30/06/2025
 
-[View](/en/documents/other/spikevax-module-42332-vivo-including-supportive-toxicokinetics-evaluations_en.zip)
+##### Spikevax : Module 4.2.3.3.2 in vivo (including supportive toxicokinetics evaluations)
 
-Spikevax : Module 4.2.3.7.2 immunotoxicity
-
-English (EN) (870.95 KB - ZIP)
+[English Opens in a new window](/en/documents/other/spikevax-module-42332-vivo-including-supportive-toxicokinetics-evaluations_en.zip) (en) (ZIP - 1.92 MB)
 
 **First published:** 30/06/2025
 
-[View](/en/documents/other/spikevax-module-42372-immunotoxicity_en.zip)
+##### Spikevax : Module 4.2.3.7.2 immunotoxicity
+
+[English Opens in a new window](/en/documents/other/spikevax-module-42372-immunotoxicity_en.zip) (en) (ZIP - 870.95 KB)
+
+**First published:** 30/06/2025
 
 The set of documents published below provides information about how the residual DNA was measured in the final product. These documents relate to the qPCR assay and were provided in procedure EMEA/H/C/005791/SOB-Q-042, 29 October 2021.
 
-Spikevax : m32S25 process validation and/or evaluation
+##### Spikevax : m32S25 process validation and/or evaluation
 
-English (EN) (1.86 MB - PDF)
-
-**First published:** 12/08/2025
-
-[View](/en/documents/other/spikevax-m32s25-process-validation-or-evaluation_en.pdf)
-
-Spikevax : m32S42 analytical procedures
-
-English (EN) (2.78 MB - PDF)
+[English Opens in a new window](/en/documents/other/spikevax-m32s25-process-validation-or-evaluation_en.pdf) (en) (PDF - 1.86 MB)
 
 **First published:** 12/08/2025
 
-[View](/en/documents/other/spikevax-m32s42-analytical-procedures_en.pdf)
+##### Spikevax : m32S42 analytical procedures
 
-Spikevax : m32S42 analytical procedures lonza visp
-
-English (EN) (2.73 MB - PDF)
+[English Opens in a new window](/en/documents/other/spikevax-m32s42-analytical-procedures_en.pdf) (en) (PDF - 2.78 MB)
 
 **First published:** 12/08/2025
 
-[View](/en/documents/other/spikevax-m32s42-analytical-procedures-lonza-visp_en.pdf)
+##### Spikevax : m32S42 analytical procedures lonza visp
 
-Spikevax : m32S42 analytical procedures sop 1020
-
-English (EN) (2.97 MB - PDF)
+[English Opens in a new window](/en/documents/other/spikevax-m32s42-analytical-procedures-lonza-visp_en.pdf) (en) (PDF - 2.73 MB)
 
 **First published:** 12/08/2025
 
-[View](/en/documents/other/spikevax-m32s42-analytical-procedures-sop-1020_en.pdf)
+##### Spikevax : m32S42 analytical procedures sop 1020
 
-Spikevax : m32S43 validation of analytical procedures lonza\\_visp
-
-English (EN) (1.58 MB - PDF)
+[English Opens in a new window](/en/documents/other/spikevax-m32s42-analytical-procedures-sop-1020_en.pdf) (en) (PDF - 2.97 MB)
 
 **First published:** 12/08/2025
 
-[View](/en/documents/other/spikevax-m32s43-validation-analytical-procedures-lonza_visp_en.pdf)
+##### Spikevax : m32S43 validation of analytical procedures lonza\\_visp
 
-Spikevax : m32S44 batch analyses
-
-English (EN) (1.62 MB - PDF)
+[English Opens in a new window](/en/documents/other/spikevax-m32s43-validation-analytical-procedures-lonza_visp_en.pdf) (en) (PDF - 1.58 MB)
 
 **First published:** 12/08/2025
 
-[View](/en/documents/other/spikevax-m32s44-batch-analyses_en.pdf)
+##### Spikevax : m32S44 batch analyses
 
-Spikevax : m32S44 batch analyses CX-024414
-
-English (EN) (1.53 MB - PDF)
+[English Opens in a new window](/en/documents/other/spikevax-m32s44-batch-analyses_en.pdf) (en) (PDF - 1.62 MB)
 
 **First published:** 12/08/2025
 
-[View](/en/documents/other/spikevax-m32s44-batch-analyses-cx-024414_en.pdf)
+##### Spikevax : m32S44 batch analyses CX-024414
+
+[English Opens in a new window](/en/documents/other/spikevax-m32s44-batch-analyses-cx-024414_en.pdf) (en) (PDF - 1.53 MB)
+
+**First published:** 12/08/2025
 
 ## External links
 
@@ -1775,13 +1326,11 @@ English (EN) (1.53 MB - PDF)
 
 The approved product information for this medicine is available below showing the changes since the previous procedure affecting the product information. The same document without tracked changes is above under 'Product information'.
 
-Spikevax : EPAR - Product information - tracked changes
+##### Spikevax : EPAR - Product information - tracked changes
 
-English (EN) (2.01 MB - DOCX)
+[English Opens in a new window](/en/documents/product-information-tracked-changes/spikevax-epar-product-information-tracked-changes_en.docx) (en) (DOCX - 2.01 MB)
 
 **First published:** 25/07/2025
-
-[View](/en/documents/product-information-tracked-changes/spikevax-epar-product-information-tracked-changes_en.docx)
 
 ## More information on Spikevax (previously COVID-19 Vaccine Moderna)
 
@@ -1806,6 +1355,6 @@ English (EN) (2.01 MB - DOCX)
 
 **This page was last updated on**
 
-30/10/2026
+18/12/2026
 
 ## Share this page

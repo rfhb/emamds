@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-12-07 11:03:10
+document_datetime: 2026-12-18 11:22:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/comirnaty.html
 document_name: comirnaty.html
 version: success
-processing_time: 0.2943685
-conversion_datetime: 2026-12-07 23:51:22.770959
+processing_time: 0.3472778
+conversion_datetime: 2026-12-23 10:19:25.659057
 docling_version:
-  docling-serve: 1.41.0
-  docling-jobkit: 3.10.0
-  docling: 2.156.0
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
   docling-core: 2.110.0
-  docling-ibm-models: 4.0.5
-  docling-parse: 7.28.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Comirnaty
 
@@ -305,7 +305,7 @@ icon globe
 <!-- image -->
 
 This medicine's product information is available in all **official EU languages**.  
-Select 'available languages' to access the language you need.
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -1300,9 +1300,9 @@ Documents published within the scope of the exceptional transparency measures th
 
 ##### Comirnaty : 2.3.P drug product
 
-[English Opens in a new window](/en/documents/other/comirnaty-23p-drug-product_en.zip) (en) (ZIP - 3.83 MB)
+[English Opens in a new window](/en/documents/other/comirnaty-23p-drug-product_en.zip) (en) (ZIP - 6.85 MB)
 
-**First published:** 25/07/2025 **Last updated:** 24/07/2026
+**First published:** 25/07/2025 **Last updated:** 18/12/2026
 
 ##### Comirnaty : 2.3.S drug substance
 
@@ -1400,6 +1400,7 @@ The set of documents published below provides information about how the residual
 
 - [EMA/PE/0000221583 - paediatric investigation plan](/en/medicines/human/paediatric-investigation-plans/ema-pe-0000221583)
 - [Comirnaty / Spikevax (previously COVID-19 Vaccine Moderna) - direct healthcare professional communication (DHPC)](/en/medicines/dhpc/comirnaty-spikevax-previously-covid-19-vaccine-moderna)
+- [Effectiveness of Pfizer-BioNTech COVID-19 mRNA vaccine against severe illness in the elderly in Finland (RWE\\_COVID19\\_2023) - post-authorisation study](https://catalogues.ema.europa.eu/study/1000000376)
 - [Human genetics of myocarditis: overall, after mRNA COVID-19 vaccination, and after SARS-CoV-2 infection - post-authorisation study](https://catalogues.ema.europa.eu/study/1000000728)
 - [TARGET-EU: Effectiveness of BNT162b2 mRNA COVID-19 vaccine in healthy individuals or with stable pre-existing medical conditions against SARS-CoV-2 infection - post-authorisation study](https://catalogues.ema.europa.eu/study/1000000995)
 - [Real-World Effectiveness of COVID-19 Vaccines in the Netherlands: Causal Inference From A Retrospective Cohort Study Using the Target Trial Emulation framework Within the PharmLines Initiative - post-authorisation study](https://catalogues.ema.europa.eu/study/1000000785)
@@ -1416,7 +1417,6 @@ The set of documents published below provides information about how the residual
 - [Post-Authorisation Safety Study of Comirnaty Original/Omicron BA.1 and Comirnaty Original/Omicron BA.4-5 in Europe - post-authorisation study](https://catalogues.ema.europa.eu/study/199012)
 - [Post-Authorisation Safety Study of Comirnaty Original/Omicron BA.1 and Comirnaty Original/Omicron BA.4-5 in Europe - post-authorisation study](https://catalogues.ema.europa.eu/study/199012)
 - [Evaluation of adverse event clusters following immunization with mRNA COVID-19 vaccines: a real-world analysis using EudraVigilance data - post-authorisation study](https://catalogues.ema.europa.eu/study/48901)
-- [Effectiveness of Pfizer-BioNTech COVID-19 mRNA vaccine against severe illness in the elderly in Finland (RWE\\_COVID19\\_2023) - post-authorisation study](https://catalogues.ema.europa.eu/study/1000000376)
 - [Vaccine Effectiveness, Burden and Impact Studies (VEBIS) - Healthcare worker cohort - post-authorisation study](https://catalogues.ema.europa.eu/study/1000000094)
 - [Vaccine Effectiveness, Burden and Impact Studies (VEBIS), Vaccine effectiveness against COVID-19 and seasonal influenza among patients presenting to primary care physicians in EU/EEA - post-authorisation study](https://catalogues.ema.europa.eu/study/1000000095)
 - [Vaccine Effectiveness, Burden and Impact Studies (VEBIS) - Vaccine effectiveness and the impact of COVID-19 vaccines through routinely collected exposure and outcome data using health registries - post-authorisation study](https://catalogues.ema.europa.eu/study/1000000101)
@@ -1429,6 +1429,6 @@ The set of documents published below provides information about how the residual
 
 **This page was last updated on**
 
-25/11/2026
+18/12/2026
 
 ## Share this page

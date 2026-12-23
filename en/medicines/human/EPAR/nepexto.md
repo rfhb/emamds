@@ -1,11 +1,11 @@
 ---
-document_datetime: 2026-12-15 14:30:00
+document_datetime: 2026-12-18 13:10:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/nepexto.html
 document_name: nepexto.html
 version: success
-processing_time: 0.1477234
-conversion_datetime: 2026-12-17 09:15:50.506691
+processing_time: 0.1608208
+conversion_datetime: 2026-12-23 10:25:06.78495
 docling_version:
   docling-serve: 1.43.0
   docling-jobkit: 3.11.0
@@ -145,11 +145,11 @@ Available translations: (22)
 
 Available translations: (22)
 
-##### Nepexto : EPAR - Risk-management-plan summary
+##### Nepexto : EPAR - Risk management plan
 
-[English Opens in a new window](/en/documents/rmp-summary/nepexto-epar-risk-management-plan-summary_en.pdf) (en) (PDF - 199.06 KB)
+[English Opens in a new window](/en/documents/rmp/nepexto-epar-risk-management-plan_en.pdf) (en) (PDF - 2.9 MB)
 
-**First published:** 04/06/2020 **Last updated:** 22/02/2021
+**First published:** 04/06/2020 **Last updated:** 18/12/2026
 
 ## Product information
 
@@ -324,7 +324,7 @@ Treatment of chronic severe plaque psoriasis in children and adolescents from th
 - **Marketing authorisation issued**
     - 20/05/2020
 - **Revision**
-    - 16
+    - 17
 
 ## Assessment history
 
@@ -336,9 +336,9 @@ Collapse section
 
 ##### Nepexto : EPAR - Procedural steps taken and scientific information after authorisation
 
-[English Opens in a new window](/en/documents/procedural-steps-after/nepexto-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf-0) (en) (PDF - 158.47 KB)
+[English Opens in a new window](/en/documents/procedural-steps-after/nepexto-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 167.72 KB)
 
-**First published:** 15/12/2026
+**First published:** 15/12/2026 **Last updated:** 18/12/2026
 
 ##### Nepexto : EPAR - Procedural steps taken and scientific information after authorisation (archived)
 
@@ -380,6 +380,6 @@ Adopted
 
 **This page was last updated on**
 
-15/12/2026
+18/12/2026
 
 ## Share this page

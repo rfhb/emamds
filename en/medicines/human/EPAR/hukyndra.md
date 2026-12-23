@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-07-17 15:40:00
+document_datetime: 2026-12-18 08:50:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/hukyndra.html
 document_name: hukyndra.html
 version: success
-processing_time: 0.154325
-conversion_datetime: 2026-07-19 12:03:46.24104
+processing_time: 0.1721211
+conversion_datetime: 2026-12-23 10:21:19.274513
 docling_version:
-  docling-serve: 1.26.0
-  docling-jobkit: 2.1.0
-  docling: 2.113.0
-  docling-core: 2.87.1
-  docling-ibm-models: 3.13.3
-  docling-parse: 7.8.0
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.5.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Hukyndra
 
 [RSS](/en/individual-human-medicine.xml/67482)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 adalimumab
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -117,315 +117,85 @@ As for all medicines, data on the use of Hukyndra are continuously monitored. Su
 
 Hukyndra received a marketing authorisation valid throughout the EU on 15 November 2021.
 
-Hukyndra : EPAR - Medicine overview
+##### Hukyndra : EPAR - Medicine overview
 
-Reference Number: EMA/544649/2021
+**Reference number:**EMA/544649/2021
 
-English (EN) (137.42 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 25/01/2022
-
-[View](/en/documents/overview/hukyndra-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-242)
-
-български (BG) (171.1 KB - PDF)
+[English Opens in a new window](/en/documents/overview/hukyndra-epar-medicine-overview_en.pdf) (en) (PDF - 137.42 KB)
 
 **First published:** 18/01/2022 **Last updated:** 25/01/2022
 
-[View](/bg/documents/overview/hukyndra-epar-medicine-overview_bg.pdf)
-
-español (ES) (146.3 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 25/01/2022
-
-[View](/es/documents/overview/hukyndra-epar-medicine-overview_es.pdf)
-
-čeština (CS) (167.79 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 25/01/2022
-
-[View](/cs/documents/overview/hukyndra-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (144.63 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 25/01/2022
-
-[View](/da/documents/overview/hukyndra-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (150.17 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 25/01/2022
-
-[View](/de/documents/overview/hukyndra-epar-medicine-overview_de.pdf)
-
-eesti (ET) (143.92 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 25/01/2022
-
-[View](/et/documents/overview/hukyndra-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (171.55 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 25/01/2022
-
-[View](/el/documents/overview/hukyndra-epar-medicine-overview_el.pdf)
-
-français (FR) (148.05 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 25/01/2022
-
-[View](/fr/documents/overview/hukyndra-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (166.77 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 25/01/2022
-
-[View](/hr/documents/overview/hukyndra-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (144.35 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 25/01/2022
-
-[View](/it/documents/overview/hukyndra-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (176.49 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 25/01/2022
-
-[View](/lv/documents/overview/hukyndra-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (169.23 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 25/01/2022
-
-[View](/lt/documents/overview/hukyndra-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (168.59 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 25/01/2022
-
-[View](/hu/documents/overview/hukyndra-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (171.42 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 25/01/2022
-
-[View](/mt/documents/overview/hukyndra-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (145.95 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 25/01/2022
-
-[View](/nl/documents/overview/hukyndra-epar-medicine-overview_nl.pdf)
-
-polski (PL) (170.07 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 25/01/2022
-
-[View](/pl/documents/overview/hukyndra-epar-medicine-overview_pl.pdf)
-
-português (PT) (146.25 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 25/01/2022
-
-[View](/pt/documents/overview/hukyndra-epar-medicine-overview_pt.pdf)
-
-română (RO) (167.41 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 25/01/2022
-
-[View](/ro/documents/overview/hukyndra-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (168.34 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 25/01/2022
-
-[View](/sk/documents/overview/hukyndra-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (196.62 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 25/01/2022
-
-[View](/sl/documents/overview/hukyndra-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (142.86 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 25/01/2022
-
-[View](/fi/documents/overview/hukyndra-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (143.63 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 25/01/2022
-
-[View](/sv/documents/overview/hukyndra-epar-medicine-overview_sv.pdf)
-
-Hukyndra : EPAR - Risk management plan
-
-English (EN) (699.45 KB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/hukyndra-epar-medicine-overview_bg.pdf) (bg) (PDF - 171.1 KB) **First published:** 18/01/2022 **Last updated:** 25/01/2022
+- [español Opens in a new window](/es/documents/overview/hukyndra-epar-medicine-overview_es.pdf) (es) (PDF - 146.3 KB) **First published:** 18/01/2022 **Last updated:** 25/01/2022
+- [čeština Opens in a new window](/cs/documents/overview/hukyndra-epar-medicine-overview_cs.pdf) (cs) (PDF - 167.79 KB) **First published:** 18/01/2022 **Last updated:** 25/01/2022
+- [dansk Opens in a new window](/da/documents/overview/hukyndra-epar-medicine-overview_da.pdf) (da) (PDF - 144.63 KB) **First published:** 18/01/2022 **Last updated:** 25/01/2022
+- [Deutsch Opens in a new window](/de/documents/overview/hukyndra-epar-medicine-overview_de.pdf) (de) (PDF - 150.17 KB) **First published:** 18/01/2022 **Last updated:** 25/01/2022
+- [eesti Opens in a new window](/et/documents/overview/hukyndra-epar-medicine-overview_et.pdf) (et) (PDF - 143.92 KB) **First published:** 18/01/2022 **Last updated:** 25/01/2022
+- [ελληνικά Opens in a new window](/el/documents/overview/hukyndra-epar-medicine-overview_el.pdf) (el) (PDF - 171.55 KB) **First published:** 18/01/2022 **Last updated:** 25/01/2022
+- [français Opens in a new window](/fr/documents/overview/hukyndra-epar-medicine-overview_fr.pdf) (fr) (PDF - 148.05 KB) **First published:** 18/01/2022 **Last updated:** 25/01/2022
+- [hrvatski Opens in a new window](/hr/documents/overview/hukyndra-epar-medicine-overview_hr.pdf) (hr) (PDF - 166.77 KB) **First published:** 18/01/2022 **Last updated:** 25/01/2022
+- [italiano Opens in a new window](/it/documents/overview/hukyndra-epar-medicine-overview_it.pdf) (it) (PDF - 144.35 KB) **First published:** 18/01/2022 **Last updated:** 25/01/2022
+- [latviešu Opens in a new window](/lv/documents/overview/hukyndra-epar-medicine-overview_lv.pdf) (lv) (PDF - 176.49 KB) **First published:** 18/01/2022 **Last updated:** 25/01/2022
+- [lietuvių Opens in a new window](/lt/documents/overview/hukyndra-epar-medicine-overview_lt.pdf) (lt) (PDF - 169.23 KB) **First published:** 18/01/2022 **Last updated:** 25/01/2022
+- [magyar Opens in a new window](/hu/documents/overview/hukyndra-epar-medicine-overview_hu.pdf) (hu) (PDF - 168.59 KB) **First published:** 18/01/2022 **Last updated:** 25/01/2022
+- [Malti Opens in a new window](/mt/documents/overview/hukyndra-epar-medicine-overview_mt.pdf) (mt) (PDF - 171.42 KB) **First published:** 18/01/2022 **Last updated:** 25/01/2022
+- [Nederlands Opens in a new window](/nl/documents/overview/hukyndra-epar-medicine-overview_nl.pdf) (nl) (PDF - 145.95 KB) **First published:** 18/01/2022 **Last updated:** 25/01/2022
+- [polski Opens in a new window](/pl/documents/overview/hukyndra-epar-medicine-overview_pl.pdf) (pl) (PDF - 170.07 KB) **First published:** 18/01/2022 **Last updated:** 25/01/2022
+- [português Opens in a new window](/pt/documents/overview/hukyndra-epar-medicine-overview_pt.pdf) (pt) (PDF - 146.25 KB) **First published:** 18/01/2022 **Last updated:** 25/01/2022
+- [română Opens in a new window](/ro/documents/overview/hukyndra-epar-medicine-overview_ro.pdf) (ro) (PDF - 167.41 KB) **First published:** 18/01/2022 **Last updated:** 25/01/2022
+- [slovenčina Opens in a new window](/sk/documents/overview/hukyndra-epar-medicine-overview_sk.pdf) (sk) (PDF - 168.34 KB) **First published:** 18/01/2022 **Last updated:** 25/01/2022
+- [slovenščina Opens in a new window](/sl/documents/overview/hukyndra-epar-medicine-overview_sl.pdf) (sl) (PDF - 196.62 KB) **First published:** 18/01/2022 **Last updated:** 25/01/2022
+- [suomi Opens in a new window](/fi/documents/overview/hukyndra-epar-medicine-overview_fi.pdf) (fi) (PDF - 142.86 KB) **First published:** 18/01/2022 **Last updated:** 25/01/2022
+- [svenska Opens in a new window](/sv/documents/overview/hukyndra-epar-medicine-overview_sv.pdf) (sv) (PDF - 143.63 KB) **First published:** 18/01/2022 **Last updated:** 25/01/2022
+
+Available translations: (22)
+
+##### Hukyndra : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/hukyndra-epar-risk-management-plan_en.pdf) (en) (PDF - 699.45 KB)
 
 **First published:** 21/01/2025 **Last updated:** 17/07/2026
 
-[View](/en/documents/rmp/hukyndra-epar-risk-management-plan_en.pdf)
-
 ## Product information
 
-Hukyndra : EPAR - Product information
+##### Hukyndra : EPAR - Product information
 
-English (EN) (4.51 MB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 17/07/2026
-
-[View](/en/documents/product-information/hukyndra-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-230)
-
-български (BG) (5.53 MB - PDF)
+[English Opens in a new window](/en/documents/product-information/hukyndra-epar-product-information_en.pdf) (en) (PDF - 4.51 MB)
 
 **First published:** 18/01/2022 **Last updated:** 17/07/2026
 
-[View](/bg/documents/product-information/hukyndra-epar-product-information_bg.pdf)
-
-español (ES) (4.75 MB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 17/07/2026
-
-[View](/es/documents/product-information/hukyndra-epar-product-information_es.pdf)
-
-čeština (CS) (4.76 MB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 17/07/2026
-
-[View](/cs/documents/product-information/hukyndra-epar-product-information_cs.pdf)
-
-dansk (DA) (4.48 MB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 17/07/2026
-
-[View](/da/documents/product-information/hukyndra-epar-product-information_da.pdf)
-
-Deutsch (DE) (4.44 MB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 17/07/2026
-
-[View](/de/documents/product-information/hukyndra-epar-product-information_de.pdf)
-
-eesti (ET) (4.45 MB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 17/07/2026
-
-[View](/et/documents/product-information/hukyndra-epar-product-information_et.pdf)
-
-ελληνικά (EL) (6.67 MB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 17/07/2026
-
-[View](/el/documents/product-information/hukyndra-epar-product-information_el.pdf)
-
-français (FR) (4.64 MB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 17/07/2026
-
-[View](/fr/documents/product-information/hukyndra-epar-product-information_fr.pdf)
-
-hrvatski (HR) (4.78 MB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 17/07/2026
-
-[View](/hr/documents/product-information/hukyndra-epar-product-information_hr.pdf)
-
-italiano (IT) (4.58 MB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 17/07/2026
-
-[View](/it/documents/product-information/hukyndra-epar-product-information_it.pdf)
-
-latviešu (LV) (4.33 MB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 17/07/2026
-
-[View](/lv/documents/product-information/hukyndra-epar-product-information_lv.pdf)
-
-lietuvių (LT) (4.63 MB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 17/07/2026
-
-[View](/lt/documents/product-information/hukyndra-epar-product-information_lt.pdf)
-
-magyar (HU) (4.58 MB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 17/07/2026
-
-[View](/hu/documents/product-information/hukyndra-epar-product-information_hu.pdf)
-
-Malti (MT) (4.9 MB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 17/07/2026
-
-[View](/mt/documents/product-information/hukyndra-epar-product-information_mt.pdf)
-
-Nederlands (NL) (4.17 MB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 17/07/2026
-
-[View](/nl/documents/product-information/hukyndra-epar-product-information_nl.pdf)
-
-polski (PL) (4.68 MB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 17/07/2026
-
-[View](/pl/documents/product-information/hukyndra-epar-product-information_pl.pdf)
-
-português (PT) (4.5 MB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 17/07/2026
-
-[View](/pt/documents/product-information/hukyndra-epar-product-information_pt.pdf)
-
-română (RO) (4.66 MB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 17/07/2026
-
-[View](/ro/documents/product-information/hukyndra-epar-product-information_ro.pdf)
-
-slovenčina (SK) (4.72 MB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 17/07/2026
-
-[View](/sk/documents/product-information/hukyndra-epar-product-information_sk.pdf)
-
-slovenščina (SL) (4.49 MB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 17/07/2026
-
-[View](/sl/documents/product-information/hukyndra-epar-product-information_sl.pdf)
-
-suomi (FI) (4.48 MB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 17/07/2026
-
-[View](/fi/documents/product-information/hukyndra-epar-product-information_fi.pdf)
-
-svenska (SV) (4.23 MB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 17/07/2026
-
-[View](/sv/documents/product-information/hukyndra-epar-product-information_sv.pdf)
-
-Íslenska (IS) (4.32 MB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 17/07/2026
-
-[View](/is/documents/product-information/hukyndra-epar-product-information_is.pdf)
-
-norsk (NO) (4.42 MB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 17/07/2026
-
-[View](/no/documents/product-information/hukyndra-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** R/0000326487
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/hukyndra-epar-product-information_bg.pdf) (bg) (PDF - 5.53 MB) **First published:** 18/01/2022 **Last updated:** 17/07/2026
+- [español Opens in a new window](/es/documents/product-information/hukyndra-epar-product-information_es.pdf) (es) (PDF - 4.75 MB) **First published:** 18/01/2022 **Last updated:** 17/07/2026
+- [čeština Opens in a new window](/cs/documents/product-information/hukyndra-epar-product-information_cs.pdf) (cs) (PDF - 4.76 MB) **First published:** 18/01/2022 **Last updated:** 17/07/2026
+- [dansk Opens in a new window](/da/documents/product-information/hukyndra-epar-product-information_da.pdf) (da) (PDF - 4.48 MB) **First published:** 18/01/2022 **Last updated:** 17/07/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/hukyndra-epar-product-information_de.pdf) (de) (PDF - 4.44 MB) **First published:** 18/01/2022 **Last updated:** 17/07/2026
+- [eesti Opens in a new window](/et/documents/product-information/hukyndra-epar-product-information_et.pdf) (et) (PDF - 4.45 MB) **First published:** 18/01/2022 **Last updated:** 17/07/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/hukyndra-epar-product-information_el.pdf) (el) (PDF - 6.67 MB) **First published:** 18/01/2022 **Last updated:** 17/07/2026
+- [français Opens in a new window](/fr/documents/product-information/hukyndra-epar-product-information_fr.pdf) (fr) (PDF - 2.74 MB) **First published:** 18/01/2022 **Last updated:** 18/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/hukyndra-epar-product-information_hr.pdf) (hr) (PDF - 4.78 MB) **First published:** 18/01/2022 **Last updated:** 17/07/2026
+- [italiano Opens in a new window](/it/documents/product-information/hukyndra-epar-product-information_it.pdf) (it) (PDF - 4.58 MB) **First published:** 18/01/2022 **Last updated:** 17/07/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/hukyndra-epar-product-information_lv.pdf) (lv) (PDF - 4.33 MB) **First published:** 18/01/2022 **Last updated:** 17/07/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/hukyndra-epar-product-information_lt.pdf) (lt) (PDF - 4.63 MB) **First published:** 18/01/2022 **Last updated:** 17/07/2026
+- [magyar Opens in a new window](/hu/documents/product-information/hukyndra-epar-product-information_hu.pdf) (hu) (PDF - 4.58 MB) **First published:** 18/01/2022 **Last updated:** 17/07/2026
+- [Malti Opens in a new window](/mt/documents/product-information/hukyndra-epar-product-information_mt.pdf) (mt) (PDF - 4.9 MB) **First published:** 18/01/2022 **Last updated:** 17/07/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/hukyndra-epar-product-information_nl.pdf) (nl) (PDF - 4.17 MB) **First published:** 18/01/2022 **Last updated:** 17/07/2026
+- [polski Opens in a new window](/pl/documents/product-information/hukyndra-epar-product-information_pl.pdf) (pl) (PDF - 4.68 MB) **First published:** 18/01/2022 **Last updated:** 17/07/2026
+- [português Opens in a new window](/pt/documents/product-information/hukyndra-epar-product-information_pt.pdf) (pt) (PDF - 4.5 MB) **First published:** 18/01/2022 **Last updated:** 17/07/2026
+- [română Opens in a new window](/ro/documents/product-information/hukyndra-epar-product-information_ro.pdf) (ro) (PDF - 4.66 MB) **First published:** 18/01/2022 **Last updated:** 17/07/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/hukyndra-epar-product-information_sk.pdf) (sk) (PDF - 4.72 MB) **First published:** 18/01/2022 **Last updated:** 17/07/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/hukyndra-epar-product-information_sl.pdf) (sl) (PDF - 4.49 MB) **First published:** 18/01/2022 **Last updated:** 17/07/2026
+- [suomi Opens in a new window](/fi/documents/product-information/hukyndra-epar-product-information_fi.pdf) (fi) (PDF - 4.48 MB) **First published:** 18/01/2022 **Last updated:** 17/07/2026
+- [svenska Opens in a new window](/sv/documents/product-information/hukyndra-epar-product-information_sv.pdf) (sv) (PDF - 4.23 MB) **First published:** 18/01/2022 **Last updated:** 17/07/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/hukyndra-epar-product-information_is.pdf) (is) (PDF - 4.32 MB) **First published:** 18/01/2022 **Last updated:** 17/07/2026
+- [norsk Opens in a new window](/no/documents/product-information/hukyndra-epar-product-information_no.pdf) (no) (PDF - 4.42 MB) **First published:** 18/01/2022 **Last updated:** 17/07/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**R/0000326487
 
 15/07/2026
 
@@ -433,8 +203,8 @@ icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .
-Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -444,159 +214,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Hukyndra : EPAR - All authorised presentations
+##### Hukyndra : EPAR - All authorised presentations
 
-English (EN) (73.47 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 21/01/2025
-
-[View](/en/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-563)
-
-български (BG) (88.72 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_en.pdf) (en) (PDF - 73.47 KB)
 
 **First published:** 18/01/2022 **Last updated:** 21/01/2025
 
-[View](/bg/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (57.93 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 21/01/2025
-
-[View](/es/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (75.57 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 21/01/2025
-
-[View](/cs/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (73.48 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 21/01/2025
-
-[View](/da/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (73.27 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 21/01/2025
-
-[View](/de/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (70.01 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 21/01/2025
-
-[View](/et/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (82.43 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 21/01/2025
-
-[View](/el/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (73.35 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 21/01/2025
-
-[View](/fr/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (72.81 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 21/01/2025
-
-[View](/hr/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (68.56 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 21/01/2025
-
-[View](/it/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (74.47 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 21/01/2025
-
-[View](/lv/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (74.1 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 21/01/2025
-
-[View](/lt/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (74.39 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 21/01/2025
-
-[View](/hu/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (76.35 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 21/01/2025
-
-[View](/mt/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (68 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 21/01/2025
-
-[View](/nl/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (75.23 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 21/01/2025
-
-[View](/pl/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (71.25 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 21/01/2025
-
-[View](/pt/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (73.68 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 21/01/2025
-
-[View](/ro/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (75.77 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 21/01/2025
-
-[View](/sk/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (71.73 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 21/01/2025
-
-[View](/sl/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (68.01 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 21/01/2025
-
-[View](/fi/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (71.05 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 21/01/2025
-
-[View](/sv/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (71.19 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 21/01/2025
-
-[View](/is/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (72.32 KB - PDF)
-
-**First published:** 18/01/2022 **Last updated:** 21/01/2025
-
-[View](/no/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 88.72 KB) **First published:** 18/01/2022 **Last updated:** 21/01/2025
+- [español Opens in a new window](/es/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_es.pdf) (es) (PDF - 57.93 KB) **First published:** 18/01/2022 **Last updated:** 21/01/2025
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 75.57 KB) **First published:** 18/01/2022 **Last updated:** 21/01/2025
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_da.pdf) (da) (PDF - 73.48 KB) **First published:** 18/01/2022 **Last updated:** 21/01/2025
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_de.pdf) (de) (PDF - 73.27 KB) **First published:** 18/01/2022 **Last updated:** 21/01/2025
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_et.pdf) (et) (PDF - 70.01 KB) **First published:** 18/01/2022 **Last updated:** 21/01/2025
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_el.pdf) (el) (PDF - 82.43 KB) **First published:** 18/01/2022 **Last updated:** 21/01/2025
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 73.35 KB) **First published:** 18/01/2022 **Last updated:** 21/01/2025
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 72.81 KB) **First published:** 18/01/2022 **Last updated:** 21/01/2025
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_it.pdf) (it) (PDF - 68.56 KB) **First published:** 18/01/2022 **Last updated:** 21/01/2025
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 74.47 KB) **First published:** 18/01/2022 **Last updated:** 21/01/2025
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 74.1 KB) **First published:** 18/01/2022 **Last updated:** 21/01/2025
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 74.39 KB) **First published:** 18/01/2022 **Last updated:** 21/01/2025
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 76.35 KB) **First published:** 18/01/2022 **Last updated:** 21/01/2025
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 68 KB) **First published:** 18/01/2022 **Last updated:** 21/01/2025
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 75.23 KB) **First published:** 18/01/2022 **Last updated:** 21/01/2025
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 71.25 KB) **First published:** 18/01/2022 **Last updated:** 21/01/2025
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 73.68 KB) **First published:** 18/01/2022 **Last updated:** 21/01/2025
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 75.77 KB) **First published:** 18/01/2022 **Last updated:** 21/01/2025
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 71.73 KB) **First published:** 18/01/2022 **Last updated:** 21/01/2025
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 68.01 KB) **First published:** 18/01/2022 **Last updated:** 21/01/2025
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 71.05 KB) **First published:** 18/01/2022 **Last updated:** 21/01/2025
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_is.pdf) (is) (PDF - 71.19 KB) **First published:** 18/01/2022 **Last updated:** 21/01/2025
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/hukyndra-epar-all-authorised-presentations_no.pdf) (no) (PDF - 72.32 KB) **First published:** 18/01/2022 **Last updated:** 21/01/2025
+
+Available translations: (24)
 
 ## Product details
 
@@ -607,7 +258,7 @@ norsk (NO) (72.32 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - adalimumab
 - **Therapeutic area (MeSH)**
-        - Arthritis, Psoriatic
+    -   - Arthritis, Psoriatic
         - Arthritis, Juvenile Rheumatoid
         - Arthritis, Rheumatoid
         - Colitis, Ulcerative
@@ -625,17 +276,81 @@ Immunosuppressants
 
 ### Therapeutic indication
 
-| Rheumatoid arthritis Hukyndra in combination with methotrexate, is indicated for: - the treatment of moderate to severe, active rheumatoid arthritis in adult patients when the response to disease-modifying anti-rheumatic drugs (DMARDs) including methotrexate has been inadequate. - the treatment of severe, active and progressive rheumatoid arthritis in adults not previously treated with methotrexate.  Hukyndra can be given as monotherapy in case of intolerance to methotrexate or when continued treatment with methotrexate is inappropriate.  Adalimumab has been shown to reduce the rate of progression of joint damage as measured by X-ray and to improve physical function, when given in combination with methotrexate.  Juvenile idiopathic arthritis *Polyarticular juvenile idiopathic arthritis* Hukyndra in combination with methotrexate is indicated for the treatment of active polyarticular juvenile idiopathic arthritis, in patients from the age of 2 years who have had an inadequate response to one or more DMARD. Hukyndra can be given as monotherapy in case of intolerance to methotrexate or when continued treatment with methotrexate is inappropriate (for the efficacy in monotherapy see section 5.1). Adalimumab has not been studied in patients aged less than 2 years.  *Enthesitis-related arthritis* Hukyndra is indicated for the treatment of active enthesitis-related arthritis in patients, 6 years of age and older, who have had an inadequate response to, or who are intolerant of, conventional therapy (see section 5.1).  Axial spondyloarthritis *Ankylosing spondylitis (AS)* Hukyndra is indicated for the treatment of adults with severe active AS who have had an inadequate response to conventional therapy.  *Axial spondyloarthritis without radiographic evidence of AS* Hukyndra is indicated for the treatment of adults with severe axial spondyloarthritis without radiographic evidence of AS but with objective signs of inflammation by elevated CRP and/or MRI, who have had an inadequate response to, or are intolerant to nonsteroidal anti-inflammatory drugs (NSAIDs).  Psoriatic arthritis Hukyndra is indicated for the treatment of active and progressive psoriatic arthritis in adults when the response to previous DMARD therapy has been inadequate. Adalimumab has been shown to reduce the rate of progression of peripheral joint damage as measured by X-ray in patients with polyarticular symmetrical subtypes of the disease (see section 5.1) and to improve physical function.  Psoriasis Hukyndra is indicated for the treatment of moderate to severe chronic plaque psoriasis in adult patients who are candidates for systemic therapy.  Paediatric plaque psoriasis Hukyndra is indicated for the treatment of severe chronic plaque psoriasis in children and adolescents from 4 years of age who have had an inadequate response to or are inappropriate candidates for topical therapy and phototherapies.  Hidradenitis suppurativa (HS) Hukyndra is indicated for the treatment of active moderate to severe HS (acne inversa) in adults and adolescents from 12 years of age with an inadequate response to conventional systemic HS therapy (see sections 5.1 and 5.2).  Crohn's disease Hukyndra is indicated for treatment of moderately to severely active Crohn's disease, in adult patients who have not responded despite a full and adequate course of therapy with a corticosteroid and/or an immunosuppressant; or who are intolerant to or have medical contraindications for such therapies.  Paediatric Crohn's disease Hukyndra is indicated for the treatment of moderately to severely active Crohn's disease in paediatric patients (from 6 years of age) who have had an inadequate response to conventional therapy including primary nutrition therapy and a corticosteroid and/or an immunomodulator, or who are intolerant to or have contraindications for such therapies.  Ulcerative colitis Hukyndra is indicated for treatment of moderately to severely active ulcerative colitis in adult patients who have had an inadequate response to conventional therapy including corticosteroids and 6-mercaptopurine (6-MP) or azathioprine (AZA), or who are intolerant to or have medical contraindications for such therapies.  Paediatric ulcerative colitis Hukyndra is indicated for the treatment of moderately to severely active ulcerative colitis in paediatric patients (from 6 years of age) who have had an inadequate response to conventional therapy including corticosteroids and/or 6-mercaptopurine (6-MP) or azathioprine (AZA), or who are intolerant to or have medical contraindications for such therapies.  Uveitis Hukyndra is indicated for the treatment of non-infectious intermediate, posterior and panuveitis in adult patients who have had an inadequate response to corticosteroids, in patients in need of corticosteroid-sparing, or in whom corticosteroid treatment is inappropriate.  Paediatric uveitis Hukyndra is indicated for the treatment of paediatric chronic non-infectious anterior uveitis in patients from 2 years of age who have had an inadequate response to or are intolerant to conventional therapy, or in whom conventional therapy is inappropriate.   |
-|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+**Rheumatoid arthritis**
+
+Hukyndra in combination with methotrexate, is indicated for:
+
+- the treatment of moderate to severe, active rheumatoid arthritis in adult patients when the response to disease-modifying anti-rheumatic drugs (DMARDs) including methotrexate has been inadequate.
+- the treatment of severe, active and progressive rheumatoid arthritis in adults not previously treated with methotrexate.
+
+Hukyndra can be given as monotherapy in case of intolerance to methotrexate or when continued treatment with methotrexate is inappropriate.
+
+Adalimumab has been shown to reduce the rate of progression of joint damage as measured by X-ray and to improve physical function, when given in combination with methotrexate.
+
+**Juvenile idiopathic arthritis**
+
+*Polyarticular juvenile idiopathic arthritis*
+
+Hukyndra in combination with methotrexate is indicated for the treatment of active polyarticular juvenile idiopathic arthritis, in patients from the age of 2 years who have had an inadequate response to one or more DMARD. Hukyndra can be given as monotherapy in case of intolerance to methotrexate or when continued treatment with methotrexate is inappropriate (for the efficacy in monotherapy see section 5.1). Adalimumab has not been studied in patients aged less than 2 years.
+
+*Enthesitis-related arthritis* Hukyndra is indicated for the treatment of active enthesitis-related arthritis in patients, 6 years of age and older, who have had an inadequate response to, or who are intolerant of, conventional therapy (see section 5.1).
+
+**Axial spondyloarthritis**
+
+*Ankylosing spondylitis (AS)* Hukyndra is indicated for the treatment of adults with severe active AS who have had an inadequate response to conventional therapy.
+
+*Axial spondyloarthritis without radiographic evidence of AS* Hukyndra is indicated for the treatment of adults with severe axial spondyloarthritis without radiographic evidence of AS but with objective signs of inflammation by elevated CRP and/or MRI, who have had an inadequate response to, or are intolerant to nonsteroidal anti-inflammatory drugs (NSAIDs).
+
+**Psoriatic arthritis**
+
+Hukyndra is indicated for the treatment of active and progressive psoriatic arthritis in adults when the response to previous DMARD therapy has been inadequate. Adalimumab has been shown to reduce the rate of progression of peripheral joint damage as measured by X-ray in patients with polyarticular symmetrical subtypes of the disease (see section 5.1) and to improve physical function.
+
+**Psoriasis**
+
+Hukyndra is indicated for the treatment of moderate to severe chronic plaque psoriasis in adult patients who are candidates for systemic therapy.
+
+**Paediatric plaque psoriasis**
+
+Hukyndra is indicated for the treatment of severe chronic plaque psoriasis in children and adolescents from 4 years of age who have had an inadequate response to or are inappropriate candidates for topical therapy and phototherapies.
+
+**Hidradenitis suppurativa (HS)**
+
+Hukyndra is indicated for the treatment of active moderate to severe HS (acne inversa) in adults and adolescents from 12 years of age with an inadequate response to conventional systemic HS therapy (see sections 5.1 and 5.2).
+
+**Crohn's disease**
+
+Hukyndra is indicated for treatment of moderately to severely active Crohn's disease, in adult patients who have not responded despite a full and adequate course of therapy with a corticosteroid and/or an immunosuppressant; or who are intolerant to or have medical contraindications for such therapies.
+
+**Paediatric Crohn's disease**
+
+Hukyndra is indicated for the treatment of moderately to severely active Crohn's disease in paediatric patients (from 6 years of age) who have had an inadequate response to conventional therapy including primary nutrition therapy and a corticosteroid and/or an immunomodulator, or who are intolerant to or have contraindications for such therapies.
+
+**Ulcerative colitis**
+
+Hukyndra is indicated for treatment of moderately to severely active ulcerative colitis in adult patients who have had an inadequate response to conventional therapy including corticosteroids and 6-mercaptopurine (6-MP) or azathioprine (AZA), or who are intolerant to or have medical contraindications for such therapies.
+
+**Paediatric ulcerative colitis**
+
+Hukyndra is indicated for the treatment of moderately to severely active ulcerative colitis in paediatric patients (from 6 years of age) who have had an inadequate response to conventional therapy including corticosteroids and/or 6-mercaptopurine (6-MP) or azathioprine (AZA), or who are intolerant to or have medical contraindications for such therapies.
+
+**Uveitis**
+
+Hukyndra is indicated for the treatment of non-infectious intermediate, posterior and panuveitis in adult patients who have had an inadequate response to corticosteroids, in patients in need of corticosteroid-sparing, or in whom corticosteroid treatment is inappropriate.
+
+**Paediatric uveitis**
+
+Hukyndra is indicated for the treatment of paediatric chronic non-infectious anterior uveitis in patients from 2 years of age who have had an inadequate response to or are intolerant to conventional therapy, or in whom conventional therapy is inappropriate.
 
 ## Authorisation details
 
 - **EMA product number**
     - EMEA/H/C/005548
 - **Biosimilar**
-    - This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323) .
+    - This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323).
 - **Marketing authorisation holder**
-    - Stada Arzneimittel AG Stadastrasse 2-18  D-61118 Bad Vilbel  Germany
+    - Stada Arzneimittel AG Stadastrasse 2-18  
+    D-61118 Bad Vilbel  
+    Germany
 - **Opinion adopted**
     - 16/09/2021
 - **Marketing authorisation issued**
@@ -651,43 +366,39 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Hukyndra : EPAR - Procedural steps taken and scientific information after authorisation
+##### Hukyndra : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (165.96 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/hukyndra-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 165.96 KB)
 
 **First published:** 28/07/2025 **Last updated:** 17/07/2026
 
-[View](/en/documents/procedural-steps-after/hukyndra-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Hukyndra : EPAR - Procedural steps taken and scientific information after authorisation (archived)
 
-Hukyndra : EPAR - Procedural steps taken and scientific information after authorisation (archived)
-
-English (EN) (186.18 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/hukyndra-epar-procedural-steps-taken-scientific-information-after-authorisation-archived_en.pdf) (en) (PDF - 186.18 KB)
 
 **First published:** 28/07/2022 **Last updated:** 05/02/2025
 
-[View](/en/documents/procedural-steps-after/hukyndra-epar-procedural-steps-taken-scientific-information-after-authorisation-archived_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Hukyndra : EPAR - Public assessment report
+##### Hukyndra : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/555939/2021
+Adopted
 
-English (EN) (3.63 MB - PDF)
+**Reference number:**EMA/555939/2021
+
+[English Opens in a new window](/en/documents/assessment-report/hukyndra-epar-public-assessment-report_en.pdf) (en) (PDF - 3.63 MB)
 
 **First published:** 18/01/2022
 
-[View](/en/documents/assessment-report/hukyndra-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Hukyndra
 
-CHMP summary of positive opinion for Hukyndra
+Adopted
 
-Adopted Reference Number: EMA/CHMP/414368/2021
+**Reference number:**EMA/CHMP/414368/2021
 
-English (EN) (180.43 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-hukyndra_en.pdf) (en) (PDF - 180.43 KB)
 
 **First published:** 17/09/2021
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-hukyndra_en.pdf)
 
 ## News on Hukyndra
 
@@ -697,6 +408,6 @@ English (EN) (180.43 KB - PDF)
 
 **This page was last updated on**
 
-17/07/2026
+18/12/2026
 
 ## Share this page

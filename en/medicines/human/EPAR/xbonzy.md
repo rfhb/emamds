@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-09-22 16:36:00
+document_datetime: 2026-12-16 12:30:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/xbonzy.html
 document_name: xbonzy.html
 version: success
-processing_time: 0.1427395
-conversion_datetime: 2026-09-28 20:40:46.079564
+processing_time: 0.1198189
+conversion_datetime: 2026-12-23 10:29:56.883594
 docling_version:
-  docling-serve: 1.35.0
-  docling-jobkit: 3.8.0
-  docling: 2.130.0
-  docling-core: 2.99.0
-  docling-ibm-models: 4.0.3
-  docling-parse: 7.22.1
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Xbonzy
 
 [RSS](/en/individual-human-medicine.xml/266966)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 denosumab
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -107,324 +107,65 @@ As for all medicines, data on the use of Xbonzy are continuously monitored. Susp
 
 Xbonzy received a marketing authorisation valid throughout the EU on 17 November 2025.
 
-Xbonzy : EPAR - Medicine overview
+##### Xbonzy : EPAR - Medicine overview
 
-Reference Number: EMA/316737/2025
+**Reference number:**EMA/316737/2025
 
-English (EN) (124.94 KB - PDF)
-
-**First published:** 02/03/2026
-
-[View](/en/documents/overview/xbonzy-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-31)
-
-български (BG) (141.31 KB - PDF)
+[English Opens in a new window](/en/documents/overview/xbonzy-epar-medicine-overview_en.pdf) (en) (PDF - 124.94 KB)
 
 **First published:** 02/03/2026
 
-[View](/bg/documents/overview/xbonzy-epar-medicine-overview_bg.pdf)
-
-español (ES) (124.77 KB - PDF)
-
-**First published:** 02/03/2026
-
-[View](/es/documents/overview/xbonzy-epar-medicine-overview_es.pdf)
-
-čeština (CS) (152.79 KB - PDF)
-
-**First published:** 02/03/2026
-
-[View](/cs/documents/overview/xbonzy-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (125.85 KB - PDF)
-
-**First published:** 02/03/2026
-
-[View](/da/documents/overview/xbonzy-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (128.9 KB - PDF)
-
-**First published:** 02/03/2026
-
-[View](/de/documents/overview/xbonzy-epar-medicine-overview_de.pdf)
-
-eesti (ET) (122.1 KB - PDF)
-
-**First published:** 02/03/2026
-
-[View](/et/documents/overview/xbonzy-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (148.66 KB - PDF)
-
-**First published:** 02/03/2026
-
-[View](/el/documents/overview/xbonzy-epar-medicine-overview_el.pdf)
-
-français (FR) (125.83 KB - PDF)
-
-**First published:** 02/03/2026
-
-[View](/fr/documents/overview/xbonzy-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (146.96 KB - PDF)
-
-**First published:** 02/03/2026
-
-[View](/hr/documents/overview/xbonzy-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (123.77 KB - PDF)
-
-**First published:** 02/03/2026
-
-[View](/it/documents/overview/xbonzy-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (153.17 KB - PDF)
-
-**First published:** 02/03/2026
-
-[View](/lv/documents/overview/xbonzy-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (146.11 KB - PDF)
-
-**First published:** 02/03/2026
-
-[View](/lt/documents/overview/xbonzy-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (147 KB - PDF)
-
-**First published:** 02/03/2026
-
-[View](/hu/documents/overview/xbonzy-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (149.31 KB - PDF)
-
-**First published:** 02/03/2026
-
-[View](/mt/documents/overview/xbonzy-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (125.58 KB - PDF)
-
-**First published:** 02/03/2026
-
-[View](/nl/documents/overview/xbonzy-epar-medicine-overview_nl.pdf)
-
-polski (PL) (151.42 KB - PDF)
-
-**First published:** 02/03/2026
-
-[View](/pl/documents/overview/xbonzy-epar-medicine-overview_pl.pdf)
-
-português (PT) (125.41 KB - PDF)
-
-**First published:** 02/03/2026
-
-[View](/pt/documents/overview/xbonzy-epar-medicine-overview_pt.pdf)
-
-română (RO) (143.55 KB - PDF)
-
-**First published:** 02/03/2026
-
-[View](/ro/documents/overview/xbonzy-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (148.49 KB - PDF)
-
-**First published:** 02/03/2026
-
-[View](/sk/documents/overview/xbonzy-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (144.92 KB - PDF)
-
-**First published:** 02/03/2026
-
-[View](/sl/documents/overview/xbonzy-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (121.6 KB - PDF)
-
-**First published:** 02/03/2026
-
-[View](/fi/documents/overview/xbonzy-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (122.93 KB - PDF)
-
-**First published:** 02/03/2026
-
-[View](/sv/documents/overview/xbonzy-epar-medicine-overview_sv.pdf)
-
-Xbonzy : EPAR - Risk management plan
-
-English (EN) (1.34 MB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/xbonzy-epar-medicine-overview_bg.pdf) (bg) (PDF - 141.31 KB) **First published:** 02/03/2026
+- [español Opens in a new window](/es/documents/overview/xbonzy-epar-medicine-overview_es.pdf) (es) (PDF - 124.77 KB) **First published:** 02/03/2026
+- [čeština Opens in a new window](/cs/documents/overview/xbonzy-epar-medicine-overview_cs.pdf) (cs) (PDF - 152.79 KB) **First published:** 02/03/2026
+- [dansk Opens in a new window](/da/documents/overview/xbonzy-epar-medicine-overview_da.pdf) (da) (PDF - 125.85 KB) **First published:** 02/03/2026
+- [Deutsch Opens in a new window](/de/documents/overview/xbonzy-epar-medicine-overview_de.pdf) (de) (PDF - 128.9 KB) **First published:** 02/03/2026
+- [eesti Opens in a new window](/et/documents/overview/xbonzy-epar-medicine-overview_et.pdf) (et) (PDF - 122.1 KB) **First published:** 02/03/2026
+- [ελληνικά Opens in a new window](/el/documents/overview/xbonzy-epar-medicine-overview_el.pdf) (el) (PDF - 148.66 KB) **First published:** 02/03/2026
+- [français Opens in a new window](/fr/documents/overview/xbonzy-epar-medicine-overview_fr.pdf) (fr) (PDF - 125.83 KB) **First published:** 02/03/2026
+- [hrvatski Opens in a new window](/hr/documents/overview/xbonzy-epar-medicine-overview_hr.pdf) (hr) (PDF - 146.96 KB) **First published:** 02/03/2026
+- [italiano Opens in a new window](/it/documents/overview/xbonzy-epar-medicine-overview_it.pdf) (it) (PDF - 123.77 KB) **First published:** 02/03/2026
+- [latviešu Opens in a new window](/lv/documents/overview/xbonzy-epar-medicine-overview_lv.pdf) (lv) (PDF - 153.17 KB) **First published:** 02/03/2026
+- [lietuvių Opens in a new window](/lt/documents/overview/xbonzy-epar-medicine-overview_lt.pdf) (lt) (PDF - 146.11 KB) **First published:** 02/03/2026
+- [magyar Opens in a new window](/hu/documents/overview/xbonzy-epar-medicine-overview_hu.pdf) (hu) (PDF - 147 KB) **First published:** 02/03/2026
+- [Malti Opens in a new window](/mt/documents/overview/xbonzy-epar-medicine-overview_mt.pdf) (mt) (PDF - 149.31 KB) **First published:** 02/03/2026
+- [Nederlands Opens in a new window](/nl/documents/overview/xbonzy-epar-medicine-overview_nl.pdf) (nl) (PDF - 125.58 KB) **First published:** 02/03/2026
+- [polski Opens in a new window](/pl/documents/overview/xbonzy-epar-medicine-overview_pl.pdf) (pl) (PDF - 151.42 KB) **First published:** 02/03/2026
+- [português Opens in a new window](/pt/documents/overview/xbonzy-epar-medicine-overview_pt.pdf) (pt) (PDF - 125.41 KB) **First published:** 02/03/2026
+- [română Opens in a new window](/ro/documents/overview/xbonzy-epar-medicine-overview_ro.pdf) (ro) (PDF - 143.55 KB) **First published:** 02/03/2026
+- [slovenčina Opens in a new window](/sk/documents/overview/xbonzy-epar-medicine-overview_sk.pdf) (sk) (PDF - 148.49 KB) **First published:** 02/03/2026
+- [slovenščina Opens in a new window](/sl/documents/overview/xbonzy-epar-medicine-overview_sl.pdf) (sl) (PDF - 144.92 KB) **First published:** 02/03/2026
+- [suomi Opens in a new window](/fi/documents/overview/xbonzy-epar-medicine-overview_fi.pdf) (fi) (PDF - 121.6 KB) **First published:** 02/03/2026
+- [svenska Opens in a new window](/sv/documents/overview/xbonzy-epar-medicine-overview_sv.pdf) (sv) (PDF - 122.93 KB) **First published:** 02/03/2026
+
+Available translations: (22)
+
+##### Xbonzy : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/xbonzy-epar-risk-management-plan_en.pdf) (en) (PDF - 1.34 MB)
 
 **First published:** 02/03/2026 **Last updated:** 22/09/2026
 
-[View](/en/documents/rmp/xbonzy-epar-risk-management-plan_en.pdf)
-
 ## Product information
 
-Xbonzy : EPAR - Product information
+##### Xbonzy : EPAR - Product information
 
-English (EN) (570.3 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/en/documents/product-information/xbonzy-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-861)
-
-български (BG) (620.16 KB - PDF)
+[English Opens in a new window](/en/documents/product-information/xbonzy-epar-product-information_en.pdf) (en) (PDF - 570.3 KB)
 
 **First published:** 02/03/2026 **Last updated:** 12/05/2026
 
-[View](/bg/documents/product-information/xbonzy-epar-product-information_bg.pdf)
+**Latest procedure affecting product information:**VR/0000392300
 
-español (ES) (624.35 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/es/documents/product-information/xbonzy-epar-product-information_es.pdf)
-
-čeština (CS) (593.25 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/cs/documents/product-information/xbonzy-epar-product-information_cs.pdf)
-
-dansk (DA) (589.54 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/da/documents/product-information/xbonzy-epar-product-information_da.pdf)
-
-Deutsch (DE) (546.63 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/de/documents/product-information/xbonzy-epar-product-information_de.pdf)
-
-eesti (ET) (583.62 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/et/documents/product-information/xbonzy-epar-product-information_et.pdf)
-
-ελληνικά (EL) (616.99 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/el/documents/product-information/xbonzy-epar-product-information_el.pdf)
-
-français (FR) (635.86 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/fr/documents/product-information/xbonzy-epar-product-information_fr.pdf)
-
-hrvatski (HR) (582.97 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/hr/documents/product-information/xbonzy-epar-product-information_hr.pdf)
-
-italiano (IT) (591.45 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/it/documents/product-information/xbonzy-epar-product-information_it.pdf)
-
-latviešu (LV) (616.34 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/lv/documents/product-information/xbonzy-epar-product-information_lv.pdf)
-
-lietuvių (LT) (626.22 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/lt/documents/product-information/xbonzy-epar-product-information_lt.pdf)
-
-magyar (HU) (609.25 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/hu/documents/product-information/xbonzy-epar-product-information_hu.pdf)
-
-Malti (MT) (620.78 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/mt/documents/product-information/xbonzy-epar-product-information_mt.pdf)
-
-Nederlands (NL) (574.91 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/nl/documents/product-information/xbonzy-epar-product-information_nl.pdf)
-
-polski (PL) (624.67 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/pl/documents/product-information/xbonzy-epar-product-information_pl.pdf)
-
-português (PT) (565.53 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/pt/documents/product-information/xbonzy-epar-product-information_pt.pdf)
-
-română (RO) (533.93 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/ro/documents/product-information/xbonzy-epar-product-information_ro.pdf)
-
-slovenčina (SK) (638.48 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/sk/documents/product-information/xbonzy-epar-product-information_sk.pdf)
-
-slovenščina (SL) (598.4 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/sl/documents/product-information/xbonzy-epar-product-information_sl.pdf)
-
-suomi (FI) (553.02 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/fi/documents/product-information/xbonzy-epar-product-information_fi.pdf)
-
-svenska (SV) (584.41 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/sv/documents/product-information/xbonzy-epar-product-information_sv.pdf)
-
-Íslenska (IS) (585.38 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/is/documents/product-information/xbonzy-epar-product-information_is.pdf)
-
-norsk (NO) (587.87 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/no/documents/product-information/xbonzy-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000341436
-
-11/05/2026
+16/12/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
-Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -434,159 +175,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Xbonzy : EPAR - All authorised presentations
+##### Xbonzy : EPAR - All authorised presentations
 
-English (EN) (63.57 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/en/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-22)
-
-български (BG) (59.37 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_en.pdf) (en) (PDF - 63.57 KB)
 
 **First published:** 02/03/2026 **Last updated:** 12/05/2026
 
-[View](/bg/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (51.17 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/es/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (56.17 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/cs/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (53.17 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/da/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (54.45 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/de/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (49.14 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/et/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (54.59 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/el/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (53.01 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/fr/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (48.21 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/hr/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (50.63 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/it/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (55.88 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/lv/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (53.12 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/lt/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (53.04 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/hu/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (54.58 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/mt/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (50.77 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/nl/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (55.99 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/pl/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (53.09 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/pt/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (54.5 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/ro/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (55.76 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/sk/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (52.33 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/sl/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (48.28 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/fi/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (51.79 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/sv/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (53.23 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/is/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (53.38 KB - PDF)
-
-**First published:** 02/03/2026 **Last updated:** 12/05/2026
-
-[View](/no/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 59.37 KB) **First published:** 02/03/2026 **Last updated:** 12/05/2026
+- [español Opens in a new window](/es/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_es.pdf) (es) (PDF - 51.17 KB) **First published:** 02/03/2026 **Last updated:** 12/05/2026
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 56.17 KB) **First published:** 02/03/2026 **Last updated:** 12/05/2026
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_da.pdf) (da) (PDF - 53.17 KB) **First published:** 02/03/2026 **Last updated:** 12/05/2026
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_de.pdf) (de) (PDF - 54.45 KB) **First published:** 02/03/2026 **Last updated:** 12/05/2026
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_et.pdf) (et) (PDF - 49.14 KB) **First published:** 02/03/2026 **Last updated:** 12/05/2026
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_el.pdf) (el) (PDF - 54.59 KB) **First published:** 02/03/2026 **Last updated:** 12/05/2026
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 53.01 KB) **First published:** 02/03/2026 **Last updated:** 12/05/2026
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 48.21 KB) **First published:** 02/03/2026 **Last updated:** 12/05/2026
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_it.pdf) (it) (PDF - 50.63 KB) **First published:** 02/03/2026 **Last updated:** 12/05/2026
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 55.88 KB) **First published:** 02/03/2026 **Last updated:** 12/05/2026
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 53.12 KB) **First published:** 02/03/2026 **Last updated:** 12/05/2026
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 53.04 KB) **First published:** 02/03/2026 **Last updated:** 12/05/2026
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 54.58 KB) **First published:** 02/03/2026 **Last updated:** 12/05/2026
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 50.77 KB) **First published:** 02/03/2026 **Last updated:** 12/05/2026
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 55.99 KB) **First published:** 02/03/2026 **Last updated:** 12/05/2026
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 53.09 KB) **First published:** 02/03/2026 **Last updated:** 12/05/2026
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 54.5 KB) **First published:** 02/03/2026 **Last updated:** 12/05/2026
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 55.76 KB) **First published:** 02/03/2026 **Last updated:** 12/05/2026
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 52.33 KB) **First published:** 02/03/2026 **Last updated:** 12/05/2026
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 48.28 KB) **First published:** 02/03/2026 **Last updated:** 12/05/2026
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 51.79 KB) **First published:** 02/03/2026 **Last updated:** 12/05/2026
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_is.pdf) (is) (PDF - 53.23 KB) **First published:** 02/03/2026 **Last updated:** 12/05/2026
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/xbonzy-epar-all-authorised-presentations_no.pdf) (no) (PDF - 53.38 KB) **First published:** 02/03/2026 **Last updated:** 12/05/2026
+
+Available translations: (24)
 
 ## Product details
 
@@ -597,7 +219,7 @@ norsk (NO) (53.38 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - denosumab
 - **Therapeutic area (MeSH)**
-        - Giant Cell Tumor of Bone
+    -   - Giant Cell Tumor of Bone
         - Neoplasms, Bone Tissue
 - **Anatomical therapeutic chemical (ATC) code**
     - M05BX04
@@ -617,15 +239,18 @@ Treatment of adults and skeletally mature adolescents with giant cell tumour of 
 - **EMA product number**
     - EMEA/H/C/006722
 - **Biosimilar**
-    - This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323) .
+    - This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323).
 - **Marketing authorisation holder**
-    - Reddy Holding GmbH Kobelweg 95  Kriegshaber 86156  Augsburg  Germany
+    - Reddy Holding GmbH Kobelweg 95  
+    Kriegshaber 86156  
+    Augsburg  
+    Germany
 - **Opinion adopted**
     - 18/09/2025
 - **Marketing authorisation issued**
     - 17/11/2025
 - **Revision**
-    - 3
+    - 4
 
 ## Assessment history
 
@@ -635,35 +260,33 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Xbonzy : EPAR - Procedural steps taken and scientific information after authorisation
+##### Xbonzy : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (143.96 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/xbonzy-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 159.38 KB)
 
-**First published:** 02/03/2026 **Last updated:** 22/09/2026
-
-[View](/en/documents/procedural-steps-after/xbonzy-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+**First published:** 02/03/2026 **Last updated:** 16/12/2026
 
 ### Initial marketing authorisation documents
 
-Xbonzy : EPAR - Public assessment report
+##### Xbonzy : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/CHMP/278068/2025
+Adopted
 
-English (EN) (4.08 MB - PDF)
+**Reference number:**EMA/CHMP/278068/2025
+
+[English Opens in a new window](/en/documents/assessment-report/xbonzy-epar-public-assessment-report_en.pdf) (en) (PDF - 4.08 MB)
 
 **First published:** 02/03/2026
 
-[View](/en/documents/assessment-report/xbonzy-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Xbonzy
 
-CHMP summary of positive opinion for Xbonzy
+Adopted
 
-Adopted Reference Number: EMA/273823/2025
+**Reference number:**EMA/273823/2025
 
-English (EN) (143.64 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-xbonzy_en.pdf) (en) (PDF - 143.64 KB)
 
 **First published:** 19/09/2025
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-xbonzy_en.pdf)
 
 ## News on Xbonzy
 
@@ -673,6 +296,6 @@ English (EN) (143.64 KB - PDF)
 
 **This page was last updated on**
 
-22/09/2026
+16/12/2026
 
 ## Share this page

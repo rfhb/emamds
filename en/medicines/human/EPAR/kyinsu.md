@@ -1,11 +1,11 @@
 ---
-document_datetime: 2026-12-15 14:27:00
+document_datetime: 2026-12-18 11:38:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/kyinsu.html
 document_name: kyinsu.html
 version: success
-processing_time: 0.1292859
-conversion_datetime: 2026-12-17 09:14:19.979096
+processing_time: 0.1260039
+conversion_datetime: 2026-12-23 10:23:12.448627
 docling_version:
   docling-serve: 1.43.0
   docling-jobkit: 3.11.0
@@ -134,36 +134,36 @@ For information about the availability of this medicine in your country, contact
 
 ##### Kyinsu : EPAR - Product information
 
-[English Opens in a new window](/en/documents/product-information/kyinsu-epar-product-information_en.pdf) (en) (PDF - 650.84 KB)
+[English Opens in a new window](/en/documents/product-information/kyinsu-epar-product-information_en.pdf) (en) (PDF - 653.32 KB)
 
-**First published:** 12/02/2026 **Last updated:** 15/12/2026
+**First published:** 12/02/2026 **Last updated:** 18/12/2026
 
 Available translations: (24)
 
-- [български Opens in a new window](/bg/documents/product-information/kyinsu-epar-product-information_bg.pdf) (bg) (PDF - 844.66 KB) **First published:** 12/02/2026 **Last updated:** 15/12/2026
-- [español Opens in a new window](/es/documents/product-information/kyinsu-epar-product-information_es.pdf) (es) (PDF - 649.25 KB) **First published:** 12/02/2026 **Last updated:** 15/12/2026
-- [čeština Opens in a new window](/cs/documents/product-information/kyinsu-epar-product-information_cs.pdf) (cs) (PDF - 790.71 KB) **First published:** 12/02/2026 **Last updated:** 15/12/2026
-- [dansk Opens in a new window](/da/documents/product-information/kyinsu-epar-product-information_da.pdf) (da) (PDF - 703.78 KB) **First published:** 12/02/2026 **Last updated:** 15/12/2026
-- [Deutsch Opens in a new window](/de/documents/product-information/kyinsu-epar-product-information_de.pdf) (de) (PDF - 700.01 KB) **First published:** 12/02/2026 **Last updated:** 15/12/2026
-- [eesti Opens in a new window](/et/documents/product-information/kyinsu-epar-product-information_et.pdf) (et) (PDF - 653.26 KB) **First published:** 12/02/2026 **Last updated:** 15/12/2026
-- [ελληνικά Opens in a new window](/el/documents/product-information/kyinsu-epar-product-information_el.pdf) (el) (PDF - 880.88 KB) **First published:** 12/02/2026 **Last updated:** 15/12/2026
-- [français Opens in a new window](/fr/documents/product-information/kyinsu-epar-product-information_fr.pdf) (fr) (PDF - 696.65 KB) **First published:** 12/02/2026 **Last updated:** 15/12/2026
-- [hrvatski Opens in a new window](/hr/documents/product-information/kyinsu-epar-product-information_hr.pdf) (hr) (PDF - 778.64 KB) **First published:** 12/02/2026 **Last updated:** 15/12/2026
-- [italiano Opens in a new window](/it/documents/product-information/kyinsu-epar-product-information_it.pdf) (it) (PDF - 699 KB) **First published:** 12/02/2026 **Last updated:** 15/12/2026
-- [latviešu Opens in a new window](/lv/documents/product-information/kyinsu-epar-product-information_lv.pdf) (lv) (PDF - 811.33 KB) **First published:** 12/02/2026 **Last updated:** 15/12/2026
-- [lietuvių Opens in a new window](/lt/documents/product-information/kyinsu-epar-product-information_lt.pdf) (lt) (PDF - 784.57 KB) **First published:** 12/02/2026 **Last updated:** 15/12/2026
-- [magyar Opens in a new window](/hu/documents/product-information/kyinsu-epar-product-information_hu.pdf) (hu) (PDF - 801.75 KB) **First published:** 12/02/2026 **Last updated:** 15/12/2026
-- [Malti Opens in a new window](/mt/documents/product-information/kyinsu-epar-product-information_mt.pdf) (mt) (PDF - 822.68 KB) **First published:** 12/02/2026 **Last updated:** 15/12/2026
-- [Nederlands Opens in a new window](/nl/documents/product-information/kyinsu-epar-product-information_nl.pdf) (nl) (PDF - 652.37 KB) **First published:** 12/02/2026 **Last updated:** 15/12/2026
-- [polski Opens in a new window](/pl/documents/product-information/kyinsu-epar-product-information_pl.pdf) (pl) (PDF - 817.51 KB) **First published:** 12/02/2026 **Last updated:** 15/12/2026
-- [português Opens in a new window](/pt/documents/product-information/kyinsu-epar-product-information_pt.pdf) (pt) (PDF - 674.98 KB) **First published:** 12/02/2026 **Last updated:** 15/12/2026
-- [română Opens in a new window](/ro/documents/product-information/kyinsu-epar-product-information_ro.pdf) (ro) (PDF - 827.97 KB) **First published:** 12/02/2026 **Last updated:** 15/12/2026
-- [slovenčina Opens in a new window](/sk/documents/product-information/kyinsu-epar-product-information_sk.pdf) (sk) (PDF - 806.51 KB) **First published:** 12/02/2026 **Last updated:** 15/12/2026
-- [slovenščina Opens in a new window](/sl/documents/product-information/kyinsu-epar-product-information_sl.pdf) (sl) (PDF - 802.06 KB) **First published:** 12/02/2026 **Last updated:** 15/12/2026
-- [suomi Opens in a new window](/fi/documents/product-information/kyinsu-epar-product-information_fi.pdf) (fi) (PDF - 685.19 KB) **First published:** 12/02/2026 **Last updated:** 15/12/2026
-- [svenska Opens in a new window](/sv/documents/product-information/kyinsu-epar-product-information_sv.pdf) (sv) (PDF - 661.39 KB) **First published:** 12/02/2026 **Last updated:** 15/12/2026
-- [Íslenska Opens in a new window](/is/documents/product-information/kyinsu-epar-product-information_is.pdf) (is) (PDF - 645.68 KB) **First published:** 12/02/2026 **Last updated:** 15/12/2026
-- [norsk Opens in a new window](/no/documents/product-information/kyinsu-epar-product-information_no.pdf) (no) (PDF - 651.79 KB) **First published:** 12/02/2026 **Last updated:** 15/12/2026
+- [български Opens in a new window](/bg/documents/product-information/kyinsu-epar-product-information_bg.pdf) (bg) (PDF - 850.24 KB) **First published:** 12/02/2026 **Last updated:** 18/12/2026
+- [español Opens in a new window](/es/documents/product-information/kyinsu-epar-product-information_es.pdf) (es) (PDF - 648.77 KB) **First published:** 12/02/2026 **Last updated:** 18/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/kyinsu-epar-product-information_cs.pdf) (cs) (PDF - 795.37 KB) **First published:** 12/02/2026 **Last updated:** 18/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/kyinsu-epar-product-information_da.pdf) (da) (PDF - 702.87 KB) **First published:** 12/02/2026 **Last updated:** 18/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/kyinsu-epar-product-information_de.pdf) (de) (PDF - 707.41 KB) **First published:** 12/02/2026 **Last updated:** 18/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/kyinsu-epar-product-information_et.pdf) (et) (PDF - 656.23 KB) **First published:** 12/02/2026 **Last updated:** 18/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/kyinsu-epar-product-information_el.pdf) (el) (PDF - 885 KB) **First published:** 12/02/2026 **Last updated:** 18/12/2026
+- [français Opens in a new window](/fr/documents/product-information/kyinsu-epar-product-information_fr.pdf) (fr) (PDF - 702.88 KB) **First published:** 12/02/2026 **Last updated:** 18/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/kyinsu-epar-product-information_hr.pdf) (hr) (PDF - 777.33 KB) **First published:** 12/02/2026 **Last updated:** 18/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/kyinsu-epar-product-information_it.pdf) (it) (PDF - 702.09 KB) **First published:** 12/02/2026 **Last updated:** 18/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/kyinsu-epar-product-information_lv.pdf) (lv) (PDF - 819.88 KB) **First published:** 12/02/2026 **Last updated:** 18/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/kyinsu-epar-product-information_lt.pdf) (lt) (PDF - 790.69 KB) **First published:** 12/02/2026 **Last updated:** 18/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/kyinsu-epar-product-information_hu.pdf) (hu) (PDF - 810.03 KB) **First published:** 12/02/2026 **Last updated:** 18/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/kyinsu-epar-product-information_mt.pdf) (mt) (PDF - 830.85 KB) **First published:** 12/02/2026 **Last updated:** 18/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/kyinsu-epar-product-information_nl.pdf) (nl) (PDF - 657.74 KB) **First published:** 12/02/2026 **Last updated:** 18/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/kyinsu-epar-product-information_pl.pdf) (pl) (PDF - 826.16 KB) **First published:** 12/02/2026 **Last updated:** 18/12/2026
+- [português Opens in a new window](/pt/documents/product-information/kyinsu-epar-product-information_pt.pdf) (pt) (PDF - 684.18 KB) **First published:** 12/02/2026 **Last updated:** 18/12/2026
+- [română Opens in a new window](/ro/documents/product-information/kyinsu-epar-product-information_ro.pdf) (ro) (PDF - 834.97 KB) **First published:** 12/02/2026 **Last updated:** 18/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/kyinsu-epar-product-information_sk.pdf) (sk) (PDF - 811.81 KB) **First published:** 12/02/2026 **Last updated:** 18/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/kyinsu-epar-product-information_sl.pdf) (sl) (PDF - 802.77 KB) **First published:** 12/02/2026 **Last updated:** 18/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/kyinsu-epar-product-information_fi.pdf) (fi) (PDF - 688.87 KB) **First published:** 12/02/2026 **Last updated:** 18/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/kyinsu-epar-product-information_sv.pdf) (sv) (PDF - 667.6 KB) **First published:** 12/02/2026 **Last updated:** 18/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/kyinsu-epar-product-information_is.pdf) (is) (PDF - 646.3 KB) **First published:** 12/02/2026 **Last updated:** 18/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/kyinsu-epar-product-information_no.pdf) (no) (PDF - 654.46 KB) **First published:** 12/02/2026 **Last updated:** 18/12/2026
 
 Available translations: (24)
 
@@ -337,6 +337,6 @@ Adopted
 
 **This page was last updated on**
 
-15/12/2026
+18/12/2026
 
 ## Share this page

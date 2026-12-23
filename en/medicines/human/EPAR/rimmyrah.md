@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-08-21 16:40:00
+document_datetime: 2026-12-17 14:00:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/rimmyrah.html
 document_name: rimmyrah.html
 version: success
-processing_time: 0.1506407
-conversion_datetime: 2026-08-26 10:56:44.000609
+processing_time: 0.1497969
+conversion_datetime: 2026-12-23 10:26:11.175553
 docling_version:
-  docling-serve: 1.31.0
-  docling-jobkit: 3.4.0
-  docling: 2.122.0
-  docling-core: 2.92.0
-  docling-ibm-models: 3.14.0
-  docling-parse: 7.16.0
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.6.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Rimmyrah
 
 [RSS](/en/individual-human-medicine.xml/89044)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 ranibizumab
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -108,324 +108,94 @@ As for all medicines, data on the use of Rimmyrah are continuously monitored. Su
 
 Rimmyrah received a marketing authorisation valid throughout the EU on 5 January 2024.
 
-Rimmyrah : EPAR - Medicine overview
+##### Rimmyrah : EPAR - Medicine overview
 
-Reference Number: EMA/577376/2023
+**Reference number:**EMA/577376/2023
 
-English (EN) (144.29 KB - PDF)
-
-**First published:** 31/01/2024
-
-[View](/en/documents/overview/rimmyrah-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-830)
-
-български (BG) (161.17 KB - PDF)
+[English Opens in a new window](/en/documents/overview/rimmyrah-epar-medicine-overview_en.pdf) (en) (PDF - 144.29 KB)
 
 **First published:** 31/01/2024
 
-[View](/bg/documents/overview/rimmyrah-epar-medicine-overview_bg.pdf)
+Available translations: (22)
 
-español (ES) (135.07 KB - PDF)
+- [български Opens in a new window](/bg/documents/overview/rimmyrah-epar-medicine-overview_bg.pdf) (bg) (PDF - 161.17 KB) **First published:** 31/01/2024
+- [español Opens in a new window](/es/documents/overview/rimmyrah-epar-medicine-overview_es.pdf) (es) (PDF - 135.07 KB) **First published:** 31/01/2024
+- [čeština Opens in a new window](/cs/documents/overview/rimmyrah-epar-medicine-overview_cs.pdf) (cs) (PDF - 158.19 KB) **First published:** 31/01/2024
+- [dansk Opens in a new window](/da/documents/overview/rimmyrah-epar-medicine-overview_da.pdf) (da) (PDF - 134.73 KB) **First published:** 31/01/2024
+- [Deutsch Opens in a new window](/de/documents/overview/rimmyrah-epar-medicine-overview_de.pdf) (de) (PDF - 139 KB) **First published:** 31/01/2024
+- [eesti Opens in a new window](/et/documents/overview/rimmyrah-epar-medicine-overview_et.pdf) (et) (PDF - 132.5 KB) **First published:** 31/01/2024
+- [ελληνικά Opens in a new window](/el/documents/overview/rimmyrah-epar-medicine-overview_el.pdf) (el) (PDF - 161.44 KB) **First published:** 31/01/2024
+- [français Opens in a new window](/fr/documents/overview/rimmyrah-epar-medicine-overview_fr.pdf) (fr) (PDF - 136.85 KB) **First published:** 31/01/2024
+- [hrvatski Opens in a new window](/hr/documents/overview/rimmyrah-epar-medicine-overview_hr.pdf) (hr) (PDF - 156.44 KB) **First published:** 31/01/2024
+- [italiano Opens in a new window](/it/documents/overview/rimmyrah-epar-medicine-overview_it.pdf) (it) (PDF - 134.38 KB) **First published:** 31/01/2024
+- [latviešu Opens in a new window](/lv/documents/overview/rimmyrah-epar-medicine-overview_lv.pdf) (lv) (PDF - 163.85 KB) **First published:** 31/01/2024
+- [lietuvių Opens in a new window](/lt/documents/overview/rimmyrah-epar-medicine-overview_lt.pdf) (lt) (PDF - 156.84 KB) **First published:** 31/01/2024
+- [magyar Opens in a new window](/hu/documents/overview/rimmyrah-epar-medicine-overview_hu.pdf) (hu) (PDF - 156.04 KB) **First published:** 31/01/2024
+- [Malti Opens in a new window](/mt/documents/overview/rimmyrah-epar-medicine-overview_mt.pdf) (mt) (PDF - 160.03 KB) **First published:** 31/01/2024
+- [Nederlands Opens in a new window](/nl/documents/overview/rimmyrah-epar-medicine-overview_nl.pdf) (nl) (PDF - 136.17 KB) **First published:** 31/01/2024
+- [polski Opens in a new window](/pl/documents/overview/rimmyrah-epar-medicine-overview_pl.pdf) (pl) (PDF - 161.83 KB) **First published:** 31/01/2024
+- [português Opens in a new window](/pt/documents/overview/rimmyrah-epar-medicine-overview_pt.pdf) (pt) (PDF - 135.57 KB) **First published:** 31/01/2024
+- [română Opens in a new window](/ro/documents/overview/rimmyrah-epar-medicine-overview_ro.pdf) (ro) (PDF - 154 KB) **First published:** 31/01/2024
+- [slovenčina Opens in a new window](/sk/documents/overview/rimmyrah-epar-medicine-overview_sk.pdf) (sk) (PDF - 157.13 KB) **First published:** 31/01/2024
+- [slovenščina Opens in a new window](/sl/documents/overview/rimmyrah-epar-medicine-overview_sl.pdf) (sl) (PDF - 154.29 KB) **First published:** 31/01/2024
+- [suomi Opens in a new window](/fi/documents/overview/rimmyrah-epar-medicine-overview_fi.pdf) (fi) (PDF - 132.22 KB) **First published:** 31/01/2024
+- [svenska Opens in a new window](/sv/documents/overview/rimmyrah-epar-medicine-overview_sv.pdf) (sv) (PDF - 133.13 KB) **First published:** 31/01/2024
 
-**First published:** 31/01/2024
+Available translations: (22)
 
-[View](/es/documents/overview/rimmyrah-epar-medicine-overview_es.pdf)
+##### Rimmyrah : EPAR - Risk management plan
 
-čeština (CS) (158.19 KB - PDF)
-
-**First published:** 31/01/2024
-
-[View](/cs/documents/overview/rimmyrah-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (134.73 KB - PDF)
-
-**First published:** 31/01/2024
-
-[View](/da/documents/overview/rimmyrah-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (139 KB - PDF)
-
-**First published:** 31/01/2024
-
-[View](/de/documents/overview/rimmyrah-epar-medicine-overview_de.pdf)
-
-eesti (ET) (132.5 KB - PDF)
-
-**First published:** 31/01/2024
-
-[View](/et/documents/overview/rimmyrah-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (161.44 KB - PDF)
+[English Opens in a new window](/en/documents/rmp/rimmyrah-epar-risk-management-plan_en.pdf) (en) (PDF - 827.24 KB)
 
 **First published:** 31/01/2024
-
-[View](/el/documents/overview/rimmyrah-epar-medicine-overview_el.pdf)
-
-français (FR) (136.85 KB - PDF)
-
-**First published:** 31/01/2024
-
-[View](/fr/documents/overview/rimmyrah-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (156.44 KB - PDF)
-
-**First published:** 31/01/2024
-
-[View](/hr/documents/overview/rimmyrah-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (134.38 KB - PDF)
-
-**First published:** 31/01/2024
-
-[View](/it/documents/overview/rimmyrah-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (163.85 KB - PDF)
-
-**First published:** 31/01/2024
-
-[View](/lv/documents/overview/rimmyrah-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (156.84 KB - PDF)
-
-**First published:** 31/01/2024
-
-[View](/lt/documents/overview/rimmyrah-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (156.04 KB - PDF)
-
-**First published:** 31/01/2024
-
-[View](/hu/documents/overview/rimmyrah-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (160.03 KB - PDF)
-
-**First published:** 31/01/2024
-
-[View](/mt/documents/overview/rimmyrah-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (136.17 KB - PDF)
-
-**First published:** 31/01/2024
-
-[View](/nl/documents/overview/rimmyrah-epar-medicine-overview_nl.pdf)
-
-polski (PL) (161.83 KB - PDF)
-
-**First published:** 31/01/2024
-
-[View](/pl/documents/overview/rimmyrah-epar-medicine-overview_pl.pdf)
-
-português (PT) (135.57 KB - PDF)
-
-**First published:** 31/01/2024
-
-[View](/pt/documents/overview/rimmyrah-epar-medicine-overview_pt.pdf)
-
-română (RO) (154 KB - PDF)
-
-**First published:** 31/01/2024
-
-[View](/ro/documents/overview/rimmyrah-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (157.13 KB - PDF)
-
-**First published:** 31/01/2024
-
-[View](/sk/documents/overview/rimmyrah-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (154.29 KB - PDF)
-
-**First published:** 31/01/2024
-
-[View](/sl/documents/overview/rimmyrah-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (132.22 KB - PDF)
-
-**First published:** 31/01/2024
-
-[View](/fi/documents/overview/rimmyrah-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (133.13 KB - PDF)
-
-**First published:** 31/01/2024
-
-[View](/sv/documents/overview/rimmyrah-epar-medicine-overview_sv.pdf)
-
-Rimmyrah : EPAR - Risk management plan
-
-English (EN) (827.24 KB - PDF)
-
-**First published:** 31/01/2024
-
-[View](/en/documents/rmp/rimmyrah-epar-risk-management-plan_en.pdf)
 
 ## Product information
 
-Rimmyrah : EPAR - Product information
-
-English (EN) (1.39 MB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 21/08/2026
-
-[View](/en/documents/product-information/rimmyrah-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-640)
-
-български (BG) (1.54 MB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 21/08/2026
-
-[View](/bg/documents/product-information/rimmyrah-epar-product-information_bg.pdf)
-
-español (ES) (1.33 MB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 21/08/2026
-
-[View](/es/documents/product-information/rimmyrah-epar-product-information_es.pdf)
-
-čeština (CS) (1.32 MB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 21/08/2026
-
-[View](/cs/documents/product-information/rimmyrah-epar-product-information_cs.pdf)
-
-dansk (DA) (1.23 MB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 21/08/2026
-
-[View](/da/documents/product-information/rimmyrah-epar-product-information_da.pdf)
-
-Deutsch (DE) (1.24 MB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 21/08/2026
-
-[View](/de/documents/product-information/rimmyrah-epar-product-information_de.pdf)
-
-eesti (ET) (1.27 MB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 21/08/2026
-
-[View](/et/documents/product-information/rimmyrah-epar-product-information_et.pdf)
-
-ελληνικά (EL) (1.45 MB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 21/08/2026
-
-[View](/el/documents/product-information/rimmyrah-epar-product-information_el.pdf)
-
-français (FR) (1.47 MB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 21/08/2026
-
-[View](/fr/documents/product-information/rimmyrah-epar-product-information_fr.pdf)
-
-hrvatski (HR) (1.27 MB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 21/08/2026
-
-[View](/hr/documents/product-information/rimmyrah-epar-product-information_hr.pdf)
-
-italiano (IT) (1.2 MB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 21/08/2026
-
-[View](/it/documents/product-information/rimmyrah-epar-product-information_it.pdf)
-
-latviešu (LV) (1.42 MB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 21/08/2026
-
-[View](/lv/documents/product-information/rimmyrah-epar-product-information_lv.pdf)
-
-lietuvių (LT) (1.22 MB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 21/08/2026
-
-[View](/lt/documents/product-information/rimmyrah-epar-product-information_lt.pdf)
-
-magyar (HU) (1.42 MB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 21/08/2026
-
-[View](/hu/documents/product-information/rimmyrah-epar-product-information_hu.pdf)
-
-Malti (MT) (1.46 MB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 21/08/2026
-
-[View](/mt/documents/product-information/rimmyrah-epar-product-information_mt.pdf)
-
-Nederlands (NL) (1.17 MB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 21/08/2026
-
-[View](/nl/documents/product-information/rimmyrah-epar-product-information_nl.pdf)
-
-polski (PL) (1.37 MB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 21/08/2026
-
-[View](/pl/documents/product-information/rimmyrah-epar-product-information_pl.pdf)
-
-português (PT) (1.27 MB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 21/08/2026
-
-[View](/pt/documents/product-information/rimmyrah-epar-product-information_pt.pdf)
-
-română (RO) (1.29 MB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 21/08/2026
-
-[View](/ro/documents/product-information/rimmyrah-epar-product-information_ro.pdf)
-
-slovenčina (SK) (1.24 MB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 21/08/2026
-
-[View](/sk/documents/product-information/rimmyrah-epar-product-information_sk.pdf)
-
-slovenščina (SL) (1.2 MB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 21/08/2026
-
-[View](/sl/documents/product-information/rimmyrah-epar-product-information_sl.pdf)
-
-suomi (FI) (1.2 MB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 21/08/2026
-
-[View](/fi/documents/product-information/rimmyrah-epar-product-information_fi.pdf)
-
-svenska (SV) (1.19 MB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 21/08/2026
-
-[View](/sv/documents/product-information/rimmyrah-epar-product-information_sv.pdf)
-
-Íslenska (IS) (1.2 MB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 21/08/2026
-
-[View](/is/documents/product-information/rimmyrah-epar-product-information_is.pdf)
-
-norsk (NO) (1.12 MB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 21/08/2026
-
-[View](/no/documents/product-information/rimmyrah-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** EMA/PSUR/0000327906
-
-20/08/2026
+##### Rimmyrah : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/rimmyrah-epar-product-information_en.pdf) (en) (PDF - 1.22 MB)
+
+**First published:** 31/01/2024 **Last updated:** 17/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/rimmyrah-epar-product-information_bg.pdf) (bg) (PDF - 1.34 MB) **First published:** 31/01/2024 **Last updated:** 17/12/2026
+- [español Opens in a new window](/es/documents/product-information/rimmyrah-epar-product-information_es.pdf) (es) (PDF - 1.13 MB) **First published:** 31/01/2024 **Last updated:** 17/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/rimmyrah-epar-product-information_cs.pdf) (cs) (PDF - 1.19 MB) **First published:** 31/01/2024 **Last updated:** 17/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/rimmyrah-epar-product-information_da.pdf) (da) (PDF - 1.11 MB) **First published:** 31/01/2024 **Last updated:** 17/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/rimmyrah-epar-product-information_de.pdf) (de) (PDF - 1.15 MB) **First published:** 31/01/2024 **Last updated:** 17/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/rimmyrah-epar-product-information_et.pdf) (et) (PDF - 1.05 MB) **First published:** 31/01/2024 **Last updated:** 17/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/rimmyrah-epar-product-information_el.pdf) (el) (PDF - 1.21 MB) **First published:** 31/01/2024 **Last updated:** 17/12/2026
+- [français Opens in a new window](/fr/documents/product-information/rimmyrah-epar-product-information_fr.pdf) (fr) (PDF - 1.16 MB) **First published:** 31/01/2024 **Last updated:** 17/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/rimmyrah-epar-product-information_hr.pdf) (hr) (PDF - 1.05 MB) **First published:** 31/01/2024 **Last updated:** 17/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/rimmyrah-epar-product-information_it.pdf) (it) (PDF - 1.09 MB) **First published:** 31/01/2024 **Last updated:** 17/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/rimmyrah-epar-product-information_lv.pdf) (lv) (PDF - 1.08 MB) **First published:** 31/01/2024 **Last updated:** 17/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/rimmyrah-epar-product-information_lt.pdf) (lt) (PDF - 1.07 MB) **First published:** 31/01/2024 **Last updated:** 17/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/rimmyrah-epar-product-information_hu.pdf) (hu) (PDF - 1.16 MB) **First published:** 31/01/2024 **Last updated:** 17/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/rimmyrah-epar-product-information_mt.pdf) (mt) (PDF - 1.25 MB) **First published:** 31/01/2024 **Last updated:** 17/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/rimmyrah-epar-product-information_nl.pdf) (nl) (PDF - 990.67 KB) **First published:** 31/01/2024 **Last updated:** 17/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/rimmyrah-epar-product-information_pl.pdf) (pl) (PDF - 1.22 MB) **First published:** 31/01/2024 **Last updated:** 17/12/2026
+- [português Opens in a new window](/pt/documents/product-information/rimmyrah-epar-product-information_pt.pdf) (pt) (PDF - 1.06 MB) **First published:** 31/01/2024 **Last updated:** 17/12/2026
+- [română Opens in a new window](/ro/documents/product-information/rimmyrah-epar-product-information_ro.pdf) (ro) (PDF - 1.02 MB) **First published:** 31/01/2024 **Last updated:** 17/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/rimmyrah-epar-product-information_sk.pdf) (sk) (PDF - 1.04 MB) **First published:** 31/01/2024 **Last updated:** 17/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/rimmyrah-epar-product-information_sl.pdf) (sl) (PDF - 1.01 MB) **First published:** 31/01/2024 **Last updated:** 17/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/rimmyrah-epar-product-information_fi.pdf) (fi) (PDF - 992.82 KB) **First published:** 31/01/2024 **Last updated:** 17/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/rimmyrah-epar-product-information_sv.pdf) (sv) (PDF - 1014.72 KB) **First published:** 31/01/2024 **Last updated:** 17/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/rimmyrah-epar-product-information_is.pdf) (is) (PDF - 1.09 MB) **First published:** 31/01/2024 **Last updated:** 17/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/rimmyrah-epar-product-information_no.pdf) (no) (PDF - 916.8 KB) **First published:** 31/01/2024 **Last updated:** 17/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**N/0000394479
+
+17/12/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
-Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -435,159 +205,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Rimmyrah : EPAR - All authorised presentations
+##### Rimmyrah : EPAR - All authorised presentations
 
-English (EN) (7.97 KB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 20/08/2025
-
-[View](/en/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-253)
-
-български (BG) (33.61 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_en.pdf) (en) (PDF - 7.97 KB)
 
 **First published:** 31/01/2024 **Last updated:** 20/08/2025
 
-[View](/bg/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (10.13 KB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 20/08/2025
-
-[View](/es/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (24.3 KB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 20/08/2025
-
-[View](/cs/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (8.17 KB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 20/08/2025
-
-[View](/da/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (8.17 KB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 20/08/2025
-
-[View](/de/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (7.92 KB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 20/08/2025
-
-[View](/et/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (33.31 KB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 20/08/2025
-
-[View](/el/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (8.08 KB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 20/08/2025
-
-[View](/fr/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (23.11 KB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 20/08/2025
-
-[View](/hr/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (8.15 KB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 20/08/2025
-
-[View](/it/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (24.78 KB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 20/08/2025
-
-[View](/lv/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (23.4 KB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 20/08/2025
-
-[View](/lt/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (23.26 KB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 20/08/2025
-
-[View](/hu/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (24.3 KB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 20/08/2025
-
-[View](/mt/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (8.09 KB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 20/08/2025
-
-[View](/nl/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (24.47 KB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 20/08/2025
-
-[View](/pl/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (8.15 KB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 20/08/2025
-
-[View](/pt/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (24.02 KB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 20/08/2025
-
-[View](/ro/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (23.63 KB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 20/08/2025
-
-[View](/sk/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (16.64 KB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 20/08/2025
-
-[View](/sl/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (7.87 KB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 20/08/2025
-
-[View](/fi/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (10.1 KB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 20/08/2025
-
-[View](/sv/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (8.03 KB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 20/08/2025
-
-[View](/is/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (8.16 KB - PDF)
-
-**First published:** 31/01/2024 **Last updated:** 20/08/2025
-
-[View](/no/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 33.61 KB) **First published:** 31/01/2024 **Last updated:** 20/08/2025
+- [español Opens in a new window](/es/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_es.pdf) (es) (PDF - 10.13 KB) **First published:** 31/01/2024 **Last updated:** 20/08/2025
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 24.3 KB) **First published:** 31/01/2024 **Last updated:** 20/08/2025
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_da.pdf) (da) (PDF - 8.17 KB) **First published:** 31/01/2024 **Last updated:** 20/08/2025
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_de.pdf) (de) (PDF - 8.17 KB) **First published:** 31/01/2024 **Last updated:** 20/08/2025
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_et.pdf) (et) (PDF - 7.92 KB) **First published:** 31/01/2024 **Last updated:** 20/08/2025
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_el.pdf) (el) (PDF - 33.31 KB) **First published:** 31/01/2024 **Last updated:** 20/08/2025
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 8.08 KB) **First published:** 31/01/2024 **Last updated:** 20/08/2025
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 23.11 KB) **First published:** 31/01/2024 **Last updated:** 20/08/2025
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_it.pdf) (it) (PDF - 8.15 KB) **First published:** 31/01/2024 **Last updated:** 20/08/2025
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 24.78 KB) **First published:** 31/01/2024 **Last updated:** 20/08/2025
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 23.4 KB) **First published:** 31/01/2024 **Last updated:** 20/08/2025
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 23.26 KB) **First published:** 31/01/2024 **Last updated:** 20/08/2025
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 24.3 KB) **First published:** 31/01/2024 **Last updated:** 20/08/2025
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 8.09 KB) **First published:** 31/01/2024 **Last updated:** 20/08/2025
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 24.47 KB) **First published:** 31/01/2024 **Last updated:** 20/08/2025
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 8.15 KB) **First published:** 31/01/2024 **Last updated:** 20/08/2025
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 24.02 KB) **First published:** 31/01/2024 **Last updated:** 20/08/2025
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 23.63 KB) **First published:** 31/01/2024 **Last updated:** 20/08/2025
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 16.64 KB) **First published:** 31/01/2024 **Last updated:** 20/08/2025
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 7.87 KB) **First published:** 31/01/2024 **Last updated:** 20/08/2025
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 10.1 KB) **First published:** 31/01/2024 **Last updated:** 20/08/2025
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_is.pdf) (is) (PDF - 8.03 KB) **First published:** 31/01/2024 **Last updated:** 20/08/2025
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/rimmyrah-epar-all-authorised-presentations_no.pdf) (no) (PDF - 8.16 KB) **First published:** 31/01/2024 **Last updated:** 20/08/2025
+
+Available translations: (24)
 
 ## Product details
 
@@ -598,7 +249,7 @@ norsk (NO) (8.16 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - ranibizumab
 - **Therapeutic area (MeSH)**
-        - Wet Macular Degeneration
+    -   - Wet Macular Degeneration
         - Macular Edema
         - Diabetes Complications
         - Myopia, Degenerative
@@ -626,17 +277,20 @@ The treatment of visual impairment due to choroidal neovascularisation (CNV)
 - **EMA product number**
     - EMEA/H/C/006055
 - **Additional monitoring**
-    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821) .
+    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
 - **Biosimilar**
-    - This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323) .
+    - This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323).
 - **Marketing authorisation holder**
-    - Qilu Pharma Spain S.L. Paseo de la Castellana 40  Planta 8  Madrid  28046 SPAIN
+    - Qilu Pharma Spain S.L. Paseo de la Castellana 40  
+    Planta 8  
+    Madrid  
+    28046 SPAIN
 - **Opinion adopted**
     - 09/11/2023
 - **Marketing authorisation issued**
     - 05/01/2024
 - **Revision**
-    - 6
+    - 7
 
 ## Assessment history
 
@@ -646,53 +300,47 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Rimmyrah : EPAR - Procedural steps taken and scientific information after authorisation
+##### Rimmyrah : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (132.43 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/rimmyrah-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 166.61 KB)
 
-**First published:** 20/08/2025 **Last updated:** 21/08/2026
+**First published:** 20/08/2025 **Last updated:** 17/12/2026
 
-[View](/en/documents/procedural-steps-after/rimmyrah-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Rimmyrah : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Rimmyrah : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (102.75 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/rimmyrah-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 102.75 KB)
 
 **First published:** 13/09/2024 **Last updated:** 20/08/2025
 
-[View](/en/documents/procedural-steps-after/rimmyrah-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### Rimmyrah-PSUSA-00002609-202510 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Rimmyrah-PSUSA-00002609-202510 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMADOC-1700519818-3411022
 
-Reference Number: EMADOC-1700519818-3411022
-
-English (EN) (160.46 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/rimmyrah-psusa-00002609-202510-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 160.46 KB)
 
 **First published:** 21/08/2026
 
-[View](/en/documents/scientific-conclusion/rimmyrah-psusa-00002609-202510-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Rimmyrah : EPAR - Public assessment report
+##### Rimmyrah : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/CHMP/536323/2023
+Adopted
 
-English (EN) (11.09 MB - PDF)
+**Reference number:**EMA/CHMP/536323/2023
+
+[English Opens in a new window](/en/documents/assessment-report/rimmyrah-epar-public-assessment-report_en.pdf) (en) (PDF - 11.09 MB)
 
 **First published:** 31/01/2024
 
-[View](/en/documents/assessment-report/rimmyrah-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Rimmyrah
 
-CHMP summary of positive opinion for Rimmyrah
+Adopted
 
-Adopted Reference Number: EMA/CHMP/482871/2023
+**Reference number:**EMA/CHMP/482871/2023
 
-English (EN) (153.08 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-rimmyrah_en.pdf) (en) (PDF - 153.08 KB)
 
 **First published:** 10/11/2023
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-rimmyrah_en.pdf)
 
 ## News on Rimmyrah
 
@@ -702,6 +350,6 @@ English (EN) (153.08 KB - PDF)
 
 **This page was last updated on**
 
-21/08/2026
+17/12/2026
 
 ## Share this page

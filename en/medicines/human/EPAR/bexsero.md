@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-09-08 16:28:00
+document_datetime: 2026-12-18 15:00:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/bexsero.html
 document_name: bexsero.html
 version: success
-processing_time: 0.1802223
-conversion_datetime: 2026-09-11 17:54:34.902917
+processing_time: 0.1961361
+conversion_datetime: 2026-12-23 10:18:33.397318
 docling_version:
-  docling-serve: 1.32.0
-  docling-jobkit: 3.5.0
-  docling: 2.126.0
-  docling-core: 2.96.0
-  docling-ibm-models: 4.0.2
-  docling-parse: 7.19.1
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.6.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Bexsero
 
 [RSS](/en/individual-human-medicine.xml/66364)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 meningococcal group B Vaccine (rDNA, component, adsorbed)
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -37,6 +37,7 @@ Page contents
 - [Product details](#product-details)
 - [Authorisation details](#authorisation-details)
 - [Assessment history](#assessment-history)
+- [News on Bexsero](#news-on)
 - [More information on Bexsero](#related-medicines)
 - [Topics](#topics)
 
@@ -84,7 +85,7 @@ For the full list of side effects and restrictions with Bexsero, see the package
 
 ### Why is Bexsero authorised in the EU?
 
-The European Medicines Agency decided that Bexsero's benefits are greater than its risks and it can be authorised for use in the EU. Bexsero has been shown to produce a robust immune response to *N. meningitidis* group B and the risks are acceptable. Although group B meningococcal disease is relatively uncommon in Europe, it is more common in certain regions of Europe. Young children are most at risk, followed by adolescents *.*
+The European Medicines Agency decided that Bexsero's benefits are greater than its risks and it can be authorised for use in the EU. Bexsero has been shown to produce a robust immune response to *N. meningitidis* group B and the risks are acceptable. Although group B meningococcal disease is relatively uncommon in Europe, it is more common in certain regions of Europe. Young children are most at risk, followed by adolescents*.*
 
 ### What measures are being taken to ensure the safe and effective use of Bexsero?
 
@@ -96,324 +97,94 @@ As for all medicines, data on the use of Bexsero are continuously monitored. Sid
 
 Bexsero received a marketing authorisation valid throughout the EU on 14 January 2013.
 
-Bexsero : EPAR - Summary for the public
+##### Bexsero : EPAR - Summary for the public
 
-Reference Number: EMEA/H/C/002333
+**Reference number:**EMEA/H/C/002333
 
-English (EN) (79.03 KB - PDF)
-
-**First published:** 28/01/2013 **Last updated:** 11/07/2018
-
-[View](/en/documents/overview/bexsero-epar-summary-public_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-733)
-
-български (BG) (111.28 KB - PDF)
+[English Opens in a new window](/en/documents/overview/bexsero-epar-summary-public_en.pdf) (en) (PDF - 79.03 KB)
 
 **First published:** 28/01/2013 **Last updated:** 11/07/2018
 
-[View](/bg/documents/overview/bexsero-epar-summary-public_bg.pdf)
-
-español (ES) (78.03 KB - PDF)
-
-**First published:** 28/01/2013 **Last updated:** 11/07/2018
-
-[View](/es/documents/overview/bexsero-epar-summary-public_es.pdf)
-
-čeština (CS) (110.56 KB - PDF)
-
-**First published:** 28/01/2013 **Last updated:** 11/07/2018
-
-[View](/cs/documents/overview/bexsero-epar-summary-public_cs.pdf)
-
-dansk (DA) (76.76 KB - PDF)
-
-**First published:** 28/01/2013 **Last updated:** 11/07/2018
-
-[View](/da/documents/overview/bexsero-epar-summary-public_da.pdf)
-
-Deutsch (DE) (79.04 KB - PDF)
-
-**First published:** 28/01/2013 **Last updated:** 11/07/2018
-
-[View](/de/documents/overview/bexsero-epar-summary-public_de.pdf)
-
-eesti (ET) (77 KB - PDF)
-
-**First published:** 28/01/2013 **Last updated:** 11/07/2018
-
-[View](/et/documents/overview/bexsero-epar-summary-public_et.pdf)
-
-ελληνικά (EL) (114.82 KB - PDF)
-
-**First published:** 28/01/2013 **Last updated:** 11/07/2018
-
-[View](/el/documents/overview/bexsero-epar-summary-public_el.pdf)
-
-français (FR) (78.41 KB - PDF)
-
-**First published:** 28/01/2013 **Last updated:** 11/07/2018
-
-[View](/fr/documents/overview/bexsero-epar-summary-public_fr.pdf)
-
-hrvatski (HR) (97.63 KB - PDF)
-
-**First published:** 28/01/2013 **Last updated:** 11/07/2018
-
-[View](/hr/documents/overview/bexsero-epar-summary-public_hr.pdf)
-
-italiano (IT) (77.37 KB - PDF)
-
-**First published:** 28/01/2013 **Last updated:** 11/07/2018
-
-[View](/it/documents/overview/bexsero-epar-summary-public_it.pdf)
-
-latviešu (LV) (109.92 KB - PDF)
-
-**First published:** 28/01/2013 **Last updated:** 11/07/2018
-
-[View](/lv/documents/overview/bexsero-epar-summary-public_lv.pdf)
-
-lietuvių (LT) (110.03 KB - PDF)
-
-**First published:** 28/01/2013 **Last updated:** 11/07/2018
-
-[View](/lt/documents/overview/bexsero-epar-summary-public_lt.pdf)
-
-magyar (HU) (96.25 KB - PDF)
-
-**First published:** 28/01/2013 **Last updated:** 11/07/2018
-
-[View](/hu/documents/overview/bexsero-epar-summary-public_hu.pdf)
-
-Malti (MT) (110.66 KB - PDF)
-
-**First published:** 28/01/2013 **Last updated:** 11/07/2018
-
-[View](/mt/documents/overview/bexsero-epar-summary-public_mt.pdf)
-
-Nederlands (NL) (77 KB - PDF)
-
-**First published:** 28/01/2013 **Last updated:** 11/07/2018
-
-[View](/nl/documents/overview/bexsero-epar-summary-public_nl.pdf)
-
-polski (PL) (109.94 KB - PDF)
-
-**First published:** 28/01/2013 **Last updated:** 11/07/2018
-
-[View](/pl/documents/overview/bexsero-epar-summary-public_pl.pdf)
-
-português (PT) (78.47 KB - PDF)
-
-**First published:** 28/01/2013 **Last updated:** 11/07/2018
-
-[View](/pt/documents/overview/bexsero-epar-summary-public_pt.pdf)
-
-română (RO) (99.98 KB - PDF)
-
-**First published:** 28/01/2013 **Last updated:** 11/07/2018
-
-[View](/ro/documents/overview/bexsero-epar-summary-public_ro.pdf)
-
-slovenčina (SK) (110.34 KB - PDF)
-
-**First published:** 28/01/2013 **Last updated:** 11/07/2018
-
-[View](/sk/documents/overview/bexsero-epar-summary-public_sk.pdf)
-
-slovenščina (SL) (96.3 KB - PDF)
-
-**First published:** 28/01/2013 **Last updated:** 11/07/2018
-
-[View](/sl/documents/overview/bexsero-epar-summary-public_sl.pdf)
-
-suomi (FI) (77.37 KB - PDF)
-
-**First published:** 28/01/2013 **Last updated:** 11/07/2018
-
-[View](/fi/documents/overview/bexsero-epar-summary-public_fi.pdf)
-
-svenska (SV) (76.98 KB - PDF)
-
-**First published:** 28/01/2013 **Last updated:** 11/07/2018
-
-[View](/sv/documents/overview/bexsero-epar-summary-public_sv.pdf)
-
-Bexsero : EPAR - Risk management plan summary
-
-English (EN) (107.74 KB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/bexsero-epar-summary-public_bg.pdf) (bg) (PDF - 111.28 KB) **First published:** 28/01/2013 **Last updated:** 11/07/2018
+- [español Opens in a new window](/es/documents/overview/bexsero-epar-summary-public_es.pdf) (es) (PDF - 78.03 KB) **First published:** 28/01/2013 **Last updated:** 11/07/2018
+- [čeština Opens in a new window](/cs/documents/overview/bexsero-epar-summary-public_cs.pdf) (cs) (PDF - 110.56 KB) **First published:** 28/01/2013 **Last updated:** 11/07/2018
+- [dansk Opens in a new window](/da/documents/overview/bexsero-epar-summary-public_da.pdf) (da) (PDF - 76.76 KB) **First published:** 28/01/2013 **Last updated:** 11/07/2018
+- [Deutsch Opens in a new window](/de/documents/overview/bexsero-epar-summary-public_de.pdf) (de) (PDF - 79.04 KB) **First published:** 28/01/2013 **Last updated:** 11/07/2018
+- [eesti Opens in a new window](/et/documents/overview/bexsero-epar-summary-public_et.pdf) (et) (PDF - 77 KB) **First published:** 28/01/2013 **Last updated:** 11/07/2018
+- [ελληνικά Opens in a new window](/el/documents/overview/bexsero-epar-summary-public_el.pdf) (el) (PDF - 114.82 KB) **First published:** 28/01/2013 **Last updated:** 11/07/2018
+- [français Opens in a new window](/fr/documents/overview/bexsero-epar-summary-public_fr.pdf) (fr) (PDF - 78.41 KB) **First published:** 28/01/2013 **Last updated:** 11/07/2018
+- [hrvatski Opens in a new window](/hr/documents/overview/bexsero-epar-summary-public_hr.pdf) (hr) (PDF - 97.63 KB) **First published:** 28/01/2013 **Last updated:** 11/07/2018
+- [italiano Opens in a new window](/it/documents/overview/bexsero-epar-summary-public_it.pdf) (it) (PDF - 77.37 KB) **First published:** 28/01/2013 **Last updated:** 11/07/2018
+- [latviešu Opens in a new window](/lv/documents/overview/bexsero-epar-summary-public_lv.pdf) (lv) (PDF - 109.92 KB) **First published:** 28/01/2013 **Last updated:** 11/07/2018
+- [lietuvių Opens in a new window](/lt/documents/overview/bexsero-epar-summary-public_lt.pdf) (lt) (PDF - 110.03 KB) **First published:** 28/01/2013 **Last updated:** 11/07/2018
+- [magyar Opens in a new window](/hu/documents/overview/bexsero-epar-summary-public_hu.pdf) (hu) (PDF - 96.25 KB) **First published:** 28/01/2013 **Last updated:** 11/07/2018
+- [Malti Opens in a new window](/mt/documents/overview/bexsero-epar-summary-public_mt.pdf) (mt) (PDF - 110.66 KB) **First published:** 28/01/2013 **Last updated:** 11/07/2018
+- [Nederlands Opens in a new window](/nl/documents/overview/bexsero-epar-summary-public_nl.pdf) (nl) (PDF - 77 KB) **First published:** 28/01/2013 **Last updated:** 11/07/2018
+- [polski Opens in a new window](/pl/documents/overview/bexsero-epar-summary-public_pl.pdf) (pl) (PDF - 109.94 KB) **First published:** 28/01/2013 **Last updated:** 11/07/2018
+- [português Opens in a new window](/pt/documents/overview/bexsero-epar-summary-public_pt.pdf) (pt) (PDF - 78.47 KB) **First published:** 28/01/2013 **Last updated:** 11/07/2018
+- [română Opens in a new window](/ro/documents/overview/bexsero-epar-summary-public_ro.pdf) (ro) (PDF - 99.98 KB) **First published:** 28/01/2013 **Last updated:** 11/07/2018
+- [slovenčina Opens in a new window](/sk/documents/overview/bexsero-epar-summary-public_sk.pdf) (sk) (PDF - 110.34 KB) **First published:** 28/01/2013 **Last updated:** 11/07/2018
+- [slovenščina Opens in a new window](/sl/documents/overview/bexsero-epar-summary-public_sl.pdf) (sl) (PDF - 96.3 KB) **First published:** 28/01/2013 **Last updated:** 11/07/2018
+- [suomi Opens in a new window](/fi/documents/overview/bexsero-epar-summary-public_fi.pdf) (fi) (PDF - 77.37 KB) **First published:** 28/01/2013 **Last updated:** 11/07/2018
+- [svenska Opens in a new window](/sv/documents/overview/bexsero-epar-summary-public_sv.pdf) (sv) (PDF - 76.98 KB) **First published:** 28/01/2013 **Last updated:** 11/07/2018
+
+Available translations: (22)
+
+##### Bexsero : EPAR - Risk management plan summary
+
+[English Opens in a new window](/en/documents/rmp-summary/bexsero-epar-risk-management-plan-summary_en.pdf) (en) (PDF - 107.74 KB)
 
 **First published:** 10/11/2021
 
-[View](/en/documents/rmp-summary/bexsero-epar-risk-management-plan-summary_en.pdf)
-
 ## Product information
 
-Bexsero : EPAR - Product Information
-
-English (EN) (476.02 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 13/05/2024
-
-[View](/en/documents/product-information/bexsero-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-348)
-
-български (BG) (576.92 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 13/05/2024
-
-[View](/bg/documents/product-information/bexsero-epar-product-information_bg.pdf)
-
-español (ES) (508.34 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 13/05/2024
-
-[View](/es/documents/product-information/bexsero-epar-product-information_es.pdf)
-
-čeština (CS) (543.92 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 13/05/2024
-
-[View](/cs/documents/product-information/bexsero-epar-product-information_cs.pdf)
-
-dansk (DA) (520.65 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 13/05/2024
-
-[View](/da/documents/product-information/bexsero-epar-product-information_da.pdf)
-
-Deutsch (DE) (517.63 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 13/05/2024
-
-[View](/de/documents/product-information/bexsero-epar-product-information_de.pdf)
-
-eesti (ET) (488.59 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 13/05/2024
-
-[View](/et/documents/product-information/bexsero-epar-product-information_et.pdf)
-
-ελληνικά (EL) (603.68 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 13/05/2024
-
-[View](/el/documents/product-information/bexsero-epar-product-information_el.pdf)
-
-français (FR) (563.79 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 13/05/2024
-
-[View](/fr/documents/product-information/bexsero-epar-product-information_fr.pdf)
-
-hrvatski (HR) (410.16 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 13/05/2024
-
-[View](/hr/documents/product-information/bexsero-epar-product-information_hr.pdf)
-
-italiano (IT) (476.32 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 13/05/2024
-
-[View](/it/documents/product-information/bexsero-epar-product-information_it.pdf)
-
-latviešu (LV) (557.71 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 13/05/2024
-
-[View](/lv/documents/product-information/bexsero-epar-product-information_lv.pdf)
-
-lietuvių (LT) (608.02 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 13/05/2024
-
-[View](/lt/documents/product-information/bexsero-epar-product-information_lt.pdf)
-
-magyar (HU) (569.95 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 13/05/2024
-
-[View](/hu/documents/product-information/bexsero-epar-product-information_hu.pdf)
-
-Malti (MT) (613.51 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 13/05/2024
-
-[View](/mt/documents/product-information/bexsero-epar-product-information_mt.pdf)
-
-Nederlands (NL) (529.92 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 13/05/2024
-
-[View](/nl/documents/product-information/bexsero-epar-product-information_nl.pdf)
-
-polski (PL) (466.12 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 13/05/2024
-
-[View](/pl/documents/product-information/bexsero-epar-product-information_pl.pdf)
-
-português (PT) (383.66 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 13/05/2024
-
-[View](/pt/documents/product-information/bexsero-epar-product-information_pt.pdf)
-
-română (RO) (442.28 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 13/05/2024
-
-[View](/ro/documents/product-information/bexsero-epar-product-information_ro.pdf)
-
-slovenčina (SK) (468.15 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 13/05/2024
-
-[View](/sk/documents/product-information/bexsero-epar-product-information_sk.pdf)
-
-slovenščina (SL) (421.84 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 13/05/2024
-
-[View](/sl/documents/product-information/bexsero-epar-product-information_sl.pdf)
-
-suomi (FI) (499.01 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 13/05/2024
-
-[View](/fi/documents/product-information/bexsero-epar-product-information_fi.pdf)
-
-svenska (SV) (357.63 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 13/05/2024
-
-[View](/sv/documents/product-information/bexsero-epar-product-information_sv.pdf)
-
-Íslenska (IS) (484.14 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 13/05/2024
-
-[View](/is/documents/product-information/bexsero-epar-product-information_is.pdf)
-
-norsk (NO) (490.49 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 13/05/2024
-
-[View](/no/documents/product-information/bexsero-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** IA/0123
-
-09/05/2024
+##### Bexsero : EPAR - Product Information
+
+[English Opens in a new window](/en/documents/product-information/bexsero-epar-product-information_en.pdf) (en) (PDF - 520.49 KB)
+
+**First published:** 28/01/2012 **Last updated:** 18/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/bexsero-epar-product-information_bg.pdf) (bg) (PDF - 601.22 KB) **First published:** 28/01/2012 **Last updated:** 18/12/2026
+- [español Opens in a new window](/es/documents/product-information/bexsero-epar-product-information_es.pdf) (es) (PDF - 562.32 KB) **First published:** 28/01/2012 **Last updated:** 18/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/bexsero-epar-product-information_cs.pdf) (cs) (PDF - 528.7 KB) **First published:** 28/01/2012 **Last updated:** 18/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/bexsero-epar-product-information_da.pdf) (da) (PDF - 480.19 KB) **First published:** 28/01/2012 **Last updated:** 18/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/bexsero-epar-product-information_de.pdf) (de) (PDF - 614.14 KB) **First published:** 28/01/2012 **Last updated:** 18/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/bexsero-epar-product-information_et.pdf) (et) (PDF - 444 KB) **First published:** 28/01/2012 **Last updated:** 18/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/bexsero-epar-product-information_el.pdf) (el) (PDF - 659.4 KB) **First published:** 28/01/2012 **Last updated:** 18/12/2026
+- [français Opens in a new window](/fr/documents/product-information/bexsero-epar-product-information_fr.pdf) (fr) (PDF - 523.97 KB) **First published:** 28/01/2012 **Last updated:** 18/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/bexsero-epar-product-information_hr.pdf) (hr) (PDF - 495.9 KB) **First published:** 28/01/2012 **Last updated:** 18/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/bexsero-epar-product-information_it.pdf) (it) (PDF - 479.58 KB) **First published:** 28/01/2012 **Last updated:** 18/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/bexsero-epar-product-information_lv.pdf) (lv) (PDF - 567.13 KB) **First published:** 28/01/2012 **Last updated:** 18/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/bexsero-epar-product-information_lt.pdf) (lt) (PDF - 539.02 KB) **First published:** 28/01/2012 **Last updated:** 18/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/bexsero-epar-product-information_hu.pdf) (hu) (PDF - 521 KB) **First published:** 28/01/2012 **Last updated:** 18/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/bexsero-epar-product-information_mt.pdf) (mt) (PDF - 620.49 KB) **First published:** 28/01/2012 **Last updated:** 18/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/bexsero-epar-product-information_nl.pdf) (nl) (PDF - 483.53 KB) **First published:** 28/01/2012 **Last updated:** 18/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/bexsero-epar-product-information_pl.pdf) (pl) (PDF - 564.29 KB) **First published:** 28/01/2012 **Last updated:** 18/12/2026
+- [português Opens in a new window](/pt/documents/product-information/bexsero-epar-product-information_pt.pdf) (pt) (PDF - 563.01 KB) **First published:** 28/01/2012 **Last updated:** 18/12/2026
+- [română Opens in a new window](/ro/documents/product-information/bexsero-epar-product-information_ro.pdf) (ro) (PDF - 554.19 KB) **First published:** 28/01/2012 **Last updated:** 18/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/bexsero-epar-product-information_sk.pdf) (sk) (PDF - 634.5 KB) **First published:** 28/01/2012 **Last updated:** 18/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/bexsero-epar-product-information_sl.pdf) (sl) (PDF - 531.33 KB) **First published:** 28/01/2012 **Last updated:** 18/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/bexsero-epar-product-information_fi.pdf) (fi) (PDF - 502.12 KB) **First published:** 28/01/2012 **Last updated:** 18/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/bexsero-epar-product-information_sv.pdf) (sv) (PDF - 477.21 KB) **First published:** 28/01/2012 **Last updated:** 18/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/bexsero-epar-product-information_is.pdf) (is) (PDF - 546.03 KB) **First published:** 28/01/2012 **Last updated:** 18/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/bexsero-epar-product-information_no.pdf) (no) (PDF - 478.05 KB) **First published:** 28/01/2012 **Last updated:** 18/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000334463 &amp; VR/0000358691
+
+11/12/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
-Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -423,166 +194,47 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Bexsero : EPAR - All Authorised presentations
+##### Bexsero : EPAR - All Authorised presentations
 
-English (EN) (19.26 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 04/06/2019
-
-[View](/en/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-1000)
-
-български (BG) (85.07 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_en.pdf) (en) (PDF - 19.26 KB)
 
 **First published:** 28/01/2012 **Last updated:** 04/06/2019
 
-[View](/bg/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (16.58 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 04/06/2019
-
-[View](/es/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (85.26 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 04/06/2019
-
-[View](/cs/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (16.92 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 04/06/2019
-
-[View](/da/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (34.22 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 04/06/2019
-
-[View](/de/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (16.19 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 04/06/2019
-
-[View](/et/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (69.78 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 04/06/2019
-
-[View](/el/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (16.66 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 04/06/2019
-
-[View](/fr/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (70.1 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 04/06/2019
-
-[View](/hr/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (17.27 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 04/06/2019
-
-[View](/it/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (40.42 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 04/06/2019
-
-[View](/lv/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (85.78 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 04/06/2019
-
-[View](/lt/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (64.07 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 04/06/2019
-
-[View](/hu/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (41.91 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 04/06/2019
-
-[View](/mt/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (16.46 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 04/06/2019
-
-[View](/nl/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (39.91 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 04/06/2019
-
-[View](/pl/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (38.57 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 04/06/2019
-
-[View](/pt/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (66.94 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 04/06/2019
-
-[View](/ro/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (36.67 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 04/06/2019
-
-[View](/sk/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (76.48 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 04/06/2019
-
-[View](/sl/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (16.38 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 04/06/2019
-
-[View](/fi/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (16.05 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 04/06/2019
-
-[View](/sv/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (16.14 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 04/06/2019
-
-[View](/is/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (16.25 KB - PDF)
-
-**First published:** 28/01/2012 **Last updated:** 04/06/2019
-
-[View](/no/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 85.07 KB) **First published:** 28/01/2012 **Last updated:** 04/06/2019
+- [español Opens in a new window](/es/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_es.pdf) (es) (PDF - 16.58 KB) **First published:** 28/01/2012 **Last updated:** 04/06/2019
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 85.26 KB) **First published:** 28/01/2012 **Last updated:** 04/06/2019
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_da.pdf) (da) (PDF - 16.92 KB) **First published:** 28/01/2012 **Last updated:** 04/06/2019
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_de.pdf) (de) (PDF - 34.22 KB) **First published:** 28/01/2012 **Last updated:** 04/06/2019
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_et.pdf) (et) (PDF - 16.19 KB) **First published:** 28/01/2012 **Last updated:** 04/06/2019
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_el.pdf) (el) (PDF - 69.78 KB) **First published:** 28/01/2012 **Last updated:** 04/06/2019
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 16.66 KB) **First published:** 28/01/2012 **Last updated:** 04/06/2019
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 70.1 KB) **First published:** 28/01/2012 **Last updated:** 04/06/2019
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_it.pdf) (it) (PDF - 17.27 KB) **First published:** 28/01/2012 **Last updated:** 04/06/2019
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 40.42 KB) **First published:** 28/01/2012 **Last updated:** 04/06/2019
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 85.78 KB) **First published:** 28/01/2012 **Last updated:** 04/06/2019
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 64.07 KB) **First published:** 28/01/2012 **Last updated:** 04/06/2019
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 41.91 KB) **First published:** 28/01/2012 **Last updated:** 04/06/2019
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 16.46 KB) **First published:** 28/01/2012 **Last updated:** 04/06/2019
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 39.91 KB) **First published:** 28/01/2012 **Last updated:** 04/06/2019
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 38.57 KB) **First published:** 28/01/2012 **Last updated:** 04/06/2019
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 66.94 KB) **First published:** 28/01/2012 **Last updated:** 04/06/2019
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 36.67 KB) **First published:** 28/01/2012 **Last updated:** 04/06/2019
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 76.48 KB) **First published:** 28/01/2012 **Last updated:** 04/06/2019
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 16.38 KB) **First published:** 28/01/2012 **Last updated:** 04/06/2019
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 16.05 KB) **First published:** 28/01/2012 **Last updated:** 04/06/2019
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_is.pdf) (is) (PDF - 16.14 KB) **First published:** 28/01/2012 **Last updated:** 04/06/2019
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/bexsero-epar-all-authorised-presentations_no.pdf) (no) (PDF - 16.25 KB) **First published:** 28/01/2012 **Last updated:** 04/06/2019
+
+Available translations: (24)
 
 ## Product details
 
 - **Name of medicine**
     - Bexsero
 - **Active substance**
-        - outer membrane vesicles from neisseria meningitidis group b (strain nz 98/254)
+    -   - outer membrane vesicles from neisseria meningitidis group b (strain nz 98/254)
         - recombinant Neisseria meningitidis group B fHbp fusion protein
         - recombinant Neisseria meningitidis group B NadA protein
         - recombinant Neisseria meningitidis group B NHBA fusion protein
@@ -606,13 +258,15 @@ Active immunisation against invasive disease caused by *Neisseria meningitidis* 
 - **EMA product number**
     - EMEA/H/C/002333
 - **Marketing authorisation holder**
-    - GSK Vaccines S.r.l. Via Fiorentina, 1  IT-53100 Siena  Italy
+    - GSK Vaccines S.r.l. Via Fiorentina, 1  
+    IT-53100 Siena  
+    Italy
 - **Opinion adopted**
     - 15/11/2012
 - **Marketing authorisation issued**
     - 13/01/2013
 - **Revision**
-    - 37
+    - 38
 
 ## Assessment history
 
@@ -622,215 +276,251 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Bexsero : EPAR - Procedural steps taken and scientific information after authorisation
+##### Bexsero : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (278.96 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/bexsero-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 151.98 KB)
 
-**First published:** 03/01/2014 **Last updated:** 13/05/2024
+**First published:** 18/12/2026
 
-[View](/en/documents/procedural-steps-after/bexsero-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Bexsero : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Bexsero-PAM-0000341800 : EPAR - Assessment report
+[English Opens in a new window](/en/documents/procedural-steps-after/bexsero-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 278.96 KB)
 
-Adopted Reference Number: EMADOC-1700519818-3353374
+**First published:** 03/01/2014 **Last updated:** 18/12/2026
 
-English (EN) (11.49 MB - PDF)
+##### Bexsero-VR-0000358691 : EPAR - Assessment report - Variation
+
+Adopted
+
+**Reference number:**EMADOC-1700519818-3622954
+
+[English Opens in a new window](/en/documents/variation-report/bexsero-vr-0000358691-epar-assessment-report-variation_en.pdf) (en) (PDF - 1.07 MB)
+
+**First published:** 18/12/2026
+
+##### Bexsero-VR-0000334463 : EPAR - Assessment report - Variation
+
+Adopted
+
+**Reference number:**EMADOC-1700519818-3629791
+
+[English Opens in a new window](/en/documents/variation-report/bexsero-vr-0000334463-epar-assessment-report-variation_en.pdf) (en) (PDF - 7.41 MB)
+
+**First published:** 18/12/2026
+
+##### CHMP post-authorisation summary of positive opinion for Bexsero (VR-0000334463)
+
+Adopted
+
+**Reference number:**EMADOC-1700519818-3500154
+
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-bexsero-vr-0000334463_en.pdf) (en) (PDF - 135.57 KB)
+
+**First published:** 13/11/2026
+
+##### Bexsero-PAM-0000341800 : EPAR - Assessment report
+
+Adopted
+
+**Reference number:**EMADOC-1700519818-3353374
+
+[English Opens in a new window](/en/documents/variation-report/bexsero-pam-0000341800-epar-assessment-report_en.pdf) (en) (PDF - 11.49 MB)
 
 **First published:** 08/09/2026
 
-[View](/en/documents/variation-report/bexsero-pam-0000341800-epar-assessment-report_en.pdf)
+##### Bexsero-PAM-0000263484 : EPAR - Assessment Report
 
-Bexsero-PAM-0000263484 : EPAR - Assessment Report
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-2025334
+**Reference number:**EMADOC-1700519818-2025334
 
-English (EN) (629.11 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/bexsero-pam-0000263484-epar-assessment-report_en.pdf) (en) (PDF - 629.11 KB)
 
 **First published:** 01/08/2025
 
-[View](/en/documents/variation-report/bexsero-pam-0000263484-epar-assessment-report_en.pdf)
+##### Bexsero-PAM-0000246239 : EPAR - Assessment Report
 
-Bexsero-PAM-0000246239 : EPAR - Assessment Report
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-1860215
+**Reference number:**EMADOC-1700519818-1860215
 
-English (EN) (1.7 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/bexsero-pam-0000246239-epar-assessment-report_en.pdf) (en) (PDF - 1.7 MB)
 
 **First published:** 31/07/2025
 
-[View](/en/documents/variation-report/bexsero-pam-0000246239-epar-assessment-report_en.pdf)
+##### Bexsero-H-C-2333-P46-033 : EPAR - Assessment Report
 
-Bexsero-H-C-2333-P46-033 : EPAR - Assessment Report
+Adopted
 
-Adopted Reference Number: EMA/CHMP/261981/2024
+**Reference number:**EMA/CHMP/261981/2024
 
-English (EN) (1.25 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/bexsero-h-c-2333-p46-033-epar-assessment-report_en.pdf) (en) (PDF - 1.25 MB)
 
 **First published:** 26/08/2024
 
-[View](/en/documents/variation-report/bexsero-h-c-2333-p46-033-epar-assessment-report_en.pdf)
+##### Bexsero-H-C-2333-P46-032 : EPAR - Assessment report
 
-Bexsero-H-C-2333-P46-032 : EPAR - Assessment report
+Adopted
 
-Adopted Reference Number: EMA/CHMP/202524/2023
+**Reference number:**EMA/CHMP/202524/2023
 
-English (EN) (273.74 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/bexsero-h-c-2333-p46-032-epar-assessment-report_en.pdf) (en) (PDF - 273.74 KB)
 
 **First published:** 19/07/2023
 
-[View](/en/documents/variation-report/bexsero-h-c-2333-p46-032-epar-assessment-report_en.pdf)
+##### Bexsero-H-C-2333-P46-031 : EPAR - Assessment Report
 
-Bexsero-H-C-2333-P46-031 : EPAR - Assessment Report
+Adopted
 
-Adopted Reference Number: EMA/324436/2023
+**Reference number:**EMA/324436/2023
 
-English (EN) (963.34 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/bexsero-h-c-2333-p46-031-epar-assessment-report_en.pdf) (en) (PDF - 963.34 KB)
 
 **First published:** 25/01/2023
 
-[View](/en/documents/variation-report/bexsero-h-c-2333-p46-031-epar-assessment-report_en.pdf)
+##### Bexsero-H-C-2333-P46-030 : EPAR - Assessment Report
 
-Bexsero-H-C-2333-P46-030 : EPAR - Assessment Report
+Adopted
 
-Adopted Reference Number: EMA/225105/2020
+**Reference number:**EMA/225105/2020
 
-English (EN) (1.28 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/bexsero-h-c-2333-p46-030-epar-assessment-report_en.pdf) (en) (PDF - 1.28 MB)
 
 **First published:** 24/04/2020
 
-[View](/en/documents/variation-report/bexsero-h-c-2333-p46-030-epar-assessment-report_en.pdf)
+##### Bexsero-H-C-2333-P46-0022: EPAR - Assessment Report
 
-Bexsero-H-C-2333-P46-0022: EPAR - Assessment Report
+Adopted
 
-Adopted Reference Number: EMA/CHMP/181821/2017
+**Reference number:**EMA/CHMP/181821/2017
 
-English (EN) (763.44 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/bexsero-h-c-2333-p46-0022-epar-assessment-report_en.pdf) (en) (PDF - 763.44 KB)
 
 **First published:** 21/02/2020
 
-[View](/en/documents/variation-report/bexsero-h-c-2333-p46-0022-epar-assessment-report_en.pdf)
+##### Bexsero-H-C-2333-II-0074 : EPAR - Assessment Report - Variation
 
-Bexsero-H-C-2333-II-0074 : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/205221/2019
+**Reference number:**EMA/205221/2019
 
-English (EN) (365.61 KB - PDF)
-
-**First published:** 04/06/2019
-
-[View](/en/documents/variation-report/bexsero-h-c-2333-ii-0074-epar-assessment-report-variation_en.pdf)
-
-Bexsero-H-C-2333-II-0073 : EPAR - Assessment Report - Variation
-
-Adopted Reference Number: EMA/203004/2019
-
-English (EN) (465.7 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/bexsero-h-c-2333-ii-0074-epar-assessment-report-variation_en.pdf) (en) (PDF - 365.61 KB)
 
 **First published:** 04/06/2019
 
-[View](/en/documents/variation-report/bexsero-h-c-2333-ii-0073-epar-assessment-report-variation_en.pdf)
+##### Bexsero-H-C-2333-II-0073 : EPAR - Assessment Report - Variation
 
-Bexsero-H-C-2333-P46-0027 : EPAR - Assessment Report
+Adopted
 
-Adopted Reference Number: EMA/CHMP/100778/2018
+**Reference number:**EMA/203004/2019
 
-English (EN) (1.32 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/bexsero-h-c-2333-ii-0073-epar-assessment-report-variation_en.pdf) (en) (PDF - 465.7 KB)
+
+**First published:** 04/06/2019
+
+##### Bexsero-H-C-2333-P46-0027 : EPAR - Assessment Report
+
+Adopted
+
+**Reference number:**EMA/CHMP/100778/2018
+
+[English Opens in a new window](/en/documents/variation-report/bexsero-h-c-2333-p46-0027-epar-assessment-report_en.pdf) (en) (PDF - 1.32 MB)
 
 **First published:** 12/03/2019
 
-[View](/en/documents/variation-report/bexsero-h-c-2333-p46-0027-epar-assessment-report_en.pdf)
+##### Bexsero-H-C-2333-P46-026: EPAR - Assessment Report
 
-Bexsero-H-C-2333-P46-026: EPAR - Assessment Report
+**Reference number:**EMA/CHMP/10786/2018
 
-Reference Number: EMA/CHMP/10786/2018
-
-English (EN) (7.01 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/bexsero-h-c-2333-p46-026-epar-assessment-report_en.pdf) (en) (PDF - 7.01 MB)
 
 **First published:** 11/04/2018 **Last updated:** 11/04/2018
 
-[View](/en/documents/variation-report/bexsero-h-c-2333-p46-026-epar-assessment-report_en.pdf)
+##### Bexsero-H-C-2333-P46-0024: EPAR - Assessment Report
 
-Bexsero-H-C-2333-P46-0024: EPAR - Assessment Report
+Adopted
 
-Adopted Reference Number: EMA/CHMP/437190/2017 Corr. 1
+**Reference number:**EMA/CHMP/437190/2017 Corr. 1
 
-English (EN) (424.13 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/bexsero-h-c-2333-p46-0024-epar-assessment-report_en.pdf) (en) (PDF - 424.13 KB)
 
 **First published:** 18/07/2017 **Last updated:** 18/07/2017
 
-[View](/en/documents/variation-report/bexsero-h-c-2333-p46-0024-epar-assessment-report_en.pdf)
+##### Bexsero-H-C-2333-P46-0020/0021 : EPAR - Assessment Report
 
-Bexsero-H-C-2333-P46-0020/0021 : EPAR - Assessment Report
+Adopted
 
-Adopted Reference Number: EMA/682762/2016
+**Reference number:**EMA/682762/2016
 
-English (EN) (757.55 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/bexsero-h-c-2333-p46-0020-0021-epar-assessment-report_en.pdf) (en) (PDF - 757.55 KB)
 
 **First published:** 22/11/2016 **Last updated:** 22/11/2016
 
-[View](/en/documents/variation-report/bexsero-h-c-2333-p46-0020-0021-epar-assessment-report_en.pdf)
+##### Bexsero-H-C-2333-P46-0015 : EPAR - Assessment Report
 
-Bexsero-H-C-2333-P46-0015 : EPAR - Assessment Report
+Adopted
 
-Adopted Reference Number: EMA/549048/2015
+**Reference number:**EMA/549048/2015
 
-English (EN) (1.86 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/bexsero-h-c-2333-p46-0015-epar-assessment-report_en.pdf) (en) (PDF - 1.86 MB)
 
 **First published:** 13/08/2015 **Last updated:** 13/08/2015
 
-[View](/en/documents/variation-report/bexsero-h-c-2333-p46-0015-epar-assessment-report_en.pdf)
+##### Bexsero-H-C-2333-P46-014.1 : EPAR - Assessment Report
 
-Bexsero-H-C-2333-P46-014.1 : EPAR - Assessment Report
+Adopted
 
-Adopted Reference Number: EMA/389701/2015
+**Reference number:**EMA/389701/2015
 
-English (EN) (860.36 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/bexsero-h-c-2333-p46-0141-epar-assessment-report_en.pdf) (en) (PDF - 860.36 KB)
 
 **First published:** 12/06/2015 **Last updated:** 12/06/2015
 
-[View](/en/documents/variation-report/bexsero-h-c-2333-p46-0141-epar-assessment-report_en.pdf)
+##### Bexsero-H-C-2333-P46-0011 : EPAR - Assessment Report
 
-Bexsero-H-C-2333-P46-0011 : EPAR - Assessment Report
+Adopted
 
-Adopted Reference Number: EMA/232774/2015
+**Reference number:**EMA/232774/2015
 
-English (EN) (8.92 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/bexsero-h-c-2333-p46-0011-epar-assessment-report_en.pdf) (en) (PDF - 8.92 MB)
 
 **First published:** 10/04/2015 **Last updated:** 10/04/2015
 
-[View](/en/documents/variation-report/bexsero-h-c-2333-p46-0011-epar-assessment-report_en.pdf)
+##### Bexsero-H-C-2333-P46-0012 : EPAR - Assessment Report
 
-Bexsero-H-C-2333-P46-0012 : EPAR - Assessment Report
+Adopted
 
-Adopted Reference Number: EMA/646697/2014
+**Reference number:**EMA/646697/2014
 
-English (EN) (1.44 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/bexsero-h-c-2333-p46-0012-epar-assessment-report_en.pdf) (en) (PDF - 1.44 MB)
 
 **First published:** 04/11/2014 **Last updated:** 04/11/2014
 
-[View](/en/documents/variation-report/bexsero-h-c-2333-p46-0012-epar-assessment-report_en.pdf)
-
 ### Initial marketing authorisation documents
 
-CHMP summary of positive opinion for Bexsero
+##### CHMP summary of positive opinion for Bexsero
 
-Adopted Reference Number: EMA/CHMP/669278/2012
+Adopted
 
-English (EN) (47.94 KB - PDF)
+**Reference number:**EMA/CHMP/669278/2012
+
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-bexsero_en.pdf) (en) (PDF - 47.94 KB)
 
 **First published:** 16/11/2012 **Last updated:** 16/11/2012
 
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-bexsero_en.pdf)
+##### Bexsero : EPAR - Public assessment report
 
-Bexsero : EPAR - Public assessment report
+**Reference number:**EMA/790069/2012
 
-Reference Number: EMA/790069/2012
-
-English (EN) (1.84 MB - PDF)
+[English Opens in a new window](/en/documents/assessment-report/bexsero-epar-public-assessment-report_en.pdf) (en) (PDF - 1.84 MB)
 
 **First published:** 28/01/2012 **Last updated:** 28/01/2012
 
-[View](/en/documents/assessment-report/bexsero-epar-public-assessment-report_en.pdf)
+## News on Bexsero
+
+[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 9-12 November 2026](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026)
+
+13/11/2026
 
 ## More information on Bexsero
 
@@ -840,11 +530,11 @@ English (EN) (1.84 MB - PDF)
 
 ## Topics
 
-- [Medicines](https://www.ema.europa.eu/en/search?f%5B0%5D=ema_search_topics%3A61)
-- [Vaccines](https://www.ema.europa.eu/en/search?f%5B0%5D=ema_search_topics%3A76)
+- [Medicines](https://www.ema.europa.eu/en/search?f%5B0%5D=topics%3A61)
+- [Vaccines](https://www.ema.europa.eu/en/search?f%5B0%5D=topics%3A76)
 
 **This page was last updated on**
 
-08/09/2026
+18/12/2026
 
 ## Share this page

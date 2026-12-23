@@ -1,30 +1,32 @@
 ---
-document_datetime: 2026-01-14 14:45:00
+document_datetime: 2026-12-21 12:28:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/stoboclo.html
 document_name: stoboclo.html
 version: success
-processing_time: 0.1506457
-conversion_datetime: 2026-01-17 13:32:56.406165
+processing_time: 0.167717
+conversion_datetime: 2026-12-23 10:27:48.721274
 docling_version:
-  docling-serve: 1.10.0
-  docling-jobkit: 1.8.1
-  docling: 2.68.0
-  docling-core: 2.59.0
-  docling-ibm-models: 3.10.3
-  docling-parse: 4.7.3
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Stoboclo
 
 [RSS](/en/individual-human-medicine.xml/253199)
 
-##### Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
-denosumab Medicine Human Authorised
+denosumab
+
+MedicineHumanAuthorised
 
 Page contents
 
@@ -36,7 +38,6 @@ Page contents
 - [Authorisation details](#authorisation-details)
 - [Assessment history](#assessment-history)
 - [News on Stoboclo](#news-on)
-- [Product information - with tracked changes](#product-information-with-tracked-changes-76245)
 - [Product information - with tracked changes](#product-information-with-tracked-changes-79318)
 
 - Application under evaluation
@@ -51,13 +52,13 @@ Stoboclo is a medicine used to treat the following conditions:
 - bone loss in men receiving treatment for prostate cancer that increases their risk of fractures. Stoboclo reduces the risk of fractures in the spine;
 - bone loss in adults at increased risk of fractures due to long term treatment with corticosteroid medicines given by mouth or injection.
 
-Stoboclo is a biological medicine and contains the active substance denosumab. It is a 'biosimilar medicine'; this means that Stoboclo is highly similar to another biological medicine (the 'reference medicine') that is already authorised in the EU. The reference medicine for Stoboclo is Prolia. For more information on biosimilar medicines, see [here](https://www.ema.europa.eu/en/human-regulatory/overview/biosimilar-medicines) .
+Stoboclo is a biological medicine and contains the active substance denosumab. It is a 'biosimilar medicine'; this means that Stoboclo is highly similar to another biological medicine (the 'reference medicine') that is already authorised in the EU. The reference medicine for Stoboclo is Prolia.
 
 Expand section
 
 Collapse section
 
-## How is Stoboclo used?
+### How is Stoboclo used?
 
 The medicine can only be obtained with a prescription. Stoboclo is available as a solution for injection in prefilled syringes.
 
@@ -65,11 +66,11 @@ Stoboclo is given once every 6 months as an injection under the skin in the thig
 
 For more information about using Stoboclo, see the package leaflet or contact your doctor or pharmacist.
 
-## How does Stoboclo work?
+### How does Stoboclo work?
 
 The active substance in Stoboclo, denosumab, is a monoclonal antibody (a type of protein) that has been designed to recognise and attach to a specific protein in the body called RANKL. RANKL is involved in activating osteoclasts, the cells in the body that are involved in breaking down bone tissue. By attaching to and blocking RANKL, denosumab reduces the formation and activity of osteoclasts. This reduces bone loss and maintains bone strength, making fractures less likely to happen.
 
-## What benefits of Stoboclo have been shown in studies?
+### What benefits of Stoboclo have been shown in studies?
 
 Laboratory studies comparing Stoboclo with Prolia have shown that the active substance in Stoboclo is highly similar to that in Prolia in terms of structure, purity and biological activity. Studies have also shown that giving Stoboclo produces similar levels of the active substance in the body to those seen with Prolia.
 
@@ -77,7 +78,7 @@ In addition, a study involving 479 women with osteoporosis who have been through
 
 Because Stoboclo is a biosimilar medicine, the studies on the effectiveness of denosumab carried out with Prolia do not all need to be repeated for Stoboclo.
 
-## What are the risks associated with Stoboclo?
+### What are the risks associated with Stoboclo?
 
 The safety of Stoboclo has been evaluated and, on the basis of all the studies carried out, the side effects of the medicine are considered to be comparable to those of the reference medicine, Prolia.
 
@@ -87,13 +88,13 @@ The most common side effects with the denosumab in Stoboclo (which may affect mo
 
 Stoboclo must not be used in people with hypocalcaemia.
 
-## Why is Stoboclo authorised in the EU?
+### Why is Stoboclo authorised in the EU?
 
 The European Medicines Agency decided that, in accordance with EU requirements for biosimilar medicines, Stoboclo has a highly similar structure, purity and biological activity to Prolia and is distributed in the body in the same way. In addition, studies in postmenopausal osteoporosis have shown that Stoboclo and Prolia are equivalent in terms of safety and effectiveness in this condition.
 
 These data were considered sufficient to conclude that Stoboclo will have the same effects as Prolia in its authorised uses. Therefore, the Agency's view was that, as for Prolia, the benefits of Stoboclo outweigh the identified risks and it can be authorised for use in the EU.
 
-## What measures are being taken to ensure the safe and effective use of Stoboclo?
+### What measures are being taken to ensure the safe and effective use of Stoboclo?
 
 The company that markets Stoboclo will provide a card to inform patients about the risk of osteonecrosis of the jaw and to instruct them to contact their doctor if they experience symptoms.
 
@@ -101,515 +102,98 @@ Recommendations and precautions to be followed by healthcare professionals and p
 
 As for all medicines, data on the use of Stoboclo are continuously monitored. Suspected side effects reported with Stoboclo are carefully evaluated and any necessary action taken to protect patients.
 
-## Other information about Stoboclo
+### Other information about Stoboclo
 
 Stoboclo received a marketing authorisation valid throughout the EU on 14 February 2025.
 
-Stoboclo : EPAR - Medicine overview
+##### Stoboclo : EPAR - Medicine overview
 
-Reference Number: EMA/8711/2025
+**Reference number:**EMA/8711/2025
 
-English (EN) (144.69 KB - PDF)
+[English Opens in a new window](/en/documents/overview/stoboclo-epar-medicine-overview_en.pdf) (en) (PDF - 144.69 KB)
 
 **First published:** 04/04/2025
 
-[View](/en/documents/overview/stoboclo-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-547)
-
-български (BG) (170.06 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/bg/documents/overview/stoboclo-epar-medicine-overview_bg.pdf)
-
-español (ES) (144.33 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/es/documents/overview/stoboclo-epar-medicine-overview_es.pdf)
-
-čeština (CS) (167.97 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/cs/documents/overview/stoboclo-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (143.99 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/da/documents/overview/stoboclo-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (147.67 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/de/documents/overview/stoboclo-epar-medicine-overview_de.pdf)
-
-eesti keel (ET) (140.96 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/et/documents/overview/stoboclo-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (169.69 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/el/documents/overview/stoboclo-epar-medicine-overview_el.pdf)
-
-français (FR) (145.47 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/fr/documents/overview/stoboclo-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (164.3 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/hr/documents/overview/stoboclo-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (143.06 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/it/documents/overview/stoboclo-epar-medicine-overview_it.pdf)
-
-latviešu valoda (LV) (173.57 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/lv/documents/overview/stoboclo-epar-medicine-overview_lv.pdf)
-
-lietuvių kalba (LT) (164.78 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/lt/documents/overview/stoboclo-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (166.25 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/hu/documents/overview/stoboclo-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (167.76 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/mt/documents/overview/stoboclo-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (146.67 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/nl/documents/overview/stoboclo-epar-medicine-overview_nl.pdf)
-
-polski (PL) (168 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/pl/documents/overview/stoboclo-epar-medicine-overview_pl.pdf)
-
-português (PT) (144.56 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/pt/documents/overview/stoboclo-epar-medicine-overview_pt.pdf)
-
-română (RO) (162.17 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/ro/documents/overview/stoboclo-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (167.12 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/sk/documents/overview/stoboclo-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (163.11 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/sl/documents/overview/stoboclo-epar-medicine-overview_sl.pdf)
-
-Suomi (FI) (141.29 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/fi/documents/overview/stoboclo-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (142.54 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/sv/documents/overview/stoboclo-epar-medicine-overview_sv.pdf)
-
-Stoboclo : EPAR - Risk management plan
-
-English (EN) (6.18 MB - PDF)
-
-**First published:** 04/04/2025
-
-[View](/en/documents/rmp/stoboclo-epar-risk-management-plan_en.pdf)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/stoboclo-epar-medicine-overview_bg.pdf) (bg) (PDF - 170.06 KB) **First published:** 04/04/2025
+- [español Opens in a new window](/es/documents/overview/stoboclo-epar-medicine-overview_es.pdf) (es) (PDF - 144.33 KB) **First published:** 04/04/2025
+- [čeština Opens in a new window](/cs/documents/overview/stoboclo-epar-medicine-overview_cs.pdf) (cs) (PDF - 167.97 KB) **First published:** 04/04/2025
+- [dansk Opens in a new window](/da/documents/overview/stoboclo-epar-medicine-overview_da.pdf) (da) (PDF - 143.99 KB) **First published:** 04/04/2025
+- [Deutsch Opens in a new window](/de/documents/overview/stoboclo-epar-medicine-overview_de.pdf) (de) (PDF - 147.67 KB) **First published:** 04/04/2025
+- [eesti Opens in a new window](/et/documents/overview/stoboclo-epar-medicine-overview_et.pdf) (et) (PDF - 140.96 KB) **First published:** 04/04/2025
+- [ελληνικά Opens in a new window](/el/documents/overview/stoboclo-epar-medicine-overview_el.pdf) (el) (PDF - 169.69 KB) **First published:** 04/04/2025
+- [français Opens in a new window](/fr/documents/overview/stoboclo-epar-medicine-overview_fr.pdf) (fr) (PDF - 145.47 KB) **First published:** 04/04/2025
+- [hrvatski Opens in a new window](/hr/documents/overview/stoboclo-epar-medicine-overview_hr.pdf) (hr) (PDF - 164.3 KB) **First published:** 04/04/2025
+- [italiano Opens in a new window](/it/documents/overview/stoboclo-epar-medicine-overview_it.pdf) (it) (PDF - 143.06 KB) **First published:** 04/04/2025
+- [latviešu Opens in a new window](/lv/documents/overview/stoboclo-epar-medicine-overview_lv.pdf) (lv) (PDF - 173.57 KB) **First published:** 04/04/2025
+- [lietuvių Opens in a new window](/lt/documents/overview/stoboclo-epar-medicine-overview_lt.pdf) (lt) (PDF - 164.78 KB) **First published:** 04/04/2025
+- [magyar Opens in a new window](/hu/documents/overview/stoboclo-epar-medicine-overview_hu.pdf) (hu) (PDF - 166.25 KB) **First published:** 04/04/2025
+- [Malti Opens in a new window](/mt/documents/overview/stoboclo-epar-medicine-overview_mt.pdf) (mt) (PDF - 167.76 KB) **First published:** 04/04/2025
+- [Nederlands Opens in a new window](/nl/documents/overview/stoboclo-epar-medicine-overview_nl.pdf) (nl) (PDF - 146.67 KB) **First published:** 04/04/2025
+- [polski Opens in a new window](/pl/documents/overview/stoboclo-epar-medicine-overview_pl.pdf) (pl) (PDF - 168 KB) **First published:** 04/04/2025
+- [português Opens in a new window](/pt/documents/overview/stoboclo-epar-medicine-overview_pt.pdf) (pt) (PDF - 144.56 KB) **First published:** 04/04/2025
+- [română Opens in a new window](/ro/documents/overview/stoboclo-epar-medicine-overview_ro.pdf) (ro) (PDF - 162.17 KB) **First published:** 04/04/2025
+- [slovenčina Opens in a new window](/sk/documents/overview/stoboclo-epar-medicine-overview_sk.pdf) (sk) (PDF - 167.12 KB) **First published:** 04/04/2025
+- [slovenščina Opens in a new window](/sl/documents/overview/stoboclo-epar-medicine-overview_sl.pdf) (sl) (PDF - 163.11 KB) **First published:** 04/04/2025
+- [suomi Opens in a new window](/fi/documents/overview/stoboclo-epar-medicine-overview_fi.pdf) (fi) (PDF - 141.29 KB) **First published:** 04/04/2025
+- [svenska Opens in a new window](/sv/documents/overview/stoboclo-epar-medicine-overview_sv.pdf) (sv) (PDF - 142.54 KB) **First published:** 04/04/2025
+
+Available translations: (22)
+
+##### Stoboclo : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/stoboclo-epar-risk-management-plan_en.pdf) (en) (PDF - 2.56 MB)
+
+**First published:** 04/04/2025 **Last updated:** 21/12/2026
 
 ## Product information
 
-Stoboclo : EPAR - Product information
-
-English (EN) (911.39 KB - PDF)
-
-**First published:** 04/04/2025
-
-**Last updated:** 14/01/2026
-
-[View](/en/documents/product-information/stoboclo-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-462)
-
-български (BG) (994.77 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-**Last updated:**
-
-14/01/2026
-
-[View](/bg/documents/product-information/stoboclo-epar-product-information_bg.pdf)
-
-español (ES) (882.51 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-**Last updated:**
-
-14/01/2026
-
-[View](/es/documents/product-information/stoboclo-epar-product-information_es.pdf)
-
-čeština (CS) (932 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-**Last updated:**
-
-14/01/2026
-
-[View](/cs/documents/product-information/stoboclo-epar-product-information_cs.pdf)
-
-dansk (DA) (887.77 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-**Last updated:**
-
-14/01/2026
-
-[View](/da/documents/product-information/stoboclo-epar-product-information_da.pdf)
-
-Deutsch (DE) (949.13 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-**Last updated:**
-
-14/01/2026
-
-[View](/de/documents/product-information/stoboclo-epar-product-information_de.pdf)
-
-eesti keel (ET) (865.02 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-**Last updated:**
-
-14/01/2026
-
-[View](/et/documents/product-information/stoboclo-epar-product-information_et.pdf)
-
-ελληνικά (EL) (994.87 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-**Last updated:**
-
-14/01/2026
-
-[View](/el/documents/product-information/stoboclo-epar-product-information_el.pdf)
-
-français (FR) (896.43 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-**Last updated:**
-
-14/01/2026
-
-[View](/fr/documents/product-information/stoboclo-epar-product-information_fr.pdf)
-
-hrvatski (HR) (932.12 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-**Last updated:**
-
-14/01/2026
-
-[View](/hr/documents/product-information/stoboclo-epar-product-information_hr.pdf)
-
-íslenska (IS) (864.39 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-**Last updated:**
-
-14/01/2026
-
-[View](/is/documents/product-information/stoboclo-epar-product-information_is.pdf)
-
-italiano (IT) (889.09 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-**Last updated:**
-
-14/01/2026
-
-[View](/it/documents/product-information/stoboclo-epar-product-information_it.pdf)
-
-latviešu valoda (LV) (916.75 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-**Last updated:**
-
-14/01/2026
-
-[View](/lv/documents/product-information/stoboclo-epar-product-information_lv.pdf)
-
-lietuvių kalba (LT) (942.99 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-**Last updated:**
-
-14/01/2026
-
-[View](/lt/documents/product-information/stoboclo-epar-product-information_lt.pdf)
-
-magyar (HU) (989.93 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-**Last updated:**
-
-14/01/2026
-
-[View](/hu/documents/product-information/stoboclo-epar-product-information_hu.pdf)
-
-Malti (MT) (1.03 MB - PDF)
-
-**First published:**
-
-04/04/2025
-
-**Last updated:**
-
-14/01/2026
-
-[View](/mt/documents/product-information/stoboclo-epar-product-information_mt.pdf)
-
-Nederlands (NL) (885.01 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-**Last updated:**
-
-14/01/2026
-
-[View](/nl/documents/product-information/stoboclo-epar-product-information_nl.pdf)
-
-norsk (NO) (874.4 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-**Last updated:**
-
-14/01/2026
-
-[View](/no/documents/product-information/stoboclo-epar-product-information_no.pdf)
-
-polski (PL) (947.31 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-**Last updated:**
-
-14/01/2026
-
-[View](/pl/documents/product-information/stoboclo-epar-product-information_pl.pdf)
-
-português (PT) (886.74 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-**Last updated:**
-
-14/01/2026
-
-[View](/pt/documents/product-information/stoboclo-epar-product-information_pt.pdf)
-
-română (RO) (970.67 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-**Last updated:**
-
-14/01/2026
-
-[View](/ro/documents/product-information/stoboclo-epar-product-information_ro.pdf)
-
-slovenčina (SK) (966.56 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-**Last updated:**
-
-14/01/2026
-
-[View](/sk/documents/product-information/stoboclo-epar-product-information_sk.pdf)
-
-slovenščina (SL) (940.52 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-**Last updated:**
-
-14/01/2026
-
-[View](/sl/documents/product-information/stoboclo-epar-product-information_sl.pdf)
-
-Suomi (FI) (874.52 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-**Last updated:**
-
-14/01/2026
-
-[View](/fi/documents/product-information/stoboclo-epar-product-information_fi.pdf)
-
-svenska (SV) (880.38 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-**Last updated:**
-
-14/01/2026
-
-[View](/sv/documents/product-information/stoboclo-epar-product-information_sv.pdf)
-
-**Latest procedure affecting product information:** VR/0000320514 14/01/2026
+##### Stoboclo : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/stoboclo-epar-product-information_en.pdf) (en) (PDF - 912.86 KB)
+
+**First published:** 04/04/2025 **Last updated:** 21/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/stoboclo-epar-product-information_bg.pdf) (bg) (PDF - 998.13 KB) **First published:** 04/04/2025 **Last updated:** 21/12/2026
+- [español Opens in a new window](/es/documents/product-information/stoboclo-epar-product-information_es.pdf) (es) (PDF - 884.19 KB) **First published:** 04/04/2025 **Last updated:** 21/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/stoboclo-epar-product-information_cs.pdf) (cs) (PDF - 934.72 KB) **First published:** 04/04/2025 **Last updated:** 21/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/stoboclo-epar-product-information_da.pdf) (da) (PDF - 889.47 KB) **First published:** 04/04/2025 **Last updated:** 21/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/stoboclo-epar-product-information_de.pdf) (de) (PDF - 909.77 KB) **First published:** 04/04/2025 **Last updated:** 21/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/stoboclo-epar-product-information_et.pdf) (et) (PDF - 866.39 KB) **First published:** 04/04/2025 **Last updated:** 21/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/stoboclo-epar-product-information_el.pdf) (el) (PDF - 998.32 KB) **First published:** 04/04/2025 **Last updated:** 21/12/2026
+- [français Opens in a new window](/fr/documents/product-information/stoboclo-epar-product-information_fr.pdf) (fr) (PDF - 898.29 KB) **First published:** 04/04/2025 **Last updated:** 21/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/stoboclo-epar-product-information_hr.pdf) (hr) (PDF - 938.66 KB) **First published:** 04/04/2025 **Last updated:** 21/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/stoboclo-epar-product-information_it.pdf) (it) (PDF - 891.33 KB) **First published:** 04/04/2025 **Last updated:** 21/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/stoboclo-epar-product-information_lv.pdf) (lv) (PDF - 919.39 KB) **First published:** 04/04/2025 **Last updated:** 21/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/stoboclo-epar-product-information_lt.pdf) (lt) (PDF - 945.2 KB) **First published:** 04/04/2025 **Last updated:** 21/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/stoboclo-epar-product-information_hu.pdf) (hu) (PDF - 992.13 KB) **First published:** 04/04/2025 **Last updated:** 21/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/stoboclo-epar-product-information_mt.pdf) (mt) (PDF - 1.03 MB) **First published:** 04/04/2025 **Last updated:** 21/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/stoboclo-epar-product-information_nl.pdf) (nl) (PDF - 886.58 KB) **First published:** 04/04/2025 **Last updated:** 21/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/stoboclo-epar-product-information_pl.pdf) (pl) (PDF - 950.03 KB) **First published:** 04/04/2025 **Last updated:** 21/12/2026
+- [português Opens in a new window](/pt/documents/product-information/stoboclo-epar-product-information_pt.pdf) (pt) (PDF - 888.09 KB) **First published:** 04/04/2025 **Last updated:** 21/12/2026
+- [română Opens in a new window](/ro/documents/product-information/stoboclo-epar-product-information_ro.pdf) (ro) (PDF - 973.27 KB) **First published:** 04/04/2025 **Last updated:** 21/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/stoboclo-epar-product-information_sk.pdf) (sk) (PDF - 968.66 KB) **First published:** 04/04/2025 **Last updated:** 21/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/stoboclo-epar-product-information_sl.pdf) (sl) (PDF - 943.22 KB) **First published:** 04/04/2025 **Last updated:** 21/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/stoboclo-epar-product-information_fi.pdf) (fi) (PDF - 877.07 KB) **First published:** 04/04/2025 **Last updated:** 21/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/stoboclo-epar-product-information_sv.pdf) (sv) (PDF - 881.99 KB) **First published:** 04/04/2025 **Last updated:** 21/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/stoboclo-epar-product-information_is.pdf) (is) (PDF - 866.01 KB) **First published:** 04/04/2025 **Last updated:** 21/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/stoboclo-epar-product-information_no.pdf) (no) (PDF - 875.34 KB) **First published:** 04/04/2025 **Last updated:** 21/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000382959
+
+21/12/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** . Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -619,217 +203,55 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Stoboclo : EPAR - All authorised presentations
+##### Stoboclo : EPAR - All authorised presentations
 
-English (EN) (54.19 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_en.pdf) (en) (PDF - 54.19 KB)
 
 **First published:** 04/04/2025
 
-[View](/en/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-456)
-
-български (BG) (63.24 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/bg/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (54.34 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/es/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (62.86 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/cs/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (55.85 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/da/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (55.82 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/de/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_de.pdf)
-
-eesti keel (ET) (53.09 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/et/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (69.36 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/el/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (53.56 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/fr/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (63.06 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/hr/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_hr.pdf)
-
-íslenska (IS) (52.73 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/is/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_is.pdf)
-
-italiano (IT) (53.15 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/it/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_it.pdf)
-
-latviešu valoda (LV) (70.62 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/lv/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių kalba (LT) (71.47 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/lt/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (74.12 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/hu/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (72.83 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/mt/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (53.52 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/nl/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_nl.pdf)
-
-norsk (NO) (55.66 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/no/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_no.pdf)
-
-polski (PL) (73.73 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/pl/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (54.97 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/pt/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (69.59 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/ro/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (69.38 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/sk/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (61.53 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/sl/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_sl.pdf)
-
-Suomi (FI) (53.02 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/fi/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (54.55 KB - PDF)
-
-**First published:**
-
-04/04/2025
-
-[View](/sv/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_sv.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 63.24 KB) **First published:** 04/04/2025
+- [español Opens in a new window](/es/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_es.pdf) (es) (PDF - 54.34 KB) **First published:** 04/04/2025
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 62.86 KB) **First published:** 04/04/2025
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_da.pdf) (da) (PDF - 55.85 KB) **First published:** 04/04/2025
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_de.pdf) (de) (PDF - 55.82 KB) **First published:** 04/04/2025
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_et.pdf) (et) (PDF - 53.09 KB) **First published:** 04/04/2025
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_el.pdf) (el) (PDF - 69.36 KB) **First published:** 04/04/2025
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 53.56 KB) **First published:** 04/04/2025
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 63.06 KB) **First published:** 04/04/2025
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_it.pdf) (it) (PDF - 53.15 KB) **First published:** 04/04/2025
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 70.62 KB) **First published:** 04/04/2025
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 71.47 KB) **First published:** 04/04/2025
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 74.12 KB) **First published:** 04/04/2025
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 72.83 KB) **First published:** 04/04/2025
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 53.52 KB) **First published:** 04/04/2025
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 73.73 KB) **First published:** 04/04/2025
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 54.97 KB) **First published:** 04/04/2025
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 69.59 KB) **First published:** 04/04/2025
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 69.38 KB) **First published:** 04/04/2025
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 61.53 KB) **First published:** 04/04/2025
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 53.02 KB) **First published:** 04/04/2025
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 54.55 KB) **First published:** 04/04/2025
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_is.pdf) (is) (PDF - 52.73 KB) **First published:** 04/04/2025
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/stoboclo-epar-all-authorised-presentations_no.pdf) (no) (PDF - 55.66 KB) **First published:** 04/04/2025
+
+Available translations: (24)
 
 ## Product details
 
-Name of medicine Stoboclo Active substance denosumab International non-proprietary name (INN) or common name denosumab Therapeutic area (MeSH)
-
-- Osteoporosis, Postmenopausal
-- Osteoporosis
-- Bone Resorption
-
-Anatomical therapeutic chemical (ATC) code M05BX04
+- **Name of medicine**
+    - Stoboclo
+- **Active substance**
+    - denosumab
+- **International non-proprietary name (INN) or common name**
+    - denosumab
+- **Therapeutic area (MeSH)**
+    -   - Osteoporosis, Postmenopausal
+        - Osteoporosis
+        - Bone Resorption
+- **Anatomical therapeutic chemical (ATC) code**
+    - M05BX04
 
 ### Pharmacotherapeutic group
 
@@ -837,27 +259,30 @@ Drugs for treatment of bone diseases
 
 ### Therapeutic indication
 
-Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures. Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures. In men with prostate cancer receiving hormone ablation, denosumab significantly reduces the risk of vertebral fractures. Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture.
+Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures.
+
+Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures. In men with prostate cancer receiving hormone ablation, denosumab significantly reduces the risk of vertebral fractures.
+
+Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture.
 
 ## Authorisation details
 
-EMA product number EMEA/H/C/006156
-
-Additional monitoring
-
-This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821) .
-
-Biosimilar
-
-This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323) .
-
-Marketing authorisation holder
-
-Celltrion Healthcare Hungary Kft.
-
-1062 Budapest
-
-Opinion adopted 12/12/2024 Marketing authorisation issued 14/02/2025 Revision 4
+- **EMA product number**
+    - EMEA/H/C/006156
+- **Additional monitoring**
+    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
+- **Biosimilar**
+    - This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323).
+- **Marketing authorisation holder**
+    - Celltrion Healthcare Hungary Kft. 1062 Budapest  
+    Váci út 1-3. WestEnd Office Building B torony  
+    Hungary
+- **Opinion adopted**
+    - 12/12/2024
+- **Marketing authorisation issued**
+    - 14/02/2025
+- **Revision**
+    - 5
 
 ## Assessment history
 
@@ -865,472 +290,60 @@ Expand section
 
 Collapse section
 
-## Changes since initial authorisation of medicine
+### Changes since initial authorisation of medicine
 
-Stoboclo : EPAR - Procedural steps taken and scientific information after the authorisation
+##### Stoboclo : EPAR - Procedural steps taken and scientific information after the authorisation
 
-English (EN) (161.75 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/stoboclo-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 186.98 KB)
 
-**First published:** 17/09/2025
+**First published:** 17/09/2025 **Last updated:** 21/12/2026
 
-**Last updated:** 14/01/2026
+##### Stoboclo : EPAR - Procedural steps taken and scientific information after the authorisation (archive)
 
-[View](/en/documents/procedural-steps-after/stoboclo-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+[English Opens in a new window](/en/documents/procedural-steps-after/stoboclo-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 139.03 KB)
 
-Stoboclo : EPAR - Procedural steps taken and scientific information after the authorisation (archive)
+**First published:** 05/05/2025 **Last updated:** 17/09/2025
 
-English (EN) (139.03 KB - PDF)
+### Initial marketing authorisation documents
 
-**First published:** 05/05/2025
-
-**Last updated:** 17/09/2025
-
-[View](/en/documents/procedural-steps-after/stoboclo-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
-
-## Initial marketing authorisation documents
-
-Stoboclo : EPAR - Public assessment report
+##### Stoboclo : EPAR - Public assessment report
 
 Adopted
 
-Reference Number: EMA/51238/2025
+**Reference number:**EMA/51238/2025
 
-English (EN) (6.24 MB - PDF)
+[English Opens in a new window](/en/documents/assessment-report/stoboclo-epar-public-assessment-report_en.pdf) (en) (PDF - 6.24 MB)
 
 **First published:** 04/04/2025
 
-[View](/en/documents/assessment-report/stoboclo-epar-public-assessment-report_en.pdf)
-
-CHMP summary of positive opinion for Stoboclo
+##### CHMP summary of positive opinion for Stoboclo
 
 Adopted
 
-Reference Number: EMA/CHMP/568713/2024
+**Reference number:**EMA/CHMP/568713/2024
 
-English (EN) (155.38 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-stoboclo_en.pdf) (en) (PDF - 155.38 KB)
 
 **First published:** 13/12/2024
 
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-stoboclo_en.pdf)
+## News on Stoboclo
 
-#### News on Stoboclo
+[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 9-12 December 2024](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-december-2024)
 
-[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 9-12 December 2024](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-december-2024) 13/12/2024
+13/12/2024
 
-#### Product information - with tracked changes
+## Product information - with tracked changes
 
 The approved product information for this medicine is available below showing the changes since the previous procedure affecting the product information. The same document without tracked changes is above under 'Product information'.
 
-Stoboclo : EPAR - Product information - tracked changes
+##### Stoboclo : EPAR - Product information - tracked changes
 
-English (EN) (653.94 KB - DOCX)
+[English Opens in a new window](/en/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_en.docx) (en) (DOCX - 660.64 KB)
 
-**First published:** 05/05/2025
+**First published:** 17/09/2025 **Last updated:** 21/12/2026
 
-[View](/en/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_en.docx)
+**This page was last updated on**
 
-[Other languages (24)](#file-language-dropdown-432)
-
-български (BG) (630.27 KB - DOCX)
-
-**First published:**
-
-05/05/2025
-
-[View](/bg/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_bg.docx)
-
-español (ES) (641.94 KB - DOCX)
-
-**First published:**
-
-05/05/2025
-
-[View](/es/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_es.docx)
-
-čeština (CS) (645.84 KB - DOCX)
-
-**First published:**
-
-05/05/2025
-
-[View](/cs/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_cs.docx)
-
-dansk (DA) (647.59 KB - DOCX)
-
-**First published:**
-
-05/05/2025
-
-[View](/da/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_da.docx)
-
-Deutsch (DE) (645.35 KB - DOCX)
-
-**First published:**
-
-05/05/2025
-
-[View](/de/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_de.docx)
-
-eesti keel (ET) (637.75 KB - DOCX)
-
-**First published:**
-
-05/05/2025
-
-[View](/et/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_et.docx)
-
-ελληνικά (EL) (649.21 KB - DOCX)
-
-**First published:**
-
-05/05/2025
-
-[View](/el/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_el.docx)
-
-français (FR) (632.39 KB - DOCX)
-
-**First published:**
-
-05/05/2025
-
-[View](/fr/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_fr.docx)
-
-hrvatski (HR) (628.34 KB - DOCX)
-
-**First published:**
-
-05/05/2025
-
-[View](/hr/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_hr.docx)
-
-íslenska (IS) (632.11 KB - DOCX)
-
-**First published:**
-
-05/05/2025
-
-[View](/is/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_is.docx)
-
-italiano (IT) (640.24 KB - DOCX)
-
-**First published:**
-
-05/05/2025
-
-[View](/it/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_it.docx)
-
-latviešu valoda (LV) (642.41 KB - DOCX)
-
-**First published:**
-
-05/05/2025
-
-[View](/lv/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_lv.docx)
-
-lietuvių kalba (LT) (627.54 KB - DOCX)
-
-**First published:**
-
-05/05/2025
-
-[View](/lt/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_lt.docx)
-
-magyar (HU) (682.47 KB - DOCX)
-
-**First published:**
-
-05/05/2025
-
-[View](/hu/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_hu.docx)
-
-Malti (MT) (636.57 KB - DOCX)
-
-**First published:**
-
-05/05/2025
-
-[View](/mt/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_mt.docx)
-
-Nederlands (NL) (617.38 KB - DOCX)
-
-**First published:**
-
-05/05/2025
-
-[View](/nl/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_nl.docx)
-
-norsk (NO) (633.29 KB - DOCX)
-
-**First published:**
-
-05/05/2025
-
-[View](/no/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_no.docx)
-
-polski (PL) (625.85 KB - DOCX)
-
-**First published:**
-
-05/05/2025
-
-[View](/pl/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_pl.docx)
-
-português (PT) (617.22 KB - DOCX)
-
-**First published:**
-
-05/05/2025
-
-[View](/pt/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_pt.docx)
-
-română (RO) (636.96 KB - DOCX)
-
-**First published:**
-
-05/05/2025
-
-[View](/ro/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_ro.docx)
-
-slovenčina (SK) (640.29 KB - DOCX)
-
-**First published:**
-
-05/05/2025
-
-[View](/sk/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_sk.docx)
-
-slovenščina (SL) (616.92 KB - DOCX)
-
-**First published:**
-
-05/05/2025
-
-[View](/sl/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_sl.docx)
-
-Suomi (FI) (672.28 KB - DOCX)
-
-**First published:**
-
-05/05/2025
-
-[View](/fi/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_fi.docx)
-
-svenska (SV) (620.52 KB - DOCX)
-
-**First published:**
-
-05/05/2025
-
-[View](/sv/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_sv.docx)
-
-#### Product information - with tracked changes
-
-The approved product information for this medicine is available below showing the changes since the previous procedure affecting the product information. The same document without tracked changes is above under 'Product information'.
-
-Stoboclo : EPAR - Product information - tracked changes
-
-English (EN) (654.64 KB - DOCX)
-
-**First published:** 17/09/2025
-
-[View](/en/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_en.docx-0)
-
-[Other languages (24)](#file-language-dropdown-161)
-
-български (BG) (628.75 KB - DOCX)
-
-**First published:**
-
-17/09/2025
-
-[View](/bg/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_bg.docx-0)
-
-español (ES) (641.52 KB - DOCX)
-
-**First published:**
-
-17/09/2025
-
-[View](/es/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_es.docx-0)
-
-čeština (CS) (642.91 KB - DOCX)
-
-**First published:**
-
-17/09/2025
-
-[View](/cs/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_cs.docx-0)
-
-dansk (DA) (645.27 KB - DOCX)
-
-**First published:**
-
-17/09/2025
-
-[View](/da/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_da.docx-0)
-
-Deutsch (DE) (644.24 KB - DOCX)
-
-**First published:**
-
-17/09/2025
-
-[View](/de/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_de.docx-0)
-
-eesti keel (ET) (635.33 KB - DOCX)
-
-**First published:**
-
-17/09/2025
-
-[View](/et/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_et.docx-0)
-
-ελληνικά (EL) (647.63 KB - DOCX)
-
-**First published:**
-
-17/09/2025
-
-[View](/el/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_el.docx-0)
-
-français (FR) (633.25 KB - DOCX)
-
-**First published:**
-
-17/09/2025
-
-[View](/fr/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_fr.docx-0)
-
-hrvatski (HR) (627.54 KB - DOCX)
-
-**First published:**
-
-17/09/2025
-
-[View](/hr/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_hr.docx-0)
-
-íslenska (IS) (630.27 KB - DOCX)
-
-**First published:**
-
-17/09/2025
-
-[View](/is/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_is.docx-0)
-
-italiano (IT) (639.14 KB - DOCX)
-
-**First published:**
-
-17/09/2025
-
-[View](/it/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_it.docx-0)
-
-latviešu valoda (LV) (640.2 KB - DOCX)
-
-**First published:**
-
-17/09/2025
-
-[View](/lv/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_lv.docx-0)
-
-lietuvių kalba (LT) (627.09 KB - DOCX)
-
-**First published:**
-
-17/09/2025
-
-[View](/lt/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_lt.docx-0)
-
-magyar (HU) (682.12 KB - DOCX)
-
-**First published:**
-
-17/09/2025
-
-[View](/hu/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_hu.docx-0)
-
-Malti (MT) (634.5 KB - DOCX)
-
-**First published:**
-
-17/09/2025
-
-[View](/mt/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_mt.docx-0)
-
-Nederlands (NL) (616.51 KB - DOCX)
-
-**First published:**
-
-17/09/2025
-
-[View](/nl/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_nl.docx-0)
-
-norsk (NO) (631.4 KB - DOCX)
-
-**First published:**
-
-17/09/2025
-
-[View](/no/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_no.docx-0)
-
-polski (PL) (621.87 KB - DOCX)
-
-**First published:**
-
-17/09/2025
-
-[View](/pl/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_pl.docx-0)
-
-português (PT) (617.27 KB - DOCX)
-
-**First published:**
-
-17/09/2025
-
-[View](/pt/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_pt.docx-0)
-
-română (RO) (635.32 KB - DOCX)
-
-**First published:**
-
-17/09/2025
-
-[View](/ro/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_ro.docx-0)
-
-slovenčina (SK) (639.52 KB - DOCX)
-
-**First published:**
-
-17/09/2025
-
-[View](/sk/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_sk.docx-0)
-
-slovenščina (SL) (615.52 KB - DOCX)
-
-**First published:**
-
-17/09/2025
-
-[View](/sl/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_sl.docx-0)
-
-Suomi (FI) (651.52 KB - DOCX)
-
-**First published:**
-
-17/09/2025
-
-[View](/fi/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_fi.docx-0)
-
-svenska (SV) (621.31 KB - DOCX)
-
-**First published:**
-
-17/09/2025
-
-[View](/sv/documents/product-information-tracked-changes/stoboclo-epar-product-information-tracked-changes_sv.docx-0)
-
-**This page was last updated on** 14/01/2026
+21/12/2026
 
 ## Share this page
-
-[Back to top](#main-content)

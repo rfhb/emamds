@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-12-07 10:45:08
+document_datetime: 2026-12-18 12:15:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/sunlenca.html
 document_name: sunlenca.html
 version: success
-processing_time: 0.132761
-conversion_datetime: 2026-12-08 00:05:42.181701
+processing_time: 0.1393331
+conversion_datetime: 2026-12-23 10:28:04.754691
 docling_version:
-  docling-serve: 1.41.0
-  docling-jobkit: 3.10.0
-  docling: 2.156.0
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
   docling-core: 2.110.0
-  docling-ibm-models: 4.0.5
-  docling-parse: 7.28.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Sunlenca
 
@@ -56,31 +56,43 @@ Collapse section
 
 ### How is Sunlenca used?
 
-Sunlenca is available as tablets to be taken by mouth and as a solution for injection. Sunlenca tablets are taken at the start of the treatment, on days 1, 2 and 8. One week after that, patients are given Sunlenca injections every 26 weeks as maintenance treatment. Injections are given under the skin by a doctor or nurse.
+Sunlenca can only be obtained with a prescription and should be prescribed by a doctor who has experience in the management of HIV infection.
+
+It is available as tablets to be taken by mouth and as a solution for injection. There are two ways to start treatment. Adults may receive two injections on day 1 and take tablets on days 1 and 2, or take tablets on days 1, 2 and 8 and receive two injections on day 15. The doctor will decide which schedule to use.
+
+After the first injections, Sunlenca is given every six months as two injections. A doctor or nurse gives the injections under the skin of the belly or thigh.
 
 Before starting treatment, the doctor must ensure that the patient agrees to keep to the schedule of injections and should explain why this is important. The treatment schedule helps keep the virus under control. If a patient misses treatment doses, virus levels may increase, or the virus may become resistant to treatment. If treatment with Sunlenca is stopped, another treatment to suppress the virus must be started.
 
-Sunlenca can only be obtained with a prescription and should be prescribed by a doctor who has experience in the management of HIV infection.
+If a scheduled injection is expected to be delayed by more than two weeks, the doctor may prescribe Sunlenca tablets to be taken by mouth once a week until injections resume, for up to six months if needed. Patients should contact their doctor or nurse as soon as they know they may not be able to attend an injection appointment.
 
 For more information about using Sunlenca, including the schedule for the injections, see the package leaflet or contact your doctor or pharmacist.
 
 ### How does Sunlenca work?
 
-The active substance in Sunlenca, lenacapavir, is a substance that binds to the proteins that make up the outer layer of the HIV-1 virus (the capsid). By binding to these proteins, Sunlenca interferes with different steps that are necessary for the virus to multiply. This reduces the amount of HIV in the blood and keeps it at a low level. Sunlenca does not cure HIV infection or AIDS, but it can hold off damage to the immune system and the development of infections and diseases associated with AIDS.
+The active substance in Sunlenca, lenacapavir, attaches to the proteins that make up the shell around the HIV-1 virus genetic material (the capsid). By attaching to these proteins, lenacapavir interferes with different steps that are necessary for the virus to multiply. This reduces the amount of HIV in the blood and keeps it at a low level. Sunlenca does not cure HIV infection or AIDS, but it can hold off damage to the immune system and the development of infections and diseases associated with AIDS.
 
 ### What benefits of Sunlenca have been shown in studies?
 
-Sunlenca, taken together with other treatments to control HIV-1 infection, was effective at reducing the amount of HIV-1 virus in the blood (viral load) in one main study involving adults who had already tried other treatments and who did not respond or were no longer responding to most of the medicines used to control HIV-1 infection. In the first two weeks of the study, patients were given Sunlenca or placebo (a dummy treatment) in addition to their usual HIV medicines. After this time, 87.5% (21 out of 24) of the participants who were given Sunlenca showed a meaningful decrease in viral load, compared with 16.7% (2 out of 12) of the participants who were given a placebo. The 12 patients first given placebo then also received Sunlenca, and all 36 patients were given maintenance injections every 26 weeks. Viral load was under 50 copies of the virus per mL (which is a threshold considered indicative of durable clinical and immunological benefits) in 80.6% (29 out of 36) of patients after 26 weeks, and in 83.3% (30 out of 36) of patients after 52 weeks of treatment.
+Sunlenca, taken together with other treatments to control HIV-1 infection, was effective at reducing the amount of HIV-1 virus in the blood (viral load) in one main study involving adults who had already tried other treatments and who did not respond or were no longer responding to most of the medicines used to control HIV-1 infection.
 
-### What are the risks associated with Sunlenca?
+In the first two weeks of the study, patients were given Sunlenca or placebo (a dummy treatment) in addition to their usual HIV medicines. After this time, 87.5% (21 out of 24) of the participants who were given Sunlenca showed a meaningful decrease in viral load, compared with 16.7% (2 out of 12) of the participants who were given a placebo. The 12 patients first given placebo then also received Sunlenca, and all 36 patients were given maintenance injections every 26 weeks. Viral load was under 50 copies of the virus per mL (which is a threshold considered indicative of durable clinical and immunological benefits) in 80.6% (29 out of 36) of patients after 26 weeks, and in 83.3% (30 out of 36) of patients after 52 weeks of treatment.
 
-The most common side effects with Sunlenca (which may affect more than 1 in 100 people) are reactions at the injection site and nausea.
+In the main study, 57 adults temporarily switched from Sunlenca injections to weekly tablets while continuing their other HIV medicines. Among adults whose viral load was already below 50 copies per ml when they switched to weekly tablets, around 98% (44 out of 45) maintained this level 10 weeks after switching, around 91% (30 out of 33) after 20 weeks and around 83% (10 out of 12) after 30 weeks.
 
-For the full list of side effects of Sunlenca, see the package leaflet.
+In another study involving adults with HIV-1 infection who had not previously been treated, viral load remained below 50 copies per ml in around 98% (115 out of 118) of adults after 10 weeks of switching to weekly Sunlenca tablets and in all 77 adults after 20 weeks.
+
+Studies carried out with Sunlenca are described in more detail in the medicine's assessment reports.
+
+### What are the side effects and restrictions associated with Sunlenca?
+
+For the full list of side effects and restrictions with Sunlenca, see the package leaflet.
+
+The most common side effects with Sunlenca (which may affect more than 1 in 10 people) are reactions at the injection site. Nausea may affect up to 1 in 10 people.
 
 ### Why is Sunlenca authorised in the EU?
 
-Sunlenca is a new type of treatment for controlling HIV-1 infection, which was effective at reducing viral load in patients with infections that are resistant to other treatments. These patients often lack options to manage their infection, and Sunlenca is considered to address an unmet medical need for this population. The side effects of Sunlenca are considered manageable.
+Sunlenca was found to be effective in controlling HIV-1 infection, by reducing viral load in patients with infections that are resistant to other treatments. These patients often lack options to manage their infection, and Sunlenca is considered to address an unmet medical need for this population. The side effects of Sunlenca are considered manageable.
 
 Therefore, the European Medicines Agency decided that Sunlenca's benefits are greater than its risks and it can be authorised for use in the EU.
 
@@ -98,36 +110,9 @@ Sunlenca received a marketing authorisation valid throughout the EU on 17 August
 
 **Reference number:**EMA/624383/2022
 
-[English Opens in a new window](/en/documents/overview/sunlenca-epar-medicine-overview_en.pdf) (en) (PDF - 119.54 KB)
+[English Opens in a new window](/en/documents/overview/sunlenca-epar-medicine-overview_en.pdf) (en) (PDF - 155.15 KB)
 
-**First published:** 25/08/2022
-
-Available translations: (22)
-
-- [български Opens in a new window](/bg/documents/overview/sunlenca-epar-medicine-overview_bg.pdf) (bg) (PDF - 147.48 KB) **First published:** 25/08/2022
-- [español Opens in a new window](/es/documents/overview/sunlenca-epar-medicine-overview_es.pdf) (es) (PDF - 123.64 KB) **First published:** 25/08/2022
-- [čeština Opens in a new window](/cs/documents/overview/sunlenca-epar-medicine-overview_cs.pdf) (cs) (PDF - 145.28 KB) **First published:** 25/08/2022
-- [dansk Opens in a new window](/da/documents/overview/sunlenca-epar-medicine-overview_da.pdf) (da) (PDF - 122.37 KB) **First published:** 25/08/2022
-- [Deutsch Opens in a new window](/de/documents/overview/sunlenca-epar-medicine-overview_de.pdf) (de) (PDF - 126.33 KB) **First published:** 25/08/2022
-- [eesti Opens in a new window](/et/documents/overview/sunlenca-epar-medicine-overview_et.pdf) (et) (PDF - 111.78 KB) **First published:** 25/08/2022
-- [ελληνικά Opens in a new window](/el/documents/overview/sunlenca-epar-medicine-overview_el.pdf) (el) (PDF - 148.81 KB) **First published:** 25/08/2022
-- [français Opens in a new window](/fr/documents/overview/sunlenca-epar-medicine-overview_fr.pdf) (fr) (PDF - 124.99 KB) **First published:** 25/08/2022
-- [hrvatski Opens in a new window](/hr/documents/overview/sunlenca-epar-medicine-overview_hr.pdf) (hr) (PDF - 144.37 KB) **First published:** 25/08/2022
-- [italiano Opens in a new window](/it/documents/overview/sunlenca-epar-medicine-overview_it.pdf) (it) (PDF - 123.09 KB) **First published:** 25/08/2022
-- [latviešu Opens in a new window](/lv/documents/overview/sunlenca-epar-medicine-overview_lv.pdf) (lv) (PDF - 160.74 KB) **First published:** 25/08/2022
-- [lietuvių Opens in a new window](/lt/documents/overview/sunlenca-epar-medicine-overview_lt.pdf) (lt) (PDF - 145.42 KB) **First published:** 25/08/2022
-- [magyar Opens in a new window](/hu/documents/overview/sunlenca-epar-medicine-overview_hu.pdf) (hu) (PDF - 145.76 KB) **First published:** 25/08/2022
-- [Malti Opens in a new window](/mt/documents/overview/sunlenca-epar-medicine-overview_mt.pdf) (mt) (PDF - 148.14 KB) **First published:** 25/08/2022
-- [Nederlands Opens in a new window](/nl/documents/overview/sunlenca-epar-medicine-overview_nl.pdf) (nl) (PDF - 123.44 KB) **First published:** 25/08/2022
-- [polski Opens in a new window](/pl/documents/overview/sunlenca-epar-medicine-overview_pl.pdf) (pl) (PDF - 147.43 KB) **First published:** 25/08/2022
-- [português Opens in a new window](/pt/documents/overview/sunlenca-epar-medicine-overview_pt.pdf) (pt) (PDF - 123.55 KB) **First published:** 25/08/2022
-- [română Opens in a new window](/ro/documents/overview/sunlenca-epar-medicine-overview_ro.pdf) (ro) (PDF - 144.68 KB) **First published:** 25/08/2022
-- [slovenčina Opens in a new window](/sk/documents/overview/sunlenca-epar-medicine-overview_sk.pdf) (sk) (PDF - 144.85 KB) **First published:** 25/08/2022
-- [slovenščina Opens in a new window](/sl/documents/overview/sunlenca-epar-medicine-overview_sl.pdf) (sl) (PDF - 171.78 KB) **First published:** 25/08/2022
-- [suomi Opens in a new window](/fi/documents/overview/sunlenca-epar-medicine-overview_fi.pdf) (fi) (PDF - 121.11 KB) **First published:** 25/08/2022
-- [svenska Opens in a new window](/sv/documents/overview/sunlenca-epar-medicine-overview_sv.pdf) (sv) (PDF - 121.97 KB) **First published:** 25/08/2022
-
-Available translations: (22)
+**First published:** 25/08/2022 **Last updated:** 18/12/2026
 
 ##### Sunlenca : EPAR - Risk management plan
 
@@ -139,49 +124,49 @@ Available translations: (22)
 
 ##### Sunlenca : EPAR - Product Information
 
-[English Opens in a new window](/en/documents/product-information/sunlenca-epar-product-information_en.pdf) (en) (PDF - 1.04 MB)
+[English Opens in a new window](/en/documents/product-information/sunlenca-epar-product-information_en.pdf) (en) (PDF - 1.1 MB)
 
-**First published:** 25/08/2022 **Last updated:** 04/12/2026
-
-Available translations: (24)
-
-- [български Opens in a new window](/bg/documents/product-information/sunlenca-epar-product-information_bg.pdf) (bg) (PDF - 2.06 MB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [español Opens in a new window](/es/documents/product-information/sunlenca-epar-product-information_es.pdf) (es) (PDF - 1.82 MB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [čeština Opens in a new window](/cs/documents/product-information/sunlenca-epar-product-information_cs.pdf) (cs) (PDF - 2.32 MB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [dansk Opens in a new window](/da/documents/product-information/sunlenca-epar-product-information_da.pdf) (da) (PDF - 1.9 MB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [Deutsch Opens in a new window](/de/documents/product-information/sunlenca-epar-product-information_de.pdf) (de) (PDF - 1.94 MB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [eesti Opens in a new window](/et/documents/product-information/sunlenca-epar-product-information_et.pdf) (et) (PDF - 1.97 MB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [ελληνικά Opens in a new window](/el/documents/product-information/sunlenca-epar-product-information_el.pdf) (el) (PDF - 2.12 MB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [français Opens in a new window](/fr/documents/product-information/sunlenca-epar-product-information_fr.pdf) (fr) (PDF - 1.85 MB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [hrvatski Opens in a new window](/hr/documents/product-information/sunlenca-epar-product-information_hr.pdf) (hr) (PDF - 1.99 MB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [italiano Opens in a new window](/it/documents/product-information/sunlenca-epar-product-information_it.pdf) (it) (PDF - 1.88 MB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [latviešu Opens in a new window](/lv/documents/product-information/sunlenca-epar-product-information_lv.pdf) (lv) (PDF - 1.9 MB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [lietuvių Opens in a new window](/lt/documents/product-information/sunlenca-epar-product-information_lt.pdf) (lt) (PDF - 2.04 MB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [magyar Opens in a new window](/hu/documents/product-information/sunlenca-epar-product-information_hu.pdf) (hu) (PDF - 2.09 MB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [Malti Opens in a new window](/mt/documents/product-information/sunlenca-epar-product-information_mt.pdf) (mt) (PDF - 2.05 MB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [Nederlands Opens in a new window](/nl/documents/product-information/sunlenca-epar-product-information_nl.pdf) (nl) (PDF - 1.94 MB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [polski Opens in a new window](/pl/documents/product-information/sunlenca-epar-product-information_pl.pdf) (pl) (PDF - 2.16 MB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [português Opens in a new window](/pt/documents/product-information/sunlenca-epar-product-information_pt.pdf) (pt) (PDF - 1.84 MB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [română Opens in a new window](/ro/documents/product-information/sunlenca-epar-product-information_ro.pdf) (ro) (PDF - 2.15 MB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [slovenčina Opens in a new window](/sk/documents/product-information/sunlenca-epar-product-information_sk.pdf) (sk) (PDF - 2 MB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [slovenščina Opens in a new window](/sl/documents/product-information/sunlenca-epar-product-information_sl.pdf) (sl) (PDF - 2 MB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [suomi Opens in a new window](/fi/documents/product-information/sunlenca-epar-product-information_fi.pdf) (fi) (PDF - 1.74 MB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [svenska Opens in a new window](/sv/documents/product-information/sunlenca-epar-product-information_sv.pdf) (sv) (PDF - 2.05 MB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [Íslenska Opens in a new window](/is/documents/product-information/sunlenca-epar-product-information_is.pdf) (is) (PDF - 1.99 MB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [norsk Opens in a new window](/no/documents/product-information/sunlenca-epar-product-information_no.pdf) (no) (PDF - 1.91 MB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
+**First published:** 25/08/2022 **Last updated:** 18/12/2026
 
 Available translations: (24)
 
-**Latest procedure affecting product information:**VR/0000362256
+- [български Opens in a new window](/bg/documents/product-information/sunlenca-epar-product-information_bg.pdf) (bg) (PDF - 1.22 MB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [español Opens in a new window](/es/documents/product-information/sunlenca-epar-product-information_es.pdf) (es) (PDF - 1.17 MB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/sunlenca-epar-product-information_cs.pdf) (cs) (PDF - 1.35 MB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/sunlenca-epar-product-information_da.pdf) (da) (PDF - 1.15 MB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/sunlenca-epar-product-information_de.pdf) (de) (PDF - 1.22 MB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/sunlenca-epar-product-information_et.pdf) (et) (PDF - 1.15 MB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/sunlenca-epar-product-information_el.pdf) (el) (PDF - 1.25 MB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [français Opens in a new window](/fr/documents/product-information/sunlenca-epar-product-information_fr.pdf) (fr) (PDF - 1.2 MB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/sunlenca-epar-product-information_hr.pdf) (hr) (PDF - 1.18 MB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/sunlenca-epar-product-information_it.pdf) (it) (PDF - 1.17 MB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/sunlenca-epar-product-information_lv.pdf) (lv) (PDF - 1.24 MB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/sunlenca-epar-product-information_lt.pdf) (lt) (PDF - 1.16 MB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/sunlenca-epar-product-information_hu.pdf) (hu) (PDF - 1.2 MB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/sunlenca-epar-product-information_mt.pdf) (mt) (PDF - 1.29 MB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/sunlenca-epar-product-information_nl.pdf) (nl) (PDF - 1.17 MB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/sunlenca-epar-product-information_pl.pdf) (pl) (PDF - 1.36 MB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [português Opens in a new window](/pt/documents/product-information/sunlenca-epar-product-information_pt.pdf) (pt) (PDF - 1.15 MB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [română Opens in a new window](/ro/documents/product-information/sunlenca-epar-product-information_ro.pdf) (ro) (PDF - 1.28 MB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/sunlenca-epar-product-information_sk.pdf) (sk) (PDF - 1.32 MB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/sunlenca-epar-product-information_sl.pdf) (sl) (PDF - 1.18 MB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/sunlenca-epar-product-information_fi.pdf) (fi) (PDF - 1.17 MB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/sunlenca-epar-product-information_sv.pdf) (sv) (PDF - 1.15 MB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/sunlenca-epar-product-information_is.pdf) (is) (PDF - 1.12 MB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/sunlenca-epar-product-information_no.pdf) (no) (PDF - 1.19 MB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
 
-30/11/2026
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000343413
+
+11/12/2026
 
 icon globe
 
 <!-- image -->
 
 This medicine's product information is available in all **official EU languages**.  
-Select 'available languages' to access the language you need.
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -193,36 +178,36 @@ Product information documents contain:
 
 ##### Sunlenca : EPAR - All authorised presentations
 
-[English Opens in a new window](/en/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_en.pdf) (en) (PDF - 40.54 KB)
+[English Opens in a new window](/en/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_en.pdf) (en) (PDF - 87.54 KB)
 
-**First published:** 25/08/2022 **Last updated:** 04/12/2026
+**First published:** 25/08/2022 **Last updated:** 18/12/2026
 
 Available translations: (24)
 
-- [български Opens in a new window](/bg/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 67 KB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [español Opens in a new window](/es/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_es.pdf) (es) (PDF - 41.09 KB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 86.36 KB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [dansk Opens in a new window](/da/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_da.pdf) (da) (PDF - 44.49 KB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_de.pdf) (de) (PDF - 41.06 KB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [eesti Opens in a new window](/et/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_et.pdf) (et) (PDF - 40.63 KB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_el.pdf) (el) (PDF - 67.82 KB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [français Opens in a new window](/fr/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 40.72 KB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 62.21 KB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [italiano Opens in a new window](/it/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_it.pdf) (it) (PDF - 41.61 KB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 64.98 KB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 67.48 KB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 58.29 KB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 62.82 KB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 40.88 KB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [polski Opens in a new window](/pl/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 113.57 KB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [português Opens in a new window](/pt/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 77.76 KB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [română Opens in a new window](/ro/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 59.44 KB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 62.93 KB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 56.35 KB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 42.32 KB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 14.8 KB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_is.pdf) (is) (PDF - 40.32 KB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
-- [norsk Opens in a new window](/no/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_no.pdf) (no) (PDF - 38.72 KB) **First published:** 25/08/2022 **Last updated:** 04/12/2026
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 95.28 KB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [español Opens in a new window](/es/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_es.pdf) (es) (PDF - 87.25 KB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 97.46 KB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_da.pdf) (da) (PDF - 102.09 KB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_de.pdf) (de) (PDF - 89.66 KB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_et.pdf) (et) (PDF - 84.47 KB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_el.pdf) (el) (PDF - 92.08 KB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 86.84 KB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 88.31 KB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_it.pdf) (it) (PDF - 86.4 KB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 90.47 KB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 104.27 KB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 89.75 KB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 90.79 KB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 86.9 KB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 90.89 KB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 88.33 KB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 88.96 KB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 91.33 KB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 87.91 KB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 88.97 KB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 66.71 KB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_is.pdf) (is) (PDF - 86.74 KB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/sunlenca-epar-all-authorised-presentations_no.pdf) (no) (PDF - 89.55 KB) **First published:** 25/08/2022 **Last updated:** 18/12/2026
 
 Available translations: (24)
 
@@ -265,7 +250,7 @@ Antivirals for systemic use
 - **Marketing authorisation issued**
     - 17/08/2022
 - **Revision**
-    - 9
+    - 10
 
 ## Assessment history
 
@@ -277,15 +262,35 @@ Collapse section
 
 ##### Sunlenca : EPAR - Procedural steps taken and scientific information after authorisation
 
-[English Opens in a new window](/en/documents/procedural-steps-after/sunlenca-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 171.98 KB)
+[English Opens in a new window](/en/documents/procedural-steps-after/sunlenca-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 177.93 KB)
 
-**First published:** 16/12/2025 **Last updated:** 04/12/2026
+**First published:** 16/12/2025 **Last updated:** 18/12/2026
 
 ##### Sunlenca : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
 [English Opens in a new window](/en/documents/procedural-steps-after/sunlenca-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 194.74 KB)
 
 **First published:** 27/06/2023 **Last updated:** 16/12/2025
+
+##### Sunlenca-VR-0000343413 : EPAR - Assessment report - Variation
+
+Adopted
+
+**Reference number:**EMADOC-1700519818-3618259
+
+[English Opens in a new window](/en/documents/variation-report/sunlenca-vr-0000343413-epar-assessment-report-variation_en.pdf) (en) (PDF - 1.79 MB)
+
+**First published:** 18/12/2026
+
+##### CHMP post-authorisation summary of positive opinion for Sunlenca (VR-0000343413)
+
+Adopted
+
+**Reference number:**EMADOC-1700519818-3551430
+
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-sunlenca-vr-0000343413_en.pdf) (en) (PDF - 132.13 KB)
+
+**First published:** 13/11/2026
 
 ### Initial marketing authorisation documents
 
@@ -311,6 +316,10 @@ Adopted
 
 ## News on Sunlenca
 
+[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 7-10 December 2026](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026)
+
+11/12/2026
+
 [Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 9-12 November 2026](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026)
 
 13/11/2026
@@ -323,10 +332,10 @@ Adopted
 
 - [EMEA-002740-PIP01-19-M01 - paediatric investigation plan](/en/medicines/human/paediatric-investigation-plans/emea-002740-pip01-19-m01)
 - [EMEA-002740-PIP03-24 - paediatric investigation plan](/en/medicines/human/paediatric-investigation-plans/emea-002740-pip03-24)
-- [Sunlenca - opinion on variation to marketing authorisation](/en/medicines/human/variation/sunlenca)
+- [Sunlenca - opinion on variation to marketing authorisation](/en/medicines/human/variation/sunlenca-0)
 
 **This page was last updated on**
 
-04/12/2026
+18/12/2026
 
 ## Share this page

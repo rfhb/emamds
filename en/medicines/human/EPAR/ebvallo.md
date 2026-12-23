@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-12-07 11:13:39
+document_datetime: 2026-12-16 14:30:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/ebvallo.html
 document_name: ebvallo.html
 version: success
-processing_time: 0.1457654
-conversion_datetime: 2026-12-07 23:52:25.118673
+processing_time: 0.1540263
+conversion_datetime: 2026-12-23 10:20:15.428625
 docling_version:
-  docling-serve: 1.41.0
-  docling-jobkit: 3.10.0
-  docling: 2.156.0
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
   docling-core: 2.110.0
-  docling-ibm-models: 4.0.5
-  docling-parse: 7.28.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Ebvallo
 
@@ -52,7 +52,7 @@ EBV+ PTLD is a potentially fatal complication that can occur after transplantati
 
 Ebvallo is used in patients who have received at least one previous treatment, when the disease comes back (relapsed) or when the treatment does not work (refractory).
 
-PTLD is rare, and Ebvallo was designated as an 'orphan medicine' (a medicine used in rare diseases) on 21 March 2016. Further information on the orphan designation can be found here[EU/3/16/1627](/en/medicines/human/orphan-designations/eu-3-16-1627)
+PTLD is rare, and Ebvallo was designated as an 'orphan medicine' (a medicine used in rare diseases) on 21 March 2016.
 
 Ebvallo contains the active substance tabelecleucel.
 
@@ -153,49 +153,49 @@ Available translations: (22)
 
 ##### Ebvallo : EPAR - Product Information
 
-[English Opens in a new window](/en/documents/product-information/ebvallo-epar-product-information_en.pdf) (en) (PDF - 536.06 KB)
+[English Opens in a new window](/en/documents/product-information/ebvallo-epar-product-information_en.pdf) (en) (PDF - 536.01 KB)
 
-**First published:** 11/01/2023 **Last updated:** 26/11/2026
-
-Available translations: (24)
-
-- [български Opens in a new window](/bg/documents/product-information/ebvallo-epar-product-information_bg.pdf) (bg) (PDF - 620.06 KB) **First published:** 11/01/2023 **Last updated:** 26/11/2026
-- [español Opens in a new window](/es/documents/product-information/ebvallo-epar-product-information_es.pdf) (es) (PDF - 495.07 KB) **First published:** 11/01/2023 **Last updated:** 26/11/2026
-- [čeština Opens in a new window](/cs/documents/product-information/ebvallo-epar-product-information_cs.pdf) (cs) (PDF - 507.68 KB) **First published:** 11/01/2023 **Last updated:** 26/11/2026
-- [dansk Opens in a new window](/da/documents/product-information/ebvallo-epar-product-information_da.pdf) (da) (PDF - 513.63 KB) **First published:** 11/01/2023 **Last updated:** 26/11/2026
-- [Deutsch Opens in a new window](/de/documents/product-information/ebvallo-epar-product-information_de.pdf) (de) (PDF - 572.61 KB) **First published:** 11/01/2023 **Last updated:** 26/11/2026
-- [eesti Opens in a new window](/et/documents/product-information/ebvallo-epar-product-information_et.pdf) (et) (PDF - 455.49 KB) **First published:** 11/01/2023 **Last updated:** 26/11/2026
-- [ελληνικά Opens in a new window](/el/documents/product-information/ebvallo-epar-product-information_el.pdf) (el) (PDF - 573.08 KB) **First published:** 11/01/2023 **Last updated:** 26/11/2026
-- [français Opens in a new window](/fr/documents/product-information/ebvallo-epar-product-information_fr.pdf) (fr) (PDF - 483.01 KB) **First published:** 11/01/2023 **Last updated:** 26/11/2026
-- [hrvatski Opens in a new window](/hr/documents/product-information/ebvallo-epar-product-information_hr.pdf) (hr) (PDF - 522.37 KB) **First published:** 11/01/2023 **Last updated:** 26/11/2026
-- [italiano Opens in a new window](/it/documents/product-information/ebvallo-epar-product-information_it.pdf) (it) (PDF - 515.46 KB) **First published:** 11/01/2023 **Last updated:** 26/11/2026
-- [latviešu Opens in a new window](/lv/documents/product-information/ebvallo-epar-product-information_lv.pdf) (lv) (PDF - 511.68 KB) **First published:** 11/01/2023 **Last updated:** 26/11/2026
-- [lietuvių Opens in a new window](/lt/documents/product-information/ebvallo-epar-product-information_lt.pdf) (lt) (PDF - 502.7 KB) **First published:** 11/01/2023 **Last updated:** 26/11/2026
-- [magyar Opens in a new window](/hu/documents/product-information/ebvallo-epar-product-information_hu.pdf) (hu) (PDF - 533.37 KB) **First published:** 11/01/2023 **Last updated:** 26/11/2026
-- [Malti Opens in a new window](/mt/documents/product-information/ebvallo-epar-product-information_mt.pdf) (mt) (PDF - 579.86 KB) **First published:** 11/01/2023 **Last updated:** 26/11/2026
-- [Nederlands Opens in a new window](/nl/documents/product-information/ebvallo-epar-product-information_nl.pdf) (nl) (PDF - 507.25 KB) **First published:** 11/01/2023 **Last updated:** 26/11/2026
-- [polski Opens in a new window](/pl/documents/product-information/ebvallo-epar-product-information_pl.pdf) (pl) (PDF - 575.83 KB) **First published:** 11/01/2023 **Last updated:** 26/11/2026
-- [português Opens in a new window](/pt/documents/product-information/ebvallo-epar-product-information_pt.pdf) (pt) (PDF - 492.51 KB) **First published:** 11/01/2023 **Last updated:** 26/11/2026
-- [română Opens in a new window](/ro/documents/product-information/ebvallo-epar-product-information_ro.pdf) (ro) (PDF - 530.49 KB) **First published:** 11/01/2023 **Last updated:** 26/11/2026
-- [slovenčina Opens in a new window](/sk/documents/product-information/ebvallo-epar-product-information_sk.pdf) (sk) (PDF - 641.93 KB) **First published:** 11/01/2023 **Last updated:** 26/11/2026
-- [slovenščina Opens in a new window](/sl/documents/product-information/ebvallo-epar-product-information_sl.pdf) (sl) (PDF - 504.63 KB) **First published:** 11/01/2023 **Last updated:** 26/11/2026
-- [suomi Opens in a new window](/fi/documents/product-information/ebvallo-epar-product-information_fi.pdf) (fi) (PDF - 472.34 KB) **First published:** 11/01/2023 **Last updated:** 26/11/2026
-- [svenska Opens in a new window](/sv/documents/product-information/ebvallo-epar-product-information_sv.pdf) (sv) (PDF - 456.14 KB) **First published:** 11/01/2023 **Last updated:** 26/11/2026
-- [Íslenska Opens in a new window](/is/documents/product-information/ebvallo-epar-product-information_is.pdf) (is) (PDF - 504.26 KB) **First published:** 11/01/2023 **Last updated:** 26/11/2026
-- [norsk Opens in a new window](/no/documents/product-information/ebvallo-epar-product-information_no.pdf) (no) (PDF - 503.89 KB) **First published:** 11/01/2023 **Last updated:** 26/11/2026
+**First published:** 11/01/2023 **Last updated:** 16/12/2026
 
 Available translations: (24)
 
-**Latest procedure affecting product information:**VR/0000384889
+- [български Opens in a new window](/bg/documents/product-information/ebvallo-epar-product-information_bg.pdf) (bg) (PDF - 620 KB) **First published:** 11/01/2023 **Last updated:** 16/12/2026
+- [español Opens in a new window](/es/documents/product-information/ebvallo-epar-product-information_es.pdf) (es) (PDF - 495.01 KB) **First published:** 11/01/2023 **Last updated:** 16/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/ebvallo-epar-product-information_cs.pdf) (cs) (PDF - 508.27 KB) **First published:** 11/01/2023 **Last updated:** 16/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/ebvallo-epar-product-information_da.pdf) (da) (PDF - 513.59 KB) **First published:** 11/01/2023 **Last updated:** 16/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/ebvallo-epar-product-information_de.pdf) (de) (PDF - 572.58 KB) **First published:** 11/01/2023 **Last updated:** 16/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/ebvallo-epar-product-information_et.pdf) (et) (PDF - 455.43 KB) **First published:** 11/01/2023 **Last updated:** 16/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/ebvallo-epar-product-information_el.pdf) (el) (PDF - 573.15 KB) **First published:** 11/01/2023 **Last updated:** 16/12/2026
+- [français Opens in a new window](/fr/documents/product-information/ebvallo-epar-product-information_fr.pdf) (fr) (PDF - 482.98 KB) **First published:** 11/01/2023 **Last updated:** 16/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/ebvallo-epar-product-information_hr.pdf) (hr) (PDF - 522.28 KB) **First published:** 11/01/2023 **Last updated:** 16/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/ebvallo-epar-product-information_it.pdf) (it) (PDF - 515.42 KB) **First published:** 11/01/2023 **Last updated:** 16/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/ebvallo-epar-product-information_lv.pdf) (lv) (PDF - 511.59 KB) **First published:** 11/01/2023 **Last updated:** 16/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/ebvallo-epar-product-information_lt.pdf) (lt) (PDF - 502.61 KB) **First published:** 11/01/2023 **Last updated:** 16/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/ebvallo-epar-product-information_hu.pdf) (hu) (PDF - 533.28 KB) **First published:** 11/01/2023 **Last updated:** 16/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/ebvallo-epar-product-information_mt.pdf) (mt) (PDF - 579.79 KB) **First published:** 11/01/2023 **Last updated:** 16/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/ebvallo-epar-product-information_nl.pdf) (nl) (PDF - 507.23 KB) **First published:** 11/01/2023 **Last updated:** 16/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/ebvallo-epar-product-information_pl.pdf) (pl) (PDF - 575.73 KB) **First published:** 11/01/2023 **Last updated:** 16/12/2026
+- [português Opens in a new window](/pt/documents/product-information/ebvallo-epar-product-information_pt.pdf) (pt) (PDF - 492.47 KB) **First published:** 11/01/2023 **Last updated:** 16/12/2026
+- [română Opens in a new window](/ro/documents/product-information/ebvallo-epar-product-information_ro.pdf) (ro) (PDF - 530.4 KB) **First published:** 11/01/2023 **Last updated:** 16/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/ebvallo-epar-product-information_sk.pdf) (sk) (PDF - 641.81 KB) **First published:** 11/01/2023 **Last updated:** 16/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/ebvallo-epar-product-information_sl.pdf) (sl) (PDF - 504.46 KB) **First published:** 11/01/2023 **Last updated:** 16/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/ebvallo-epar-product-information_fi.pdf) (fi) (PDF - 472.27 KB) **First published:** 11/01/2023 **Last updated:** 16/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/ebvallo-epar-product-information_sv.pdf) (sv) (PDF - 456.08 KB) **First published:** 11/01/2023 **Last updated:** 16/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/ebvallo-epar-product-information_is.pdf) (is) (PDF - 504.21 KB) **First published:** 11/01/2023 **Last updated:** 16/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/ebvallo-epar-product-information_no.pdf) (no) (PDF - 503.85 KB) **First published:** 11/01/2023 **Last updated:** 16/12/2026
 
-26/11/2026
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000393221
+
+16/12/2026
 
 icon globe
 
 <!-- image -->
 
 This medicine's product information is available in all **official EU languages**.  
-Select 'available languages' to access the language you need.
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -278,7 +278,7 @@ Ebvallo is indicated as monotherapy for treatment of adult and paediatric patien
 - **Marketing authorisation issued**
     - 16/12/2022
 - **Revision**
-    - 9
+    - 10
 
 ## Assessment history
 
@@ -290,9 +290,9 @@ Collapse section
 
 ##### Ebvallo : EPAR - Procedural steps taken and scientific information after authorisation
 
-[English Opens in a new window](/en/documents/procedural-steps-after/ebvallo-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 190.62 KB)
+[English Opens in a new window](/en/documents/procedural-steps-after/ebvallo-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 174.99 KB)
 
-**First published:** 24/11/2025 **Last updated:** 26/11/2026
+**First published:** 24/11/2025 **Last updated:** 16/12/2026
 
 ##### Ebvallo : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
@@ -358,6 +358,6 @@ Adopted
 
 **This page was last updated on**
 
-26/11/2026
+16/12/2026
 
 ## Share this page

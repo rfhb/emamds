@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-10-02 09:21:00
+document_datetime: 2026-12-21 11:54:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/adzynma.html
 document_name: adzynma.html
 version: success
-processing_time: 0.1552623
-conversion_datetime: 2026-10-04 16:19:21.119012
+processing_time: 0.1951792
+conversion_datetime: 2026-12-23 10:18:00.445823
 docling_version:
-  docling-serve: 1.36.0
-  docling-jobkit: 3.8.1
-  docling: 2.133.0
-  docling-core: 2.99.0
-  docling-ibm-models: 4.0.3
-  docling-parse: 7.22.1
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.1-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Adzynma
 
@@ -26,7 +26,7 @@ This medicine is authorised for use in the European Union
 
 rADAMTS13
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -104,324 +104,94 @@ As for all medicines, data on the use of Adzynma are continuously monitored. Sus
 
 Adzynma received a marketing authorisation under exceptional circumstances valid throughout the EU on 1 August 2024.
 
-Adzynma : EPAR - Medicine overview
+##### Adzynma : EPAR - Medicine overview
 
-Reference Number: EMA/345852/2024
+**Reference number:**EMA/345852/2024
 
-English (EN) (131.72 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/en/documents/overview/adzynma-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-703)
-
-български (BG) (167.9 KB - PDF)
+[English Opens in a new window](/en/documents/overview/adzynma-epar-medicine-overview_en.pdf) (en) (PDF - 131.72 KB)
 
 **First published:** 07/08/2024
 
-[View](/bg/documents/overview/adzynma-epar-medicine-overview_bg.pdf)
-
-español (ES) (135.9 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/es/documents/overview/adzynma-epar-medicine-overview_es.pdf)
-
-čeština (CS) (158.49 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/cs/documents/overview/adzynma-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (134.87 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/da/documents/overview/adzynma-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (138.42 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/de/documents/overview/adzynma-epar-medicine-overview_de.pdf)
-
-eesti (ET) (134.04 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/et/documents/overview/adzynma-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (169.67 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/el/documents/overview/adzynma-epar-medicine-overview_el.pdf)
-
-français (FR) (137.08 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/fr/documents/overview/adzynma-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (160.49 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/hr/documents/overview/adzynma-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (134.72 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/it/documents/overview/adzynma-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (166.36 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/lv/documents/overview/adzynma-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (158.21 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/lt/documents/overview/adzynma-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (159.73 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/hu/documents/overview/adzynma-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (161.92 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/mt/documents/overview/adzynma-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (135.09 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/nl/documents/overview/adzynma-epar-medicine-overview_nl.pdf)
-
-polski (PL) (161.32 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/pl/documents/overview/adzynma-epar-medicine-overview_pl.pdf)
-
-português (PT) (136.35 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/pt/documents/overview/adzynma-epar-medicine-overview_pt.pdf)
-
-română (RO) (157.14 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/ro/documents/overview/adzynma-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (157.4 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/sk/documents/overview/adzynma-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (157.87 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/sl/documents/overview/adzynma-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (133.65 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/fi/documents/overview/adzynma-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (135.14 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/sv/documents/overview/adzynma-epar-medicine-overview_sv.pdf)
-
-Adzynma : EPAR - Risk management plan
-
-English (EN) (1.04 MB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/adzynma-epar-medicine-overview_bg.pdf) (bg) (PDF - 167.9 KB) **First published:** 07/08/2024
+- [español Opens in a new window](/es/documents/overview/adzynma-epar-medicine-overview_es.pdf) (es) (PDF - 135.9 KB) **First published:** 07/08/2024
+- [čeština Opens in a new window](/cs/documents/overview/adzynma-epar-medicine-overview_cs.pdf) (cs) (PDF - 158.49 KB) **First published:** 07/08/2024
+- [dansk Opens in a new window](/da/documents/overview/adzynma-epar-medicine-overview_da.pdf) (da) (PDF - 134.87 KB) **First published:** 07/08/2024
+- [Deutsch Opens in a new window](/de/documents/overview/adzynma-epar-medicine-overview_de.pdf) (de) (PDF - 138.42 KB) **First published:** 07/08/2024
+- [eesti Opens in a new window](/et/documents/overview/adzynma-epar-medicine-overview_et.pdf) (et) (PDF - 134.04 KB) **First published:** 07/08/2024
+- [ελληνικά Opens in a new window](/el/documents/overview/adzynma-epar-medicine-overview_el.pdf) (el) (PDF - 169.67 KB) **First published:** 07/08/2024
+- [français Opens in a new window](/fr/documents/overview/adzynma-epar-medicine-overview_fr.pdf) (fr) (PDF - 137.08 KB) **First published:** 07/08/2024
+- [hrvatski Opens in a new window](/hr/documents/overview/adzynma-epar-medicine-overview_hr.pdf) (hr) (PDF - 160.49 KB) **First published:** 07/08/2024
+- [italiano Opens in a new window](/it/documents/overview/adzynma-epar-medicine-overview_it.pdf) (it) (PDF - 134.72 KB) **First published:** 07/08/2024
+- [latviešu Opens in a new window](/lv/documents/overview/adzynma-epar-medicine-overview_lv.pdf) (lv) (PDF - 166.36 KB) **First published:** 07/08/2024
+- [lietuvių Opens in a new window](/lt/documents/overview/adzynma-epar-medicine-overview_lt.pdf) (lt) (PDF - 158.21 KB) **First published:** 07/08/2024
+- [magyar Opens in a new window](/hu/documents/overview/adzynma-epar-medicine-overview_hu.pdf) (hu) (PDF - 159.73 KB) **First published:** 07/08/2024
+- [Malti Opens in a new window](/mt/documents/overview/adzynma-epar-medicine-overview_mt.pdf) (mt) (PDF - 161.92 KB) **First published:** 07/08/2024
+- [Nederlands Opens in a new window](/nl/documents/overview/adzynma-epar-medicine-overview_nl.pdf) (nl) (PDF - 135.09 KB) **First published:** 07/08/2024
+- [polski Opens in a new window](/pl/documents/overview/adzynma-epar-medicine-overview_pl.pdf) (pl) (PDF - 161.32 KB) **First published:** 07/08/2024
+- [português Opens in a new window](/pt/documents/overview/adzynma-epar-medicine-overview_pt.pdf) (pt) (PDF - 136.35 KB) **First published:** 07/08/2024
+- [română Opens in a new window](/ro/documents/overview/adzynma-epar-medicine-overview_ro.pdf) (ro) (PDF - 157.14 KB) **First published:** 07/08/2024
+- [slovenčina Opens in a new window](/sk/documents/overview/adzynma-epar-medicine-overview_sk.pdf) (sk) (PDF - 157.4 KB) **First published:** 07/08/2024
+- [slovenščina Opens in a new window](/sl/documents/overview/adzynma-epar-medicine-overview_sl.pdf) (sl) (PDF - 157.87 KB) **First published:** 07/08/2024
+- [suomi Opens in a new window](/fi/documents/overview/adzynma-epar-medicine-overview_fi.pdf) (fi) (PDF - 133.65 KB) **First published:** 07/08/2024
+- [svenska Opens in a new window](/sv/documents/overview/adzynma-epar-medicine-overview_sv.pdf) (sv) (PDF - 135.14 KB) **First published:** 07/08/2024
+
+Available translations: (22)
+
+##### Adzynma : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp-summary/adzynma-epar-risk-management-plan_en.pdf) (en) (PDF - 1.04 MB)
 
 **First published:** 07/08/2024 **Last updated:** 19/02/2026
 
-[View](/en/documents/rmp-summary/adzynma-epar-risk-management-plan_en.pdf)
-
 ## Product information
 
-Adzynma : EPAR - Product information
-
-English (EN) (477.41 KB - PDF)
-
-**First published:** 07/08/2024 **Last updated:** 02/10/2026
-
-[View](/en/documents/product-information/adzynma-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-326)
-
-български (BG) (639.07 KB - PDF)
-
-**First published:** 07/08/2024 **Last updated:** 02/10/2026
-
-[View](/bg/documents/product-information/adzynma-epar-product-information_bg.pdf)
-
-español (ES) (491.17 KB - PDF)
-
-**First published:** 07/08/2024 **Last updated:** 02/10/2026
-
-[View](/es/documents/product-information/adzynma-epar-product-information_es.pdf)
-
-čeština (CS) (607.63 KB - PDF)
-
-**First published:** 07/08/2024 **Last updated:** 02/10/2026
-
-[View](/cs/documents/product-information/adzynma-epar-product-information_cs.pdf)
-
-dansk (DA) (501.24 KB - PDF)
-
-**First published:** 07/08/2024 **Last updated:** 02/10/2026
-
-[View](/da/documents/product-information/adzynma-epar-product-information_da.pdf)
-
-Deutsch (DE) (527.99 KB - PDF)
-
-**First published:** 07/08/2024 **Last updated:** 02/10/2026
-
-[View](/de/documents/product-information/adzynma-epar-product-information_de.pdf)
-
-eesti (ET) (482.52 KB - PDF)
-
-**First published:** 07/08/2024 **Last updated:** 02/10/2026
-
-[View](/et/documents/product-information/adzynma-epar-product-information_et.pdf)
-
-ελληνικά (EL) (699.68 KB - PDF)
-
-**First published:** 07/08/2024 **Last updated:** 02/10/2026
-
-[View](/el/documents/product-information/adzynma-epar-product-information_el.pdf)
-
-français (FR) (545.44 KB - PDF)
-
-**First published:** 07/08/2024 **Last updated:** 02/10/2026
-
-[View](/fr/documents/product-information/adzynma-epar-product-information_fr.pdf)
-
-hrvatski (HR) (625.49 KB - PDF)
-
-**First published:** 07/08/2024 **Last updated:** 02/10/2026
-
-[View](/hr/documents/product-information/adzynma-epar-product-information_hr.pdf)
-
-italiano (IT) (976.5 KB - PDF)
-
-**First published:** 07/08/2024 **Last updated:** 02/10/2026
-
-[View](/it/documents/product-information/adzynma-epar-product-information_it.pdf)
-
-latviešu (LV) (607.07 KB - PDF)
-
-**First published:** 07/08/2024 **Last updated:** 02/10/2026
-
-[View](/lv/documents/product-information/adzynma-epar-product-information_lv.pdf)
-
-lietuvių (LT) (686.29 KB - PDF)
-
-**First published:** 07/08/2024 **Last updated:** 02/10/2026
-
-[View](/lt/documents/product-information/adzynma-epar-product-information_lt.pdf)
-
-magyar (HU) (640.52 KB - PDF)
-
-**First published:** 07/08/2024 **Last updated:** 02/10/2026
-
-[View](/hu/documents/product-information/adzynma-epar-product-information_hu.pdf)
-
-Malti (MT) (660.24 KB - PDF)
-
-**First published:** 07/08/2024 **Last updated:** 02/10/2026
-
-[View](/mt/documents/product-information/adzynma-epar-product-information_mt.pdf)
-
-Nederlands (NL) (516.74 KB - PDF)
-
-**First published:** 07/08/2024 **Last updated:** 02/10/2026
-
-[View](/nl/documents/product-information/adzynma-epar-product-information_nl.pdf)
-
-polski (PL) (644.26 KB - PDF)
-
-**First published:** 07/08/2024 **Last updated:** 02/10/2026
-
-[View](/pl/documents/product-information/adzynma-epar-product-information_pl.pdf)
-
-português (PT) (508.06 KB - PDF)
-
-**First published:** 07/08/2024 **Last updated:** 02/10/2026
-
-[View](/pt/documents/product-information/adzynma-epar-product-information_pt.pdf)
-
-română (RO) (611.43 KB - PDF)
-
-**First published:** 07/08/2024 **Last updated:** 02/10/2026
-
-[View](/ro/documents/product-information/adzynma-epar-product-information_ro.pdf)
-
-slovenčina (SK) (602.34 KB - PDF)
-
-**First published:** 07/08/2024 **Last updated:** 02/10/2026
-
-[View](/sk/documents/product-information/adzynma-epar-product-information_sk.pdf)
-
-slovenščina (SL) (1001.08 KB - PDF)
-
-**First published:** 07/08/2024 **Last updated:** 02/10/2026
-
-[View](/sl/documents/product-information/adzynma-epar-product-information_sl.pdf)
-
-suomi (FI) (513.88 KB - PDF)
-
-**First published:** 07/08/2024 **Last updated:** 02/10/2026
-
-[View](/fi/documents/product-information/adzynma-epar-product-information_fi.pdf)
-
-svenska (SV) (940.87 KB - PDF)
-
-**First published:** 07/08/2024 **Last updated:** 02/10/2026
-
-[View](/sv/documents/product-information/adzynma-epar-product-information_sv.pdf)
-
-Íslenska (IS) (507.43 KB - PDF)
-
-**First published:** 07/08/2024 **Last updated:** 02/10/2026
-
-[View](/is/documents/product-information/adzynma-epar-product-information_is.pdf)
-
-norsk (NO) (526.54 KB - PDF)
-
-**First published:** 07/08/2024 **Last updated:** 02/10/2026
-
-[View](/no/documents/product-information/adzynma-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000343186
-
-03/09/2026
+##### Adzynma : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/adzynma-epar-product-information_en.pdf) (en) (PDF - 607.21 KB)
+
+**First published:** 07/08/2024 **Last updated:** 21/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/adzynma-epar-product-information_bg.pdf) (bg) (PDF - 782.32 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [español Opens in a new window](/es/documents/product-information/adzynma-epar-product-information_es.pdf) (es) (PDF - 621.36 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/adzynma-epar-product-information_cs.pdf) (cs) (PDF - 736.14 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/adzynma-epar-product-information_da.pdf) (da) (PDF - 642.04 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/adzynma-epar-product-information_de.pdf) (de) (PDF - 743.93 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/adzynma-epar-product-information_et.pdf) (et) (PDF - 655.56 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/adzynma-epar-product-information_el.pdf) (el) (PDF - 858.01 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [français Opens in a new window](/fr/documents/product-information/adzynma-epar-product-information_fr.pdf) (fr) (PDF - 781.42 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/adzynma-epar-product-information_hr.pdf) (hr) (PDF - 807.08 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/adzynma-epar-product-information_it.pdf) (it) (PDF - 693.78 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/adzynma-epar-product-information_lv.pdf) (lv) (PDF - 750.84 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/adzynma-epar-product-information_lt.pdf) (lt) (PDF - 827.84 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/adzynma-epar-product-information_hu.pdf) (hu) (PDF - 819.09 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/adzynma-epar-product-information_mt.pdf) (mt) (PDF - 755.93 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/adzynma-epar-product-information_nl.pdf) (nl) (PDF - 678.67 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/adzynma-epar-product-information_pl.pdf) (pl) (PDF - 779.39 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [português Opens in a new window](/pt/documents/product-information/adzynma-epar-product-information_pt.pdf) (pt) (PDF - 655.1 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [română Opens in a new window](/ro/documents/product-information/adzynma-epar-product-information_ro.pdf) (ro) (PDF - 725.34 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/adzynma-epar-product-information_sk.pdf) (sk) (PDF - 763.17 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/adzynma-epar-product-information_sl.pdf) (sl) (PDF - 697.49 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/adzynma-epar-product-information_fi.pdf) (fi) (PDF - 628.8 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/adzynma-epar-product-information_sv.pdf) (sv) (PDF - 617.35 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/adzynma-epar-product-information_is.pdf) (is) (PDF - 682.86 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/adzynma-epar-product-information_no.pdf) (no) (PDF - 720.03 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000391558
+
+21/12/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
-Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -431,159 +201,39 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Adzynma : EPAR - All authorised presentations
-
-English (EN) (50.67 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/en/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-389)
-
-български (BG) (87.22 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/bg/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (50.72 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/es/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (115.54 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/cs/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (53.21 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/da/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (57.43 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/de/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (54.72 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/et/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (80.82 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/el/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (50.31 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/fr/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (109.24 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/hr/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (54.56 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/it/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (110.45 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/lv/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (94.11 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/lt/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (86.46 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/hu/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (84.75 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/mt/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (50.35 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/nl/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (84 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/pl/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (50.34 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/pt/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (82.7 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/ro/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (103.75 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/sk/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (105.14 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/sl/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (54.34 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/fi/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (50.08 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/sv/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (56.14 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/is/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (55.75 KB - PDF)
-
-**First published:** 07/08/2024
-
-[View](/no/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_no.pdf)
+##### Adzynma : EPAR - All authorised presentations
+
+[English Opens in a new window](/en/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_en.pdf) (en) (PDF - 43 KB)
+
+**First published:** 07/08/2024 **Last updated:** 21/12/2026
+
+Available translations: (23)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 47.2 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [español Opens in a new window](/es/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_es.pdf) (es) (PDF - 41.86 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 44.2 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_de.pdf) (de) (PDF - 44.48 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_et.pdf) (et) (PDF - 38.86 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_el.pdf) (el) (PDF - 42.92 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 43.01 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 41.41 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_it.pdf) (it) (PDF - 40.16 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 43.91 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 42.94 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 43.9 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 45.13 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 39.75 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 45.07 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 42.02 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 42.23 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 45.85 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 42 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 39.11 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 40.62 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_is.pdf) (is) (PDF - 42.72 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/adzynma-epar-all-authorised-presentations_no.pdf) (no) (PDF - 42.81 KB) **First published:** 07/08/2024 **Last updated:** 21/12/2026
+
+Available translations: (23)
 
 ## Product details
 
@@ -612,19 +262,21 @@ Treatment of congenital thrombotic thrombocytopenic purpura (cTTP) due to ADAMTS
 - **EMA product number**
     - EMEA/H/C/006198
 - **Additional monitoring**
-    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821) .
+    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
 - **Exceptional circumstances**
-    - This medicine was authorised under exceptional circumstances, because the applicant was unable to provide comprehensive data on the efficacy and safety of the medicine under normal conditions of use. This can happen because the condition to be treated is rare or because collection of full information is not possible or is unethical. For more information, see [Pre-authorisation guidance](/node/68554) .
+    - This medicine was authorised under exceptional circumstances, because the applicant was unable to provide comprehensive data on the efficacy and safety of the medicine under normal conditions of use. This can happen because the condition to be treated is rare or because collection of full information is not possible or is unethical. For more information, see [Pre-authorisation guidance](/node/68554).
 - **Orphan**
-    - This medicine was designated an orphan medicine. This means that it was developed for use against a rare, life-threatening or chronically debilitating condition or, for economic reasons, it would be unlikely to have been developed without incentives. For more information, see [Orphan designation](/node/69983) .
+    - This medicine was designated an orphan medicine. This means that it was developed for use against a rare, life-threatening or chronically debilitating condition or, for economic reasons, it would be unlikely to have been developed without incentives. For more information, see [Orphan designation](/node/69983).
 - **Marketing authorisation holder**
-    - Takeda Manufacturing Austria AG Industriestrasse 67  1221 Vienna  Austria
+    - Takeda Manufacturing Austria AG Industriestrasse 67  
+    1221 Vienna  
+    Austria
 - **Opinion adopted**
     - 30/05/2024
 - **Marketing authorisation issued**
     - 01/08/2024
 - **Revision**
-    - 2
+    - 3
 
 ## Assessment history
 
@@ -634,45 +286,41 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Adzynma : EPAR - Procedural steps taken and scientific information after authorisation
+##### Adzynma : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (145.4 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/adzynma-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 175.01 KB)
 
-**First published:** 19/02/2026 **Last updated:** 02/10/2026
-
-[View](/en/documents/procedural-steps-after/adzynma-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+**First published:** 19/02/2026 **Last updated:** 21/12/2026
 
 ### Initial marketing authorisation documents
 
-Adzynma : EPAR - Public assessment report
+##### Adzynma : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/352066/2024 Corr.1
+Adopted
 
-English (EN) (7.28 MB - PDF)
+**Reference number:**EMA/352066/2024 Corr.1
+
+[English Opens in a new window](/en/documents/assessment-report/adzynma-epar-public-assessment-report_en.pdf) (en) (PDF - 7.28 MB)
 
 **First published:** 07/08/2024 **Last updated:** 04/11/2025
 
-[View](/en/documents/assessment-report/adzynma-epar-public-assessment-report_en.pdf)
+##### Adzynma : EPAR - Orphan maintenance assessment report - initial authorisation
 
-Adzynma : EPAR - Orphan maintenance assessment report - initial authorisation
+**Reference number:**EMA/OD/0000150694
 
-Reference Number: EMA/OD/0000150694
-
-English (EN) (384.61 KB - PDF)
+[English Opens in a new window](/en/documents/orphan-maintenance-report/adzynma-epar-orphan-maintenance-assessment-report-initial-authorisation_en.pdf) (en) (PDF - 384.61 KB)
 
 **First published:** 07/08/2024 **Last updated:** 14/10/2025
 
-[View](/en/documents/orphan-maintenance-report/adzynma-epar-orphan-maintenance-assessment-report-initial-authorisation_en.pdf)
+##### CHMP summary of positive opinion for Adzynma
 
-CHMP summary of positive opinion for Adzynma
+Adopted
 
-Adopted Reference Number: EMA/237295/2024
+**Reference number:**EMA/237295/2024
 
-English (EN) (146.38 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-adzynma_en.pdf) (en) (PDF - 146.38 KB)
 
 **First published:** 31/05/2024
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-adzynma_en.pdf)
 
 ## News on Adzynma
 
@@ -688,6 +336,6 @@ English (EN) (146.38 KB - PDF)
 
 **This page was last updated on**
 
-02/10/2026
+21/12/2026
 
 ## Share this page

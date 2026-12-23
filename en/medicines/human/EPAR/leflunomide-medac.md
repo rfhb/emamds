@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-12-07 11:17:20
+document_datetime: 2026-12-18 11:50:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/leflunomide-medac.html
 document_name: leflunomide-medac.html
 version: success
-processing_time: 0.1927463
-conversion_datetime: 2026-12-07 23:56:52.591648
+processing_time: 0.2000262
+conversion_datetime: 2026-12-23 10:23:44.742719
 docling_version:
-  docling-serve: 1.41.0
-  docling-jobkit: 3.10.0
-  docling: 2.156.0
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
   docling-core: 2.110.0
-  docling-ibm-models: 4.0.5
-  docling-parse: 7.28.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Leflunomide medac
 
@@ -126,6 +126,12 @@ Available translations: (22)
 
 Available translations: (22)
 
+##### Leflunomide medac : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/leflunomide-medac-epar-risk-management-plan_en.pdf) (en) (PDF - 309.81 KB)
+
+**First published:** 04/07/2025 **Last updated:** 18/12/2026
+
 ## Product information
 
 ##### Leflunomide medac : EPAR - Product Information
@@ -172,7 +178,7 @@ icon globe
 <!-- image -->
 
 This medicine's product information is available in all **official EU languages**.  
-Select 'available languages' to access the language you need.
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -291,7 +297,7 @@ Moreover, switching from leflunomide to another DMARD without following the wash
 - **Marketing authorisation issued**
     - 27/07/2010
 - **Revision**
-    - 27
+    - 28
 
 ## Assessment history
 
@@ -303,9 +309,9 @@ Collapse section
 
 ##### Leflunomide medac : EPAR - Procedural steps taken and scientific information after authorisation
 
-[English Opens in a new window](/en/documents/procedural-steps-after/leflunomide-medac-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 154.26 KB)
+[English Opens in a new window](/en/documents/procedural-steps-after/leflunomide-medac-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 166.62 KB)
 
-**First published:** 04/07/2025 **Last updated:** 26/11/2026
+**First published:** 04/07/2025 **Last updated:** 18/12/2026
 
 ##### Leflunomide medac : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
@@ -356,6 +362,6 @@ Adopted
 
 **This page was last updated on**
 
-26/11/2026
+18/12/2026
 
 ## Share this page

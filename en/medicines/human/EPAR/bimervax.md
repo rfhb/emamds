@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-12-07 11:07:20
+document_datetime: 2026-12-21 12:10:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/bimervax.html
 document_name: bimervax.html
 version: success
-processing_time: 0.171162
-conversion_datetime: 2026-12-07 23:50:35.646514
+processing_time: 0.1943793
+conversion_datetime: 2026-12-23 10:18:49.429907
 docling_version:
-  docling-serve: 1.41.0
-  docling-jobkit: 3.10.0
-  docling: 2.156.0
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
   docling-core: 2.110.0
-  docling-ibm-models: 4.0.5
-  docling-parse: 7.28.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  platform: macOS-26.7.3-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Bimervax
 
@@ -216,9 +216,9 @@ Available translations: (22)
 
 ##### Bimervax : EPAR - Risk-management-plan
 
-[English Opens in a new window](/en/documents/rmp/bimervax-epar-risk-management-plan_en.pdf) (en) (PDF - 6.21 MB)
+[English Opens in a new window](/en/documents/rmp/bimervax-epar-risk-management-plan_en.pdf) (en) (PDF - 2.7 MB)
 
-**First published:** 31/03/2023 **Last updated:** 11/06/2025
+**First published:** 31/03/2023 **Last updated:** 21/12/2026
 
 ## Product information
 
@@ -266,7 +266,7 @@ icon globe
 <!-- image -->
 
 This medicine's product information is available in all **official EU languages**.  
-Select 'available languages' to access the language you need.
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -483,6 +483,6 @@ Adopted
 
 **This page was last updated on**
 
-03/12/2026
+21/12/2026
 
 ## Share this page

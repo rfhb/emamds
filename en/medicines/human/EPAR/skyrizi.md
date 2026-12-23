@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-08-26 15:05:00
+document_datetime: 2026-12-14 15:30:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/skyrizi.html
 document_name: skyrizi.html
 version: success
-processing_time: 0.182854
-conversion_datetime: 2026-09-02 22:31:10.043234
+processing_time: 0.2013725
+conversion_datetime: 2026-12-23 10:26:43.629295
 docling_version:
-  docling-serve: 1.32.0
-  docling-jobkit: 3.5.0
-  docling: 2.124.0
-  docling-core: 2.93.0
-  docling-ibm-models: 4.0.1
-  docling-parse: 7.16.0
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.6.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Skyrizi
 
 [RSS](/en/individual-human-medicine.xml/67200)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 risankizumab
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -149,324 +149,94 @@ As for all medicines, data on the use of Skyrizi are continuously monitored. Sid
 
 Skyrizi received a marketing authorisation valid throughout the EU on 26 April 2019.
 
-Skyrizi : EPAR - Medicine overview
+##### Skyrizi : EPAR - Medicine overview
 
-Reference Number: EMADOC-1829012207-54552
+**Reference number:**EMADOC-1829012207-54552
 
-English (EN) (165.67 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 26/08/2026
-
-[View](/en/documents/overview/skyrizi-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-386)
-
-български (BG) (183.52 KB - PDF)
+[English Opens in a new window](/en/documents/overview/skyrizi-epar-medicine-overview_en.pdf) (en) (PDF - 165.67 KB)
 
 **First published:** 26/06/2019 **Last updated:** 26/08/2026
 
-[View](/bg/documents/overview/skyrizi-epar-medicine-overview_bg.pdf)
-
-español (ES) (165.32 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 26/08/2026
-
-[View](/es/documents/overview/skyrizi-epar-medicine-overview_es.pdf)
-
-čeština (CS) (184.17 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 26/08/2026
-
-[View](/cs/documents/overview/skyrizi-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (159.6 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 26/08/2026
-
-[View](/da/documents/overview/skyrizi-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (166.65 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 26/08/2026
-
-[View](/de/documents/overview/skyrizi-epar-medicine-overview_de.pdf)
-
-eesti (ET) (157.72 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 26/08/2026
-
-[View](/et/documents/overview/skyrizi-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (181.22 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 26/08/2026
-
-[View](/el/documents/overview/skyrizi-epar-medicine-overview_el.pdf)
-
-français (FR) (164.26 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 26/08/2026
-
-[View](/fr/documents/overview/skyrizi-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (184.07 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 26/08/2026
-
-[View](/hr/documents/overview/skyrizi-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (161.15 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 26/08/2026
-
-[View](/it/documents/overview/skyrizi-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (191.6 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 26/08/2026
-
-[View](/lv/documents/overview/skyrizi-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (184.11 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 26/08/2026
-
-[View](/lt/documents/overview/skyrizi-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (182.9 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 26/08/2026
-
-[View](/hu/documents/overview/skyrizi-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (186.71 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 26/08/2026
-
-[View](/mt/documents/overview/skyrizi-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (161.9 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 26/08/2026
-
-[View](/nl/documents/overview/skyrizi-epar-medicine-overview_nl.pdf)
-
-polski (PL) (187.06 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 26/08/2026
-
-[View](/pl/documents/overview/skyrizi-epar-medicine-overview_pl.pdf)
-
-português (PT) (162.42 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 26/08/2026
-
-[View](/pt/documents/overview/skyrizi-epar-medicine-overview_pt.pdf)
-
-română (RO) (181.59 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 26/08/2026
-
-[View](/ro/documents/overview/skyrizi-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (181.74 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 26/08/2026
-
-[View](/sk/documents/overview/skyrizi-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (181.54 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 26/08/2026
-
-[View](/sl/documents/overview/skyrizi-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (159.76 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 26/08/2026
-
-[View](/fi/documents/overview/skyrizi-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (160.74 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 26/08/2026
-
-[View](/sv/documents/overview/skyrizi-epar-medicine-overview_sv.pdf)
-
-Skyrizi : EPAR - Risk management plan
-
-English (EN) (1.1 MB - PDF)
-
-**First published:** 29/07/2024 **Last updated:** 25/06/2026
-
-[View](/en/documents/rmp/skyrizi-epar-risk-management-plan_en.pdf)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/skyrizi-epar-medicine-overview_bg.pdf) (bg) (PDF - 183.52 KB) **First published:** 26/06/2019 **Last updated:** 26/08/2026
+- [español Opens in a new window](/es/documents/overview/skyrizi-epar-medicine-overview_es.pdf) (es) (PDF - 165.32 KB) **First published:** 26/06/2019 **Last updated:** 26/08/2026
+- [čeština Opens in a new window](/cs/documents/overview/skyrizi-epar-medicine-overview_cs.pdf) (cs) (PDF - 184.17 KB) **First published:** 26/06/2019 **Last updated:** 26/08/2026
+- [dansk Opens in a new window](/da/documents/overview/skyrizi-epar-medicine-overview_da.pdf) (da) (PDF - 159.6 KB) **First published:** 26/06/2019 **Last updated:** 26/08/2026
+- [Deutsch Opens in a new window](/de/documents/overview/skyrizi-epar-medicine-overview_de.pdf) (de) (PDF - 166.65 KB) **First published:** 26/06/2019 **Last updated:** 26/08/2026
+- [eesti Opens in a new window](/et/documents/overview/skyrizi-epar-medicine-overview_et.pdf) (et) (PDF - 157.72 KB) **First published:** 26/06/2019 **Last updated:** 26/08/2026
+- [ελληνικά Opens in a new window](/el/documents/overview/skyrizi-epar-medicine-overview_el.pdf) (el) (PDF - 181.22 KB) **First published:** 26/06/2019 **Last updated:** 26/08/2026
+- [français Opens in a new window](/fr/documents/overview/skyrizi-epar-medicine-overview_fr.pdf) (fr) (PDF - 164.26 KB) **First published:** 26/06/2019 **Last updated:** 26/08/2026
+- [hrvatski Opens in a new window](/hr/documents/overview/skyrizi-epar-medicine-overview_hr.pdf) (hr) (PDF - 184.07 KB) **First published:** 26/06/2019 **Last updated:** 26/08/2026
+- [italiano Opens in a new window](/it/documents/overview/skyrizi-epar-medicine-overview_it.pdf) (it) (PDF - 161.15 KB) **First published:** 26/06/2019 **Last updated:** 26/08/2026
+- [latviešu Opens in a new window](/lv/documents/overview/skyrizi-epar-medicine-overview_lv.pdf) (lv) (PDF - 191.6 KB) **First published:** 26/06/2019 **Last updated:** 26/08/2026
+- [lietuvių Opens in a new window](/lt/documents/overview/skyrizi-epar-medicine-overview_lt.pdf) (lt) (PDF - 184.11 KB) **First published:** 26/06/2019 **Last updated:** 26/08/2026
+- [magyar Opens in a new window](/hu/documents/overview/skyrizi-epar-medicine-overview_hu.pdf) (hu) (PDF - 182.9 KB) **First published:** 26/06/2019 **Last updated:** 26/08/2026
+- [Malti Opens in a new window](/mt/documents/overview/skyrizi-epar-medicine-overview_mt.pdf) (mt) (PDF - 186.71 KB) **First published:** 26/06/2019 **Last updated:** 26/08/2026
+- [Nederlands Opens in a new window](/nl/documents/overview/skyrizi-epar-medicine-overview_nl.pdf) (nl) (PDF - 161.9 KB) **First published:** 26/06/2019 **Last updated:** 26/08/2026
+- [polski Opens in a new window](/pl/documents/overview/skyrizi-epar-medicine-overview_pl.pdf) (pl) (PDF - 187.06 KB) **First published:** 26/06/2019 **Last updated:** 26/08/2026
+- [português Opens in a new window](/pt/documents/overview/skyrizi-epar-medicine-overview_pt.pdf) (pt) (PDF - 162.42 KB) **First published:** 26/06/2019 **Last updated:** 26/08/2026
+- [română Opens in a new window](/ro/documents/overview/skyrizi-epar-medicine-overview_ro.pdf) (ro) (PDF - 181.59 KB) **First published:** 26/06/2019 **Last updated:** 26/08/2026
+- [slovenčina Opens in a new window](/sk/documents/overview/skyrizi-epar-medicine-overview_sk.pdf) (sk) (PDF - 181.74 KB) **First published:** 26/06/2019 **Last updated:** 26/08/2026
+- [slovenščina Opens in a new window](/sl/documents/overview/skyrizi-epar-medicine-overview_sl.pdf) (sl) (PDF - 181.54 KB) **First published:** 26/06/2019 **Last updated:** 26/08/2026
+- [suomi Opens in a new window](/fi/documents/overview/skyrizi-epar-medicine-overview_fi.pdf) (fi) (PDF - 159.76 KB) **First published:** 26/06/2019 **Last updated:** 26/08/2026
+- [svenska Opens in a new window](/sv/documents/overview/skyrizi-epar-medicine-overview_sv.pdf) (sv) (PDF - 160.74 KB) **First published:** 26/06/2019 **Last updated:** 26/08/2026
+
+Available translations: (22)
+
+##### Skyrizi : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/skyrizi-epar-risk-management-plan_en.pdf) (en) (PDF - 1.08 MB)
+
+**First published:** 29/07/2024 **Last updated:** 14/12/2026
 
 ## Product information
 
-Skyrizi : EPAR - Product information
-
-English (EN) (2.89 MB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/en/documents/product-information/skyrizi-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-916)
-
-български (BG) (3.08 MB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/bg/documents/product-information/skyrizi-epar-product-information_bg.pdf)
-
-español (ES) (2.96 MB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/es/documents/product-information/skyrizi-epar-product-information_es.pdf)
-
-čeština (CS) (3.13 MB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/cs/documents/product-information/skyrizi-epar-product-information_cs.pdf)
-
-dansk (DA) (3 MB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/da/documents/product-information/skyrizi-epar-product-information_da.pdf)
-
-Deutsch (DE) (3.07 MB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/de/documents/product-information/skyrizi-epar-product-information_de.pdf)
-
-eesti (ET) (3.06 MB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/et/documents/product-information/skyrizi-epar-product-information_et.pdf)
-
-ελληνικά (EL) (3.08 MB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/el/documents/product-information/skyrizi-epar-product-information_el.pdf)
-
-français (FR) (3.09 MB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/fr/documents/product-information/skyrizi-epar-product-information_fr.pdf)
-
-hrvatski (HR) (3.1 MB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/hr/documents/product-information/skyrizi-epar-product-information_hr.pdf)
-
-italiano (IT) (2.99 MB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/it/documents/product-information/skyrizi-epar-product-information_it.pdf)
-
-latviešu (LV) (2.93 MB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/lv/documents/product-information/skyrizi-epar-product-information_lv.pdf)
-
-lietuvių (LT) (3.05 MB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/lt/documents/product-information/skyrizi-epar-product-information_lt.pdf)
-
-magyar (HU) (2.99 MB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/hu/documents/product-information/skyrizi-epar-product-information_hu.pdf)
-
-Malti (MT) (3.31 MB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/mt/documents/product-information/skyrizi-epar-product-information_mt.pdf)
-
-Nederlands (NL) (2.99 MB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/nl/documents/product-information/skyrizi-epar-product-information_nl.pdf)
-
-polski (PL) (3.25 MB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/pl/documents/product-information/skyrizi-epar-product-information_pl.pdf)
-
-português (PT) (2.95 MB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/pt/documents/product-information/skyrizi-epar-product-information_pt.pdf)
-
-română (RO) (3.12 MB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/ro/documents/product-information/skyrizi-epar-product-information_ro.pdf)
-
-slovenčina (SK) (3.07 MB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/sk/documents/product-information/skyrizi-epar-product-information_sk.pdf)
-
-slovenščina (SL) (3 MB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/sl/documents/product-information/skyrizi-epar-product-information_sl.pdf)
-
-suomi (FI) (2.99 MB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/fi/documents/product-information/skyrizi-epar-product-information_fi.pdf)
-
-svenska (SV) (3.08 MB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/sv/documents/product-information/skyrizi-epar-product-information_sv.pdf)
-
-Íslenska (IS) (3.03 MB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/is/documents/product-information/skyrizi-epar-product-information_is.pdf)
-
-norsk (NO) (2.84 MB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/no/documents/product-information/skyrizi-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** X/0000296763
-
-19/06/2026
+##### Skyrizi : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/skyrizi-epar-product-information_en.pdf) (en) (PDF - 3.02 MB)
+
+**First published:** 26/06/2019 **Last updated:** 14/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/skyrizi-epar-product-information_bg.pdf) (bg) (PDF - 3.33 MB) **First published:** 26/06/2019 **Last updated:** 14/12/2026
+- [español Opens in a new window](/es/documents/product-information/skyrizi-epar-product-information_es.pdf) (es) (PDF - 3.11 MB) **First published:** 26/06/2019 **Last updated:** 14/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/skyrizi-epar-product-information_cs.pdf) (cs) (PDF - 3.35 MB) **First published:** 26/06/2019 **Last updated:** 14/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/skyrizi-epar-product-information_da.pdf) (da) (PDF - 3.12 MB) **First published:** 26/06/2019 **Last updated:** 14/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/skyrizi-epar-product-information_de.pdf) (de) (PDF - 4.94 MB) **First published:** 26/06/2019 **Last updated:** 14/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/skyrizi-epar-product-information_et.pdf) (et) (PDF - 3.24 MB) **First published:** 26/06/2019 **Last updated:** 14/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/skyrizi-epar-product-information_el.pdf) (el) (PDF - 3.32 MB) **First published:** 26/06/2019 **Last updated:** 14/12/2026
+- [français Opens in a new window](/fr/documents/product-information/skyrizi-epar-product-information_fr.pdf) (fr) (PDF - 3.26 MB) **First published:** 26/06/2019 **Last updated:** 14/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/skyrizi-epar-product-information_hr.pdf) (hr) (PDF - 3.22 MB) **First published:** 26/06/2019 **Last updated:** 14/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/skyrizi-epar-product-information_it.pdf) (it) (PDF - 3.17 MB) **First published:** 26/06/2019 **Last updated:** 14/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/skyrizi-epar-product-information_lv.pdf) (lv) (PDF - 3.11 MB) **First published:** 26/06/2019 **Last updated:** 14/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/skyrizi-epar-product-information_lt.pdf) (lt) (PDF - 3.3 MB) **First published:** 26/06/2019 **Last updated:** 14/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/skyrizi-epar-product-information_hu.pdf) (hu) (PDF - 3.12 MB) **First published:** 26/06/2019 **Last updated:** 14/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/skyrizi-epar-product-information_mt.pdf) (mt) (PDF - 3.35 MB) **First published:** 26/06/2019 **Last updated:** 14/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/skyrizi-epar-product-information_nl.pdf) (nl) (PDF - 3.23 MB) **First published:** 26/06/2019 **Last updated:** 14/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/skyrizi-epar-product-information_pl.pdf) (pl) (PDF - 3.31 MB) **First published:** 26/06/2019 **Last updated:** 14/12/2026
+- [português Opens in a new window](/pt/documents/product-information/skyrizi-epar-product-information_pt.pdf) (pt) (PDF - 3.14 MB) **First published:** 26/06/2019 **Last updated:** 14/12/2026
+- [română Opens in a new window](/ro/documents/product-information/skyrizi-epar-product-information_ro.pdf) (ro) (PDF - 3.28 MB) **First published:** 26/06/2019 **Last updated:** 14/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/skyrizi-epar-product-information_sk.pdf) (sk) (PDF - 3.16 MB) **First published:** 26/06/2019 **Last updated:** 14/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/skyrizi-epar-product-information_sl.pdf) (sl) (PDF - 3.15 MB) **First published:** 26/06/2019 **Last updated:** 14/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/skyrizi-epar-product-information_fi.pdf) (fi) (PDF - 3.13 MB) **First published:** 26/06/2019 **Last updated:** 14/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/skyrizi-epar-product-information_sv.pdf) (sv) (PDF - 3.32 MB) **First published:** 26/06/2019 **Last updated:** 14/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/skyrizi-epar-product-information_is.pdf) (is) (PDF - 2.98 MB) **First published:** 26/06/2019 **Last updated:** 14/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/skyrizi-epar-product-information_no.pdf) (no) (PDF - 2.95 MB) **First published:** 26/06/2019 **Last updated:** 14/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000360172 and VR/0000360512
+
+12/11/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
-Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -476,159 +246,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Skyrizi : EPAR - All authorised presentations
-
-English (EN) (28.67 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/en/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-910)
-
-български (BG) (52.22 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/bg/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (42.06 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/es/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (44.55 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/cs/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (44.56 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/da/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (44.29 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/de/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (40.03 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/et/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (46.42 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/el/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (43.05 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/fr/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (42.81 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/hr/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (41.46 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/it/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (45.47 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/lv/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (124.29 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/lt/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (45.29 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/hu/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (46.21 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/mt/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (41.21 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/nl/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (72.93 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/pl/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (42.83 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/pt/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (43.33 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/ro/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (46.63 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/sk/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (43.72 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/sl/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (39.17 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/fi/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (41.13 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/sv/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (44.24 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/is/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (43.58 KB - PDF)
-
-**First published:** 26/06/2019 **Last updated:** 25/06/2026
-
-[View](/no/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_no.pdf)
+##### Skyrizi : EPAR - All authorised presentations
+
+[English Opens in a new window](/en/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_en.pdf) (en) (PDF - 42.69 KB)
+
+**First published:** 26/06/2019 **Last updated:** 11/09/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 52.3 KB) **First published:** 26/06/2019 **Last updated:** 25/06/2026
+- [español Opens in a new window](/es/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_es.pdf) (es) (PDF - 41.93 KB) **First published:** 26/06/2019 **Last updated:** 25/06/2026
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 44.49 KB) **First published:** 26/06/2019 **Last updated:** 25/06/2026
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_da.pdf) (da) (PDF - 44.54 KB) **First published:** 26/06/2019 **Last updated:** 25/06/2026
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_de.pdf) (de) (PDF - 44.25 KB) **First published:** 26/06/2019 **Last updated:** 25/06/2026
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_et.pdf) (et) (PDF - 39.77 KB) **First published:** 26/06/2019 **Last updated:** 25/06/2026
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_el.pdf) (el) (PDF - 45.19 KB) **First published:** 26/06/2019 **Last updated:** 25/06/2026
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 42.95 KB) **First published:** 26/06/2019 **Last updated:** 25/06/2026
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 42.59 KB) **First published:** 26/06/2019 **Last updated:** 25/06/2026
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_it.pdf) (it) (PDF - 41.43 KB) **First published:** 26/06/2019 **Last updated:** 25/06/2026
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 45.39 KB) **First published:** 26/06/2019 **Last updated:** 25/06/2026
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 91.69 KB) **First published:** 26/06/2019 **Last updated:** 25/06/2026
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 45.2 KB) **First published:** 26/06/2019 **Last updated:** 25/06/2026
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 45.51 KB) **First published:** 26/06/2019 **Last updated:** 25/06/2026
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 41.14 KB) **First published:** 26/06/2019 **Last updated:** 25/06/2026
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 72.72 KB) **First published:** 26/06/2019 **Last updated:** 25/06/2026
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 42.75 KB) **First published:** 26/06/2019 **Last updated:** 25/06/2026
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 43.34 KB) **First published:** 26/06/2019 **Last updated:** 25/06/2026
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 46.6 KB) **First published:** 26/06/2019 **Last updated:** 11/09/2026
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 43.52 KB) **First published:** 26/06/2019 **Last updated:** 11/09/2026
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 39.09 KB) **First published:** 26/06/2019 **Last updated:** 25/06/2026
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 41.07 KB) **First published:** 26/06/2019 **Last updated:** 11/09/2026
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_is.pdf) (is) (PDF - 44.26 KB) **First published:** 26/06/2019 **Last updated:** 11/09/2026
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/skyrizi-epar-all-authorised-presentations_no.pdf) (no) (PDF - 43.46 KB) **First published:** 26/06/2019 **Last updated:** 25/06/2026
+
+Available translations: (24)
 
 ## Product details
 
@@ -639,7 +290,7 @@ norsk (NO) (43.58 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - risankizumab
 - **Therapeutic area (MeSH)**
-        - Psoriasis
+    -   - Psoriasis
         - Arthritis, Psoriatic
         - Colitis, Ulcerative
         - Crohn Disease
@@ -677,13 +328,15 @@ Ulcerative colitis
 - **EMA product number**
     - EMEA/H/C/004759
 - **Marketing authorisation holder**
-    - AbbVie Deutschland GmbH &amp; Co. KG Knollstrasse  67061 Ludwigshafen  Germany
+    - AbbVie Deutschland GmbH &amp; Co. KG Knollstrasse  
+    67061 Ludwigshafen  
+    Germany
 - **Opinion adopted**
     - 28/02/2019
 - **Marketing authorisation issued**
     - 26/04/2019
 - **Revision**
-    - 31
+    - 33
 
 ## Assessment history
 
@@ -693,193 +346,181 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Skyrizi : EPAR - Procedural steps taken and scientific information after the authorisation
+##### Skyrizi : EPAR - Procedural steps taken and scientific information after the authorisation
 
-English (EN) (182.35 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/skyrizi-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 249.41 KB)
 
-**First published:** 11/06/2025 **Last updated:** 25/06/2026
+**First published:** 11/06/2025 **Last updated:** 14/12/2026
 
-[View](/en/documents/procedural-steps-after/skyrizi-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Skyrizi : EPAR - Procedural steps taken and scientific information after the authorisation (archive)
 
-Skyrizi : EPAR - Procedural steps taken and scientific information after the authorisation (archive)
-
-English (EN) (251.98 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/skyrizi-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 251.98 KB)
 
 **First published:** 11/11/2019 **Last updated:** 19/01/2026
 
-[View](/en/documents/procedural-steps-after/skyrizi-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### Skyrizi : EPAR - Statement indicating compliance with the agreed completed paediatric investigation plan
 
-Skyrizi : EPAR - Statement indicating compliance with the agreed completed paediatric investigation plan
+**Reference number:**EMADOC-1700519818-3042604
 
-Reference Number: EMADOC-1700519818-3042604
-
-English (EN) (158.75 KB - PDF)
+[English Opens in a new window](/en/documents/pip-compliance/skyrizi-epar-statement-indicating-compliance-agreed-completed-paediatric-investigation-plan_en.pdf) (en) (PDF - 158.75 KB)
 
 **First published:** 25/06/2026
 
-[View](/en/documents/pip-compliance/skyrizi-epar-statement-indicating-compliance-agreed-completed-paediatric-investigation-plan_en.pdf)
+##### Skyrizi-X-0000296763 : EPAR - Assessment report - Extension
 
-Skyrizi-X-0000296763 : EPAR - Assessment report - Extension
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-3146413
+**Reference number:**EMADOC-1700519818-3146413
 
-English (EN) (3.29 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/skyrizi-x-0000296763-epar-assessment-report-extension_en.pdf) (en) (PDF - 3.29 MB)
 
 **First published:** 25/06/2026
 
-[View](/en/documents/variation-report/skyrizi-x-0000296763-epar-assessment-report-extension_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Skyrizi (X-0000296763)
 
-CHMP post-authorisation summary of positive opinion for Skyrizi (X-0000296763)
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-3075007
+**Reference number:**EMADOC-1700519818-3075007
 
-English (EN) (122.47 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-skyrizi-x-0000296763_en.pdf) (en) (PDF - 122.47 KB)
 
 **First published:** 24/04/2026
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-skyrizi-x-0000296763_en.pdf)
+##### Skyrizi-H-C-004759-PAM-265652 : EPAR - Assessment report - Variation
 
-Skyrizi-H-C-004759-PAM-265652 : EPAR - Assessment report - Variation
+**Reference number:**EMADOC-1700519818-2265245
 
-Reference Number: EMADOC-1700519818-2265245
-
-English (EN) (340.13 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/skyrizi-h-c-004759-pam-265652-epar-assessment-report-variation_en.pdf) (en) (PDF - 340.13 KB)
 
 **First published:** 01/08/2025
 
-[View](/en/documents/variation-report/skyrizi-h-c-004759-pam-265652-epar-assessment-report-variation_en.pdf)
+##### Skyrizi-H-C-PSUSA-00010765-202403 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation(s)
 
-Skyrizi-H-C-PSUSA-00010765-202403 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation(s)
+**Reference number:**EMA/19434/2025
 
-Reference Number: EMA/19434/2025
-
-English (EN) (91.18 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/skyrizi-h-c-psusa-00010765-202403-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisations_en.pdf) (en) (PDF - 91.18 KB)
 
 **First published:** 20/01/2025
 
-[View](/en/documents/scientific-conclusion/skyrizi-h-c-psusa-00010765-202403-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisations_en.pdf)
+##### Skyrizi-H-C-004759-X-0043-G : EPAR - Assessment report
 
-Skyrizi-H-C-004759-X-0043-G : EPAR - Assessment report
+Adopted
 
-Adopted Reference Number: EMA/282885/2024
+**Reference number:**EMA/282885/2024
 
-English (EN) (5.26 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/skyrizi-h-c-004759-x-0043-g-epar-assessment-report_en.pdf) (en) (PDF - 5.26 MB)
 
 **First published:** 29/07/2024
 
-[View](/en/documents/variation-report/skyrizi-h-c-004759-x-0043-g-epar-assessment-report_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Skyrizi (X-43-G)
 
-CHMP post-authorisation summary of positive opinion for Skyrizi (X-43-G)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/237901/2024
+**Reference number:**EMA/CHMP/237901/2024
 
-English (EN) (93.07 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-skyrizi-x-43-g_en.pdf) (en) (PDF - 93.07 KB)
 
 **First published:** 31/05/2024
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-skyrizi-x-43-g_en.pdf)
+##### Skyrizi-H-C-PSUSA-00010765-202203 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation(s)
 
-Skyrizi-H-C-PSUSA-00010765-202203 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation(s)
+**Reference number:**EMA/15506/2023
 
-Reference Number: EMA/15506/2023
-
-English (EN) (99.17 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/skyrizi-h-c-psusa-00010765-202203-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisations_en.pdf) (en) (PDF - 99.17 KB)
 
 **First published:** 17/01/2023
 
-[View](/en/documents/scientific-conclusion/skyrizi-h-c-psusa-00010765-202203-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisations_en.pdf)
+##### Skyrizi-H-C-004759-X-0020-G : EPAR - Assessment report - Extension
 
-Skyrizi-H-C-004759-X-0020-G : EPAR - Assessment report - Extension
+Adopted
 
-Adopted Reference Number: EMA/887275/2022
+**Reference number:**EMA/887275/2022
 
-English (EN) (14.32 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/skyrizi-h-c-004759-x-0020-g-epar-assessment-report-extension_en.pdf) (en) (PDF - 14.32 MB)
 
 **First published:** 08/12/2022
 
-[View](/en/documents/variation-report/skyrizi-h-c-004759-x-0020-g-epar-assessment-report-extension_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Skyrizi (X-20-G)
 
-CHMP post-authorisation summary of positive opinion for Skyrizi (X-20-G)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/727463/2022
+**Reference number:**EMA/CHMP/727463/2022
 
-English (EN) (102.55 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-skyrizi-x-20-g_en.pdf) (en) (PDF - 102.55 KB)
 
 **First published:** 16/09/2022
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-skyrizi-x-20-g_en.pdf)
+##### Skyrizi-H-C-004759-P46-008 : EPAR - Assessment report
 
-Skyrizi-H-C-004759-P46-008 : EPAR - Assessment report
+Adopted
 
-Adopted Reference Number: EMA/95539/2022
+**Reference number:**EMA/95539/2022
 
-English (EN) (364.72 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/skyrizi-h-c-004759-p46-008-epar-assessment-report_en.pdf) (en) (PDF - 364.72 KB)
 
 **First published:** 14/03/2022
 
-[View](/en/documents/variation-report/skyrizi-h-c-004759-p46-008-epar-assessment-report_en.pdf)
+##### Skyrizi-H-C-004759-P46-007 : EPAR - Assessment report
 
-Skyrizi-H-C-004759-P46-007 : EPAR - Assessment report
+Adopted
 
-Adopted Reference Number: EMA/15168/2022
+**Reference number:**EMA/15168/2022
 
-English (EN) (2.78 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/skyrizi-h-c-004759-p46-007-epar-assessment-report_en.pdf) (en) (PDF - 2.78 MB)
 
 **First published:** 19/01/2022
 
-[View](/en/documents/variation-report/skyrizi-h-c-004759-p46-007-epar-assessment-report_en.pdf)
+##### Skyrizi-H-C-004759-II-0014 : EPAR - Assessment report - Variation
 
-Skyrizi-H-C-004759-II-0014 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/639007/2021
+**Reference number:**EMA/639007/2021
 
-English (EN) (7.51 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/skyrizi-h-c-004759-ii-0014-epar-assessment-report-variation_en.pdf) (en) (PDF - 7.51 MB)
 
 **First published:** 04/01/2022
 
-[View](/en/documents/variation-report/skyrizi-h-c-004759-ii-0014-epar-assessment-report-variation_en.pdf)
+##### Skyrizi-H-C-004759-P46-006 : EPAR - Assessment report
 
-Skyrizi-H-C-004759-P46-006 : EPAR - Assessment report
+Adopted
 
-Adopted Reference Number: EMA/712018/2021
+**Reference number:**EMA/712018/2021
 
-English (EN) (1.1 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/skyrizi-h-c-004759-p46-006-epar-assessment-report_en.pdf) (en) (PDF - 1.1 MB)
 
 **First published:** 01/12/2021
 
-[View](/en/documents/variation-report/skyrizi-h-c-004759-p46-006-epar-assessment-report_en.pdf)
-
 ### Initial marketing authorisation documents
 
-CHMP post-authorisation summary of opinion for Skyrizi (II-14)
+##### CHMP post-authorisation summary of opinion for Skyrizi (II-14)
 
-Adopted Reference Number: EMA/537752/2021
+Adopted
 
-English (EN) (121.28 KB - PDF)
+**Reference number:**EMA/537752/2021
+
+[English Opens in a new window](/en/documents/smop-initial/chmp-post-authorisation-summary-opinion-skyrizi-ii-14_en.pdf) (en) (PDF - 121.28 KB)
 
 **First published:** 15/10/2021
 
-[View](/en/documents/smop-initial/chmp-post-authorisation-summary-opinion-skyrizi-ii-14_en.pdf)
+##### Skyrizi : EPAR - Public assessment report
 
-Skyrizi : EPAR - Public assessment report
+Adopted
 
-Adopted Reference Number: EMA/191996/2019
+**Reference number:**EMA/191996/2019
 
-English (EN) (7.8 MB - PDF)
+[English Opens in a new window](/en/documents/assessment-report/skyrizi-epar-public-assessment-report_en.pdf) (en) (PDF - 7.8 MB)
 
 **First published:** 26/06/2019
 
-[View](/en/documents/assessment-report/skyrizi-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Skyrizi
 
-CHMP summary of positive opinion for Skyrizi
+Adopted
 
-Adopted Reference Number: EMA/CHMP/132686/2019
+**Reference number:**EMA/CHMP/132686/2019
 
-English (EN) (61.17 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-skyrizi_en.pdf) (en) (PDF - 61.17 KB)
 
 **First published:** 01/03/2019
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-skyrizi_en.pdf)
 
 ## News on Skyrizi
 
@@ -917,6 +558,6 @@ English (EN) (61.17 KB - PDF)
 
 **This page was last updated on**
 
-26/08/2026
+14/12/2026
 
 ## Share this page

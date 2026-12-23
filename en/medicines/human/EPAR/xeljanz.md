@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-09-10 16:22:00
+document_datetime: 2026-12-21 12:55:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/xeljanz.html
 document_name: xeljanz.html
 version: success
-processing_time: 0.2660344
-conversion_datetime: 2026-09-13 12:30:37.463232
+processing_time: 0.3131076
+conversion_datetime: 2026-12-23 10:30:13.272258
 docling_version:
-  docling-serve: 1.32.0
-  docling-jobkit: 3.5.0
-  docling: 2.126.0
-  docling-core: 2.96.0
-  docling-ibm-models: 4.0.2
-  docling-parse: 7.19.1
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.6.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Xeljanz
 
 [RSS](/en/individual-human-medicine.xml/65920)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 tofacitinib
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -143,324 +143,94 @@ As for all medicines, data on the use of Xeljanz are continuously monitored. Sid
 
 Xeljanz received a marketing authorisation valid throughout the EU on 22 March 2017.
 
-Xeljanz : EPAR - Medicine overview
+##### Xeljanz : EPAR - Medicine overview
 
-Reference Number: EMA/351521/2022
+**Reference number:**EMA/351521/2022
 
-English (EN) (143.59 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 12/06/2023
-
-[View](/en/documents/overview/xeljanz-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-57)
-
-български (BG) (175.17 KB - PDF)
+[English Opens in a new window](/en/documents/overview/xeljanz-epar-medicine-overview_en.pdf) (en) (PDF - 143.59 KB)
 
 **First published:** 31/03/2017 **Last updated:** 12/06/2023
 
-[View](/bg/documents/overview/xeljanz-epar-medicine-overview_bg.pdf)
-
-español (ES) (146.34 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 12/06/2023
-
-[View](/es/documents/overview/xeljanz-epar-medicine-overview_es.pdf)
-
-čeština (CS) (172.04 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 12/06/2023
-
-[View](/cs/documents/overview/xeljanz-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (144.17 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 12/06/2023
-
-[View](/da/documents/overview/xeljanz-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (149.79 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 12/06/2023
-
-[View](/de/documents/overview/xeljanz-epar-medicine-overview_de.pdf)
-
-eesti (ET) (153.5 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 12/06/2023
-
-[View](/et/documents/overview/xeljanz-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (174.48 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 12/06/2023
-
-[View](/el/documents/overview/xeljanz-epar-medicine-overview_el.pdf)
-
-français (FR) (148.79 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 12/06/2023
-
-[View](/fr/documents/overview/xeljanz-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (172.11 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 12/06/2023
-
-[View](/hr/documents/overview/xeljanz-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (143.76 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 12/06/2023
-
-[View](/it/documents/overview/xeljanz-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (189.93 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 12/06/2023
-
-[View](/lv/documents/overview/xeljanz-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (170.79 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 12/06/2023
-
-[View](/lt/documents/overview/xeljanz-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (169.7 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 12/06/2023
-
-[View](/hu/documents/overview/xeljanz-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (182.02 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 12/06/2023
-
-[View](/mt/documents/overview/xeljanz-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (157.01 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 12/06/2023
-
-[View](/nl/documents/overview/xeljanz-epar-medicine-overview_nl.pdf)
-
-polski (PL) (184.7 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 12/06/2023
-
-[View](/pl/documents/overview/xeljanz-epar-medicine-overview_pl.pdf)
-
-português (PT) (147.23 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 12/06/2023
-
-[View](/pt/documents/overview/xeljanz-epar-medicine-overview_pt.pdf)
-
-română (RO) (169.67 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 12/06/2023
-
-[View](/ro/documents/overview/xeljanz-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (171.13 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 12/06/2023
-
-[View](/sk/documents/overview/xeljanz-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (170.01 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 12/06/2023
-
-[View](/sl/documents/overview/xeljanz-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (141.9 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 12/06/2023
-
-[View](/fi/documents/overview/xeljanz-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (144.27 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 12/06/2023
-
-[View](/sv/documents/overview/xeljanz-epar-medicine-overview_sv.pdf)
-
-Xeljanz : EPAR - Risk management plan
-
-English (EN) (2.89 MB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/xeljanz-epar-medicine-overview_bg.pdf) (bg) (PDF - 175.17 KB) **First published:** 31/03/2017 **Last updated:** 12/06/2023
+- [español Opens in a new window](/es/documents/overview/xeljanz-epar-medicine-overview_es.pdf) (es) (PDF - 146.34 KB) **First published:** 31/03/2017 **Last updated:** 12/06/2023
+- [čeština Opens in a new window](/cs/documents/overview/xeljanz-epar-medicine-overview_cs.pdf) (cs) (PDF - 172.04 KB) **First published:** 31/03/2017 **Last updated:** 12/06/2023
+- [dansk Opens in a new window](/da/documents/overview/xeljanz-epar-medicine-overview_da.pdf) (da) (PDF - 144.17 KB) **First published:** 31/03/2017 **Last updated:** 12/06/2023
+- [Deutsch Opens in a new window](/de/documents/overview/xeljanz-epar-medicine-overview_de.pdf) (de) (PDF - 149.79 KB) **First published:** 31/03/2017 **Last updated:** 12/06/2023
+- [eesti Opens in a new window](/et/documents/overview/xeljanz-epar-medicine-overview_et.pdf) (et) (PDF - 153.5 KB) **First published:** 31/03/2017 **Last updated:** 12/06/2023
+- [ελληνικά Opens in a new window](/el/documents/overview/xeljanz-epar-medicine-overview_el.pdf) (el) (PDF - 174.48 KB) **First published:** 31/03/2017 **Last updated:** 12/06/2023
+- [français Opens in a new window](/fr/documents/overview/xeljanz-epar-medicine-overview_fr.pdf) (fr) (PDF - 148.79 KB) **First published:** 31/03/2017 **Last updated:** 12/06/2023
+- [hrvatski Opens in a new window](/hr/documents/overview/xeljanz-epar-medicine-overview_hr.pdf) (hr) (PDF - 172.11 KB) **First published:** 31/03/2017 **Last updated:** 12/06/2023
+- [italiano Opens in a new window](/it/documents/overview/xeljanz-epar-medicine-overview_it.pdf) (it) (PDF - 143.76 KB) **First published:** 31/03/2017 **Last updated:** 12/06/2023
+- [latviešu Opens in a new window](/lv/documents/overview/xeljanz-epar-medicine-overview_lv.pdf) (lv) (PDF - 189.93 KB) **First published:** 31/03/2017 **Last updated:** 12/06/2023
+- [lietuvių Opens in a new window](/lt/documents/overview/xeljanz-epar-medicine-overview_lt.pdf) (lt) (PDF - 170.79 KB) **First published:** 31/03/2017 **Last updated:** 12/06/2023
+- [magyar Opens in a new window](/hu/documents/overview/xeljanz-epar-medicine-overview_hu.pdf) (hu) (PDF - 169.7 KB) **First published:** 31/03/2017 **Last updated:** 12/06/2023
+- [Malti Opens in a new window](/mt/documents/overview/xeljanz-epar-medicine-overview_mt.pdf) (mt) (PDF - 182.02 KB) **First published:** 31/03/2017 **Last updated:** 12/06/2023
+- [Nederlands Opens in a new window](/nl/documents/overview/xeljanz-epar-medicine-overview_nl.pdf) (nl) (PDF - 157.01 KB) **First published:** 31/03/2017 **Last updated:** 12/06/2023
+- [polski Opens in a new window](/pl/documents/overview/xeljanz-epar-medicine-overview_pl.pdf) (pl) (PDF - 184.7 KB) **First published:** 31/03/2017 **Last updated:** 12/06/2023
+- [português Opens in a new window](/pt/documents/overview/xeljanz-epar-medicine-overview_pt.pdf) (pt) (PDF - 147.23 KB) **First published:** 31/03/2017 **Last updated:** 12/06/2023
+- [română Opens in a new window](/ro/documents/overview/xeljanz-epar-medicine-overview_ro.pdf) (ro) (PDF - 169.67 KB) **First published:** 31/03/2017 **Last updated:** 12/06/2023
+- [slovenčina Opens in a new window](/sk/documents/overview/xeljanz-epar-medicine-overview_sk.pdf) (sk) (PDF - 171.13 KB) **First published:** 31/03/2017 **Last updated:** 12/06/2023
+- [slovenščina Opens in a new window](/sl/documents/overview/xeljanz-epar-medicine-overview_sl.pdf) (sl) (PDF - 170.01 KB) **First published:** 31/03/2017 **Last updated:** 12/06/2023
+- [suomi Opens in a new window](/fi/documents/overview/xeljanz-epar-medicine-overview_fi.pdf) (fi) (PDF - 141.9 KB) **First published:** 31/03/2017 **Last updated:** 12/06/2023
+- [svenska Opens in a new window](/sv/documents/overview/xeljanz-epar-medicine-overview_sv.pdf) (sv) (PDF - 144.27 KB) **First published:** 31/03/2017 **Last updated:** 12/06/2023
+
+Available translations: (22)
+
+##### Xeljanz : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/xeljanz-epar-risk-management-plan_en.pdf) (en) (PDF - 2.89 MB)
 
 **First published:** 19/12/2019 **Last updated:** 20/01/2025
 
-[View](/en/documents/rmp/xeljanz-epar-risk-management-plan_en.pdf)
-
 ## Product information
 
-Xeljanz : EPAR - Product Information
-
-English (EN) (2.08 MB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 19/08/2026
-
-[View](/en/documents/product-information/xeljanz-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-890)
-
-български (BG) (1.69 MB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 19/08/2026
-
-[View](/bg/documents/product-information/xeljanz-epar-product-information_bg.pdf)
-
-español (ES) (1.46 MB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 19/08/2026
-
-[View](/es/documents/product-information/xeljanz-epar-product-information_es.pdf)
-
-čeština (CS) (1.72 MB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 19/08/2026
-
-[View](/cs/documents/product-information/xeljanz-epar-product-information_cs.pdf)
-
-dansk (DA) (1.47 MB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 19/08/2026
-
-[View](/da/documents/product-information/xeljanz-epar-product-information_da.pdf)
-
-Deutsch (DE) (1.53 MB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 19/08/2026
-
-[View](/de/documents/product-information/xeljanz-epar-product-information_de.pdf)
-
-eesti (ET) (1.49 MB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 19/08/2026
-
-[View](/et/documents/product-information/xeljanz-epar-product-information_et.pdf)
-
-ελληνικά (EL) (1.71 MB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 19/08/2026
-
-[View](/el/documents/product-information/xeljanz-epar-product-information_el.pdf)
-
-français (FR) (1.71 MB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 19/08/2026
-
-[View](/fr/documents/product-information/xeljanz-epar-product-information_fr.pdf)
-
-hrvatski (HR) (1.7 MB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 19/08/2026
-
-[View](/hr/documents/product-information/xeljanz-epar-product-information_hr.pdf)
-
-italiano (IT) (1.54 MB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 19/08/2026
-
-[View](/it/documents/product-information/xeljanz-epar-product-information_it.pdf)
-
-latviešu (LV) (1.61 MB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 19/08/2026
-
-[View](/lv/documents/product-information/xeljanz-epar-product-information_lv.pdf)
-
-lietuvių (LT) (1.73 MB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 19/08/2026
-
-[View](/lt/documents/product-information/xeljanz-epar-product-information_lt.pdf)
-
-magyar (HU) (1.74 MB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 19/08/2026
-
-[View](/hu/documents/product-information/xeljanz-epar-product-information_hu.pdf)
-
-Malti (MT) (1.73 MB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 19/08/2026
-
-[View](/mt/documents/product-information/xeljanz-epar-product-information_mt.pdf)
-
-Nederlands (NL) (1.5 MB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 19/08/2026
-
-[View](/nl/documents/product-information/xeljanz-epar-product-information_nl.pdf)
-
-polski (PL) (1.68 MB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 19/08/2026
-
-[View](/pl/documents/product-information/xeljanz-epar-product-information_pl.pdf)
-
-português (PT) (1.4 MB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 19/08/2026
-
-[View](/pt/documents/product-information/xeljanz-epar-product-information_pt.pdf)
-
-română (RO) (1.74 MB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 19/08/2026
-
-[View](/ro/documents/product-information/xeljanz-epar-product-information_ro.pdf)
-
-slovenčina (SK) (1.83 MB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 19/08/2026
-
-[View](/sk/documents/product-information/xeljanz-epar-product-information_sk.pdf)
-
-slovenščina (SL) (1.63 MB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 19/08/2026
-
-[View](/sl/documents/product-information/xeljanz-epar-product-information_sl.pdf)
-
-suomi (FI) (1.58 MB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 19/08/2026
-
-[View](/fi/documents/product-information/xeljanz-epar-product-information_fi.pdf)
-
-svenska (SV) (1.44 MB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 19/08/2026
-
-[View](/sv/documents/product-information/xeljanz-epar-product-information_sv.pdf)
-
-Íslenska (IS) (1.44 MB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 19/08/2026
-
-[View](/is/documents/product-information/xeljanz-epar-product-information_is.pdf)
-
-norsk (NO) (1.48 MB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 19/08/2026
-
-[View](/no/documents/product-information/xeljanz-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000337490
-
-23/07/2026
+##### Xeljanz : EPAR - Product Information
+
+[English Opens in a new window](/en/documents/product-information/xeljanz-epar-product-information_en.pdf) (en) (PDF - 1.11 MB)
+
+**First published:** 31/03/2017 **Last updated:** 21/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/xeljanz-epar-product-information_bg.pdf) (bg) (PDF - 1.79 MB) **First published:** 31/03/2017 **Last updated:** 21/12/2026
+- [español Opens in a new window](/es/documents/product-information/xeljanz-epar-product-information_es.pdf) (es) (PDF - 1.58 MB) **First published:** 31/03/2017 **Last updated:** 21/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/xeljanz-epar-product-information_cs.pdf) (cs) (PDF - 1.86 MB) **First published:** 31/03/2017 **Last updated:** 21/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/xeljanz-epar-product-information_da.pdf) (da) (PDF - 1.47 MB) **First published:** 31/03/2017 **Last updated:** 21/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/xeljanz-epar-product-information_de.pdf) (de) (PDF - 1.56 MB) **First published:** 31/03/2017 **Last updated:** 21/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/xeljanz-epar-product-information_et.pdf) (et) (PDF - 1.53 MB) **First published:** 31/03/2017 **Last updated:** 21/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/xeljanz-epar-product-information_el.pdf) (el) (PDF - 1.75 MB) **First published:** 31/03/2017 **Last updated:** 21/12/2026
+- [français Opens in a new window](/fr/documents/product-information/xeljanz-epar-product-information_fr.pdf) (fr) (PDF - 1.74 MB) **First published:** 31/03/2017 **Last updated:** 21/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/xeljanz-epar-product-information_hr.pdf) (hr) (PDF - 1.78 MB) **First published:** 31/03/2017 **Last updated:** 21/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/xeljanz-epar-product-information_it.pdf) (it) (PDF - 1.62 MB) **First published:** 31/03/2017 **Last updated:** 21/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/xeljanz-epar-product-information_lv.pdf) (lv) (PDF - 1.73 MB) **First published:** 31/03/2017 **Last updated:** 21/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/xeljanz-epar-product-information_lt.pdf) (lt) (PDF - 1.75 MB) **First published:** 31/03/2017 **Last updated:** 21/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/xeljanz-epar-product-information_hu.pdf) (hu) (PDF - 1.75 MB) **First published:** 31/03/2017 **Last updated:** 21/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/xeljanz-epar-product-information_mt.pdf) (mt) (PDF - 1.83 MB) **First published:** 31/03/2017 **Last updated:** 21/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/xeljanz-epar-product-information_nl.pdf) (nl) (PDF - 1.57 MB) **First published:** 31/03/2017 **Last updated:** 21/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/xeljanz-epar-product-information_pl.pdf) (pl) (PDF - 1.66 MB) **First published:** 31/03/2017 **Last updated:** 21/12/2026
+- [português Opens in a new window](/pt/documents/product-information/xeljanz-epar-product-information_pt.pdf) (pt) (PDF - 1.4 MB) **First published:** 31/03/2017 **Last updated:** 21/12/2026
+- [română Opens in a new window](/ro/documents/product-information/xeljanz-epar-product-information_ro.pdf) (ro) (PDF - 1.79 MB) **First published:** 31/03/2017 **Last updated:** 21/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/xeljanz-epar-product-information_sk.pdf) (sk) (PDF - 1.83 MB) **First published:** 31/03/2017 **Last updated:** 21/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/xeljanz-epar-product-information_sl.pdf) (sl) (PDF - 1.65 MB) **First published:** 31/03/2017 **Last updated:** 21/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/xeljanz-epar-product-information_fi.pdf) (fi) (PDF - 1.59 MB) **First published:** 31/03/2017 **Last updated:** 21/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/xeljanz-epar-product-information_sv.pdf) (sv) (PDF - 1.48 MB) **First published:** 31/03/2017 **Last updated:** 21/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/xeljanz-epar-product-information_is.pdf) (is) (PDF - 1.46 MB) **First published:** 31/03/2017 **Last updated:** 21/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/xeljanz-epar-product-information_no.pdf) (no) (PDF - 1.6 MB) **First published:** 31/03/2017 **Last updated:** 21/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**R/0000350878
+
+09/12/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
-Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -470,159 +240,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Xeljanz : EPAR - All Authorised presentations
+##### Xeljanz : EPAR - All Authorised presentations
 
-English (EN) (48.53 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 14/09/2021
-
-[View](/en/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-584)
-
-български (BG) (36.9 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_en.pdf) (en) (PDF - 48.53 KB)
 
 **First published:** 31/03/2017 **Last updated:** 14/09/2021
 
-[View](/bg/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (32.24 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 14/09/2021
-
-[View](/es/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (33.97 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 14/09/2021
-
-[View](/cs/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (32.89 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 14/09/2021
-
-[View](/da/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (33.38 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 14/09/2021
-
-[View](/de/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (32.03 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 14/09/2021
-
-[View](/et/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (43.49 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 14/09/2021
-
-[View](/el/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (32.12 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 14/09/2021
-
-[View](/fr/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (33.28 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 14/09/2021
-
-[View](/hr/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (30.83 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 14/09/2021
-
-[View](/it/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (31.12 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 14/09/2021
-
-[View](/lv/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (35.33 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 14/09/2021
-
-[View](/lt/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (33.09 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 14/09/2021
-
-[View](/hu/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (32.54 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 14/09/2021
-
-[View](/mt/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (32.03 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 14/09/2021
-
-[View](/nl/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (32.77 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 14/09/2021
-
-[View](/pl/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (32.97 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 14/09/2021
-
-[View](/pt/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (32.21 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 14/09/2021
-
-[View](/ro/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (33.72 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 14/09/2021
-
-[View](/sk/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (31.1 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 14/09/2021
-
-[View](/sl/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (30.7 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 14/09/2021
-
-[View](/fi/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (31.13 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 14/09/2021
-
-[View](/sv/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (32.81 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 14/09/2021
-
-[View](/is/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (33.41 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 14/09/2021
-
-[View](/no/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 36.9 KB) **First published:** 31/03/2017 **Last updated:** 14/09/2021
+- [español Opens in a new window](/es/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_es.pdf) (es) (PDF - 32.24 KB) **First published:** 31/03/2017 **Last updated:** 14/09/2021
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 33.97 KB) **First published:** 31/03/2017 **Last updated:** 14/09/2021
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_da.pdf) (da) (PDF - 32.89 KB) **First published:** 31/03/2017 **Last updated:** 14/09/2021
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_de.pdf) (de) (PDF - 33.38 KB) **First published:** 31/03/2017 **Last updated:** 14/09/2021
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_et.pdf) (et) (PDF - 32.03 KB) **First published:** 31/03/2017 **Last updated:** 14/09/2021
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_el.pdf) (el) (PDF - 43.49 KB) **First published:** 31/03/2017 **Last updated:** 14/09/2021
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 32.12 KB) **First published:** 31/03/2017 **Last updated:** 14/09/2021
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 33.28 KB) **First published:** 31/03/2017 **Last updated:** 14/09/2021
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_it.pdf) (it) (PDF - 30.83 KB) **First published:** 31/03/2017 **Last updated:** 14/09/2021
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 31.12 KB) **First published:** 31/03/2017 **Last updated:** 14/09/2021
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 35.33 KB) **First published:** 31/03/2017 **Last updated:** 14/09/2021
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 33.09 KB) **First published:** 31/03/2017 **Last updated:** 14/09/2021
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 32.54 KB) **First published:** 31/03/2017 **Last updated:** 14/09/2021
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 32.03 KB) **First published:** 31/03/2017 **Last updated:** 14/09/2021
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 32.77 KB) **First published:** 31/03/2017 **Last updated:** 14/09/2021
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 32.97 KB) **First published:** 31/03/2017 **Last updated:** 14/09/2021
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 32.21 KB) **First published:** 31/03/2017 **Last updated:** 14/09/2021
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 33.72 KB) **First published:** 31/03/2017 **Last updated:** 14/09/2021
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 31.1 KB) **First published:** 31/03/2017 **Last updated:** 14/09/2021
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 30.7 KB) **First published:** 31/03/2017 **Last updated:** 14/09/2021
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 31.13 KB) **First published:** 31/03/2017 **Last updated:** 14/09/2021
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_is.pdf) (is) (PDF - 32.81 KB) **First published:** 31/03/2017 **Last updated:** 14/09/2021
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/xeljanz-epar-all-authorised-presentations_no.pdf) (no) (PDF - 33.41 KB) **First published:** 31/03/2017 **Last updated:** 14/09/2021
+
+Available translations: (24)
 
 ## Product details
 
@@ -660,13 +311,15 @@ Tofacitinib can be given in combination with methotrexate (MTX) or as monotherap
 - **EMA product number**
     - EMEA/H/C/004214
 - **Marketing authorisation holder**
-    - Pfizer Europe MA EEIG Boulevard de la Plaine 17  1050 Bruxelles  Belgium
+    - Pfizer Europe MA EEIG Boulevard de la Plaine 17  
+    1050 Bruxelles  
+    Belgium
 - **Opinion adopted**
     - 26/01/2017
 - **Marketing authorisation issued**
     - 22/03/2017
 - **Revision**
-    - 38
+    - 39
 
 ## Assessment history
 
@@ -676,653 +329,304 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Xeljanz : EPAR - Procedural steps taken and scientific information after authorisation
+##### Xeljanz : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (166.45 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/xeljanz-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 159.92 KB)
 
-**First published:** 20/10/2025 **Last updated:** 19/08/2026
+**First published:** 20/10/2025 **Last updated:** 21/12/2026
 
-[View](/en/documents/procedural-steps-after/xeljanz-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Xeljanz : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Xeljanz : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (260.23 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/xeljanz-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 260.23 KB)
 
 **First published:** 19/07/2017 **Last updated:** 20/10/2025
 
-[View](/en/documents/procedural-steps-after/xeljanz-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### Xeljanz-VR-0000339481 : EPAR - Assessment Report - Variation
 
-Xeljanz-VR-0000339481 : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-3052509
+**Reference number:**EMADOC-1700519818-3052509
 
-English (EN) (763.07 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/xeljanz-vr-0000339481-epar-assessment-report-variation_en.pdf) (en) (PDF - 763.07 KB)
 
 **First published:** 19/08/2026
 
-[View](/en/documents/variation-report/xeljanz-vr-0000339481-epar-assessment-report-variation_en.pdf)
+##### Xeljanz-PAM-0000291064 : EPAR - Assessment report
 
-Xeljanz-PAM-0000291064 : EPAR - Assessment report
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-3277680
+**Reference number:**EMADOC-1700519818-3277680
 
-English (EN) (5.76 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/xeljanz-pam-0000291064-epar-assessment-report_en.pdf) (en) (PDF - 5.76 MB)
 
 **First published:** 16/07/2026
 
-[View](/en/documents/variation-report/xeljanz-pam-0000291064-epar-assessment-report_en.pdf)
+##### Xeljanz-H-C-004214-P46-029 : EPAR - Assessment Report
 
-Xeljanz-H-C-004214-P46-029 : EPAR - Assessment Report
+Adopted
 
-Adopted Reference Number: EMA/65469/2025
+**Reference number:**EMA/65469/2025
 
-English (EN) (4.11 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/xeljanz-h-c-004214-p46-029-epar-assessment-report_en.pdf) (en) (PDF - 4.11 MB)
 
 **First published:** 24/02/2025
 
-[View](/en/documents/variation-report/xeljanz-h-c-004214-p46-029-epar-assessment-report_en.pdf)
+##### Xeljanz-H-A20-1517-C-004214-0048 : EPAR - Assessment Report
 
-Xeljanz-H-A20-1517-C-004214-0048 : EPAR - Assessment Report
+Adopted
 
-Adopted Reference Number: EMA/586384/2022
+**Reference number:**EMA/586384/2022
 
-English (EN) (751.5 KB - PDF)
-
-**First published:** 12/06/2023
-
-[View](/en/documents/variation-report/xeljanz-h-a20-1517-c-004214-0048-epar-assessment-report_en.pdf)
-
-Xeljanz : EPAR - Scientific conclusions for Article 20 referral - Divergent positions of CHMP
-
-English (EN) (126.74 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/xeljanz-h-a20-1517-c-004214-0048-epar-assessment-report_en.pdf) (en) (PDF - 751.5 KB)
 
 **First published:** 12/06/2023
 
-[View](/en/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-divergent-positions-chmp_en.pdf)
+##### Xeljanz : EPAR - Scientific conclusions for Article 20 referral - Divergent positions of CHMP
 
-Xeljanz : EPAR - Scientific conclusions for Article 20 referral (Annex IV)
-
-English (EN) (139.86 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-divergent-positions-chmp_en.pdf) (en) (PDF - 126.74 KB)
 
 **First published:** 12/06/2023
 
-[View](/en/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_en.pdf)
+##### Xeljanz : EPAR - Scientific conclusions for Article 20 referral (Annex IV)
 
-[Other languages (24)](#file-language-dropdown-748)
-
-български (BG) (203.66 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_en.pdf) (en) (PDF - 139.86 KB)
 
 **First published:** 12/06/2023
 
-[View](/bg/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_bg.pdf)
-
-español (ES) (180.84 KB - PDF)
-
-**First published:** 12/06/2023
-
-[View](/es/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_es.pdf)
-
-čeština (CS) (217.54 KB - PDF)
-
-**First published:** 12/06/2023
-
-[View](/cs/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_cs.pdf)
-
-dansk (DA) (182.81 KB - PDF)
-
-**First published:** 12/06/2023
-
-[View](/da/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_da.pdf)
-
-Deutsch (DE) (192.42 KB - PDF)
-
-**First published:** 12/06/2023
-
-[View](/de/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_de.pdf)
-
-eesti (ET) (172.43 KB - PDF)
-
-**First published:** 12/06/2023
-
-[View](/et/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_et.pdf)
-
-ελληνικά (EL) (202.37 KB - PDF)
-
-**First published:** 12/06/2023
-
-[View](/el/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_el.pdf)
-
-français (FR) (178.06 KB - PDF)
-
-**First published:** 12/06/2023
-
-[View](/fr/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_fr.pdf)
-
-hrvatski (HR) (208.34 KB - PDF)
-
-**First published:** 12/06/2023
-
-[View](/hr/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_hr.pdf)
-
-italiano (IT) (180.64 KB - PDF)
-
-**First published:** 12/06/2023
-
-[View](/it/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_it.pdf)
-
-latviešu (LV) (202.23 KB - PDF)
-
-**First published:** 12/06/2023
-
-[View](/lv/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_lv.pdf)
-
-lietuvių (LT) (225.26 KB - PDF)
-
-**First published:** 12/06/2023
-
-[View](/lt/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_lt.pdf)
-
-magyar (HU) (215.29 KB - PDF)
-
-**First published:** 12/06/2023
-
-[View](/hu/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_hu.pdf)
-
-Malti (MT) (226.94 KB - PDF)
-
-**First published:** 12/06/2023
-
-[View](/mt/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_mt.pdf)
-
-Nederlands (NL) (185.49 KB - PDF)
-
-**First published:** 12/06/2023
-
-[View](/nl/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_nl.pdf)
-
-polski (PL) (211.18 KB - PDF)
-
-**First published:** 12/06/2023
-
-[View](/pl/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_pl.pdf)
-
-português (PT) (181.57 KB - PDF)
-
-**First published:** 12/06/2023
-
-[View](/pt/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_pt.pdf)
-
-română (RO) (221.05 KB - PDF)
-
-**First published:** 12/06/2023
-
-[View](/ro/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_ro.pdf)
-
-slovenčina (SK) (199.58 KB - PDF)
-
-**First published:** 12/06/2023
-
-[View](/sk/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_sk.pdf)
-
-slovenščina (SL) (222.12 KB - PDF)
-
-**First published:** 12/06/2023
-
-[View](/sl/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_sl.pdf)
-
-suomi (FI) (169.26 KB - PDF)
-
-**First published:** 12/06/2023
-
-[View](/fi/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_fi.pdf)
-
-svenska (SV) (182.3 KB - PDF)
-
-**First published:** 12/06/2023
-
-[View](/sv/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_sv.pdf)
-
-Íslenska (IS) (189.22 KB - PDF)
-
-**First published:** 12/06/2023
-
-[View](/is/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_is.pdf)
-
-norsk (NO) (180 KB - PDF)
-
-**First published:** 12/06/2023
-
-[View](/no/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_no.pdf)
-
-Xeljanz-H-C-PSUSA-00010588-202111 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
-
-Reference Number: EMA/780791/2022
-
-English (EN) (101.87 KB - PDF)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_bg.pdf) (bg) (PDF - 203.66 KB) **First published:** 12/06/2023
+- [español Opens in a new window](/es/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_es.pdf) (es) (PDF - 180.84 KB) **First published:** 12/06/2023
+- [čeština Opens in a new window](/cs/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_cs.pdf) (cs) (PDF - 217.54 KB) **First published:** 12/06/2023
+- [dansk Opens in a new window](/da/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_da.pdf) (da) (PDF - 182.81 KB) **First published:** 12/06/2023
+- [Deutsch Opens in a new window](/de/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_de.pdf) (de) (PDF - 192.42 KB) **First published:** 12/06/2023
+- [eesti Opens in a new window](/et/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_et.pdf) (et) (PDF - 172.43 KB) **First published:** 12/06/2023
+- [ελληνικά Opens in a new window](/el/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_el.pdf) (el) (PDF - 202.37 KB) **First published:** 12/06/2023
+- [français Opens in a new window](/fr/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_fr.pdf) (fr) (PDF - 178.06 KB) **First published:** 12/06/2023
+- [hrvatski Opens in a new window](/hr/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_hr.pdf) (hr) (PDF - 208.34 KB) **First published:** 12/06/2023
+- [italiano Opens in a new window](/it/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_it.pdf) (it) (PDF - 180.64 KB) **First published:** 12/06/2023
+- [latviešu Opens in a new window](/lv/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_lv.pdf) (lv) (PDF - 202.23 KB) **First published:** 12/06/2023
+- [lietuvių Opens in a new window](/lt/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_lt.pdf) (lt) (PDF - 225.26 KB) **First published:** 12/06/2023
+- [magyar Opens in a new window](/hu/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_hu.pdf) (hu) (PDF - 215.29 KB) **First published:** 12/06/2023
+- [Malti Opens in a new window](/mt/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_mt.pdf) (mt) (PDF - 226.94 KB) **First published:** 12/06/2023
+- [Nederlands Opens in a new window](/nl/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_nl.pdf) (nl) (PDF - 185.49 KB) **First published:** 12/06/2023
+- [polski Opens in a new window](/pl/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_pl.pdf) (pl) (PDF - 211.18 KB) **First published:** 12/06/2023
+- [português Opens in a new window](/pt/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_pt.pdf) (pt) (PDF - 181.57 KB) **First published:** 12/06/2023
+- [română Opens in a new window](/ro/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_ro.pdf) (ro) (PDF - 221.05 KB) **First published:** 12/06/2023
+- [slovenčina Opens in a new window](/sk/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_sk.pdf) (sk) (PDF - 199.58 KB) **First published:** 12/06/2023
+- [slovenščina Opens in a new window](/sl/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_sl.pdf) (sl) (PDF - 222.12 KB) **First published:** 12/06/2023
+- [suomi Opens in a new window](/fi/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_fi.pdf) (fi) (PDF - 169.26 KB) **First published:** 12/06/2023
+- [svenska Opens in a new window](/sv/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_sv.pdf) (sv) (PDF - 182.3 KB) **First published:** 12/06/2023
+- [Íslenska Opens in a new window](/is/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_is.pdf) (is) (PDF - 189.22 KB) **First published:** 12/06/2023
+- [norsk Opens in a new window](/no/documents/scientific-conclusion/xeljanz-epar-scientific-conclusions-article-20-referral-annex-iv_no.pdf) (no) (PDF - 180 KB) **First published:** 12/06/2023
+
+Available translations: (24)
+
+##### Xeljanz-H-C-PSUSA-00010588-202111 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+
+**Reference number:**EMA/780791/2022
+
+[English Opens in a new window](/en/documents/scientific-conclusion/xeljanz-h-c-psusa-00010588-202111-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 101.87 KB)
 
 **First published:** 28/09/2022
 
-[View](/en/documents/scientific-conclusion/xeljanz-h-c-psusa-00010588-202111-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Xeljanz-H-C-004214-II-0039 : EPAR - Assessment Report - Variation
 
-Xeljanz-H-C-004214-II-0039 : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/CHMP/623552/2022
+**Reference number:**EMA/CHMP/623552/2022
 
-English (EN) (9.73 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/xeljanz-h-c-004214-ii-0039-epar-assessment-report-variation_en.pdf) (en) (PDF - 9.73 MB)
 
 **First published:** 08/07/2022
 
-[View](/en/documents/variation-report/xeljanz-h-c-004214-ii-0039-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of opinion for Xeljanz
 
-CHMP post-authorisation summary of opinion for Xeljanz
+Adopted
 
-Adopted Reference Number: EMA/CHMP/262700/2022
+**Reference number:**EMA/CHMP/262700/2022
 
-English (EN) (104.14 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-opinion-xeljanz_en.pdf) (en) (PDF - 104.14 KB)
 
 **First published:** 20/05/2022
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-opinion-xeljanz_en.pdf)
+##### Xeljanz-H-C-004214-II-0035 : EPAR - Assessment Report - Variation
 
-Xeljanz-H-C-004214-II-0035 : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/CHMP/743175/2021
+**Reference number:**EMA/CHMP/743175/2021
 
-English (EN) (13.86 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/xeljanz-h-c-004214-ii-0035-epar-assessment-report-variation_en.pdf) (en) (PDF - 13.86 MB)
 
 **First published:** 14/12/2021
 
-[View](/en/documents/variation-report/xeljanz-h-c-004214-ii-0035-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Xeljanz (II-35)
 
-CHMP post-authorisation summary of positive opinion for Xeljanz (II-35)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/561838/2021
+**Reference number:**EMA/CHMP/561838/2021
 
-English (EN) (141.62 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-xeljanz-ii-35_en.pdf) (en) (PDF - 141.62 KB)
 
 **First published:** 15/10/2021
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-xeljanz-ii-35_en.pdf)
+##### Xeljanz-H-C-4214-X-0024-G: EPAR - Assessment Report - Variation
 
-Xeljanz-H-C-4214-X-0024-G: EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/CHMP/389275/2021
+**Reference number:**EMA/CHMP/389275/2021
 
-English (EN) (2.24 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/xeljanz-h-c-4214-x-0024-g-epar-assessment-report-variation_en.pdf) (en) (PDF - 2.24 MB)
 
 **First published:** 14/09/2021
 
-[View](/en/documents/variation-report/xeljanz-h-c-4214-x-0024-g-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Xeljanz (X-24-G)
 
-CHMP post-authorisation summary of positive opinion for Xeljanz (X-24-G)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/337119/2021
+**Reference number:**EMA/CHMP/337119/2021
 
-English (EN) (143.8 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-xeljanz-x-24-g_en.pdf) (en) (PDF - 143.8 KB)
 
 **First published:** 25/06/2021
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-xeljanz-x-24-g_en.pdf)
+##### Xeljanz-H-C-4214-P46-012 : EPAR - Assessment Report
 
-Xeljanz-H-C-4214-P46-012 : EPAR - Assessment Report
+Adopted
 
-Adopted Reference Number: EMA/113484/2020
+**Reference number:**EMA/113484/2020
 
-English (EN) (4.29 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/xeljanz-h-c-4214-p46-012-epar-assessment-report_en.pdf) (en) (PDF - 4.29 MB)
 
 **First published:** 20/04/2020
 
-[View](/en/documents/variation-report/xeljanz-h-c-4214-p46-012-epar-assessment-report_en.pdf)
-
-Xeljanz-H-A-20-1485 : EPAR - Scientific conclusions (PASS) - Article-20
+##### Xeljanz-H-A-20-1485 : EPAR - Scientific conclusions (PASS) - Article-20
 
 Adopted
 
-English (EN) (51.82 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_en.pdf) (en) (PDF - 51.82 KB)
 
 **First published:** 06/03/2020
 
-[View](/en/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-695)
-
-български (BG) (114.73 KB - PDF)
-
-**First published:** 06/03/2020
-
-[View](/bg/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_bg.pdf)
-
-español (ES) (172.32 KB - PDF)
-
-**First published:** 06/03/2020
-
-[View](/es/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_es.pdf)
-
-čeština (CS) (245.03 KB - PDF)
-
-**First published:** 06/03/2020
-
-[View](/cs/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_cs.pdf)
-
-dansk (DA) (77.07 KB - PDF)
-
-**First published:** 06/03/2020
-
-[View](/da/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_da.pdf)
-
-Deutsch (DE) (73.75 KB - PDF)
-
-**First published:** 06/03/2020
-
-[View](/de/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_de.pdf)
-
-eesti (ET) (167.61 KB - PDF)
-
-**First published:** 06/03/2020
-
-[View](/et/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_et.pdf)
-
-ελληνικά (EL) (122.91 KB - PDF)
-
-**First published:** 06/03/2020
-
-[View](/el/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_el.pdf)
-
-français (FR) (166.59 KB - PDF)
-
-**First published:** 06/03/2020
-
-[View](/fr/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_fr.pdf)
-
-hrvatski (HR) (107.43 KB - PDF)
-
-**First published:** 06/03/2020
-
-[View](/hr/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_hr.pdf)
-
-italiano (IT) (66.49 KB - PDF)
-
-**First published:** 06/03/2020
-
-[View](/it/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_it.pdf)
-
-latviešu (LV) (109.35 KB - PDF)
-
-**First published:** 06/03/2020
-
-[View](/lv/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_lv.pdf)
-
-lietuvių (LT) (106.7 KB - PDF)
-
-**First published:** 06/03/2020
-
-[View](/lt/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_lt.pdf)
-
-magyar (HU) (93.04 KB - PDF)
-
-**First published:** 06/03/2020
-
-[View](/hu/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_hu.pdf)
-
-Malti (MT) (287.57 KB - PDF)
-
-**First published:** 06/03/2020
-
-[View](/mt/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_mt.pdf)
-
-Nederlands (NL) (177.59 KB - PDF)
-
-**First published:** 06/03/2020
-
-[View](/nl/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_nl.pdf)
-
-polski (PL) (104.27 KB - PDF)
-
-**First published:** 06/03/2020
-
-[View](/pl/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_pl.pdf)
-
-português (PT) (92.47 KB - PDF)
-
-**First published:** 06/03/2020
-
-[View](/pt/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_pt.pdf)
-
-română (RO) (111.17 KB - PDF)
-
-**First published:** 06/03/2020
-
-[View](/ro/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_ro.pdf)
-
-slovenčina (SK) (102.16 KB - PDF)
-
-**First published:** 06/03/2020
-
-[View](/sk/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_sk.pdf)
-
-slovenščina (SL) (106.98 KB - PDF)
-
-**First published:** 06/03/2020
-
-[View](/sl/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_sl.pdf)
-
-suomi (FI) (167.33 KB - PDF)
-
-**First published:** 06/03/2020
-
-[View](/fi/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_fi.pdf)
-
-svenska (SV) (139.61 KB - PDF)
-
-**First published:** 06/03/2020
-
-[View](/sv/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_sv.pdf)
-
-Xeljanz-H-A-20-1485 : EPAR - Scientific conclusions - Article-20
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_bg.pdf) (bg) (PDF - 114.73 KB) **First published:** 06/03/2020
+- [español Opens in a new window](/es/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_es.pdf) (es) (PDF - 172.32 KB) **First published:** 06/03/2020
+- [čeština Opens in a new window](/cs/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_cs.pdf) (cs) (PDF - 245.03 KB) **First published:** 06/03/2020
+- [dansk Opens in a new window](/da/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_da.pdf) (da) (PDF - 77.07 KB) **First published:** 06/03/2020
+- [Deutsch Opens in a new window](/de/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_de.pdf) (de) (PDF - 73.75 KB) **First published:** 06/03/2020
+- [eesti Opens in a new window](/et/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_et.pdf) (et) (PDF - 167.61 KB) **First published:** 06/03/2020
+- [ελληνικά Opens in a new window](/el/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_el.pdf) (el) (PDF - 122.91 KB) **First published:** 06/03/2020
+- [français Opens in a new window](/fr/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_fr.pdf) (fr) (PDF - 166.59 KB) **First published:** 06/03/2020
+- [hrvatski Opens in a new window](/hr/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_hr.pdf) (hr) (PDF - 107.43 KB) **First published:** 06/03/2020
+- [italiano Opens in a new window](/it/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_it.pdf) (it) (PDF - 66.49 KB) **First published:** 06/03/2020
+- [latviešu Opens in a new window](/lv/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_lv.pdf) (lv) (PDF - 109.35 KB) **First published:** 06/03/2020
+- [lietuvių Opens in a new window](/lt/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_lt.pdf) (lt) (PDF - 106.7 KB) **First published:** 06/03/2020
+- [magyar Opens in a new window](/hu/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_hu.pdf) (hu) (PDF - 93.04 KB) **First published:** 06/03/2020
+- [Malti Opens in a new window](/mt/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_mt.pdf) (mt) (PDF - 287.57 KB) **First published:** 06/03/2020
+- [Nederlands Opens in a new window](/nl/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_nl.pdf) (nl) (PDF - 177.59 KB) **First published:** 06/03/2020
+- [polski Opens in a new window](/pl/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_pl.pdf) (pl) (PDF - 104.27 KB) **First published:** 06/03/2020
+- [português Opens in a new window](/pt/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_pt.pdf) (pt) (PDF - 92.47 KB) **First published:** 06/03/2020
+- [română Opens in a new window](/ro/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_ro.pdf) (ro) (PDF - 111.17 KB) **First published:** 06/03/2020
+- [slovenčina Opens in a new window](/sk/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_sk.pdf) (sk) (PDF - 102.16 KB) **First published:** 06/03/2020
+- [slovenščina Opens in a new window](/sl/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_sl.pdf) (sl) (PDF - 106.98 KB) **First published:** 06/03/2020
+- [suomi Opens in a new window](/fi/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_fi.pdf) (fi) (PDF - 167.33 KB) **First published:** 06/03/2020
+- [svenska Opens in a new window](/sv/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-pass-article-20_sv.pdf) (sv) (PDF - 139.61 KB) **First published:** 06/03/2020
+
+Available translations: (22)
+
+##### Xeljanz-H-A-20-1485 : EPAR - Scientific conclusions - Article-20
 
 Adopted
 
-English (EN) (29.44 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_en.pdf) (en) (PDF - 29.44 KB)
 
 **First published:** 21/08/2019
 
-[View](/en/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-829)
-
-български (BG) (82.52 KB - PDF)
-
-**First published:** 21/08/2019
-
-[View](/bg/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_bg.pdf)
-
-español (ES) (31.26 KB - PDF)
-
-**First published:** 21/08/2019
-
-[View](/es/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_es.pdf)
-
-čeština (CS) (72.6 KB - PDF)
-
-**First published:** 21/08/2019
-
-[View](/cs/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_cs.pdf)
-
-dansk (DA) (52.19 KB - PDF)
-
-**First published:** 21/08/2019
-
-[View](/da/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_da.pdf)
-
-Deutsch (DE) (31.28 KB - PDF)
-
-**First published:** 21/08/2019
-
-[View](/de/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_de.pdf)
-
-eesti (ET) (32.4 KB - PDF)
-
-**First published:** 21/08/2019
-
-[View](/et/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_et.pdf)
-
-ελληνικά (EL) (88.44 KB - PDF)
-
-**First published:** 21/08/2019
-
-[View](/el/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_el.pdf)
-
-français (FR) (31.48 KB - PDF)
-
-**First published:** 21/08/2019
-
-[View](/fr/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_fr.pdf)
-
-hrvatski (HR) (68.92 KB - PDF)
-
-**First published:** 21/08/2019
-
-[View](/hr/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_hr.pdf)
-
-italiano (IT) (32.36 KB - PDF)
-
-**First published:** 21/08/2019
-
-[View](/it/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_it.pdf)
-
-latviešu (LV) (73.73 KB - PDF)
-
-**First published:** 21/08/2019
-
-[View](/lv/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_lv.pdf)
-
-lietuvių (LT) (83.85 KB - PDF)
-
-**First published:** 21/08/2019
-
-[View](/lt/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_lt.pdf)
-
-magyar (HU) (53.47 KB - PDF)
-
-**First published:** 21/08/2019
-
-[View](/hu/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_hu.pdf)
-
-Malti (MT) (72.46 KB - PDF)
-
-**First published:** 21/08/2019
-
-[View](/mt/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_mt.pdf)
-
-Nederlands (NL) (30.64 KB - PDF)
-
-**First published:** 21/08/2019
-
-[View](/nl/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_nl.pdf)
-
-polski (PL) (60.36 KB - PDF)
-
-**First published:** 21/08/2019
-
-[View](/pl/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_pl.pdf)
-
-português (PT) (29.52 KB - PDF)
-
-**First published:** 21/08/2019
-
-[View](/pt/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_pt.pdf)
-
-română (RO) (73.37 KB - PDF)
-
-**First published:** 21/08/2019
-
-[View](/ro/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_ro.pdf)
-
-slovenčina (SK) (68.95 KB - PDF)
-
-**First published:** 21/08/2019
-
-[View](/sk/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_sk.pdf)
-
-slovenščina (SL) (67.07 KB - PDF)
-
-**First published:** 21/08/2019
-
-[View](/sl/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_sl.pdf)
-
-suomi (FI) (32.73 KB - PDF)
-
-**First published:** 21/08/2019
-
-[View](/fi/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_fi.pdf)
-
-svenska (SV) (29.1 KB - PDF)
-
-**First published:** 21/08/2019
-
-[View](/sv/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_sv.pdf)
-
-Xeljanz-H-A-20-1485-C-4214-0017: Assessment report on provisional measures - Article 20
-
-Adopted Reference Number: EMA/309456/2019
-
-English (EN) (84.79 KB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_bg.pdf) (bg) (PDF - 82.52 KB) **First published:** 21/08/2019
+- [español Opens in a new window](/es/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_es.pdf) (es) (PDF - 31.26 KB) **First published:** 21/08/2019
+- [čeština Opens in a new window](/cs/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_cs.pdf) (cs) (PDF - 72.6 KB) **First published:** 21/08/2019
+- [dansk Opens in a new window](/da/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_da.pdf) (da) (PDF - 52.19 KB) **First published:** 21/08/2019
+- [Deutsch Opens in a new window](/de/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_de.pdf) (de) (PDF - 31.28 KB) **First published:** 21/08/2019
+- [eesti Opens in a new window](/et/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_et.pdf) (et) (PDF - 32.4 KB) **First published:** 21/08/2019
+- [ελληνικά Opens in a new window](/el/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_el.pdf) (el) (PDF - 88.44 KB) **First published:** 21/08/2019
+- [français Opens in a new window](/fr/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_fr.pdf) (fr) (PDF - 31.48 KB) **First published:** 21/08/2019
+- [hrvatski Opens in a new window](/hr/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_hr.pdf) (hr) (PDF - 68.92 KB) **First published:** 21/08/2019
+- [italiano Opens in a new window](/it/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_it.pdf) (it) (PDF - 32.36 KB) **First published:** 21/08/2019
+- [latviešu Opens in a new window](/lv/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_lv.pdf) (lv) (PDF - 73.73 KB) **First published:** 21/08/2019
+- [lietuvių Opens in a new window](/lt/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_lt.pdf) (lt) (PDF - 83.85 KB) **First published:** 21/08/2019
+- [magyar Opens in a new window](/hu/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_hu.pdf) (hu) (PDF - 53.47 KB) **First published:** 21/08/2019
+- [Malti Opens in a new window](/mt/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_mt.pdf) (mt) (PDF - 72.46 KB) **First published:** 21/08/2019
+- [Nederlands Opens in a new window](/nl/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_nl.pdf) (nl) (PDF - 30.64 KB) **First published:** 21/08/2019
+- [polski Opens in a new window](/pl/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_pl.pdf) (pl) (PDF - 60.36 KB) **First published:** 21/08/2019
+- [português Opens in a new window](/pt/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_pt.pdf) (pt) (PDF - 29.52 KB) **First published:** 21/08/2019
+- [română Opens in a new window](/ro/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_ro.pdf) (ro) (PDF - 73.37 KB) **First published:** 21/08/2019
+- [slovenčina Opens in a new window](/sk/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_sk.pdf) (sk) (PDF - 68.95 KB) **First published:** 21/08/2019
+- [slovenščina Opens in a new window](/sl/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_sl.pdf) (sl) (PDF - 67.07 KB) **First published:** 21/08/2019
+- [suomi Opens in a new window](/fi/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_fi.pdf) (fi) (PDF - 32.73 KB) **First published:** 21/08/2019
+- [svenska Opens in a new window](/sv/documents/scientific-conclusion/xeljanz-h-20-1485-epar-scientific-conclusions-article-20_sv.pdf) (sv) (PDF - 29.1 KB) **First published:** 21/08/2019
+
+Available translations: (22)
+
+##### Xeljanz-H-A-20-1485-C-4214-0017: Assessment report on provisional measures - Article 20
+
+Adopted
+
+**Reference number:**EMA/309456/2019
+
+[English Opens in a new window](/en/documents/variation-report/xeljanz-h-20-1485-c-4214-0017-assessment-report-provisional-measures-article-20_en.pdf) (en) (PDF - 84.79 KB)
 
 **First published:** 05/07/2019
 
-[View](/en/documents/variation-report/xeljanz-h-20-1485-c-4214-0017-assessment-report-provisional-measures-article-20_en.pdf)
+##### Xeljanz-H-C-4214-X-0005 : EPAR - Assessment Report - Variation
 
-Xeljanz-H-C-4214-X-0005 : EPAR - Assessment Report - Variation
+**Reference number:**EMA/414633/2018
 
-Reference Number: EMA/414633/2018
-
-English (EN) (10.78 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/xeljanz-h-c-4214-x-0005-epar-assessment-report-variation_en.pdf) (en) (PDF - 10.78 MB)
 
 **First published:** 16/08/2018 **Last updated:** 20/08/2018
 
-[View](/en/documents/variation-report/xeljanz-h-c-4214-x-0005-epar-assessment-report-variation_en.pdf)
+##### Xeljanz-H-C-4214-II-0006: EPAR - Assessment Report - Variation
 
-Xeljanz-H-C-4214-II-0006: EPAR - Assessment Report - Variation
+**Reference number:**EMA/CHMP/197115/2018
 
-Reference Number: EMA/CHMP/197115/2018
-
-English (EN) (9.34 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/xeljanz-h-c-4214-ii-0006-epar-assessment-report-variation_en.pdf) (en) (PDF - 9.34 MB)
 
 **First published:** 16/08/2018 **Last updated:** 16/08/2018
 
-[View](/en/documents/variation-report/xeljanz-h-c-4214-ii-0006-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Xeljanz
 
-CHMP post-authorisation summary of positive opinion for Xeljanz
+Adopted
 
-Adopted Reference Number: EMA/CHMP/244920/2018
+**Reference number:**EMA/CHMP/244920/2018
 
-English (EN) (71.5 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-xeljanz_en.pdf) (en) (PDF - 71.5 KB)
 
 **First published:** 27/04/2018 **Last updated:** 27/04/2018
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-xeljanz_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Xeljanz : EPAR - Public assessment report
+##### Xeljanz : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/CHMP/853224/2016
+Adopted
 
-English (EN) (4.12 MB - PDF)
+**Reference number:**EMA/CHMP/853224/2016
+
+[English Opens in a new window](/en/documents/assessment-report/xeljanz-epar-public-assessment-report_en.pdf) (en) (PDF - 4.12 MB)
 
 **First published:** 31/03/2017 **Last updated:** 31/03/2017
 
-[View](/en/documents/assessment-report/xeljanz-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Xeljanz
 
-CHMP summary of positive opinion for Xeljanz
+Adopted
 
-Adopted Reference Number: EMA/CHMP/32752/2017
+**Reference number:**EMA/CHMP/32752/2017
 
-English (EN) (68.9 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-xeljanz_en.pdf) (en) (PDF - 68.9 KB)
 
 **First published:** 27/01/2017 **Last updated:** 27/01/2017
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-xeljanz_en.pdf)
 
 ## News on Xeljanz
 
@@ -1374,153 +678,40 @@ English (EN) (68.9 KB - PDF)
 
 The approved product information for this medicine is available below showing the changes since the previous procedure affecting the product information. The same document without tracked changes is above under 'Product information'.
 
-Xeljanz : EPAR - Product information - tracked changes
-
-English (EN) (898.82 KB - DOCX)
-
-**First published:** 20/10/2025 **Last updated:** 10/09/2026
-
-[View](/en/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_en.docx)
-
-[Other languages (23)](#file-language-dropdown-878)
-
-български (BG) (973.81 KB - DOCX)
-
-**First published:** 20/10/2025 **Last updated:** 10/09/2026
-
-[View](/bg/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_bg.docx)
-
-español (ES) (927.7 KB - DOCX)
-
-**First published:** 20/10/2025 **Last updated:** 10/09/2026
-
-[View](/es/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_es.docx)
-
-čeština (CS) (1015.58 KB - DOCX)
-
-**First published:** 20/10/2025 **Last updated:** 10/09/2026
-
-[View](/cs/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_cs.docx)
-
-dansk (DA) (935.96 KB - DOCX)
-
-**First published:** 20/10/2025 **Last updated:** 10/09/2026
-
-[View](/da/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_da.docx)
-
-Deutsch (DE) (1.08 MB - DOCX)
-
-**First published:** 20/10/2025 **Last updated:** 10/09/2026
-
-[View](/de/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_de.docx)
-
-eesti (ET) (1.07 MB - DOCX)
-
-**First published:** 20/10/2025 **Last updated:** 10/09/2026
-
-[View](/et/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_et.docx)
-
-ελληνικά (EL) (986.05 KB - DOCX)
-
-**First published:** 20/10/2025 **Last updated:** 10/09/2026
-
-[View](/el/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_el.docx)
-
-français (FR) (1.02 MB - DOCX)
-
-**First published:** 20/10/2025 **Last updated:** 10/09/2026
-
-[View](/fr/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_fr.docx)
-
-hrvatski (HR) (974.84 KB - DOCX)
-
-**First published:** 20/10/2025 **Last updated:** 10/09/2026
-
-[View](/hr/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_hr.docx)
-
-italiano (IT) (1.1 MB - DOCX)
-
-**First published:** 20/10/2025 **Last updated:** 10/09/2026
-
-[View](/it/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_it.docx)
-
-latviešu (LV) (1023.81 KB - DOCX)
-
-**First published:** 20/10/2025 **Last updated:** 10/09/2026
-
-[View](/lv/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_lv.docx)
-
-lietuvių (LT) (1.14 MB - DOCX)
-
-**First published:** 20/10/2025 **Last updated:** 10/09/2026
-
-[View](/lt/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_lt.docx)
-
-magyar (HU) (1.02 MB - DOCX)
-
-**First published:** 20/10/2025 **Last updated:** 10/09/2026
-
-[View](/hu/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_hu.docx)
-
-Malti (MT) (920.5 KB - DOCX)
-
-**First published:** 20/10/2025 **Last updated:** 10/09/2026
-
-[View](/mt/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_mt.docx)
-
-Nederlands (NL) (1.01 MB - DOCX)
-
-**First published:** 20/10/2025 **Last updated:** 10/09/2026
-
-[View](/nl/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_nl.docx)
-
-polski (PL) (939.17 KB - DOCX)
-
-**First published:** 20/10/2025 **Last updated:** 10/09/2026
-
-[View](/pl/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_pl.docx)
-
-português (PT) (941.63 KB - DOCX)
-
-**First published:** 20/10/2025 **Last updated:** 10/09/2026
-
-[View](/pt/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_pt.docx)
-
-slovenčina (SK) (1.05 MB - DOCX)
-
-**First published:** 20/10/2025 **Last updated:** 10/09/2026
-
-[View](/sk/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_sk.docx)
-
-slovenščina (SL) (1.02 MB - DOCX)
-
-**First published:** 20/10/2025 **Last updated:** 10/09/2026
-
-[View](/sl/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_sl.docx)
-
-suomi (FI) (966.39 KB - DOCX)
-
-**First published:** 20/10/2025 **Last updated:** 10/09/2026
-
-[View](/fi/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_fi.docx)
-
-svenska (SV) (1015.93 KB - DOCX)
-
-**First published:** 20/10/2025 **Last updated:** 10/09/2026
-
-[View](/sv/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_sv.docx)
-
-Íslenska (IS) (1.24 MB - DOCX)
-
-**First published:** 20/10/2025 **Last updated:** 10/09/2026
-
-[View](/is/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_is.docx)
-
-norsk (NO) (971.64 KB - DOCX)
-
-**First published:** 20/10/2025 **Last updated:** 10/09/2026
-
-[View](/no/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_no.docx)
+##### Xeljanz : EPAR - Product information - tracked changes
+
+[English Opens in a new window](/en/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_en.docx) (en) (DOCX - 967.28 KB)
+
+**First published:** 20/10/2025 **Last updated:** 21/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_bg.docx) (bg) (DOCX - 995.88 KB) **First published:** 20/10/2025 **Last updated:** 21/12/2026
+- [español Opens in a new window](/es/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_es.docx) (es) (DOCX - 1.01 MB) **First published:** 20/10/2025 **Last updated:** 21/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_cs.docx) (cs) (DOCX - 1.08 MB) **First published:** 20/10/2025 **Last updated:** 21/12/2026
+- [dansk Opens in a new window](/da/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_da.docx) (da) (DOCX - 962.48 KB) **First published:** 20/10/2025 **Last updated:** 21/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_de.docx) (de) (DOCX - 1.12 MB) **First published:** 20/10/2025 **Last updated:** 21/12/2026
+- [eesti Opens in a new window](/et/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_et.docx) (et) (DOCX - 1.1 MB) **First published:** 20/10/2025 **Last updated:** 21/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_el.docx) (el) (DOCX - 1001.37 KB) **First published:** 20/10/2025 **Last updated:** 21/12/2026
+- [français Opens in a new window](/fr/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_fr.docx) (fr) (DOCX - 1.07 MB) **First published:** 20/10/2025 **Last updated:** 21/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_hr.docx) (hr) (DOCX - 1.3 MB) **First published:** 20/10/2025 **Last updated:** 21/12/2026
+- [italiano Opens in a new window](/it/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_it.docx) (it) (DOCX - 1.16 MB) **First published:** 20/10/2025 **Last updated:** 21/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_lv.docx) (lv) (DOCX - 1.08 MB) **First published:** 20/10/2025 **Last updated:** 21/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_lt.docx) (lt) (DOCX - 1.16 MB) **First published:** 20/10/2025 **Last updated:** 21/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_hu.docx) (hu) (DOCX - 1.07 MB) **First published:** 20/10/2025 **Last updated:** 21/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_mt.docx) (mt) (DOCX - 947.23 KB) **First published:** 20/10/2025 **Last updated:** 21/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_nl.docx) (nl) (DOCX - 1.06 MB) **First published:** 20/10/2025 **Last updated:** 21/12/2026
+- [polski Opens in a new window](/pl/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_pl.docx) (pl) (DOCX - 997.23 KB) **First published:** 20/10/2025 **Last updated:** 21/12/2026
+- [português Opens in a new window](/pt/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_pt.docx) (pt) (DOCX - 967.08 KB) **First published:** 20/10/2025 **Last updated:** 21/12/2026
+- [română Opens in a new window](/ro/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_ro.docx) (ro) (DOCX - 1.07 MB) **First published:** 20/10/2025 **Last updated:** 21/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_sk.docx) (sk) (DOCX - 1.1 MB) **First published:** 20/10/2025 **Last updated:** 21/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_sl.docx) (sl) (DOCX - 1.04 MB) **First published:** 20/10/2025 **Last updated:** 21/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_fi.docx) (fi) (DOCX - 993.34 KB) **First published:** 20/10/2025 **Last updated:** 21/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_sv.docx) (sv) (DOCX - 1.03 MB) **First published:** 20/10/2025 **Last updated:** 21/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_is.docx) (is) (DOCX - 1.29 MB) **First published:** 20/10/2025 **Last updated:** 21/12/2026
+- [norsk Opens in a new window](/no/documents/product-information-tracked-changes/xeljanz-epar-product-information-tracked-changes_no.docx) (no) (DOCX - 1004.17 KB) **First published:** 20/10/2025 **Last updated:** 21/12/2026
+
+Available translations: (24)
 
 ## More information on Xeljanz
 
@@ -1531,13 +722,14 @@ norsk (NO) (971.64 KB - DOCX)
 - [Xeljanz - direct healthcare professional communication (DHPC)](/en/medicines/dhpc/xeljanz-0)
 - [Janus kinase inhibitors (JAKi) - referral](/en/medicines/human/referrals/janus-kinase-inhibitors-jaki)
 - [Cibinqo / Jyseleca / Olumiant / Rinvoq / Xeljanz - direct healthcare professional communication (DHPC)](/en/medicines/dhpc/cibinqo-jyseleca-olumiant-rinvoq-xeljanz)
+- [An Active Surveillance, Post-Authorization Study to Assess Tofacitinib Utilization Patterns and to Characterize the Safety of Tofacitinib Use in Patients with Moderately to Severely Active Ulcerative Colitis in the Real-World Setting Using Data from a US Administrative Healthcare Claims Database - post-authorisation study](https://catalogues.ema.europa.eu/study/46136)
 - [Evaluation of the Effectiveness of Implementation of Additional Risk Minimization Measures (aRMM) Materials for Xeljanz® (Tofacitinib) / Rheumatoid Arthritis (RA) indication in Nigeria via a Survey among Prescribers: A Non-Interventional Post Authorization Safety Study (PASS). - post-authorisation study](https://catalogues.ema.europa.eu/study/1000000900)
+- [An Active Surveillance, Post Authorization Safety Study (PASS) of Serious Infection, Malignancy, Cardiovascular (CV) and Other Safety Events of Interest among Patients Treated with Tofacitinib for Moderately to Severely Active Rheumatoid Arthritis (RA) within the German Registry Rheumatoide Arthritis: Beobachtung der Biologika Therapie (RABBIT) (Safety of tofacitinib in RABBIT) - post-authorisation study](https://catalogues.ema.europa.eu/study/49399)
 - [An active surveillance, post-authorization safety study of serious infection, malignancy, cardiovascular and other safety events of interest among patients treated with tofacitinib for moderately to severely active rheumatoid arthritis within the Spanish registry of adverse events of biological therapies and biosimilars in rheumatoid diseases (BIOBADASER) (Safety of tofacitinib in BIOBADASER) - post-authorisation study](https://catalogues.ema.europa.eu/study/49437)
+- [An Active Surveillance, Post Authorization Safety Study (PASS) of Serious Infection, Malignancy, Cardiovascular (CV) and Other Safety Events of Interest among Patients Treated with Tofacitinib for Moderately to Severely Active Rheumatoid Arthritis (RA) within the Swedish, Population based, Anti Rheumatic Treatment in Sweden (ARTIS) register. (Safety of tofacitinib in ARTIS) - post-authorisation study](https://catalogues.ema.europa.eu/study/49403)
 - [An active surveillance, post-authorization safety study (PASS) of serious infection, malignancy, cardiovascular and other safety events of interest among patients treated with tofacitinib for moderately to severely active rheumatoid arthritis within the British Society for Rheumatology Biologics Register-Rheumatoid Arthritis (BSRBR-RA) (Safety of tofacitinib in BSRBR-RA) - post-authorisation study](https://catalogues.ema.europa.eu/study/49434)
 - [Dissemination of additional risk minimisation measures for patients and healthcare professionals in EU/EEA countries - post-authorisation study](https://catalogues.ema.europa.eu/study/1000000524)
 - [Real-world comparative effectiveness of tofacitinib, tumour necrosis factor inhibitors, and interleukin 17 inhibitors among patients with axial spondylarthritis and psoriatic arthritis - post-authorisation study](https://catalogues.ema.europa.eu/study/1000000226)
-- [An Active Surveillance, Post Authorization Safety Study (PASS) of Serious Infection, Malignancy, Cardiovascular (CV) and Other Safety Events of Interest among Patients Treated with Tofacitinib for Moderately to Severely Active Rheumatoid Arthritis (RA) within the German Registry Rheumatoide Arthritis: Beobachtung der Biologika Therapie (RABBIT) (Safety of tofacitinib in RABBIT) - post-authorisation study](https://catalogues.ema.europa.eu/study/49399)
-- [An Active Surveillance, Post-Authorization Study to Assess Tofacitinib Utilization Patterns and to Characterize the Safety of Tofacitinib Use in Patients with Moderately to Severely Active Ulcerative Colitis in the Real-World Setting Using Data from a US Administrative Healthcare Claims Database - post-authorisation study](https://catalogues.ema.europa.eu/study/46136)
 - [An Active Surveillance, Post-Authorization Study to Characterize the Safety of Tofacitinib in Patients With Moderately to Severely Active Ulcerative Colitis in the Real-World Setting Using Data From the United Registries for Clinical Assessment and Research (UR-CARE) in the European Union (EU) - post-authorisation study](https://catalogues.ema.europa.eu/study/103633)
 - [A multicenter evaluation of the treatment persistence of advanced therapies (Biological disease-modifying agents and Targeted synthetic Disease Modifying Anti-Rheumatic Drugs) in the treatment of rheumatoid arthritis (RA): A Real World Evidence (RWE) study from India - post-authorisation study](https://catalogues.ema.europa.eu/study/107874)
 - [Risk of Safety Events Among Patients with UC and PsA Treated with Tofacitinib and Other Advanced Treatments in the United States - post-authorisation study](https://catalogues.ema.europa.eu/study/105306)
@@ -1553,7 +745,6 @@ norsk (NO) (971.64 KB - DOCX)
 - [Tofacitinib Pregnancy Exposure Registry OTIS Autoimmune Diseases in Pregnancy Project (OTIS PASS Tofacitinib) - post-authorisation study](https://catalogues.ema.europa.eu/study/46130)
 - [Post-Authorisation Active Safety Surveillance Program Among Patients Treated With Tofacitinib for Polyarticular Juvenile Idiopathic Arthritis (pJIA) and Juvenile Psoriatic Arthritis (PsA) Within the United Kingdom (UK) Juvenile Idiopathic Arthritis (JIA) Biologics Register - post-authorisation study](https://catalogues.ema.europa.eu/study/107204)
 - [Characterization and outcomes follow up of patients with rheumatoid arthritis initiating tofacitinib: A retrospective, observational PASS using the British Society of Rheumatology Biologics Register-Rheumatoid Arthritis (BSRBR-RA) A3921448 - post-authorisation study](https://catalogues.ema.europa.eu/study/1000000102)
-- [An Active Surveillance, Post Authorization Safety Study (PASS) of Serious Infection, Malignancy, Cardiovascular (CV) and Other Safety Events of Interest among Patients Treated with Tofacitinib for Moderately to Severely Active Rheumatoid Arthritis (RA) within the Swedish, Population based, Anti Rheumatic Treatment in Sweden (ARTIS) register. (Safety of tofacitinib in ARTIS) - post-authorisation study](https://catalogues.ema.europa.eu/study/49403)
 - [Real-world evaluation of effectiveness, persistence and usage patterns of tofacitinib in treatment of psoriatic arthritis in Australia. - post-authorisation study](https://catalogues.ema.europa.eu/study/48796)
 - [REal Life Safety and effectiveness of tofAcitinib in comparison to TNF InhibitOrs using the French National Healthcare Database (RELATION) - post-authorisation study](https://catalogues.ema.europa.eu/study/46290)
 - [Comparative Effectiveness of Tofacitinib Versus Ustekinumab and Vedolizumab among Ulcerative Colitis Patients With Prior Anti- Tumor Necrosis Factor (TNF) Failure - post-authorisation study](https://catalogues.ema.europa.eu/study/46622)
@@ -1570,6 +761,6 @@ norsk (NO) (971.64 KB - DOCX)
 
 **This page was last updated on**
 
-10/09/2026
+21/12/2026
 
 ## Share this page

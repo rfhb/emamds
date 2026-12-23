@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-11-03 17:35:00
+document_datetime: 2026-12-16 17:20:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/veanibek.html
 document_name: veanibek.html
 version: success
-processing_time: 0.1874677
-conversion_datetime: 2026-11-09 13:12:31.798007
+processing_time: 0.1601996
+conversion_datetime: 2026-12-23 10:29:40.912989
 docling_version:
-  docling-serve: 1.38.2
-  docling-jobkit: 3.9.1
-  docling: 2.149.0
-  docling-core: 2.106.0
-  docling-ibm-models: 4.0.4
-  docling-parse: 7.25.0
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Veanibek (previously Miglustat Gen.Orph)
 
@@ -94,316 +94,88 @@ As for all medicines, data on the use of Miglustat Gen.Orph are continuously mon
 
 Miglustat Gen.Orph received a marketing authorisation valid throughout the EU on 10 November 2017.
 
-Miglustat Gen.Orph : EPAR - Summary for the public
+##### Miglustat Gen.Orph : EPAR - Summary for the public
 
-Reference Number: EMA/335911/2019
+**Reference number:**EMA/335911/2019
 
-English (EN) (80.3 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 08/07/2019
-
-[View](/en/documents/overview/miglustat-genorph-epar-summary-public_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-365)
-
-български (BG) (126.13 KB - PDF)
+[English Opens in a new window](/en/documents/overview/miglustat-genorph-epar-summary-public_en.pdf) (en) (PDF - 80.3 KB)
 
 **First published:** 23/11/2017 **Last updated:** 08/07/2019
 
-[View](/bg/documents/overview/miglustat-genorph-epar-summary-public_bg.pdf)
+Available translations: (22)
 
-español (ES) (98.73 KB - PDF)
+- [български Opens in a new window](/bg/documents/overview/miglustat-genorph-epar-summary-public_bg.pdf) (bg) (PDF - 126.13 KB) **First published:** 23/11/2017 **Last updated:** 08/07/2019
+- [español Opens in a new window](/es/documents/overview/miglustat-genorph-epar-summary-public_es.pdf) (es) (PDF - 98.73 KB) **First published:** 23/11/2017 **Last updated:** 08/07/2019
+- [čeština Opens in a new window](/cs/documents/overview/miglustat-genorph-epar-summary-public_cs.pdf) (cs) (PDF - 121.79 KB) **First published:** 23/11/2017 **Last updated:** 08/07/2019
+- [dansk Opens in a new window](/da/documents/overview/miglustat-genorph-epar-summary-public_da.pdf) (da) (PDF - 96.54 KB) **First published:** 23/11/2017 **Last updated:** 08/07/2019
+- [Deutsch Opens in a new window](/de/documents/overview/miglustat-genorph-epar-summary-public_de.pdf) (de) (PDF - 99.29 KB) **First published:** 23/11/2017 **Last updated:** 08/07/2019
+- [eesti Opens in a new window](/et/documents/overview/miglustat-genorph-epar-summary-public_et.pdf) (et) (PDF - 96.4 KB) **First published:** 23/11/2017 **Last updated:** 08/07/2019
+- [ελληνικά Opens in a new window](/el/documents/overview/miglustat-genorph-epar-summary-public_el.pdf) (el) (PDF - 135.05 KB) **First published:** 23/11/2017 **Last updated:** 08/07/2019
+- [français Opens in a new window](/fr/documents/overview/miglustat-genorph-epar-summary-public_fr.pdf) (fr) (PDF - 99.07 KB) **First published:** 23/11/2017 **Last updated:** 08/07/2019
+- [hrvatski Opens in a new window](/hr/documents/overview/miglustat-genorph-epar-summary-public_hr.pdf) (hr) (PDF - 116.82 KB) **First published:** 23/11/2017 **Last updated:** 08/07/2019
+- [italiano Opens in a new window](/it/documents/overview/miglustat-genorph-epar-summary-public_it.pdf) (it) (PDF - 98.09 KB) **First published:** 23/11/2017 **Last updated:** 08/07/2019
+- [latviešu Opens in a new window](/lv/documents/overview/miglustat-genorph-epar-summary-public_lv.pdf) (lv) (PDF - 119.39 KB) **First published:** 23/11/2017 **Last updated:** 08/07/2019
+- [lietuvių Opens in a new window](/lt/documents/overview/miglustat-genorph-epar-summary-public_lt.pdf) (lt) (PDF - 119.06 KB) **First published:** 23/11/2017 **Last updated:** 08/07/2019
+- [magyar Opens in a new window](/hu/documents/overview/miglustat-genorph-epar-summary-public_hu.pdf) (hu) (PDF - 119.73 KB) **First published:** 23/11/2017 **Last updated:** 08/07/2019
+- [Malti Opens in a new window](/mt/documents/overview/miglustat-genorph-epar-summary-public_mt.pdf) (mt) (PDF - 122.79 KB) **First published:** 23/11/2017 **Last updated:** 08/07/2019
+- [Nederlands Opens in a new window](/nl/documents/overview/miglustat-genorph-epar-summary-public_nl.pdf) (nl) (PDF - 98.34 KB) **First published:** 23/11/2017 **Last updated:** 08/07/2019
+- [polski Opens in a new window](/pl/documents/overview/miglustat-genorph-epar-summary-public_pl.pdf) (pl) (PDF - 122.44 KB) **First published:** 23/11/2017 **Last updated:** 08/07/2019
+- [português Opens in a new window](/pt/documents/overview/miglustat-genorph-epar-summary-public_pt.pdf) (pt) (PDF - 98.88 KB) **First published:** 23/11/2017 **Last updated:** 08/07/2019
+- [română Opens in a new window](/ro/documents/overview/miglustat-genorph-epar-summary-public_ro.pdf) (ro) (PDF - 121.32 KB) **First published:** 23/11/2017 **Last updated:** 08/07/2019
+- [slovenčina Opens in a new window](/sk/documents/overview/miglustat-genorph-epar-summary-public_sk.pdf) (sk) (PDF - 122.33 KB) **First published:** 23/11/2017 **Last updated:** 08/07/2019
+- [slovenščina Opens in a new window](/sl/documents/overview/miglustat-genorph-epar-summary-public_sl.pdf) (sl) (PDF - 114.16 KB) **First published:** 23/11/2017 **Last updated:** 08/07/2019
+- [suomi Opens in a new window](/fi/documents/overview/miglustat-genorph-epar-summary-public_fi.pdf) (fi) (PDF - 97.8 KB) **First published:** 23/11/2017 **Last updated:** 08/07/2019
+- [svenska Opens in a new window](/sv/documents/overview/miglustat-genorph-epar-summary-public_sv.pdf) (sv) (PDF - 97.05 KB) **First published:** 23/11/2017 **Last updated:** 08/07/2019
 
-**First published:** 23/11/2017 **Last updated:** 08/07/2019
-
-[View](/es/documents/overview/miglustat-genorph-epar-summary-public_es.pdf)
-
-čeština (CS) (121.79 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 08/07/2019
-
-[View](/cs/documents/overview/miglustat-genorph-epar-summary-public_cs.pdf)
-
-dansk (DA) (96.54 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 08/07/2019
-
-[View](/da/documents/overview/miglustat-genorph-epar-summary-public_da.pdf)
-
-Deutsch (DE) (99.29 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 08/07/2019
-
-[View](/de/documents/overview/miglustat-genorph-epar-summary-public_de.pdf)
-
-eesti (ET) (96.4 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 08/07/2019
-
-[View](/et/documents/overview/miglustat-genorph-epar-summary-public_et.pdf)
-
-ελληνικά (EL) (135.05 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 08/07/2019
-
-[View](/el/documents/overview/miglustat-genorph-epar-summary-public_el.pdf)
-
-français (FR) (99.07 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 08/07/2019
-
-[View](/fr/documents/overview/miglustat-genorph-epar-summary-public_fr.pdf)
-
-hrvatski (HR) (116.82 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 08/07/2019
-
-[View](/hr/documents/overview/miglustat-genorph-epar-summary-public_hr.pdf)
-
-italiano (IT) (98.09 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 08/07/2019
-
-[View](/it/documents/overview/miglustat-genorph-epar-summary-public_it.pdf)
-
-latviešu (LV) (119.39 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 08/07/2019
-
-[View](/lv/documents/overview/miglustat-genorph-epar-summary-public_lv.pdf)
-
-lietuvių (LT) (119.06 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 08/07/2019
-
-[View](/lt/documents/overview/miglustat-genorph-epar-summary-public_lt.pdf)
-
-magyar (HU) (119.73 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 08/07/2019
-
-[View](/hu/documents/overview/miglustat-genorph-epar-summary-public_hu.pdf)
-
-Malti (MT) (122.79 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 08/07/2019
-
-[View](/mt/documents/overview/miglustat-genorph-epar-summary-public_mt.pdf)
-
-Nederlands (NL) (98.34 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 08/07/2019
-
-[View](/nl/documents/overview/miglustat-genorph-epar-summary-public_nl.pdf)
-
-polski (PL) (122.44 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 08/07/2019
-
-[View](/pl/documents/overview/miglustat-genorph-epar-summary-public_pl.pdf)
-
-português (PT) (98.88 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 08/07/2019
-
-[View](/pt/documents/overview/miglustat-genorph-epar-summary-public_pt.pdf)
-
-română (RO) (121.32 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 08/07/2019
-
-[View](/ro/documents/overview/miglustat-genorph-epar-summary-public_ro.pdf)
-
-slovenčina (SK) (122.33 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 08/07/2019
-
-[View](/sk/documents/overview/miglustat-genorph-epar-summary-public_sk.pdf)
-
-slovenščina (SL) (114.16 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 08/07/2019
-
-[View](/sl/documents/overview/miglustat-genorph-epar-summary-public_sl.pdf)
-
-suomi (FI) (97.8 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 08/07/2019
-
-[View](/fi/documents/overview/miglustat-genorph-epar-summary-public_fi.pdf)
-
-svenska (SV) (97.05 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 08/07/2019
-
-[View](/sv/documents/overview/miglustat-genorph-epar-summary-public_sv.pdf)
+Available translations: (22)
 
 ## Product information
 
-Veanibek : EPAR - Product Information
-
-English (EN) (376.11 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/en/documents/product-information/veanibek-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-215)
-
-български (BG) (503.89 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/bg/documents/product-information/veanibek-epar-product-information_bg.pdf)
-
-español (ES) (379.49 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/es/documents/product-information/veanibek-epar-product-information_es.pdf)
-
-čeština (CS) (480.84 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/cs/documents/product-information/veanibek-epar-product-information_cs.pdf)
-
-dansk (DA) (396.76 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/da/documents/product-information/veanibek-epar-product-information_da.pdf)
-
-Deutsch (DE) (415.47 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/de/documents/product-information/veanibek-epar-product-information_de.pdf)
-
-eesti (ET) (408.44 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/et/documents/product-information/veanibek-epar-product-information_et.pdf)
-
-ελληνικά (EL) (462.09 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/el/documents/product-information/veanibek-epar-product-information_el.pdf)
-
-français (FR) (421.07 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/fr/documents/product-information/veanibek-epar-product-information_fr.pdf)
-
-hrvatski (HR) (444.84 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/hr/documents/product-information/veanibek-epar-product-information_hr.pdf)
-
-italiano (IT) (404.73 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/it/documents/product-information/veanibek-epar-product-information_it.pdf)
-
-latviešu (LV) (436.52 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/lv/documents/product-information/veanibek-epar-product-information_lv.pdf)
-
-lietuvių (LT) (420.92 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/lt/documents/product-information/veanibek-epar-product-information_lt.pdf)
-
-magyar (HU) (452.43 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/hu/documents/product-information/veanibek-epar-product-information_hu.pdf)
-
-Malti (MT) (473.63 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/mt/documents/product-information/veanibek-epar-product-information_mt.pdf)
-
-Nederlands (NL) (377.97 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/nl/documents/product-information/veanibek-epar-product-information_nl.pdf)
-
-polski (PL) (453.16 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/pl/documents/product-information/veanibek-epar-product-information_pl.pdf)
-
-português (PT) (390.76 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/pt/documents/product-information/veanibek-epar-product-information_pt.pdf)
-
-română (RO) (474.87 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/ro/documents/product-information/veanibek-epar-product-information_ro.pdf)
-
-slovenčina (SK) (481.86 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/sk/documents/product-information/veanibek-epar-product-information_sk.pdf)
-
-slovenščina (SL) (447.13 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/sl/documents/product-information/veanibek-epar-product-information_sl.pdf)
-
-suomi (FI) (400.03 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/fi/documents/product-information/veanibek-epar-product-information_fi.pdf)
-
-svenska (SV) (387.49 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/sv/documents/product-information/veanibek-epar-product-information_sv.pdf)
-
-Íslenska (IS) (368.47 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/is/documents/product-information/veanibek-epar-product-information_is.pdf)
-
-norsk (NO) (440.74 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/no/documents/product-information/veanibek-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:**VR/0000383235
-
-03/11/2026
+##### Veanibek : EPAR - Product Information
+
+[English Opens in a new window](/en/documents/product-information/veanibek-epar-product-information_en.pdf) (en) (PDF - 398.17 KB)
+
+**First published:** 23/11/2017 **Last updated:** 16/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/veanibek-epar-product-information_bg.pdf) (bg) (PDF - 500.39 KB) **First published:** 23/11/2017 **Last updated:** 16/12/2026
+- [español Opens in a new window](/es/documents/product-information/veanibek-epar-product-information_es.pdf) (es) (PDF - 375.32 KB) **First published:** 23/11/2017 **Last updated:** 16/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/veanibek-epar-product-information_cs.pdf) (cs) (PDF - 501.42 KB) **First published:** 23/11/2017 **Last updated:** 16/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/veanibek-epar-product-information_da.pdf) (da) (PDF - 390.63 KB) **First published:** 23/11/2017 **Last updated:** 16/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/veanibek-epar-product-information_de.pdf) (de) (PDF - 430.44 KB) **First published:** 23/11/2017 **Last updated:** 16/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/veanibek-epar-product-information_et.pdf) (et) (PDF - 422.18 KB) **First published:** 23/11/2017 **Last updated:** 16/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/veanibek-epar-product-information_el.pdf) (el) (PDF - 470.3 KB) **First published:** 23/11/2017 **Last updated:** 16/12/2026
+- [français Opens in a new window](/fr/documents/product-information/veanibek-epar-product-information_fr.pdf) (fr) (PDF - 432.86 KB) **First published:** 23/11/2017 **Last updated:** 16/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/veanibek-epar-product-information_hr.pdf) (hr) (PDF - 466.1 KB) **First published:** 23/11/2017 **Last updated:** 16/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/veanibek-epar-product-information_it.pdf) (it) (PDF - 414.42 KB) **First published:** 23/11/2017 **Last updated:** 16/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/veanibek-epar-product-information_lv.pdf) (lv) (PDF - 428.34 KB) **First published:** 23/11/2017 **Last updated:** 16/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/veanibek-epar-product-information_lt.pdf) (lt) (PDF - 415.81 KB) **First published:** 23/11/2017 **Last updated:** 16/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/veanibek-epar-product-information_hu.pdf) (hu) (PDF - 445.67 KB) **First published:** 23/11/2017 **Last updated:** 16/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/veanibek-epar-product-information_mt.pdf) (mt) (PDF - 482.67 KB) **First published:** 23/11/2017 **Last updated:** 16/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/veanibek-epar-product-information_nl.pdf) (nl) (PDF - 370.09 KB) **First published:** 23/11/2017 **Last updated:** 16/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/veanibek-epar-product-information_pl.pdf) (pl) (PDF - 452.13 KB) **First published:** 23/11/2017 **Last updated:** 16/12/2026
+- [português Opens in a new window](/pt/documents/product-information/veanibek-epar-product-information_pt.pdf) (pt) (PDF - 402.65 KB) **First published:** 23/11/2017 **Last updated:** 16/12/2026
+- [română Opens in a new window](/ro/documents/product-information/veanibek-epar-product-information_ro.pdf) (ro) (PDF - 486.06 KB) **First published:** 23/11/2017 **Last updated:** 16/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/veanibek-epar-product-information_sk.pdf) (sk) (PDF - 503.91 KB) **First published:** 23/11/2017 **Last updated:** 16/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/veanibek-epar-product-information_sl.pdf) (sl) (PDF - 466.57 KB) **First published:** 23/11/2017 **Last updated:** 16/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/veanibek-epar-product-information_fi.pdf) (fi) (PDF - 417.48 KB) **First published:** 23/11/2017 **Last updated:** 16/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/veanibek-epar-product-information_sv.pdf) (sv) (PDF - 378.36 KB) **First published:** 23/11/2017 **Last updated:** 16/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/veanibek-epar-product-information_is.pdf) (is) (PDF - 359.06 KB) **First published:** 23/11/2017 **Last updated:** 16/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/veanibek-epar-product-information_no.pdf) (no) (PDF - 457.59 KB) **First published:** 23/11/2017 **Last updated:** 16/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**T/0000386282
+
+03/12/2026
 
 icon globe
 
 <!-- image -->
 
 This medicine's product information is available in all **official EU languages**.  
-Select 'available languages' to access the language you need.
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -413,159 +185,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Veanibek : EPAR - All Authorised presentations
+##### Veanibek : EPAR - All Authorised presentations
 
-English (EN) (84.15 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/en/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-601)
-
-български (BG) (103.09 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_en.pdf) (en) (PDF - 84.15 KB)
 
 **First published:** 23/11/2017 **Last updated:** 03/11/2026
 
-[View](/bg/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (83.51 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/es/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (90.3 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/cs/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (84.52 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/da/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (84.93 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/de/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (84.54 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/et/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (102.89 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/el/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (83.7 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/fr/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (99.22 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/hr/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (83.3 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/it/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (99.7 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/lv/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (105.39 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/lt/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (102.67 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/hu/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (100.68 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/mt/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (83.78 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/nl/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (100.47 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/pl/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (85.88 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/pt/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (99.93 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/ro/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (98.06 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/sk/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (90.69 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/sl/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (82.32 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/fi/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (41.5 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/sv/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (84.02 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/is/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (84.68 KB - PDF)
-
-**First published:** 23/11/2017 **Last updated:** 03/11/2026
-
-[View](/no/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 103.09 KB) **First published:** 23/11/2017 **Last updated:** 03/11/2026
+- [español Opens in a new window](/es/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_es.pdf) (es) (PDF - 83.51 KB) **First published:** 23/11/2017 **Last updated:** 03/11/2026
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 90.3 KB) **First published:** 23/11/2017 **Last updated:** 03/11/2026
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_da.pdf) (da) (PDF - 84.52 KB) **First published:** 23/11/2017 **Last updated:** 03/11/2026
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_de.pdf) (de) (PDF - 84.93 KB) **First published:** 23/11/2017 **Last updated:** 03/11/2026
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_et.pdf) (et) (PDF - 84.54 KB) **First published:** 23/11/2017 **Last updated:** 03/11/2026
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_el.pdf) (el) (PDF - 102.89 KB) **First published:** 23/11/2017 **Last updated:** 03/11/2026
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 83.7 KB) **First published:** 23/11/2017 **Last updated:** 03/11/2026
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 99.22 KB) **First published:** 23/11/2017 **Last updated:** 03/11/2026
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_it.pdf) (it) (PDF - 83.3 KB) **First published:** 23/11/2017 **Last updated:** 03/11/2026
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 99.7 KB) **First published:** 23/11/2017 **Last updated:** 03/11/2026
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 105.39 KB) **First published:** 23/11/2017 **Last updated:** 03/11/2026
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 102.67 KB) **First published:** 23/11/2017 **Last updated:** 03/11/2026
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 100.68 KB) **First published:** 23/11/2017 **Last updated:** 03/11/2026
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 83.78 KB) **First published:** 23/11/2017 **Last updated:** 03/11/2026
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 100.47 KB) **First published:** 23/11/2017 **Last updated:** 03/11/2026
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 85.88 KB) **First published:** 23/11/2017 **Last updated:** 03/11/2026
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 99.93 KB) **First published:** 23/11/2017 **Last updated:** 03/11/2026
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 98.06 KB) **First published:** 23/11/2017 **Last updated:** 03/11/2026
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 90.69 KB) **First published:** 23/11/2017 **Last updated:** 03/11/2026
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 82.32 KB) **First published:** 23/11/2017 **Last updated:** 03/11/2026
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 41.5 KB) **First published:** 23/11/2017 **Last updated:** 03/11/2026
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_is.pdf) (is) (PDF - 84.02 KB) **First published:** 23/11/2017 **Last updated:** 03/11/2026
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/veanibek-epar-all-authorised-presentations_no.pdf) (no) (PDF - 84.68 KB) **First published:** 23/11/2017 **Last updated:** 03/11/2026
+
+Available translations: (24)
 
 ## Product details
 
@@ -599,13 +252,13 @@ Miglustat Gen.Orph is indicated for the treatment of progressive neurological ma
 - **Generic**
     - This is a generic medicine, which is developed to be the same as a medicine that has already been authorised, called the reference medicine. A generic medicine contains the same active substance(s) as the reference medicine, and is used at the same dose(s) to treat the same disease(s). For more information, see [Generic and hybrid medicines](/node/69107).
 - **Marketing authorisation holder**
-    - Gen.Orph 185 Bureaux de la Colline  
-92213 Saint Cloud Cedex  
-France
+    - Gennisium Pharma Swen Parc de Vitrolles  
+    Chemin de la Bastide Blanche  
+    13127 Vitrolles - France
 - **Marketing authorisation issued**
     - 09/11/2017
 - **Revision**
-    - 13
+    - 14
 
 ## Assessment history
 
@@ -615,43 +268,37 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Veanibek : EPAR - Procedural steps taken and scientific information after authorisation
+##### Veanibek : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (144.75 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/veanibek-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 163.01 KB)
 
-**First published:** 17/05/2024 **Last updated:** 03/11/2026
+**First published:** 17/05/2024 **Last updated:** 16/12/2026
 
-[View](/en/documents/procedural-steps-after/veanibek-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Miglustat Gen.Orph : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Miglustat Gen.Orph : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (173.85 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/miglustat-genorph-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 173.85 KB)
 
 **First published:** 16/07/2018 **Last updated:** 17/03/2023
 
-[View](/en/documents/procedural-steps-after/miglustat-genorph-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Miglustat Gen.Orph : EPAR - Public assessment report
+##### Miglustat Gen.Orph : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/658246/2017
+Adopted
 
-English (EN) (453.78 KB - PDF)
+**Reference number:**EMA/658246/2017
+
+[English Opens in a new window](/en/documents/assessment-report/miglustat-genorph-epar-public-assessment-report_en.pdf) (en) (PDF - 453.78 KB)
 
 **First published:** 23/11/2017 **Last updated:** 23/11/2017
 
-[View](/en/documents/assessment-report/miglustat-genorph-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Miglustat Gen.Orph
 
-CHMP summary of positive opinion for Miglustat Gen.Orph
+**Reference number:**EMA/CHMP/537471/2017
 
-Reference Number: EMA/CHMP/537471/2017
-
-English (EN) (68.54 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-miglustat-genorph_en.pdf) (en) (PDF - 68.54 KB)
 
 **First published:** 15/09/2017 **Last updated:** 15/09/2017
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-miglustat-genorph_en.pdf)
 
 ## News on Veanibek (previously Miglustat Gen.Orph)
 
@@ -661,6 +308,6 @@ English (EN) (68.54 KB - PDF)
 
 **This page was last updated on**
 
-03/11/2026
+16/12/2026
 
 ## Share this page

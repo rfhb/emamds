@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-10-07 16:30:00
+document_datetime: 2026-12-16 14:10:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/imbruvica.html
 document_name: imbruvica.html
 version: success
-processing_time: 0.2707895
-conversion_datetime: 2026-10-10 13:59:26.939963
+processing_time: 0.2359847
+conversion_datetime: 2026-12-23 10:22:08.01597
 docling_version:
-  docling-serve: 1.36.0
-  docling-jobkit: 3.8.1
-  docling: 2.137.0
-  docling-core: 2.101.1
-  docling-ibm-models: 4.0.3
-  docling-parse: 7.22.2
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.1-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Imbruvica
 
@@ -26,7 +26,7 @@ This medicine is authorised for use in the European Union
 
 ibrutinib
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -153,309 +153,84 @@ As for all medicines, data on the use of Imbruvica are continuously monitored. S
 
 Imbruvica received a marketing authorisation valid throughout the EU on 21 October 2014.
 
-Imbruvica : EPAR - Medicine overview
+##### Imbruvica : EPAR - Medicine overview
 
-Reference Number: EMA/635597/2022
+**Reference number:**EMA/635597/2022
 
-English (EN) (155.39 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 10/09/2025
-
-[View](/en/documents/overview/imbruvica-epar-medicine-overview_en.pdf)
-
-[Other languages (21)](#file-language-dropdown-33)
-
-български (BG) (184.21 KB - PDF)
+[English Opens in a new window](/en/documents/overview/imbruvica-epar-medicine-overview_en.pdf) (en) (PDF - 155.39 KB)
 
 **First published:** 25/11/2014 **Last updated:** 10/09/2025
 
-[View](/bg/documents/overview/imbruvica-epar-medicine-overview_bg.pdf)
-
-español (ES) (156.75 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 10/09/2025
-
-[View](/es/documents/overview/imbruvica-epar-medicine-overview_es.pdf)
-
-čeština (CS) (183.81 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 10/09/2025
-
-[View](/cs/documents/overview/imbruvica-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (154.14 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 10/09/2025
-
-[View](/da/documents/overview/imbruvica-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (157.97 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 10/09/2025
-
-[View](/de/documents/overview/imbruvica-epar-medicine-overview_de.pdf)
-
-eesti (ET) (152.5 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 10/09/2025
-
-[View](/et/documents/overview/imbruvica-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (186.24 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 10/09/2025
-
-[View](/el/documents/overview/imbruvica-epar-medicine-overview_el.pdf)
-
-français (FR) (158.29 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 10/09/2025
-
-[View](/fr/documents/overview/imbruvica-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (182.84 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 10/09/2025
-
-[View](/hr/documents/overview/imbruvica-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (152.95 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 10/09/2025
-
-[View](/it/documents/overview/imbruvica-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (192.05 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 10/09/2025
-
-[View](/lv/documents/overview/imbruvica-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (181.82 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 10/09/2025
-
-[View](/lt/documents/overview/imbruvica-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (183.74 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 10/09/2025
-
-[View](/hu/documents/overview/imbruvica-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (184.75 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 10/09/2025
-
-[View](/mt/documents/overview/imbruvica-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (155.54 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 10/09/2025
-
-[View](/nl/documents/overview/imbruvica-epar-medicine-overview_nl.pdf)
-
-polski (PL) (196.79 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 10/09/2025
-
-[View](/pl/documents/overview/imbruvica-epar-medicine-overview_pl.pdf)
-
-português (PT) (155.46 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 10/09/2025
-
-[View](/pt/documents/overview/imbruvica-epar-medicine-overview_pt.pdf)
-
-română (RO) (179.91 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 10/09/2025
-
-[View](/ro/documents/overview/imbruvica-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (183.5 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 10/09/2025
-
-[View](/sk/documents/overview/imbruvica-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (180.71 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 10/09/2025
-
-[View](/sl/documents/overview/imbruvica-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (153.64 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 10/09/2025
-
-[View](/fi/documents/overview/imbruvica-epar-medicine-overview_fi.pdf)
-
-Imbruvica : EPAR - Risk-management-plan summary
-
-English (EN) (1.76 MB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 18/01/2024
-
-[View](/en/documents/rmp-summary/imbruvica-epar-risk-management-plan-summary_en.pdf)
+Available translations: (21)
+
+- [български Opens in a new window](/bg/documents/overview/imbruvica-epar-medicine-overview_bg.pdf) (bg) (PDF - 184.21 KB) **First published:** 25/11/2014 **Last updated:** 10/09/2025
+- [español Opens in a new window](/es/documents/overview/imbruvica-epar-medicine-overview_es.pdf) (es) (PDF - 156.75 KB) **First published:** 25/11/2014 **Last updated:** 10/09/2025
+- [čeština Opens in a new window](/cs/documents/overview/imbruvica-epar-medicine-overview_cs.pdf) (cs) (PDF - 183.81 KB) **First published:** 25/11/2014 **Last updated:** 10/09/2025
+- [dansk Opens in a new window](/da/documents/overview/imbruvica-epar-medicine-overview_da.pdf) (da) (PDF - 154.14 KB) **First published:** 25/11/2014 **Last updated:** 10/09/2025
+- [Deutsch Opens in a new window](/de/documents/overview/imbruvica-epar-medicine-overview_de.pdf) (de) (PDF - 157.97 KB) **First published:** 25/11/2014 **Last updated:** 10/09/2025
+- [eesti Opens in a new window](/et/documents/overview/imbruvica-epar-medicine-overview_et.pdf) (et) (PDF - 152.5 KB) **First published:** 25/11/2014 **Last updated:** 10/09/2025
+- [ελληνικά Opens in a new window](/el/documents/overview/imbruvica-epar-medicine-overview_el.pdf) (el) (PDF - 186.24 KB) **First published:** 25/11/2014 **Last updated:** 10/09/2025
+- [français Opens in a new window](/fr/documents/overview/imbruvica-epar-medicine-overview_fr.pdf) (fr) (PDF - 158.29 KB) **First published:** 25/11/2014 **Last updated:** 10/09/2025
+- [hrvatski Opens in a new window](/hr/documents/overview/imbruvica-epar-medicine-overview_hr.pdf) (hr) (PDF - 182.84 KB) **First published:** 25/11/2014 **Last updated:** 10/09/2025
+- [italiano Opens in a new window](/it/documents/overview/imbruvica-epar-medicine-overview_it.pdf) (it) (PDF - 152.95 KB) **First published:** 25/11/2014 **Last updated:** 10/09/2025
+- [latviešu Opens in a new window](/lv/documents/overview/imbruvica-epar-medicine-overview_lv.pdf) (lv) (PDF - 192.05 KB) **First published:** 25/11/2014 **Last updated:** 10/09/2025
+- [lietuvių Opens in a new window](/lt/documents/overview/imbruvica-epar-medicine-overview_lt.pdf) (lt) (PDF - 181.82 KB) **First published:** 25/11/2014 **Last updated:** 10/09/2025
+- [magyar Opens in a new window](/hu/documents/overview/imbruvica-epar-medicine-overview_hu.pdf) (hu) (PDF - 183.74 KB) **First published:** 25/11/2014 **Last updated:** 10/09/2025
+- [Malti Opens in a new window](/mt/documents/overview/imbruvica-epar-medicine-overview_mt.pdf) (mt) (PDF - 184.75 KB) **First published:** 25/11/2014 **Last updated:** 10/09/2025
+- [Nederlands Opens in a new window](/nl/documents/overview/imbruvica-epar-medicine-overview_nl.pdf) (nl) (PDF - 155.54 KB) **First published:** 25/11/2014 **Last updated:** 10/09/2025
+- [polski Opens in a new window](/pl/documents/overview/imbruvica-epar-medicine-overview_pl.pdf) (pl) (PDF - 196.79 KB) **First published:** 25/11/2014 **Last updated:** 10/09/2025
+- [português Opens in a new window](/pt/documents/overview/imbruvica-epar-medicine-overview_pt.pdf) (pt) (PDF - 155.46 KB) **First published:** 25/11/2014 **Last updated:** 10/09/2025
+- [română Opens in a new window](/ro/documents/overview/imbruvica-epar-medicine-overview_ro.pdf) (ro) (PDF - 179.91 KB) **First published:** 25/11/2014 **Last updated:** 10/09/2025
+- [slovenčina Opens in a new window](/sk/documents/overview/imbruvica-epar-medicine-overview_sk.pdf) (sk) (PDF - 183.5 KB) **First published:** 25/11/2014 **Last updated:** 10/09/2025
+- [slovenščina Opens in a new window](/sl/documents/overview/imbruvica-epar-medicine-overview_sl.pdf) (sl) (PDF - 180.71 KB) **First published:** 25/11/2014 **Last updated:** 10/09/2025
+- [suomi Opens in a new window](/fi/documents/overview/imbruvica-epar-medicine-overview_fi.pdf) (fi) (PDF - 153.64 KB) **First published:** 25/11/2014 **Last updated:** 10/09/2025
+
+Available translations: (21)
+
+##### Imbruvica : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/imbruvica-epar-risk-management-plan_en.pdf) (en) (PDF - 443.21 KB)
+
+**First published:** 25/11/2014 **Last updated:** 16/12/2026
 
 ## Product information
 
-Imbruvica : EPAR - Product Information
+##### Imbruvica : EPAR - Product Information
 
-English (EN) (2.83 MB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/10/2026
-
-[View](/en/documents/product-information/imbruvica-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-616)
-
-български (BG) (1.38 MB - PDF)
+[English Opens in a new window](/en/documents/product-information/imbruvica-epar-product-information_en.pdf) (en) (PDF - 2.83 MB)
 
 **First published:** 25/11/2014 **Last updated:** 07/10/2026
 
-[View](/bg/documents/product-information/imbruvica-epar-product-information_bg.pdf)
-
-español (ES) (2.22 MB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/10/2026
-
-[View](/es/documents/product-information/imbruvica-epar-product-information_es.pdf)
-
-čeština (CS) (1.47 MB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/10/2026
-
-[View](/cs/documents/product-information/imbruvica-epar-product-information_cs.pdf)
-
-dansk (DA) (2.89 MB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/10/2026
-
-[View](/da/documents/product-information/imbruvica-epar-product-information_da.pdf)
-
-Deutsch (DE) (2.73 MB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/10/2026
-
-[View](/de/documents/product-information/imbruvica-epar-product-information_de.pdf)
-
-eesti (ET) (2.22 MB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/10/2026
-
-[View](/et/documents/product-information/imbruvica-epar-product-information_et.pdf)
-
-ελληνικά (EL) (2.72 MB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/10/2026
-
-[View](/el/documents/product-information/imbruvica-epar-product-information_el.pdf)
-
-français (FR) (2.82 MB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/10/2026
-
-[View](/fr/documents/product-information/imbruvica-epar-product-information_fr.pdf)
-
-hrvatski (HR) (1.85 MB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/10/2026
-
-[View](/hr/documents/product-information/imbruvica-epar-product-information_hr.pdf)
-
-italiano (IT) (2.54 MB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/10/2026
-
-[View](/it/documents/product-information/imbruvica-epar-product-information_it.pdf)
-
-latviešu (LV) (3.56 MB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/10/2026
-
-[View](/lv/documents/product-information/imbruvica-epar-product-information_lv.pdf)
-
-lietuvių (LT) (2.58 MB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/10/2026
-
-[View](/lt/documents/product-information/imbruvica-epar-product-information_lt.pdf)
-
-magyar (HU) (1.41 MB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/10/2026
-
-[View](/hu/documents/product-information/imbruvica-epar-product-information_hu.pdf)
-
-Malti (MT) (3.18 MB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/10/2026
-
-[View](/mt/documents/product-information/imbruvica-epar-product-information_mt.pdf)
-
-Nederlands (NL) (1.62 MB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/10/2026
-
-[View](/nl/documents/product-information/imbruvica-epar-product-information_nl.pdf)
-
-polski (PL) (2.3 MB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/10/2026
-
-[View](/pl/documents/product-information/imbruvica-epar-product-information_pl.pdf)
-
-português (PT) (2.17 MB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/10/2026
-
-[View](/pt/documents/product-information/imbruvica-epar-product-information_pt.pdf)
-
-română (RO) (3.51 MB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/10/2026
-
-[View](/ro/documents/product-information/imbruvica-epar-product-information_ro.pdf)
-
-slovenčina (SK) (2.11 MB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/10/2026
-
-[View](/sk/documents/product-information/imbruvica-epar-product-information_sk.pdf)
-
-slovenščina (SL) (3.37 MB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/10/2026
-
-[View](/sl/documents/product-information/imbruvica-epar-product-information_sl.pdf)
-
-suomi (FI) (1.72 MB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/10/2026
-
-[View](/fi/documents/product-information/imbruvica-epar-product-information_fi.pdf)
-
-svenska (SV) (2.07 MB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/10/2026
-
-[View](/sv/documents/product-information/imbruvica-epar-product-information_sv.pdf)
-
-Íslenska (IS) (2.77 MB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/10/2026
-
-[View](/is/documents/product-information/imbruvica-epar-product-information_is.pdf)
-
-norsk (NO) (3 MB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/10/2026
-
-[View](/no/documents/product-information/imbruvica-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** PSUR/0000336107
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/imbruvica-epar-product-information_bg.pdf) (bg) (PDF - 1.38 MB) **First published:** 25/11/2014 **Last updated:** 07/10/2026
+- [español Opens in a new window](/es/documents/product-information/imbruvica-epar-product-information_es.pdf) (es) (PDF - 2.22 MB) **First published:** 25/11/2014 **Last updated:** 07/10/2026
+- [čeština Opens in a new window](/cs/documents/product-information/imbruvica-epar-product-information_cs.pdf) (cs) (PDF - 1.47 MB) **First published:** 25/11/2014 **Last updated:** 07/10/2026
+- [dansk Opens in a new window](/da/documents/product-information/imbruvica-epar-product-information_da.pdf) (da) (PDF - 2.89 MB) **First published:** 25/11/2014 **Last updated:** 07/10/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/imbruvica-epar-product-information_de.pdf) (de) (PDF - 2.73 MB) **First published:** 25/11/2014 **Last updated:** 07/10/2026
+- [eesti Opens in a new window](/et/documents/product-information/imbruvica-epar-product-information_et.pdf) (et) (PDF - 2.22 MB) **First published:** 25/11/2014 **Last updated:** 07/10/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/imbruvica-epar-product-information_el.pdf) (el) (PDF - 2.72 MB) **First published:** 25/11/2014 **Last updated:** 07/10/2026
+- [français Opens in a new window](/fr/documents/product-information/imbruvica-epar-product-information_fr.pdf) (fr) (PDF - 2.82 MB) **First published:** 25/11/2014 **Last updated:** 07/10/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/imbruvica-epar-product-information_hr.pdf) (hr) (PDF - 1.85 MB) **First published:** 25/11/2014 **Last updated:** 07/10/2026
+- [italiano Opens in a new window](/it/documents/product-information/imbruvica-epar-product-information_it.pdf) (it) (PDF - 2.54 MB) **First published:** 25/11/2014 **Last updated:** 07/10/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/imbruvica-epar-product-information_lv.pdf) (lv) (PDF - 3.56 MB) **First published:** 25/11/2014 **Last updated:** 07/10/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/imbruvica-epar-product-information_lt.pdf) (lt) (PDF - 2.58 MB) **First published:** 25/11/2014 **Last updated:** 07/10/2026
+- [magyar Opens in a new window](/hu/documents/product-information/imbruvica-epar-product-information_hu.pdf) (hu) (PDF - 1.41 MB) **First published:** 25/11/2014 **Last updated:** 07/10/2026
+- [Malti Opens in a new window](/mt/documents/product-information/imbruvica-epar-product-information_mt.pdf) (mt) (PDF - 3.18 MB) **First published:** 25/11/2014 **Last updated:** 07/10/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/imbruvica-epar-product-information_nl.pdf) (nl) (PDF - 1.62 MB) **First published:** 25/11/2014 **Last updated:** 07/10/2026
+- [polski Opens in a new window](/pl/documents/product-information/imbruvica-epar-product-information_pl.pdf) (pl) (PDF - 2.3 MB) **First published:** 25/11/2014 **Last updated:** 07/10/2026
+- [português Opens in a new window](/pt/documents/product-information/imbruvica-epar-product-information_pt.pdf) (pt) (PDF - 2.17 MB) **First published:** 25/11/2014 **Last updated:** 07/10/2026
+- [română Opens in a new window](/ro/documents/product-information/imbruvica-epar-product-information_ro.pdf) (ro) (PDF - 3.51 MB) **First published:** 25/11/2014 **Last updated:** 07/10/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/imbruvica-epar-product-information_sk.pdf) (sk) (PDF - 2.11 MB) **First published:** 25/11/2014 **Last updated:** 07/10/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/imbruvica-epar-product-information_sl.pdf) (sl) (PDF - 3.37 MB) **First published:** 25/11/2014 **Last updated:** 07/10/2026
+- [suomi Opens in a new window](/fi/documents/product-information/imbruvica-epar-product-information_fi.pdf) (fi) (PDF - 1.72 MB) **First published:** 25/11/2014 **Last updated:** 07/10/2026
+- [svenska Opens in a new window](/sv/documents/product-information/imbruvica-epar-product-information_sv.pdf) (sv) (PDF - 2.07 MB) **First published:** 25/11/2014 **Last updated:** 07/10/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/imbruvica-epar-product-information_is.pdf) (is) (PDF - 2.77 MB) **First published:** 25/11/2014 **Last updated:** 07/10/2026
+- [norsk Opens in a new window](/no/documents/product-information/imbruvica-epar-product-information_no.pdf) (no) (PDF - 3 MB) **First published:** 25/11/2014 **Last updated:** 07/10/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**PSUR/0000336107
 
 14/09/2026
 
@@ -463,8 +238,8 @@ icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
-Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -474,159 +249,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Imbruvica : EPAR - All Authorised presentations
+##### Imbruvica : EPAR - All Authorised presentations
 
-English (EN) (35.41 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/05/2019
-
-[View](/en/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-201)
-
-български (BG) (31.69 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_en.pdf) (en) (PDF - 35.41 KB)
 
 **First published:** 25/11/2014 **Last updated:** 07/05/2019
 
-[View](/bg/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (35.64 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/05/2019
-
-[View](/es/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (45.88 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/05/2019
-
-[View](/cs/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (29.63 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/05/2019
-
-[View](/da/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (29.53 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/05/2019
-
-[View](/de/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (30.23 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/05/2019
-
-[View](/et/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (31.31 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/05/2019
-
-[View](/el/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (28.3 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/05/2019
-
-[View](/fr/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (34.75 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/05/2019
-
-[View](/hr/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (28.15 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/05/2019
-
-[View](/it/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (36.53 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/05/2019
-
-[View](/lv/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (36.66 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/05/2019
-
-[View](/lt/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (30.14 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/05/2019
-
-[View](/hu/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (30.97 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/05/2019
-
-[View](/mt/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (28.45 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/05/2019
-
-[View](/nl/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (29.62 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/05/2019
-
-[View](/pl/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (29.28 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/05/2019
-
-[View](/pt/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (28.68 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/05/2019
-
-[View](/ro/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (30.39 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/05/2019
-
-[View](/sk/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (28.27 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/05/2019
-
-[View](/sl/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (28.1 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/05/2019
-
-[View](/fi/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (28.68 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/05/2019
-
-[View](/sv/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (28.55 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/05/2019
-
-[View](/is/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (29.8 KB - PDF)
-
-**First published:** 25/11/2014 **Last updated:** 07/05/2019
-
-[View](/no/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 31.69 KB) **First published:** 25/11/2014 **Last updated:** 07/05/2019
+- [español Opens in a new window](/es/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_es.pdf) (es) (PDF - 35.64 KB) **First published:** 25/11/2014 **Last updated:** 07/05/2019
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 45.88 KB) **First published:** 25/11/2014 **Last updated:** 07/05/2019
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_da.pdf) (da) (PDF - 29.63 KB) **First published:** 25/11/2014 **Last updated:** 07/05/2019
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_de.pdf) (de) (PDF - 29.53 KB) **First published:** 25/11/2014 **Last updated:** 07/05/2019
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_et.pdf) (et) (PDF - 30.23 KB) **First published:** 25/11/2014 **Last updated:** 07/05/2019
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_el.pdf) (el) (PDF - 31.31 KB) **First published:** 25/11/2014 **Last updated:** 07/05/2019
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 28.3 KB) **First published:** 25/11/2014 **Last updated:** 07/05/2019
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 34.75 KB) **First published:** 25/11/2014 **Last updated:** 07/05/2019
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_it.pdf) (it) (PDF - 28.15 KB) **First published:** 25/11/2014 **Last updated:** 07/05/2019
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 36.53 KB) **First published:** 25/11/2014 **Last updated:** 07/05/2019
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 36.66 KB) **First published:** 25/11/2014 **Last updated:** 07/05/2019
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 30.14 KB) **First published:** 25/11/2014 **Last updated:** 07/05/2019
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 30.97 KB) **First published:** 25/11/2014 **Last updated:** 07/05/2019
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 28.45 KB) **First published:** 25/11/2014 **Last updated:** 07/05/2019
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 29.62 KB) **First published:** 25/11/2014 **Last updated:** 07/05/2019
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 29.28 KB) **First published:** 25/11/2014 **Last updated:** 07/05/2019
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 28.68 KB) **First published:** 25/11/2014 **Last updated:** 07/05/2019
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 30.39 KB) **First published:** 25/11/2014 **Last updated:** 07/05/2019
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 28.27 KB) **First published:** 25/11/2014 **Last updated:** 07/05/2019
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 28.1 KB) **First published:** 25/11/2014 **Last updated:** 07/05/2019
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 28.68 KB) **First published:** 25/11/2014 **Last updated:** 07/05/2019
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_is.pdf) (is) (PDF - 28.55 KB) **First published:** 25/11/2014 **Last updated:** 07/05/2019
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/imbruvica-epar-all-authorised-presentations_no.pdf) (no) (PDF - 29.8 KB) **First published:** 25/11/2014 **Last updated:** 07/05/2019
+
+Available translations: (24)
 
 ## Product details
 
@@ -635,7 +291,7 @@ norsk (NO) (29.8 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - ibrutinib
 - **Therapeutic area (MeSH)**
-        - Lymphoma, Mantle-Cell
+    -   - Lymphoma, Mantle-Cell
         - Leukemia, Lymphocytic, Chronic, B-Cell
 - **Anatomical therapeutic chemical (ATC) code**
     - L01EL01
@@ -662,7 +318,9 @@ Imbruvica as a single agent is indicated for the treatment of adult patients wit
 - **EMA product number**
     - EMEA/H/C/003791
 - **Marketing authorisation holder**
-    - Janssen-Cilag International NV Turnhoutseweg 30  2340 Beerse  Belgium
+    - Janssen-Cilag International NV Turnhoutseweg 30  
+    2340 Beerse  
+    Belgium
 - **Opinion adopted**
     - 25/07/2014
 - **Marketing authorisation issued**
@@ -678,313 +336,291 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Imbruvica : EPAR - Procedural steps taken and scientific information after authorisation
+##### Imbruvica : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (396.7 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/imbruvica-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 396.7 KB)
 
 **First published:** 27/10/2025 **Last updated:** 07/10/2026
 
-[View](/en/documents/procedural-steps-after/imbruvica-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Imbruvica : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Imbruvica : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (387.38 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/imbruvica-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 387.38 KB)
 
 **First published:** 23/04/2015 **Last updated:** 27/10/2025
 
-[View](/en/documents/procedural-steps-after/imbruvica-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
-
-Imbruvica-H-C-003791-II-0092 : EPAR - Assessment report - Variation
-
-Adopted Reference Number: EMA/CHMP/200822/2025
-
-English (EN) (3.27 MB - PDF)
-
-**First published:** 10/09/2025
-
-[View](/en/documents/variation-report/imbruvica-h-c-003791-ii-0092-epar-assessment-report-variation_en.pdf)
-
-CHMP post-authorisation summary of positive opinion for Imbruvica (II-92)
-
-Adopted Reference Number: EMA/CHMP/200830/2025
-
-English (EN) (165.55 KB - PDF)
-
-**First published:** 20/06/2025
-
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-imbruvica-ii-92_en.pdf)
-
-Imbruvica-H-C-PSUSA-00010301-202311 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
-
-Reference Number: EMA/437838/2024
-
-English (EN) (100.37 KB - PDF)
-
-**First published:** 20/09/2024
-
-[View](/en/documents/scientific-conclusion/imbruvica-h-c-psusa-00010301-202311-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
-
-Imbruvica -H-C-PSUSA-10301-202211 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation(s)
-
-Reference Number: EMA/334777/2023
-
-English (EN) (123.16 KB - PDF)
-
-**First published:** 22/09/2023
-
-[View](/en/documents/scientific-conclusion/imbruvica-h-c-psusa-10301-202211-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisations_en.pdf)
-
-Imbruvica : EPAR - Statement indicating compliance with the agreed completed paediatric investigation plan
-
-Reference Number: EMA/630579/2022
-
-English (EN) (115.11 KB - PDF)
-
-**First published:** 22/09/2022
-
-[View](/en/documents/pip-compliance/imbruvica-epar-statement-indicating-compliance-agreed-completed-paediatric-investigation-plan_en.pdf)
-
-Imbruvica-H-C-003791-P46-037 : EPAR - Assessment Report
-
-Adopted Reference Number: EMA/CHMP/241590/2022
-
-English (EN) (214.78 KB - PDF)
-
-**First published:** 18/08/2022
-
-[View](/en/documents/variation-report/imbruvica-h-c-003791-p46-037-epar-assessment-report_en.pdf)
-
-Imbruvica-H-C-003791-P46-036 : EPAR - Assessment report
-
-Adopted Reference Number: EMA/190956/2022
-
-English (EN) (342.35 KB - PDF)
-
-**First published:** 18/08/2022
-
-[View](/en/documents/variation-report/imbruvica-h-c-003791-p46-036-epar-assessment-report_en.pdf)
-
-Imbruvica-H-C-003791-P46-03 : EPAR - Assessment Report
-
-Adopted Reference Number: EMA/190958/2022
-
-English (EN) (931.06 KB - PDF)
-
-**First published:** 18/08/2022
-
-[View](/en/documents/variation-report/imbruvica-h-c-003791-p46-03-epar-assessment-report_en.pdf)
-
-Imbruvica-H-C-003791-II-0070 : EPAR - Assessment Report - Variation
-
-Adopted Reference Number: EMA/667445/2022
-
-English (EN) (8.86 MB - PDF)
-
-**First published:** 18/08/2022
-
-[View](/en/documents/variation-report/imbruvica-h-c-003791-ii-0070-epar-assessment-report-variation_en.pdf)
-
-CHMP post-authorisation summary of positive opinion for Imbruvica (II-70)
-
-Adopted Reference Number: EMA/CHMP/595994/2022
-
-English (EN) (114.02 KB - PDF)
-
-**First published:** 24/06/2022
-
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-imbruvica-ii-70_en.pdf)
-
-Imbruvica-H-C-PSUSA-00010301-202011 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
-
-Reference Number: EMA/403012/2021
-
-English (EN) (125.2 KB - PDF)
-
-**First published:** 27/08/2021
-
-[View](/en/documents/scientific-conclusion/imbruvica-h-c-psusa-00010301-202011-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
-
-Imbruvica-H-C-3791-II-0059 : EPAR - Assessment Report - Variation
-
-Adopted Reference Number: EMA/CHMP/452512/2020
-
-English (EN) (3.54 MB - PDF)
-
-**First published:** 14/09/2020
-
-[View](/en/documents/variation-report/imbruvica-h-c-3791-ii-0059-epar-assessment-report-variation_en.pdf)
-
-CHMP post-authorisation summary of positive opinion for Imbruvica (II-59)
-
-Adopted Reference Number: EMA/CHMP/377740/2020
-
-English (EN) (149.47 KB - PDF)
-
-**First published:** 24/07/2020
-
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-imbruvica-ii-59_en.pdf)
-
-Imbruvica-H-C-3791-II-0047: EPAR - Assessment Report - Variation
-
-Adopted Reference Number: EMA/CHMP/644912/2019
-
-English (EN) (2.87 MB - PDF)
-
-**First published:** 04/12/2019
-
-[View](/en/documents/variation-report/imbruvica-h-c-3791-ii-0047-epar-assessment-report-variation_en.pdf)
-
-Imbruvica-H-C-3791-II-0046: EPAR - Assessment Report - Variation
-
-Adopted Reference Number: EMA/CHMP/644926/2019
-
-English (EN) (4.82 MB - PDF)
-
-**First published:** 04/12/2019
-
-[View](/en/documents/variation-report/imbruvica-h-c-3791-ii-0046-epar-assessment-report-variation_en.pdf)
-
-Imbruvica-H-C-PSUSA-00010301-201811 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
-
-Reference Number: EMA/CHMP/351105/2019
-
-English (EN) (68.96 KB - PDF)
-
-**First published:** 12/11/2019
-
-[View](/en/documents/scientific-conclusion/imbruvica-h-c-psusa-00010301-201811-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf-0)
-
-Imbruvica-H-C-PSUSA-00010301-201705 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
-
-Reference Number: EMA/CHMP/608212/2019
-
-English (EN) (70.89 KB - PDF)
-
-**First published:** 12/11/2019
-
-[View](/en/documents/scientific-conclusion/imbruvica-h-c-psusa-00010301-201705-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf-0)
-
-Imbruvica : Orphan designation assessment report (post-authorisation)
-
-Adopted Reference Number: EMADOC-2005359794-147797
-
-English (EN) (581.8 KB - PDF)
-
-**First published:** 25/09/2019
-
-[View](/en/documents/orphan-maintenance-report-post/imbruvica-orphan-designation-assessment-report-post-authorisation_en.pdf)
-
-CHMP post-authorisation summary of positive opinion for Imbruvica (II-46, II-47)
-
-Adopted Reference Number: EMA/CHMP/366056/2019
-
-English (EN) (68.52 KB - PDF)
-
-**First published:** 28/06/2019
-
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-imbruvica-ii-46-ii-47_en.pdf)
-
-Imbruvica-H-C-PSUSA-00010301-201611 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
-
-Reference Number: EMA/CHMP/644858/2017
-
-English (EN) (70.7 KB - PDF)
-
-**First published:** 29/09/2017 **Last updated:** 29/09/2017
-
-[View](/en/documents/scientific-conclusion/imbruvica-h-c-psusa-00010301-201611-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
-
-Imbruvica- H-C-PSUSA-00010301-201605 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
-
-Reference Number: EMA/215182/2017
-
-English (EN) (66.33 KB - PDF)
-
-**First published:** 31/03/2017 **Last updated:** 31/03/2017
-
-[View](/en/documents/scientific-conclusion/imbruvica-h-c-psusa-00010301-201605-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
-
-Imbruvica-H-C-3791-II-0017 : EPAR - Assessment Report - Variation
+##### Imbruvica-H-C-003791-II-0092 : EPAR - Assessment report - Variation
 
 Adopted
 
-English (EN) (4.4 MB - PDF)
+**Reference number:**EMA/CHMP/200822/2025
+
+[English Opens in a new window](/en/documents/variation-report/imbruvica-h-c-003791-ii-0092-epar-assessment-report-variation_en.pdf) (en) (PDF - 3.27 MB)
+
+**First published:** 10/09/2025
+
+##### CHMP post-authorisation summary of positive opinion for Imbruvica (II-92)
+
+Adopted
+
+**Reference number:**EMA/CHMP/200830/2025
+
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-imbruvica-ii-92_en.pdf) (en) (PDF - 165.55 KB)
+
+**First published:** 20/06/2025
+
+##### Imbruvica-H-C-PSUSA-00010301-202311 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+
+**Reference number:**EMA/437838/2024
+
+[English Opens in a new window](/en/documents/scientific-conclusion/imbruvica-h-c-psusa-00010301-202311-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 100.37 KB)
+
+**First published:** 20/09/2024
+
+##### Imbruvica -H-C-PSUSA-10301-202211 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation(s)
+
+**Reference number:**EMA/334777/2023
+
+[English Opens in a new window](/en/documents/scientific-conclusion/imbruvica-h-c-psusa-10301-202211-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisations_en.pdf) (en) (PDF - 123.16 KB)
+
+**First published:** 22/09/2023
+
+##### Imbruvica : EPAR - Statement indicating compliance with the agreed completed paediatric investigation plan
+
+**Reference number:**EMA/630579/2022
+
+[English Opens in a new window](/en/documents/pip-compliance/imbruvica-epar-statement-indicating-compliance-agreed-completed-paediatric-investigation-plan_en.pdf) (en) (PDF - 115.11 KB)
+
+**First published:** 22/09/2022
+
+##### Imbruvica-H-C-003791-P46-037 : EPAR - Assessment Report
+
+Adopted
+
+**Reference number:**EMA/CHMP/241590/2022
+
+[English Opens in a new window](/en/documents/variation-report/imbruvica-h-c-003791-p46-037-epar-assessment-report_en.pdf) (en) (PDF - 214.78 KB)
+
+**First published:** 18/08/2022
+
+##### Imbruvica-H-C-003791-P46-036 : EPAR - Assessment report
+
+Adopted
+
+**Reference number:**EMA/190956/2022
+
+[English Opens in a new window](/en/documents/variation-report/imbruvica-h-c-003791-p46-036-epar-assessment-report_en.pdf) (en) (PDF - 342.35 KB)
+
+**First published:** 18/08/2022
+
+##### Imbruvica-H-C-003791-P46-03 : EPAR - Assessment Report
+
+Adopted
+
+**Reference number:**EMA/190958/2022
+
+[English Opens in a new window](/en/documents/variation-report/imbruvica-h-c-003791-p46-03-epar-assessment-report_en.pdf) (en) (PDF - 931.06 KB)
+
+**First published:** 18/08/2022
+
+##### Imbruvica-H-C-003791-II-0070 : EPAR - Assessment Report - Variation
+
+Adopted
+
+**Reference number:**EMA/667445/2022
+
+[English Opens in a new window](/en/documents/variation-report/imbruvica-h-c-003791-ii-0070-epar-assessment-report-variation_en.pdf) (en) (PDF - 8.86 MB)
+
+**First published:** 18/08/2022
+
+##### CHMP post-authorisation summary of positive opinion for Imbruvica (II-70)
+
+Adopted
+
+**Reference number:**EMA/CHMP/595994/2022
+
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-imbruvica-ii-70_en.pdf) (en) (PDF - 114.02 KB)
+
+**First published:** 24/06/2022
+
+##### Imbruvica-H-C-PSUSA-00010301-202011 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+
+**Reference number:**EMA/403012/2021
+
+[English Opens in a new window](/en/documents/scientific-conclusion/imbruvica-h-c-psusa-00010301-202011-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 125.2 KB)
+
+**First published:** 27/08/2021
+
+##### Imbruvica-H-C-3791-II-0059 : EPAR - Assessment Report - Variation
+
+Adopted
+
+**Reference number:**EMA/CHMP/452512/2020
+
+[English Opens in a new window](/en/documents/variation-report/imbruvica-h-c-3791-ii-0059-epar-assessment-report-variation_en.pdf) (en) (PDF - 3.54 MB)
+
+**First published:** 14/09/2020
+
+##### CHMP post-authorisation summary of positive opinion for Imbruvica (II-59)
+
+Adopted
+
+**Reference number:**EMA/CHMP/377740/2020
+
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-imbruvica-ii-59_en.pdf) (en) (PDF - 149.47 KB)
+
+**First published:** 24/07/2020
+
+##### Imbruvica-H-C-3791-II-0047: EPAR - Assessment Report - Variation
+
+Adopted
+
+**Reference number:**EMA/CHMP/644912/2019
+
+[English Opens in a new window](/en/documents/variation-report/imbruvica-h-c-3791-ii-0047-epar-assessment-report-variation_en.pdf) (en) (PDF - 2.87 MB)
+
+**First published:** 04/12/2019
+
+##### Imbruvica-H-C-3791-II-0046: EPAR - Assessment Report - Variation
+
+Adopted
+
+**Reference number:**EMA/CHMP/644926/2019
+
+[English Opens in a new window](/en/documents/variation-report/imbruvica-h-c-3791-ii-0046-epar-assessment-report-variation_en.pdf) (en) (PDF - 4.82 MB)
+
+**First published:** 04/12/2019
+
+##### Imbruvica-H-C-PSUSA-00010301-201811 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+
+**Reference number:**EMA/CHMP/351105/2019
+
+[English Opens in a new window](/en/documents/scientific-conclusion/imbruvica-h-c-psusa-00010301-201811-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf-0) (en) (PDF - 68.96 KB)
+
+**First published:** 12/11/2019
+
+##### Imbruvica-H-C-PSUSA-00010301-201705 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+
+**Reference number:**EMA/CHMP/608212/2019
+
+[English Opens in a new window](/en/documents/scientific-conclusion/imbruvica-h-c-psusa-00010301-201705-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf-0) (en) (PDF - 70.89 KB)
+
+**First published:** 12/11/2019
+
+##### Imbruvica : Orphan designation assessment report (post-authorisation)
+
+Adopted
+
+**Reference number:**EMADOC-2005359794-147797
+
+[English Opens in a new window](/en/documents/orphan-maintenance-report-post/imbruvica-orphan-designation-assessment-report-post-authorisation_en.pdf) (en) (PDF - 581.8 KB)
+
+**First published:** 25/09/2019
+
+##### CHMP post-authorisation summary of positive opinion for Imbruvica (II-46, II-47)
+
+Adopted
+
+**Reference number:**EMA/CHMP/366056/2019
+
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-imbruvica-ii-46-ii-47_en.pdf) (en) (PDF - 68.52 KB)
+
+**First published:** 28/06/2019
+
+##### Imbruvica-H-C-PSUSA-00010301-201611 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+
+**Reference number:**EMA/CHMP/644858/2017
+
+[English Opens in a new window](/en/documents/scientific-conclusion/imbruvica-h-c-psusa-00010301-201611-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 70.7 KB)
+
+**First published:** 29/09/2017 **Last updated:** 29/09/2017
+
+##### Imbruvica- H-C-PSUSA-00010301-201605 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+
+**Reference number:**EMA/215182/2017
+
+[English Opens in a new window](/en/documents/scientific-conclusion/imbruvica-h-c-psusa-00010301-201605-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 66.33 KB)
+
+**First published:** 31/03/2017 **Last updated:** 31/03/2017
+
+##### Imbruvica-H-C-3791-II-0017 : EPAR - Assessment Report - Variation
+
+Adopted
+
+[English Opens in a new window](/en/documents/variation-report/imbruvica-h-c-3791-ii-0017-epar-assessment-report-variation_en.pdf) (en) (PDF - 4.4 MB)
 
 **First published:** 06/10/2016 **Last updated:** 06/10/2016
 
-[View](/en/documents/variation-report/imbruvica-h-c-3791-ii-0017-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Imbruvica
 
-CHMP post-authorisation summary of positive opinion for Imbruvica
+Adopted
 
-Adopted Reference Number: EMA/CHMP/493040/2016
+**Reference number:**EMA/CHMP/493040/2016
 
-English (EN) (67.39 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-imbruvica_en.pdf) (en) (PDF - 67.39 KB)
 
 **First published:** 22/07/2016 **Last updated:** 22/07/2016
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-imbruvica_en.pdf)
+##### Imbruvica-H-C-3791-II-00016: EPAR - Assessment Report - Variation
 
-Imbruvica-H-C-3791-II-00016: EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/373867/2016
+**Reference number:**EMA/373867/2016
 
-English (EN) (4.87 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/imbruvica-h-c-3791-ii-00016-epar-assessment-report-variation_en.pdf) (en) (PDF - 4.87 MB)
 
 **First published:** 09/06/2016 **Last updated:** 09/06/2016
 
-[View](/en/documents/variation-report/imbruvica-h-c-3791-ii-00016-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Imbruvica
 
-CHMP post-authorisation summary of positive opinion for Imbruvica
+Adopted
 
-Adopted Reference Number: EMA/CHMP/284604/2016
+**Reference number:**EMA/CHMP/284604/2016
 
-English (EN) (63.18 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-imbruvica_en.pdf-0) (en) (PDF - 63.18 KB)
 
 **First published:** 29/04/2016 **Last updated:** 29/04/2016
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-imbruvica_en.pdf-0)
+##### Imbruvica-H-C-3791-II-0001 : EPAR - Assessment Report - Variation
 
-Imbruvica-H-C-3791-II-0001 : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/CHMP/473724/2015
+**Reference number:**EMA/CHMP/473724/2015
 
-English (EN) (2.64 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/imbruvica-h-c-3791-ii-0001-epar-assessment-report-variation_en.pdf) (en) (PDF - 2.64 MB)
 
 **First published:** 13/08/2015 **Last updated:** 13/08/2015
 
-[View](/en/documents/variation-report/imbruvica-h-c-3791-ii-0001-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Imbruvica
 
-CHMP post-authorisation summary of positive opinion for Imbruvica
+Adopted
 
-Adopted Reference Number: EMA/CHMP/281931/2015
+**Reference number:**EMA/CHMP/281931/2015
 
-English (EN) (67.68 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-imbruvica_en.pdf-1) (en) (PDF - 67.68 KB)
 
 **First published:** 22/05/2015 **Last updated:** 22/05/2015
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-imbruvica_en.pdf-1)
-
 ### Initial marketing authorisation documents
 
-Imbruvica : EPAR - Public assessment report
+##### Imbruvica : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/CHMP/645137/2014
+Adopted
 
-English (EN) (4.89 MB - PDF)
+**Reference number:**EMA/CHMP/645137/2014
+
+[English Opens in a new window](/en/documents/assessment-report/imbruvica-epar-public-assessment-report_en.pdf) (en) (PDF - 4.89 MB)
 
 **First published:** 25/11/2014 **Last updated:** 25/11/2014
 
-[View](/en/documents/assessment-report/imbruvica-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Imbruvica
 
-CHMP summary of positive opinion for Imbruvica
+Adopted
 
-Adopted Reference Number: EMA/CHMP/414325/2014
+**Reference number:**EMA/CHMP/414325/2014
 
-English (EN) (69.96 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-imbruvica_en.pdf) (en) (PDF - 69.96 KB)
 
 **First published:** 25/07/2014 **Last updated:** 25/07/2014
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-imbruvica_en.pdf)
 
 ## News on Imbruvica
 
@@ -1044,159 +680,40 @@ English (EN) (69.96 KB - PDF)
 
 The approved product information for this medicine is available below showing the changes since the previous procedure affecting the product information. The same document without tracked changes is above under 'Product information'.
 
-Imbruvica : EPAR - Product information - tracked changes
+##### Imbruvica : EPAR - Product information - tracked changes
 
-English (EN) (1.99 MB - DOCX)
-
-**First published:** 27/10/2025
-
-[View](/en/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_en.docx)
-
-[Other languages (24)](#file-language-dropdown-587)
-
-български (BG) (2.53 MB - DOC)
+[English Opens in a new window](/en/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_en.docx) (en) (DOCX - 1.99 MB)
 
 **First published:** 27/10/2025
 
-[View](/bg/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_bg.doc)
-
-español (ES) (4.38 MB - DOC)
-
-**First published:** 27/10/2025
-
-[View](/es/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_es.doc)
-
-čeština (CS) (2.88 MB - DOC)
-
-**First published:** 27/10/2025
-
-[View](/cs/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_cs.doc)
-
-dansk (DA) (1.43 MB - DOCX)
-
-**First published:** 27/10/2025
-
-[View](/da/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_da.docx)
-
-Deutsch (DE) (1.23 MB - DOCX)
-
-**First published:** 27/10/2025
-
-[View](/de/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_de.docx)
-
-eesti (ET) (1.18 MB - DOCX)
-
-**First published:** 27/10/2025
-
-[View](/et/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_et.docx)
-
-ελληνικά (EL) (1.2 MB - DOCX)
-
-**First published:** 27/10/2025
-
-[View](/el/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_el.docx)
-
-français (FR) (1014.67 KB - DOCX)
-
-**First published:** 27/10/2025
-
-[View](/fr/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_fr.docx)
-
-hrvatski (HR) (1.45 MB - DOCX)
-
-**First published:** 27/10/2025
-
-[View](/hr/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_hr.docx)
-
-italiano (IT) (4 MB - DOCX)
-
-**First published:** 27/10/2025
-
-[View](/it/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_it.docx)
-
-latviešu (LV) (2.23 MB - DOCX)
-
-**First published:** 27/10/2025
-
-[View](/lv/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_lv.docx)
-
-lietuvių (LT) (2.13 MB - DOCX)
-
-**First published:** 27/10/2025
-
-[View](/lt/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_lt.docx)
-
-magyar (HU) (2.98 MB - DOC)
-
-**First published:** 27/10/2025
-
-[View](/hu/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_hu.doc)
-
-Malti (MT) (1.54 MB - DOCX)
-
-**First published:** 27/10/2025
-
-[View](/mt/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_mt.docx)
-
-Nederlands (NL) (948.71 KB - DOCX)
-
-**First published:** 27/10/2025
-
-[View](/nl/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_nl.docx)
-
-polski (PL) (1.25 MB - DOCX)
-
-**First published:** 27/10/2025
-
-[View](/pl/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_pl.docx)
-
-português (PT) (1.49 MB - DOCX)
-
-**First published:** 27/10/2025
-
-[View](/pt/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_pt.docx)
-
-română (RO) (1.17 MB - DOCX)
-
-**First published:** 27/10/2025
-
-[View](/ro/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_ro.docx)
-
-slovenčina (SK) (4.32 MB - DOC)
-
-**First published:** 27/10/2025
-
-[View](/sk/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_sk.doc)
-
-slovenščina (SL) (1008.95 KB - DOCX)
-
-**First published:** 27/10/2025
-
-[View](/sl/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_sl.docx)
-
-suomi (FI) (3.43 MB - DOC)
-
-**First published:** 27/10/2025
-
-[View](/fi/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_fi.doc)
-
-svenska (SV) (1.39 MB - DOCX)
-
-**First published:** 27/10/2025
-
-[View](/sv/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_sv.docx)
-
-Íslenska (IS) (1.38 MB - DOCX)
-
-**First published:** 27/10/2025
-
-[View](/is/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_is.docx)
-
-norsk (NO) (1.68 MB - DOCX)
-
-**First published:** 27/10/2025
-
-[View](/no/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_no.docx)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_bg.doc) (bg) (DOC - 2.53 MB) **First published:** 27/10/2025
+- [español Opens in a new window](/es/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_es.doc) (es) (DOC - 4.38 MB) **First published:** 27/10/2025
+- [čeština Opens in a new window](/cs/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_cs.doc) (cs) (DOC - 2.88 MB) **First published:** 27/10/2025
+- [dansk Opens in a new window](/da/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_da.docx) (da) (DOCX - 1.43 MB) **First published:** 27/10/2025
+- [Deutsch Opens in a new window](/de/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_de.docx) (de) (DOCX - 1.23 MB) **First published:** 27/10/2025
+- [eesti Opens in a new window](/et/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_et.docx) (et) (DOCX - 1.18 MB) **First published:** 27/10/2025
+- [ελληνικά Opens in a new window](/el/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_el.docx) (el) (DOCX - 1.2 MB) **First published:** 27/10/2025
+- [français Opens in a new window](/fr/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_fr.docx) (fr) (DOCX - 1014.67 KB) **First published:** 27/10/2025
+- [hrvatski Opens in a new window](/hr/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_hr.docx) (hr) (DOCX - 1.45 MB) **First published:** 27/10/2025
+- [italiano Opens in a new window](/it/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_it.docx) (it) (DOCX - 4 MB) **First published:** 27/10/2025
+- [latviešu Opens in a new window](/lv/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_lv.docx) (lv) (DOCX - 2.23 MB) **First published:** 27/10/2025
+- [lietuvių Opens in a new window](/lt/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_lt.docx) (lt) (DOCX - 2.13 MB) **First published:** 27/10/2025
+- [magyar Opens in a new window](/hu/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_hu.doc) (hu) (DOC - 2.98 MB) **First published:** 27/10/2025
+- [Malti Opens in a new window](/mt/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_mt.docx) (mt) (DOCX - 1.54 MB) **First published:** 27/10/2025
+- [Nederlands Opens in a new window](/nl/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_nl.docx) (nl) (DOCX - 948.71 KB) **First published:** 27/10/2025
+- [polski Opens in a new window](/pl/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_pl.docx) (pl) (DOCX - 1.25 MB) **First published:** 27/10/2025
+- [português Opens in a new window](/pt/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_pt.docx) (pt) (DOCX - 1.49 MB) **First published:** 27/10/2025
+- [română Opens in a new window](/ro/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_ro.docx) (ro) (DOCX - 1.17 MB) **First published:** 27/10/2025
+- [slovenčina Opens in a new window](/sk/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_sk.doc) (sk) (DOC - 4.32 MB) **First published:** 27/10/2025
+- [slovenščina Opens in a new window](/sl/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_sl.docx) (sl) (DOCX - 1008.95 KB) **First published:** 27/10/2025
+- [suomi Opens in a new window](/fi/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_fi.doc) (fi) (DOC - 3.43 MB) **First published:** 27/10/2025
+- [svenska Opens in a new window](/sv/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_sv.docx) (sv) (DOCX - 1.39 MB) **First published:** 27/10/2025
+- [Íslenska Opens in a new window](/is/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_is.docx) (is) (DOCX - 1.38 MB) **First published:** 27/10/2025
+- [norsk Opens in a new window](/no/documents/product-information-tracked-changes/imbruvica-epar-product-information-tracked-changes_no.docx) (no) (DOCX - 1.68 MB) **First published:** 27/10/2025
+
+Available translations: (24)
 
 - [Clinical data](https://clinicaldata.ema.europa.eu/web/cdp/home?p_p_id=cdpdossierviewportlet_WAR_cdpdossierviewportlet=0=maximized=view=column-3=2=EMEAHC003791II0016) (variation II/0016)
 - [Clinical data](https://clinicaldata.ema.europa.eu/web/cdp/home?p_p_id=cdpdossierviewportlet_WAR_cdpdossierviewportlet=0=maximized=view=column-3=2=EMEAHC003791II0017G) (variation II/0017)
@@ -1205,9 +722,9 @@ norsk (NO) (1.68 MB - DOCX)
 
 This product is no longer an orphan medicine. It was originally designated an orphan medicine for the following indications:
 
-- [EU/3/12/984](/en/medicines/human/orphan-designations/eu-3-12-984) : [Orphan designation for the treatment of chronic lymphocytic leukaemia](/en/medicines/human/orphan-designations/eu-3-12-984) (26/04/2012)
-- [EU/3/13/1115](/en/medicines/human/orphan-designations/eu-3-13-1115) : [Orphan designation for the treatment of mantle-cell lymphoma](/en/medicines/human/orphan-designations/eu-3-13-1115) (12/03/2013)
-- [EU/3/14/1264](/en/medicines/human/orphan-designations/eu-3-14-1264) : [Orphan designation for the treatment of lymphoplasmacytic lymphoma](/en/medicines/human/orphan-designations/eu-3-14-1264) (29/04/2014)
+- [EU/3/12/984](/en/medicines/human/orphan-designations/eu-3-12-984): [Orphan designation for the treatment of chronic lymphocytic leukaemia](/en/medicines/human/orphan-designations/eu-3-12-984) (26/04/2012)
+- [EU/3/13/1115](/en/medicines/human/orphan-designations/eu-3-13-1115): [Orphan designation for the treatment of mantle-cell lymphoma](/en/medicines/human/orphan-designations/eu-3-13-1115) (12/03/2013)
+- [EU/3/14/1264](/en/medicines/human/orphan-designations/eu-3-14-1264): [Orphan designation for the treatment of lymphoplasmacytic lymphoma](/en/medicines/human/orphan-designations/eu-3-14-1264) (29/04/2014)
 
 Imbruvica was withdrawn from the Community register of orphan medicinal products in October 2021 upon request of the marketing-authorisation holder.
 
@@ -1223,6 +740,6 @@ Imbruvica was withdrawn from the Community register of orphan medicinal products
 
 **This page was last updated on**
 
-07/10/2026
+16/12/2026
 
 ## Share this page

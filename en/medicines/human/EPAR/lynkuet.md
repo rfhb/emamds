@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-09-11 15:54:00
+document_datetime: 2026-12-17 14:49:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/lynkuet.html
 document_name: lynkuet.html
 version: success
-processing_time: 0.1373195
-conversion_datetime: 2026-09-13 12:28:45.925754
+processing_time: 0.1690844
+conversion_datetime: 2026-12-23 10:24:18.065972
 docling_version:
-  docling-serve: 1.32.0
-  docling-jobkit: 3.5.0
-  docling: 2.126.0
-  docling-core: 2.96.0
-  docling-ibm-models: 4.0.2
-  docling-parse: 7.19.1
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.6.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Lynkuet
 
 [RSS](/en/individual-human-medicine.xml/266962)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 elinzanetant
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -38,6 +38,7 @@ Page contents
 - [Authorisation details](#authorisation-details)
 - [Assessment history](#assessment-history)
 - [News on Lynkuet](#news-on)
+- [Product information - with tracked changes](#product-information-with-tracked-changes-92636)
 
 - Application under evaluation
 - CHMP opinion
@@ -99,322 +100,92 @@ As for all medicines, data on the use of Lynkuet are continuously monitored. Sus
 
 Lynkuet received a marketing authorisation valid throughout the EU on 17 November 2025.
 
-Lynkuet : EPAR - Medicine overview
+##### Lynkuet : EPAR - Medicine overview
 
-English (EN) (120.42 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/en/documents/overview/lynkuet-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-298)
-
-български (BG) (144.37 KB - PDF)
+[English Opens in a new window](/en/documents/overview/lynkuet-epar-medicine-overview_en.pdf) (en) (PDF - 120.42 KB)
 
 **First published:** 27/11/2025
 
-[View](/bg/documents/overview/lynkuet-epar-medicine-overview_bg.pdf)
-
-español (ES) (120.94 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/es/documents/overview/lynkuet-epar-medicine-overview_es.pdf)
-
-čeština (CS) (143.23 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/cs/documents/overview/lynkuet-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (121.31 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/da/documents/overview/lynkuet-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (124.46 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/de/documents/overview/lynkuet-epar-medicine-overview_de.pdf)
-
-eesti (ET) (117.56 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/et/documents/overview/lynkuet-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (146.65 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/el/documents/overview/lynkuet-epar-medicine-overview_el.pdf)
-
-français (FR) (122.74 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/fr/documents/overview/lynkuet-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (142.26 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/hr/documents/overview/lynkuet-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (119.84 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/it/documents/overview/lynkuet-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (150.51 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/lv/documents/overview/lynkuet-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (142.79 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/lt/documents/overview/lynkuet-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (141.43 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/hu/documents/overview/lynkuet-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (144.88 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/mt/documents/overview/lynkuet-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (122.29 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/nl/documents/overview/lynkuet-epar-medicine-overview_nl.pdf)
-
-polski (PL) (144.47 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/pl/documents/overview/lynkuet-epar-medicine-overview_pl.pdf)
-
-português (PT) (122.32 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/pt/documents/overview/lynkuet-epar-medicine-overview_pt.pdf)
-
-română (RO) (140.95 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/ro/documents/overview/lynkuet-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (143.6 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/sk/documents/overview/lynkuet-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (142.08 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/sl/documents/overview/lynkuet-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (117.75 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/fi/documents/overview/lynkuet-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (119.37 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/sv/documents/overview/lynkuet-epar-medicine-overview_sv.pdf)
-
-Lynkuet : EPAR - Risk management plan
-
-English (EN) (611.89 KB - PDF)
-
-**First published:** 27/11/2025 **Last updated:** 11/09/2026
-
-[View](/en/documents/rmp/lynkuet-epar-risk-management-plan_en.pdf)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/lynkuet-epar-medicine-overview_bg.pdf) (bg) (PDF - 144.37 KB) **First published:** 27/11/2025
+- [español Opens in a new window](/es/documents/overview/lynkuet-epar-medicine-overview_es.pdf) (es) (PDF - 120.94 KB) **First published:** 27/11/2025
+- [čeština Opens in a new window](/cs/documents/overview/lynkuet-epar-medicine-overview_cs.pdf) (cs) (PDF - 143.23 KB) **First published:** 27/11/2025
+- [dansk Opens in a new window](/da/documents/overview/lynkuet-epar-medicine-overview_da.pdf) (da) (PDF - 121.31 KB) **First published:** 27/11/2025
+- [Deutsch Opens in a new window](/de/documents/overview/lynkuet-epar-medicine-overview_de.pdf) (de) (PDF - 124.46 KB) **First published:** 27/11/2025
+- [eesti Opens in a new window](/et/documents/overview/lynkuet-epar-medicine-overview_et.pdf) (et) (PDF - 117.56 KB) **First published:** 27/11/2025
+- [ελληνικά Opens in a new window](/el/documents/overview/lynkuet-epar-medicine-overview_el.pdf) (el) (PDF - 146.65 KB) **First published:** 27/11/2025
+- [français Opens in a new window](/fr/documents/overview/lynkuet-epar-medicine-overview_fr.pdf) (fr) (PDF - 122.74 KB) **First published:** 27/11/2025
+- [hrvatski Opens in a new window](/hr/documents/overview/lynkuet-epar-medicine-overview_hr.pdf) (hr) (PDF - 142.26 KB) **First published:** 27/11/2025
+- [italiano Opens in a new window](/it/documents/overview/lynkuet-epar-medicine-overview_it.pdf) (it) (PDF - 119.84 KB) **First published:** 27/11/2025
+- [latviešu Opens in a new window](/lv/documents/overview/lynkuet-epar-medicine-overview_lv.pdf) (lv) (PDF - 150.51 KB) **First published:** 27/11/2025
+- [lietuvių Opens in a new window](/lt/documents/overview/lynkuet-epar-medicine-overview_lt.pdf) (lt) (PDF - 142.79 KB) **First published:** 27/11/2025
+- [magyar Opens in a new window](/hu/documents/overview/lynkuet-epar-medicine-overview_hu.pdf) (hu) (PDF - 141.43 KB) **First published:** 27/11/2025
+- [Malti Opens in a new window](/mt/documents/overview/lynkuet-epar-medicine-overview_mt.pdf) (mt) (PDF - 144.88 KB) **First published:** 27/11/2025
+- [Nederlands Opens in a new window](/nl/documents/overview/lynkuet-epar-medicine-overview_nl.pdf) (nl) (PDF - 122.29 KB) **First published:** 27/11/2025
+- [polski Opens in a new window](/pl/documents/overview/lynkuet-epar-medicine-overview_pl.pdf) (pl) (PDF - 144.47 KB) **First published:** 27/11/2025
+- [português Opens in a new window](/pt/documents/overview/lynkuet-epar-medicine-overview_pt.pdf) (pt) (PDF - 122.32 KB) **First published:** 27/11/2025
+- [română Opens in a new window](/ro/documents/overview/lynkuet-epar-medicine-overview_ro.pdf) (ro) (PDF - 140.95 KB) **First published:** 27/11/2025
+- [slovenčina Opens in a new window](/sk/documents/overview/lynkuet-epar-medicine-overview_sk.pdf) (sk) (PDF - 143.6 KB) **First published:** 27/11/2025
+- [slovenščina Opens in a new window](/sl/documents/overview/lynkuet-epar-medicine-overview_sl.pdf) (sl) (PDF - 142.08 KB) **First published:** 27/11/2025
+- [suomi Opens in a new window](/fi/documents/overview/lynkuet-epar-medicine-overview_fi.pdf) (fi) (PDF - 117.75 KB) **First published:** 27/11/2025
+- [svenska Opens in a new window](/sv/documents/overview/lynkuet-epar-medicine-overview_sv.pdf) (sv) (PDF - 119.37 KB) **First published:** 27/11/2025
+
+Available translations: (22)
+
+##### Lynkuet : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/lynkuet-epar-risk-management-plan_en.pdf) (en) (PDF - 762.75 KB)
+
+**First published:** 27/11/2025 **Last updated:** 17/12/2026
 
 ## Product information
 
-Lynkuet : EPAR - Product information
-
-English (EN) (343.99 KB - PDF)
-
-**First published:** 27/11/2025 **Last updated:** 23/06/2026
-
-[View](/en/documents/product-information/lynkuet-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-599)
-
-български (BG) (498.62 KB - PDF)
-
-**First published:** 27/11/2025 **Last updated:** 23/06/2026
-
-[View](/bg/documents/product-information/lynkuet-epar-product-information_bg.pdf)
-
-español (ES) (431.41 KB - PDF)
-
-**First published:** 27/11/2025 **Last updated:** 23/06/2026
-
-[View](/es/documents/product-information/lynkuet-epar-product-information_es.pdf)
-
-čeština (CS) (495.15 KB - PDF)
-
-**First published:** 27/11/2025 **Last updated:** 23/06/2026
-
-[View](/cs/documents/product-information/lynkuet-epar-product-information_cs.pdf)
-
-dansk (DA) (453.64 KB - PDF)
-
-**First published:** 27/11/2025 **Last updated:** 23/06/2026
-
-[View](/da/documents/product-information/lynkuet-epar-product-information_da.pdf)
-
-Deutsch (DE) (480.2 KB - PDF)
-
-**First published:** 27/11/2025 **Last updated:** 23/06/2026
-
-[View](/de/documents/product-information/lynkuet-epar-product-information_de.pdf)
-
-eesti (ET) (466.28 KB - PDF)
-
-**First published:** 27/11/2025 **Last updated:** 23/06/2026
-
-[View](/et/documents/product-information/lynkuet-epar-product-information_et.pdf)
-
-ελληνικά (EL) (505.62 KB - PDF)
-
-**First published:** 27/11/2025 **Last updated:** 23/06/2026
-
-[View](/el/documents/product-information/lynkuet-epar-product-information_el.pdf)
-
-français (FR) (514.59 KB - PDF)
-
-**First published:** 27/11/2025 **Last updated:** 23/06/2026
-
-[View](/fr/documents/product-information/lynkuet-epar-product-information_fr.pdf)
-
-hrvatski (HR) (521.51 KB - PDF)
-
-**First published:** 27/11/2025 **Last updated:** 23/06/2026
-
-[View](/hr/documents/product-information/lynkuet-epar-product-information_hr.pdf)
-
-italiano (IT) (462.34 KB - PDF)
-
-**First published:** 27/11/2025 **Last updated:** 23/06/2026
-
-[View](/it/documents/product-information/lynkuet-epar-product-information_it.pdf)
-
-latviešu (LV) (474.75 KB - PDF)
-
-**First published:** 27/11/2025 **Last updated:** 23/06/2026
-
-[View](/lv/documents/product-information/lynkuet-epar-product-information_lv.pdf)
-
-lietuvių (LT) (489.88 KB - PDF)
-
-**First published:** 27/11/2025 **Last updated:** 23/06/2026
-
-[View](/lt/documents/product-information/lynkuet-epar-product-information_lt.pdf)
-
-magyar (HU) (506.41 KB - PDF)
-
-**First published:** 27/11/2025 **Last updated:** 23/06/2026
-
-[View](/hu/documents/product-information/lynkuet-epar-product-information_hu.pdf)
-
-Malti (MT) (523.68 KB - PDF)
-
-**First published:** 27/11/2025 **Last updated:** 23/06/2026
-
-[View](/mt/documents/product-information/lynkuet-epar-product-information_mt.pdf)
-
-Nederlands (NL) (474.78 KB - PDF)
-
-**First published:** 27/11/2025 **Last updated:** 23/06/2026
-
-[View](/nl/documents/product-information/lynkuet-epar-product-information_nl.pdf)
-
-polski (PL) (514.44 KB - PDF)
-
-**First published:** 27/11/2025 **Last updated:** 23/06/2026
-
-[View](/pl/documents/product-information/lynkuet-epar-product-information_pl.pdf)
-
-português (PT) (460.78 KB - PDF)
-
-**First published:** 27/11/2025 **Last updated:** 23/06/2026
-
-[View](/pt/documents/product-information/lynkuet-epar-product-information_pt.pdf)
-
-română (RO) (491.46 KB - PDF)
-
-**First published:** 27/11/2025 **Last updated:** 23/06/2026
-
-[View](/ro/documents/product-information/lynkuet-epar-product-information_ro.pdf)
-
-slovenčina (SK) (482.1 KB - PDF)
-
-**First published:** 27/11/2025 **Last updated:** 23/06/2026
-
-[View](/sk/documents/product-information/lynkuet-epar-product-information_sk.pdf)
-
-slovenščina (SL) (510.49 KB - PDF)
-
-**First published:** 27/11/2025 **Last updated:** 23/06/2026
-
-[View](/sl/documents/product-information/lynkuet-epar-product-information_sl.pdf)
-
-suomi (FI) (471.46 KB - PDF)
-
-**First published:** 27/11/2025 **Last updated:** 23/06/2026
-
-[View](/fi/documents/product-information/lynkuet-epar-product-information_fi.pdf)
-
-svenska (SV) (456.67 KB - PDF)
-
-**First published:** 27/11/2025 **Last updated:** 23/06/2026
-
-[View](/sv/documents/product-information/lynkuet-epar-product-information_sv.pdf)
-
-Íslenska (IS) (457.94 KB - PDF)
-
-**First published:** 27/11/2025 **Last updated:** 23/06/2026
-
-[View](/is/documents/product-information/lynkuet-epar-product-information_is.pdf)
-
-norsk (NO) (446.22 KB - PDF)
-
-**First published:** 27/11/2025 **Last updated:** 23/06/2026
-
-[View](/no/documents/product-information/lynkuet-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000363770
-
-11/09/2026
+##### Lynkuet : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/lynkuet-epar-product-information_en.pdf) (en) (PDF - 347.1 KB)
+
+**First published:** 27/11/2025 **Last updated:** 17/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/lynkuet-epar-product-information_bg.pdf) (bg) (PDF - 507.96 KB) **First published:** 27/11/2025 **Last updated:** 17/12/2026
+- [español Opens in a new window](/es/documents/product-information/lynkuet-epar-product-information_es.pdf) (es) (PDF - 436.32 KB) **First published:** 27/11/2025 **Last updated:** 17/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/lynkuet-epar-product-information_cs.pdf) (cs) (PDF - 549.83 KB) **First published:** 27/11/2025 **Last updated:** 17/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/lynkuet-epar-product-information_da.pdf) (da) (PDF - 458.28 KB) **First published:** 27/11/2025 **Last updated:** 17/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/lynkuet-epar-product-information_de.pdf) (de) (PDF - 487.62 KB) **First published:** 27/11/2025 **Last updated:** 17/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/lynkuet-epar-product-information_et.pdf) (et) (PDF - 473.26 KB) **First published:** 27/11/2025 **Last updated:** 17/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/lynkuet-epar-product-information_el.pdf) (el) (PDF - 538.96 KB) **First published:** 27/11/2025 **Last updated:** 17/12/2026
+- [français Opens in a new window](/fr/documents/product-information/lynkuet-epar-product-information_fr.pdf) (fr) (PDF - 520.44 KB) **First published:** 27/11/2025 **Last updated:** 17/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/lynkuet-epar-product-information_hr.pdf) (hr) (PDF - 532.02 KB) **First published:** 27/11/2025 **Last updated:** 17/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/lynkuet-epar-product-information_it.pdf) (it) (PDF - 466.55 KB) **First published:** 27/11/2025 **Last updated:** 17/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/lynkuet-epar-product-information_lv.pdf) (lv) (PDF - 524.11 KB) **First published:** 27/11/2025 **Last updated:** 17/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/lynkuet-epar-product-information_lt.pdf) (lt) (PDF - 496.32 KB) **First published:** 27/11/2025 **Last updated:** 17/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/lynkuet-epar-product-information_hu.pdf) (hu) (PDF - 513.45 KB) **First published:** 27/11/2025 **Last updated:** 17/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/lynkuet-epar-product-information_mt.pdf) (mt) (PDF - 529.4 KB) **First published:** 27/11/2025 **Last updated:** 17/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/lynkuet-epar-product-information_nl.pdf) (nl) (PDF - 479.82 KB) **First published:** 27/11/2025 **Last updated:** 17/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/lynkuet-epar-product-information_pl.pdf) (pl) (PDF - 520 KB) **First published:** 27/11/2025 **Last updated:** 17/12/2026
+- [português Opens in a new window](/pt/documents/product-information/lynkuet-epar-product-information_pt.pdf) (pt) (PDF - 467.09 KB) **First published:** 27/11/2025 **Last updated:** 17/12/2026
+- [română Opens in a new window](/ro/documents/product-information/lynkuet-epar-product-information_ro.pdf) (ro) (PDF - 495.58 KB) **First published:** 27/11/2025 **Last updated:** 17/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/lynkuet-epar-product-information_sk.pdf) (sk) (PDF - 485.97 KB) **First published:** 27/11/2025 **Last updated:** 17/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/lynkuet-epar-product-information_sl.pdf) (sl) (PDF - 515.33 KB) **First published:** 27/11/2025 **Last updated:** 17/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/lynkuet-epar-product-information_fi.pdf) (fi) (PDF - 477.99 KB) **First published:** 27/11/2025 **Last updated:** 17/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/lynkuet-epar-product-information_sv.pdf) (sv) (PDF - 461.9 KB) **First published:** 27/11/2025 **Last updated:** 17/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/lynkuet-epar-product-information_is.pdf) (is) (PDF - 463.24 KB) **First published:** 27/11/2025 **Last updated:** 17/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/lynkuet-epar-product-information_no.pdf) (no) (PDF - 450.13 KB) **First published:** 27/11/2025 **Last updated:** 17/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000359087
+
+01/10/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
-Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -424,159 +195,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Lynkuet : EPAR - All authorised presentations
+##### Lynkuet : EPAR - All authorised presentations
 
-English (EN) (47.8 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/en/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-222)
-
-български (BG) (66.49 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_en.pdf) (en) (PDF - 47.8 KB)
 
 **First published:** 27/11/2025
 
-[View](/bg/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (51.38 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/es/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (52.81 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/cs/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (51 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/da/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (52.89 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/de/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (58.24 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/et/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (58.07 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/el/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (52.97 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/fr/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (50.24 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/hr/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (56.88 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/it/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (52.46 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/lv/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (75.02 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/lt/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (52.34 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/hu/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (54.21 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/mt/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (49.97 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/nl/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (59.58 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/pl/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (48.28 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/pt/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (51.91 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/ro/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (57.65 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/sk/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (50.86 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/sl/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (57.56 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/fi/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (49.83 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/sv/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (49.83 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/is/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (48.7 KB - PDF)
-
-**First published:** 27/11/2025
-
-[View](/no/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 66.49 KB) **First published:** 27/11/2025
+- [español Opens in a new window](/es/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_es.pdf) (es) (PDF - 51.38 KB) **First published:** 27/11/2025
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 52.81 KB) **First published:** 27/11/2025
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_da.pdf) (da) (PDF - 51 KB) **First published:** 27/11/2025
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_de.pdf) (de) (PDF - 52.89 KB) **First published:** 27/11/2025
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_et.pdf) (et) (PDF - 58.24 KB) **First published:** 27/11/2025
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_el.pdf) (el) (PDF - 58.07 KB) **First published:** 27/11/2025
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 52.97 KB) **First published:** 27/11/2025
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 50.24 KB) **First published:** 27/11/2025
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_it.pdf) (it) (PDF - 56.88 KB) **First published:** 27/11/2025
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 52.46 KB) **First published:** 27/11/2025
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 75.02 KB) **First published:** 27/11/2025
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 52.34 KB) **First published:** 27/11/2025
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 54.21 KB) **First published:** 27/11/2025
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 49.97 KB) **First published:** 27/11/2025
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 59.58 KB) **First published:** 27/11/2025
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 48.28 KB) **First published:** 27/11/2025
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 51.91 KB) **First published:** 27/11/2025
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 57.65 KB) **First published:** 27/11/2025
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 50.86 KB) **First published:** 27/11/2025
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 57.56 KB) **First published:** 27/11/2025
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 49.83 KB) **First published:** 27/11/2025
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_is.pdf) (is) (PDF - 49.83 KB) **First published:** 27/11/2025
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/lynkuet-epar-all-authorised-presentations_no.pdf) (no) (PDF - 48.7 KB) **First published:** 27/11/2025
+
+Available translations: (24)
 
 ## Product details
 
@@ -587,7 +239,7 @@ norsk (NO) (48.7 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - elinzanetant
 - **Therapeutic area (MeSH)**
-        - Hot Flashes
+    -   - Hot Flashes
         - Menopause
         - Breast Neoplasms
 - **Anatomical therapeutic chemical (ATC) code**
@@ -606,15 +258,16 @@ Treatment of moderate to severe vasomotor symptoms (VMS).
 - **EMA product number**
     - EMEA/H/C/006298
 - **Additional monitoring**
-    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821) .
+    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
 - **Marketing authorisation holder**
-    - Bayer AG 51368 Leverkusen  Germany
+    - Bayer AG 51368 Leverkusen  
+    Germany
 - **Opinion adopted**
     - 18/09/2025
 - **Marketing authorisation issued**
     - 17/11/2025
 - **Revision**
-    - 2
+    - 3
 
 ## Assessment history
 
@@ -624,35 +277,31 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Lynkuet : EPAR - Procedural steps taken and scientific information after authorisation
+##### Lynkuet : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (153.03 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/lynkuet-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 159.47 KB)
 
-**First published:** 23/06/2026 **Last updated:** 11/09/2026
-
-[View](/en/documents/procedural-steps-after/lynkuet-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+**First published:** 23/06/2026 **Last updated:** 17/12/2026
 
 ### Initial marketing authorisation documents
 
-Lynkuet : EPAR - Public assessment report
+##### Lynkuet : EPAR - Public assessment report
 
-Reference Number: EMA/CHMP/299122/2025
+**Reference number:**EMA/CHMP/299122/2025
 
-English (EN) (4.11 MB - PDF)
+[English Opens in a new window](/en/documents/assessment-report/lynkuet-epar-public-assessment-report_en.pdf) (en) (PDF - 4.11 MB)
 
 **First published:** 27/11/2025
 
-[View](/en/documents/assessment-report/lynkuet-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Lynkuet
 
-CHMP summary of positive opinion for Lynkuet
+Adopted
 
-Adopted Reference Number: EMA/CHMP/299126/2025
+**Reference number:**EMA/CHMP/299126/2025
 
-English (EN) (128.24 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-lynkuet_en.pdf) (en) (PDF - 128.24 KB)
 
 **First published:** 19/09/2025
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-lynkuet_en.pdf)
 
 ## News on Lynkuet
 
@@ -660,8 +309,47 @@ English (EN) (128.24 KB - PDF)
 
 19/09/2025
 
+## Product information - with tracked changes
+
+The approved product information for this medicine is available below showing the changes since the previous procedure affecting the product information. The same document without tracked changes is above under 'Product information'.
+
+##### Lynkuet : EPAR - Product information - tracked changes
+
+[English Opens in a new window](/en/documents/product-information-tracked-changes/lynkuet-epar-product-information-tracked-changes_en.docx) (en) (DOCX - 151 KB)
+
+**First published:** 17/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information-tracked-changes/lynkuet-epar-product-information-tracked-changes_bg.docx) (bg) (DOCX - 144.57 KB) **First published:** 17/12/2026
+- [español Opens in a new window](/es/documents/product-information-tracked-changes/lynkuet-epar-product-information-tracked-changes_es.docx) (es) (DOCX - 137.99 KB) **First published:** 17/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information-tracked-changes/lynkuet-epar-product-information-tracked-changes_cs.docx) (cs) (DOCX - 137.49 KB) **First published:** 17/12/2026
+- [dansk Opens in a new window](/da/documents/product-information-tracked-changes/lynkuet-epar-product-information-tracked-changes_da.docx) (da) (DOCX - 131.04 KB) **First published:** 17/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information-tracked-changes/lynkuet-epar-product-information-tracked-changes_de.docx) (de) (DOCX - 143.1 KB) **First published:** 17/12/2026
+- [eesti Opens in a new window](/et/documents/product-information-tracked-changes/lynkuet-epar-product-information-tracked-changes_et.docx) (et) (DOCX - 135.21 KB) **First published:** 17/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information-tracked-changes/lynkuet-epar-product-information-tracked-changes_el.docx) (el) (DOCX - 119.68 KB) **First published:** 17/12/2026
+- [français Opens in a new window](/fr/documents/product-information-tracked-changes/lynkuet-epar-product-information-tracked-changes_fr.docx) (fr) (DOCX - 140.4 KB) **First published:** 17/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information-tracked-changes/lynkuet-epar-product-information-tracked-changes_hr.docx) (hr) (DOCX - 143.33 KB) **First published:** 17/12/2026
+- [italiano Opens in a new window](/it/documents/product-information-tracked-changes/lynkuet-epar-product-information-tracked-changes_it.docx) (it) (DOCX - 144.24 KB) **First published:** 17/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information-tracked-changes/lynkuet-epar-product-information-tracked-changes_lv.docx) (lv) (DOCX - 132.5 KB) **First published:** 17/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information-tracked-changes/lynkuet-epar-product-information-tracked-changes_lt.docx) (lt) (DOCX - 139.89 KB) **First published:** 17/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information-tracked-changes/lynkuet-epar-product-information-tracked-changes_hu.docx) (hu) (DOCX - 147.22 KB) **First published:** 17/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information-tracked-changes/lynkuet-epar-product-information-tracked-changes_mt.docx) (mt) (DOCX - 135.95 KB) **First published:** 17/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information-tracked-changes/lynkuet-epar-product-information-tracked-changes_nl.docx) (nl) (DOCX - 140.92 KB) **First published:** 17/12/2026
+- [polski Opens in a new window](/pl/documents/product-information-tracked-changes/lynkuet-epar-product-information-tracked-changes_pl.docx) (pl) (DOCX - 139.97 KB) **First published:** 17/12/2026
+- [português Opens in a new window](/pt/documents/product-information-tracked-changes/lynkuet-epar-product-information-tracked-changes_pt.docx) (pt) (DOCX - 149.77 KB) **First published:** 17/12/2026
+- [română Opens in a new window](/ro/documents/product-information-tracked-changes/lynkuet-epar-product-information-tracked-changes_ro.docx) (ro) (DOCX - 139.21 KB) **First published:** 17/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information-tracked-changes/lynkuet-epar-product-information-tracked-changes_sk.docx) (sk) (DOCX - 151.66 KB) **First published:** 17/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information-tracked-changes/lynkuet-epar-product-information-tracked-changes_sl.docx) (sl) (DOCX - 144.05 KB) **First published:** 17/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information-tracked-changes/lynkuet-epar-product-information-tracked-changes_fi.docx) (fi) (DOCX - 140.95 KB) **First published:** 17/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information-tracked-changes/lynkuet-epar-product-information-tracked-changes_sv.docx) (sv) (DOCX - 134.44 KB) **First published:** 17/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information-tracked-changes/lynkuet-epar-product-information-tracked-changes_is.docx) (is) (DOCX - 135.25 KB) **First published:** 17/12/2026
+- [norsk Opens in a new window](/no/documents/product-information-tracked-changes/lynkuet-epar-product-information-tracked-changes_no.docx) (no) (DOCX - 137.42 KB) **First published:** 17/12/2026
+
+Available translations: (24)
+
 **This page was last updated on**
 
-11/09/2026
+17/12/2026
 
 ## Share this page

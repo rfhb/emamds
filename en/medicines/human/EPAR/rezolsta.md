@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-09-08 14:47:00
+document_datetime: 2026-12-21 10:25:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/rezolsta.html
 document_name: rezolsta.html
 version: success
-processing_time: 0.163426
-conversion_datetime: 2026-09-11 17:58:46.934858
+processing_time: 0.1740473
+conversion_datetime: 2026-12-23 10:25:55.06959
 docling_version:
-  docling-serve: 1.32.0
-  docling-jobkit: 3.5.0
-  docling: 2.126.0
-  docling-core: 2.96.0
-  docling-ibm-models: 4.0.2
-  docling-parse: 7.19.1
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.6.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Rezolsta
 
 [RSS](/en/individual-human-medicine.xml/65544)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 darunavir / cobicistat
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -101,324 +101,94 @@ As for all medicines, data on the use of Rezolsta are continuously monitored. Si
 
 Rezolsta received a marketing authorisation valid throughout the EU on 19 November 2014.
 
-Rezolsta : EPAR - Medicine overview
+##### Rezolsta : EPAR - Medicine overview
 
-Reference Number: EMEA/H/C/002819
+**Reference number:**EMEA/H/C/002819
 
-English (EN) (127.3 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 04/08/2025
-
-[View](/en/documents/overview/rezolsta-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-306)
-
-български (BG) (139.18 KB - PDF)
+[English Opens in a new window](/en/documents/overview/rezolsta-epar-medicine-overview_en.pdf) (en) (PDF - 127.3 KB)
 
 **First published:** 12/12/2014 **Last updated:** 04/08/2025
 
-[View](/bg/documents/overview/rezolsta-epar-medicine-overview_bg.pdf)
-
-español (ES) (114.34 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 04/08/2025
-
-[View](/es/documents/overview/rezolsta-epar-medicine-overview_es.pdf)
-
-čeština (CS) (137.64 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 04/08/2025
-
-[View](/cs/documents/overview/rezolsta-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (112.75 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 04/08/2025
-
-[View](/da/documents/overview/rezolsta-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (116.48 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 04/08/2025
-
-[View](/de/documents/overview/rezolsta-epar-medicine-overview_de.pdf)
-
-eesti (ET) (111.59 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 04/08/2025
-
-[View](/et/documents/overview/rezolsta-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (140.03 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 04/08/2025
-
-[View](/el/documents/overview/rezolsta-epar-medicine-overview_el.pdf)
-
-français (FR) (115.42 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 04/08/2025
-
-[View](/fr/documents/overview/rezolsta-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (136.47 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 04/08/2025
-
-[View](/hr/documents/overview/rezolsta-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (112.99 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 04/08/2025
-
-[View](/it/documents/overview/rezolsta-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (143.29 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 04/08/2025
-
-[View](/lv/documents/overview/rezolsta-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (136.34 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 04/08/2025
-
-[View](/lt/documents/overview/rezolsta-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (138.77 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 04/08/2025
-
-[View](/hu/documents/overview/rezolsta-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (139.93 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 04/08/2025
-
-[View](/mt/documents/overview/rezolsta-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (113.57 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 04/08/2025
-
-[View](/nl/documents/overview/rezolsta-epar-medicine-overview_nl.pdf)
-
-polski (PL) (139.27 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 04/08/2025
-
-[View](/pl/documents/overview/rezolsta-epar-medicine-overview_pl.pdf)
-
-português (PT) (115.15 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 04/08/2025
-
-[View](/pt/documents/overview/rezolsta-epar-medicine-overview_pt.pdf)
-
-română (RO) (134.79 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 04/08/2025
-
-[View](/ro/documents/overview/rezolsta-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (136.65 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 04/08/2025
-
-[View](/sk/documents/overview/rezolsta-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (132.78 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 04/08/2025
-
-[View](/sl/documents/overview/rezolsta-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (111.85 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 04/08/2025
-
-[View](/fi/documents/overview/rezolsta-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (112.89 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 04/08/2025
-
-[View](/sv/documents/overview/rezolsta-epar-medicine-overview_sv.pdf)
-
-Rezolsta : EPAR - Risk management plan
-
-English (EN) (10.72 MB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/rezolsta-epar-medicine-overview_bg.pdf) (bg) (PDF - 139.18 KB) **First published:** 12/12/2014 **Last updated:** 04/08/2025
+- [español Opens in a new window](/es/documents/overview/rezolsta-epar-medicine-overview_es.pdf) (es) (PDF - 114.34 KB) **First published:** 12/12/2014 **Last updated:** 04/08/2025
+- [čeština Opens in a new window](/cs/documents/overview/rezolsta-epar-medicine-overview_cs.pdf) (cs) (PDF - 137.64 KB) **First published:** 12/12/2014 **Last updated:** 04/08/2025
+- [dansk Opens in a new window](/da/documents/overview/rezolsta-epar-medicine-overview_da.pdf) (da) (PDF - 112.75 KB) **First published:** 12/12/2014 **Last updated:** 04/08/2025
+- [Deutsch Opens in a new window](/de/documents/overview/rezolsta-epar-medicine-overview_de.pdf) (de) (PDF - 116.48 KB) **First published:** 12/12/2014 **Last updated:** 04/08/2025
+- [eesti Opens in a new window](/et/documents/overview/rezolsta-epar-medicine-overview_et.pdf) (et) (PDF - 111.59 KB) **First published:** 12/12/2014 **Last updated:** 04/08/2025
+- [ελληνικά Opens in a new window](/el/documents/overview/rezolsta-epar-medicine-overview_el.pdf) (el) (PDF - 140.03 KB) **First published:** 12/12/2014 **Last updated:** 04/08/2025
+- [français Opens in a new window](/fr/documents/overview/rezolsta-epar-medicine-overview_fr.pdf) (fr) (PDF - 115.42 KB) **First published:** 12/12/2014 **Last updated:** 04/08/2025
+- [hrvatski Opens in a new window](/hr/documents/overview/rezolsta-epar-medicine-overview_hr.pdf) (hr) (PDF - 136.47 KB) **First published:** 12/12/2014 **Last updated:** 04/08/2025
+- [italiano Opens in a new window](/it/documents/overview/rezolsta-epar-medicine-overview_it.pdf) (it) (PDF - 112.99 KB) **First published:** 12/12/2014 **Last updated:** 04/08/2025
+- [latviešu Opens in a new window](/lv/documents/overview/rezolsta-epar-medicine-overview_lv.pdf) (lv) (PDF - 143.29 KB) **First published:** 12/12/2014 **Last updated:** 04/08/2025
+- [lietuvių Opens in a new window](/lt/documents/overview/rezolsta-epar-medicine-overview_lt.pdf) (lt) (PDF - 136.34 KB) **First published:** 12/12/2014 **Last updated:** 04/08/2025
+- [magyar Opens in a new window](/hu/documents/overview/rezolsta-epar-medicine-overview_hu.pdf) (hu) (PDF - 138.77 KB) **First published:** 12/12/2014 **Last updated:** 04/08/2025
+- [Malti Opens in a new window](/mt/documents/overview/rezolsta-epar-medicine-overview_mt.pdf) (mt) (PDF - 139.93 KB) **First published:** 12/12/2014 **Last updated:** 04/08/2025
+- [Nederlands Opens in a new window](/nl/documents/overview/rezolsta-epar-medicine-overview_nl.pdf) (nl) (PDF - 113.57 KB) **First published:** 12/12/2014 **Last updated:** 04/08/2025
+- [polski Opens in a new window](/pl/documents/overview/rezolsta-epar-medicine-overview_pl.pdf) (pl) (PDF - 139.27 KB) **First published:** 12/12/2014 **Last updated:** 04/08/2025
+- [português Opens in a new window](/pt/documents/overview/rezolsta-epar-medicine-overview_pt.pdf) (pt) (PDF - 115.15 KB) **First published:** 12/12/2014 **Last updated:** 04/08/2025
+- [română Opens in a new window](/ro/documents/overview/rezolsta-epar-medicine-overview_ro.pdf) (ro) (PDF - 134.79 KB) **First published:** 12/12/2014 **Last updated:** 04/08/2025
+- [slovenčina Opens in a new window](/sk/documents/overview/rezolsta-epar-medicine-overview_sk.pdf) (sk) (PDF - 136.65 KB) **First published:** 12/12/2014 **Last updated:** 04/08/2025
+- [slovenščina Opens in a new window](/sl/documents/overview/rezolsta-epar-medicine-overview_sl.pdf) (sl) (PDF - 132.78 KB) **First published:** 12/12/2014 **Last updated:** 04/08/2025
+- [suomi Opens in a new window](/fi/documents/overview/rezolsta-epar-medicine-overview_fi.pdf) (fi) (PDF - 111.85 KB) **First published:** 12/12/2014 **Last updated:** 04/08/2025
+- [svenska Opens in a new window](/sv/documents/overview/rezolsta-epar-medicine-overview_sv.pdf) (sv) (PDF - 112.89 KB) **First published:** 12/12/2014 **Last updated:** 04/08/2025
+
+Available translations: (22)
+
+##### Rezolsta : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/rezolsta-epar-risk-management-plan_en.pdf) (en) (PDF - 10.72 MB)
 
 **First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/en/documents/rmp/rezolsta-epar-risk-management-plan_en.pdf)
 
 ## Product information
 
-Rezolsta : EPAR - Product Information
-
-English (EN) (617.12 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/en/documents/product-information/rezolsta-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-840)
-
-български (BG) (648.91 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/bg/documents/product-information/rezolsta-epar-product-information_bg.pdf)
-
-español (ES) (639.1 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/es/documents/product-information/rezolsta-epar-product-information_es.pdf)
-
-čeština (CS) (643.49 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/cs/documents/product-information/rezolsta-epar-product-information_cs.pdf)
-
-dansk (DA) (600.97 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/da/documents/product-information/rezolsta-epar-product-information_da.pdf)
-
-Deutsch (DE) (650.26 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/de/documents/product-information/rezolsta-epar-product-information_de.pdf)
-
-eesti (ET) (601.35 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/et/documents/product-information/rezolsta-epar-product-information_et.pdf)
-
-ελληνικά (EL) (665.05 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/el/documents/product-information/rezolsta-epar-product-information_el.pdf)
-
-français (FR) (616.1 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/fr/documents/product-information/rezolsta-epar-product-information_fr.pdf)
-
-hrvatski (HR) (668.9 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/hr/documents/product-information/rezolsta-epar-product-information_hr.pdf)
-
-italiano (IT) (593.95 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/it/documents/product-information/rezolsta-epar-product-information_it.pdf)
-
-latviešu (LV) (628.03 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/lv/documents/product-information/rezolsta-epar-product-information_lv.pdf)
-
-lietuvių (LT) (602.24 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/lt/documents/product-information/rezolsta-epar-product-information_lt.pdf)
-
-magyar (HU) (650.18 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/hu/documents/product-information/rezolsta-epar-product-information_hu.pdf)
-
-Malti (MT) (762.87 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/mt/documents/product-information/rezolsta-epar-product-information_mt.pdf)
-
-Nederlands (NL) (647.7 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/nl/documents/product-information/rezolsta-epar-product-information_nl.pdf)
-
-polski (PL) (659.32 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/pl/documents/product-information/rezolsta-epar-product-information_pl.pdf)
-
-português (PT) (648.05 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/pt/documents/product-information/rezolsta-epar-product-information_pt.pdf)
-
-română (RO) (704.4 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/ro/documents/product-information/rezolsta-epar-product-information_ro.pdf)
-
-slovenčina (SK) (677.28 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/sk/documents/product-information/rezolsta-epar-product-information_sk.pdf)
-
-slovenščina (SL) (650.25 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/sl/documents/product-information/rezolsta-epar-product-information_sl.pdf)
-
-suomi (FI) (684.5 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/fi/documents/product-information/rezolsta-epar-product-information_fi.pdf)
-
-svenska (SV) (593.85 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/sv/documents/product-information/rezolsta-epar-product-information_sv.pdf)
-
-Íslenska (IS) (621.88 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/is/documents/product-information/rezolsta-epar-product-information_is.pdf)
-
-norsk (NO) (594.58 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/no/documents/product-information/rezolsta-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** X/0000268372
-
-27/08/2026
+##### Rezolsta : EPAR - Product Information
+
+[English Opens in a new window](/en/documents/product-information/rezolsta-epar-product-information_en.pdf) (en) (PDF - 617.51 KB)
+
+**First published:** 12/12/2014 **Last updated:** 21/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/rezolsta-epar-product-information_bg.pdf) (bg) (PDF - 649.07 KB) **First published:** 12/12/2014 **Last updated:** 21/12/2026
+- [español Opens in a new window](/es/documents/product-information/rezolsta-epar-product-information_es.pdf) (es) (PDF - 639.24 KB) **First published:** 12/12/2014 **Last updated:** 21/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/rezolsta-epar-product-information_cs.pdf) (cs) (PDF - 643.75 KB) **First published:** 12/12/2014 **Last updated:** 21/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/rezolsta-epar-product-information_da.pdf) (da) (PDF - 601.18 KB) **First published:** 12/12/2014 **Last updated:** 21/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/rezolsta-epar-product-information_de.pdf) (de) (PDF - 650.75 KB) **First published:** 12/12/2014 **Last updated:** 21/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/rezolsta-epar-product-information_et.pdf) (et) (PDF - 601.83 KB) **First published:** 12/12/2014 **Last updated:** 21/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/rezolsta-epar-product-information_el.pdf) (el) (PDF - 666.03 KB) **First published:** 12/12/2014 **Last updated:** 21/12/2026
+- [français Opens in a new window](/fr/documents/product-information/rezolsta-epar-product-information_fr.pdf) (fr) (PDF - 616.53 KB) **First published:** 12/12/2014 **Last updated:** 21/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/rezolsta-epar-product-information_hr.pdf) (hr) (PDF - 669.03 KB) **First published:** 12/12/2014 **Last updated:** 21/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/rezolsta-epar-product-information_it.pdf) (it) (PDF - 594.53 KB) **First published:** 12/12/2014 **Last updated:** 21/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/rezolsta-epar-product-information_lv.pdf) (lv) (PDF - 628.11 KB) **First published:** 12/12/2014 **Last updated:** 21/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/rezolsta-epar-product-information_lt.pdf) (lt) (PDF - 602.48 KB) **First published:** 12/12/2014 **Last updated:** 21/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/rezolsta-epar-product-information_hu.pdf) (hu) (PDF - 650.33 KB) **First published:** 12/12/2014 **Last updated:** 21/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/rezolsta-epar-product-information_mt.pdf) (mt) (PDF - 763.88 KB) **First published:** 12/12/2014 **Last updated:** 21/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/rezolsta-epar-product-information_nl.pdf) (nl) (PDF - 647.76 KB) **First published:** 12/12/2014 **Last updated:** 21/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/rezolsta-epar-product-information_pl.pdf) (pl) (PDF - 659.87 KB) **First published:** 12/12/2014 **Last updated:** 21/12/2026
+- [português Opens in a new window](/pt/documents/product-information/rezolsta-epar-product-information_pt.pdf) (pt) (PDF - 648.46 KB) **First published:** 12/12/2014 **Last updated:** 21/12/2026
+- [română Opens in a new window](/ro/documents/product-information/rezolsta-epar-product-information_ro.pdf) (ro) (PDF - 704.52 KB) **First published:** 12/12/2014 **Last updated:** 21/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/rezolsta-epar-product-information_sk.pdf) (sk) (PDF - 677.43 KB) **First published:** 12/12/2014 **Last updated:** 21/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/rezolsta-epar-product-information_sl.pdf) (sl) (PDF - 650.67 KB) **First published:** 12/12/2014 **Last updated:** 21/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/rezolsta-epar-product-information_fi.pdf) (fi) (PDF - 684.96 KB) **First published:** 12/12/2014 **Last updated:** 21/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/rezolsta-epar-product-information_sv.pdf) (sv) (PDF - 594.04 KB) **First published:** 12/12/2014 **Last updated:** 21/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/rezolsta-epar-product-information_is.pdf) (is) (PDF - 622.39 KB) **First published:** 12/12/2014 **Last updated:** 21/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/rezolsta-epar-product-information_no.pdf) (no) (PDF - 594.88 KB) **First published:** 12/12/2014 **Last updated:** 21/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000379051
+
+18/12/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
-Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -428,169 +198,50 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Rezolsta : EPAR - All Authorised presentations
+##### Rezolsta : EPAR - All Authorised presentations
 
-English (EN) (47.48 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/en/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-485)
-
-български (BG) (50.92 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_en.pdf) (en) (PDF - 47.48 KB)
 
 **First published:** 12/12/2014 **Last updated:** 08/09/2026
 
-[View](/bg/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (50.46 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/es/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (53.06 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/cs/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (52.42 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/da/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (52.59 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/de/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (51.26 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/et/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (46.41 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/el/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (47.54 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/fr/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (48.06 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/hr/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (50.7 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/it/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (52.45 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/lv/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (52.88 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/lt/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (52.42 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/hu/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (53.74 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/mt/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (51.17 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/nl/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (51.42 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/pl/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (47.45 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/pt/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (50.27 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/ro/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (52.44 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/sk/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (50.75 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/sl/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (50.55 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/fi/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (49.89 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/sv/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (50.12 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/is/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (51.11 KB - PDF)
-
-**First published:** 12/12/2014 **Last updated:** 08/09/2026
-
-[View](/no/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 50.92 KB) **First published:** 12/12/2014 **Last updated:** 08/09/2026
+- [español Opens in a new window](/es/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_es.pdf) (es) (PDF - 50.46 KB) **First published:** 12/12/2014 **Last updated:** 08/09/2026
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 53.06 KB) **First published:** 12/12/2014 **Last updated:** 08/09/2026
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_da.pdf) (da) (PDF - 52.42 KB) **First published:** 12/12/2014 **Last updated:** 08/09/2026
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_de.pdf) (de) (PDF - 52.59 KB) **First published:** 12/12/2014 **Last updated:** 08/09/2026
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_et.pdf) (et) (PDF - 51.26 KB) **First published:** 12/12/2014 **Last updated:** 08/09/2026
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_el.pdf) (el) (PDF - 46.41 KB) **First published:** 12/12/2014 **Last updated:** 08/09/2026
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 47.54 KB) **First published:** 12/12/2014 **Last updated:** 08/09/2026
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 48.06 KB) **First published:** 12/12/2014 **Last updated:** 08/09/2026
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_it.pdf) (it) (PDF - 50.7 KB) **First published:** 12/12/2014 **Last updated:** 08/09/2026
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 52.45 KB) **First published:** 12/12/2014 **Last updated:** 08/09/2026
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 52.88 KB) **First published:** 12/12/2014 **Last updated:** 08/09/2026
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 52.42 KB) **First published:** 12/12/2014 **Last updated:** 08/09/2026
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 53.74 KB) **First published:** 12/12/2014 **Last updated:** 08/09/2026
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 51.17 KB) **First published:** 12/12/2014 **Last updated:** 08/09/2026
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 51.42 KB) **First published:** 12/12/2014 **Last updated:** 08/09/2026
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 47.45 KB) **First published:** 12/12/2014 **Last updated:** 08/09/2026
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 50.27 KB) **First published:** 12/12/2014 **Last updated:** 08/09/2026
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 52.44 KB) **First published:** 12/12/2014 **Last updated:** 08/09/2026
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 50.75 KB) **First published:** 12/12/2014 **Last updated:** 08/09/2026
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 50.55 KB) **First published:** 12/12/2014 **Last updated:** 08/09/2026
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 49.89 KB) **First published:** 12/12/2014 **Last updated:** 08/09/2026
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_is.pdf) (is) (PDF - 50.12 KB) **First published:** 12/12/2014 **Last updated:** 08/09/2026
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/rezolsta-epar-all-authorised-presentations_no.pdf) (no) (PDF - 51.11 KB) **First published:** 12/12/2014 **Last updated:** 08/09/2026
+
+Available translations: (24)
 
 ## Product details
 
 - **Name of medicine**
     - Rezolsta
 - **Active substance**
-        - darunavir
+    -   - darunavir
         - cobicistat
 - **International non-proprietary name (INN) or common name**
-        - darunavir
+    -   - darunavir
         - cobicistat
 - **Therapeutic area (MeSH)**
     - HIV Infections
@@ -613,7 +264,7 @@ Rezolsta is indicated, in combination with other antiretroviral medicinal produc
 - **Marketing authorisation issued**
     - 19/11/2014
 - **Revision**
-    - 20
+    - 21
 
 ## Assessment history
 
@@ -623,113 +274,107 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Rezolsta : EPAR - Procedural steps taken and scientific information after authorisation
+##### Rezolsta : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (158.79 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/rezolsta-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 166.02 KB)
 
-**First published:** 14/04/2025 **Last updated:** 08/09/2026
+**First published:** 14/04/2025 **Last updated:** 21/12/2026
 
-[View](/en/documents/procedural-steps-after/rezolsta-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Rezolsta : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Rezolsta : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (296.09 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/rezolsta-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 296.09 KB)
 
 **First published:** 15/03/2016 **Last updated:** 04/08/2025
 
-[View](/en/documents/procedural-steps-after/rezolsta-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### Rezolsta-H-C-002819-X-0000268372 : EPAR - Assessment report - Variation
 
-Rezolsta-H-C-002819-X-0000268372 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-2184404
+**Reference number:**EMADOC-1700519818-2184404
 
-English (EN) (5.48 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/rezolsta-h-c-002819-x-0000268372-epar-assessment-report-variation_en.pdf) (en) (PDF - 5.48 MB)
 
 **First published:** 08/09/2026
 
-[View](/en/documents/variation-report/rezolsta-h-c-002819-x-0000268372-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Rezolsta (X-0000268372)
 
-CHMP post-authorisation summary of positive opinion for Rezolsta (X-0000268372)
+**Reference number:**EMADOC-1700519818-3224353
 
-Reference Number: EMADOC-1700519818-3224353
-
-English (EN) (188.33 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-rezolsta-x-0000268372_en.pdf) (en) (PDF - 188.33 KB)
 
 **First published:** 26/06/2026
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-rezolsta-x-0000268372_en.pdf)
+##### Rezolsta-H-C-002819-X-0054-G : EPAR - Assessment report - Variation
 
-Rezolsta-H-C-002819-X-0054-G : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/196660/2025
+**Reference number:**EMA/196660/2025
 
-English (EN) (2.77 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/rezolsta-h-c-002819-x-0054-g-epar-assessment-report-variation_en.pdf) (en) (PDF - 2.77 MB)
 
 **First published:** 04/08/2025
 
-[View](/en/documents/variation-report/rezolsta-h-c-002819-x-0054-g-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Rezolsta (X-54-G)
 
-CHMP post-authorisation summary of positive opinion for Rezolsta (X-54-G)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/162393/2025
+**Reference number:**EMA/CHMP/162393/2025
 
-English (EN) (140.03 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-rezolsta-x-54-g_en.pdf) (en) (PDF - 140.03 KB)
 
 **First published:** 23/05/2025
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-rezolsta-x-54-g_en.pdf)
+##### Rezolsta-H-C-002819-P46-007 : EPAR - Assessment Report - Variation
 
-Rezolsta-H-C-002819-P46-007 : EPAR - Assessment Report - Variation
+Adopted
 
-Adopted Reference Number: EMA/CHMP/319165/2023
+**Reference number:**EMA/CHMP/319165/2023
 
-English (EN) (602.28 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/rezolsta-h-c-002819-p46-007-epar-assessment-report-variation_en.pdf) (en) (PDF - 602.28 KB)
 
 **First published:** 21/11/2023
 
-[View](/en/documents/variation-report/rezolsta-h-c-002819-p46-007-epar-assessment-report-variation_en.pdf)
+##### Rezolsta-H-C-002819-II-0033 : EPAR - Assessment report - Variation
 
-Rezolsta-H-C-002819-II-0033 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/74699/2020
+**Reference number:**EMA/74699/2020
 
-English (EN) (1.78 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/rezolsta-h-c-002819-ii-0033-epar-assessment-report-variation_en.pdf) (en) (PDF - 1.78 MB)
 
 **First published:** 24/03/2020
 
-[View](/en/documents/variation-report/rezolsta-h-c-002819-ii-0033-epar-assessment-report-variation_en.pdf)
+##### Rezolsta-H-C-002819-WS-1544-0030 : EPAR - Assessment report - Variation
 
-Rezolsta-H-C-002819-WS-1544-0030 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/256624/2019
+**Reference number:**EMA/256624/2019
 
-English (EN) (397.57 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/rezolsta-h-c-002819-ws-1544-0030-epar-assessment-report-variation_en.pdf) (en) (PDF - 397.57 KB)
 
 **First published:** 16/08/2019
 
-[View](/en/documents/variation-report/rezolsta-h-c-002819-ws-1544-0030-epar-assessment-report-variation_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Rezolsta : EPAR - Public assessment report
+##### Rezolsta : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/669488/2014 Corr.
+Adopted
 
-English (EN) (7.25 MB - PDF)
+**Reference number:**EMA/669488/2014 Corr.
+
+[English Opens in a new window](/en/documents/assessment-report/rezolsta-epar-public-assessment-report_en.pdf) (en) (PDF - 7.25 MB)
 
 **First published:** 12/12/2014 **Last updated:** 12/12/2014
 
-[View](/en/documents/assessment-report/rezolsta-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Rezolsta
 
-CHMP summary of positive opinion for Rezolsta
+Adopted
 
-Adopted Reference Number: EMA/CHMP/578742/2014
+**Reference number:**EMA/CHMP/578742/2014
 
-English (EN) (69.51 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-rezolsta_en.pdf) (en) (PDF - 69.51 KB)
 
 **First published:** 26/09/2014 **Last updated:** 26/09/2014
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-rezolsta_en.pdf)
 
 ## News on Rezolsta
 
@@ -755,10 +400,10 @@ English (EN) (69.51 KB - PDF)
 
 ## Topics
 
-- [Medicines](https://www.ema.europa.eu/en/search?f%5B0%5D=ema_search_topics%3A61)
+- [Medicines](https://www.ema.europa.eu/en/search?f%5B0%5D=topics%3A61)
 
 **This page was last updated on**
 
-08/09/2026
+21/12/2026
 
 ## Share this page

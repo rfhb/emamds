@@ -1,32 +1,32 @@
 ---
-document_datetime: 2026-08-18 17:40:00
+document_datetime: 2026-12-16 15:55:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/arixtra.html
 document_name: arixtra.html
 version: success
-processing_time: 0.1898427
-conversion_datetime: 2026-08-22 23:30:45.123034
+processing_time: 0.2165223
+conversion_datetime: 2026-12-23 10:18:17.191742
 docling_version:
-  docling-serve: 1.31.0
-  docling-jobkit: 3.4.0
-  docling: 2.121.0
-  docling-core: 2.92.0
-  docling-ibm-models: 3.14.0
-  docling-parse: 7.15.0
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.6.2-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Arixtra
 
 [RSS](/en/individual-human-medicine.xml/66777)
 
-Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
 fondaparinux sodium
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -114,316 +114,91 @@ The CHMP decided that Arixtra's benefits are greater than its risks and recommen
 
 The European Commission granted a marketing authorisation valid throughout the European Union for Arixtra on 21 March 2002. The marketing authorisation is valid for an unlimited period. The marketing-authorisation holder is Mylan IRE Healthcare Limited.
 
-Arixtra : EPAR - Summary for the public
+##### Arixtra : EPAR - Summary for the public
 
-English (EN) (66.58 KB - PDF)
-
-**First published:** 05/12/2008 **Last updated:** 08/10/2010
-
-[View](/en/documents/overview/arixtra-epar-summary-public_en.pdf)
-
-[Other languages (21)](#file-language-dropdown-769)
-
-български (BG) (174.24 KB - PDF)
+[English Opens in a new window](/en/documents/overview/arixtra-epar-summary-public_en.pdf) (en) (PDF - 66.58 KB)
 
 **First published:** 05/12/2008 **Last updated:** 08/10/2010
 
-[View](/bg/documents/overview/arixtra-epar-summary-public_bg.pdf)
+Available translations: (21)
 
-español (ES) (131.83 KB - PDF)
+- [български Opens in a new window](/bg/documents/overview/arixtra-epar-summary-public_bg.pdf) (bg) (PDF - 174.24 KB) **First published:** 05/12/2008 **Last updated:** 08/10/2010
+- [español Opens in a new window](/es/documents/overview/arixtra-epar-summary-public_es.pdf) (es) (PDF - 131.83 KB) **First published:** 05/12/2008 **Last updated:** 08/10/2010
+- [čeština Opens in a new window](/cs/documents/overview/arixtra-epar-summary-public_cs.pdf) (cs) (PDF - 161.97 KB) **First published:** 05/12/2008 **Last updated:** 08/10/2010
+- [dansk Opens in a new window](/da/documents/overview/arixtra-epar-summary-public_da.pdf) (da) (PDF - 131.38 KB) **First published:** 05/12/2008 **Last updated:** 08/10/2010
+- [Deutsch Opens in a new window](/de/documents/overview/arixtra-epar-summary-public_de.pdf) (de) (PDF - 73.4 KB) **First published:** 05/12/2008 **Last updated:** 08/10/2010
+- [eesti Opens in a new window](/et/documents/overview/arixtra-epar-summary-public_et.pdf) (et) (PDF - 129.19 KB) **First published:** 05/12/2008 **Last updated:** 08/10/2010
+- [ελληνικά Opens in a new window](/el/documents/overview/arixtra-epar-summary-public_el.pdf) (el) (PDF - 191.59 KB) **First published:** 05/12/2008 **Last updated:** 08/10/2010
+- [français Opens in a new window](/fr/documents/overview/arixtra-epar-summary-public_fr.pdf) (fr) (PDF - 72.02 KB) **First published:** 05/12/2008 **Last updated:** 08/10/2010
+- [italiano Opens in a new window](/it/documents/overview/arixtra-epar-summary-public_it.pdf) (it) (PDF - 133.08 KB) **First published:** 05/12/2008 **Last updated:** 08/10/2010
+- [latviešu Opens in a new window](/lv/documents/overview/arixtra-epar-summary-public_lv.pdf) (lv) (PDF - 161.72 KB) **First published:** 05/12/2008 **Last updated:** 08/10/2010
+- [lietuvių Opens in a new window](/lt/documents/overview/arixtra-epar-summary-public_lt.pdf) (lt) (PDF - 158.42 KB) **First published:** 05/12/2008 **Last updated:** 08/10/2010
+- [magyar Opens in a new window](/hu/documents/overview/arixtra-epar-summary-public_hu.pdf) (hu) (PDF - 156.4 KB) **First published:** 05/12/2008 **Last updated:** 08/10/2010
+- [Malti Opens in a new window](/mt/documents/overview/arixtra-epar-summary-public_mt.pdf) (mt) (PDF - 169.92 KB) **First published:** 05/12/2008 **Last updated:** 08/10/2010
+- [Nederlands Opens in a new window](/nl/documents/overview/arixtra-epar-summary-public_nl.pdf) (nl) (PDF - 131.76 KB) **First published:** 05/12/2008 **Last updated:** 08/10/2010
+- [polski Opens in a new window](/pl/documents/overview/arixtra-epar-summary-public_pl.pdf) (pl) (PDF - 163.02 KB) **First published:** 05/12/2008 **Last updated:** 08/10/2010
+- [português Opens in a new window](/pt/documents/overview/arixtra-epar-summary-public_pt.pdf) (pt) (PDF - 131.96 KB) **First published:** 05/12/2008 **Last updated:** 08/10/2010
+- [română Opens in a new window](/ro/documents/overview/arixtra-epar-summary-public_ro.pdf) (ro) (PDF - 158.93 KB) **First published:** 05/12/2008 **Last updated:** 08/10/2010
+- [slovenčina Opens in a new window](/sk/documents/overview/arixtra-epar-summary-public_sk.pdf) (sk) (PDF - 98.73 KB) **First published:** 05/12/2008 **Last updated:** 08/10/2010
+- [slovenščina Opens in a new window](/sl/documents/overview/arixtra-epar-summary-public_sl.pdf) (sl) (PDF - 95.8 KB) **First published:** 05/12/2008 **Last updated:** 08/10/2010
+- [suomi Opens in a new window](/fi/documents/overview/arixtra-epar-summary-public_fi.pdf) (fi) (PDF - 71.98 KB) **First published:** 05/12/2008 **Last updated:** 08/10/2010
+- [svenska Opens in a new window](/sv/documents/overview/arixtra-epar-summary-public_sv.pdf) (sv) (PDF - 69.41 KB) **First published:** 05/12/2008 **Last updated:** 08/10/2010
 
-**First published:** 05/12/2008 **Last updated:** 08/10/2010
+Available translations: (21)
 
-[View](/es/documents/overview/arixtra-epar-summary-public_es.pdf)
+##### Arixtra : EPAR - Risk management plan
 
-čeština (CS) (161.97 KB - PDF)
-
-**First published:** 05/12/2008 **Last updated:** 08/10/2010
-
-[View](/cs/documents/overview/arixtra-epar-summary-public_cs.pdf)
-
-dansk (DA) (131.38 KB - PDF)
-
-**First published:** 05/12/2008 **Last updated:** 08/10/2010
-
-[View](/da/documents/overview/arixtra-epar-summary-public_da.pdf)
-
-Deutsch (DE) (73.4 KB - PDF)
-
-**First published:** 05/12/2008 **Last updated:** 08/10/2010
-
-[View](/de/documents/overview/arixtra-epar-summary-public_de.pdf)
-
-eesti (ET) (129.19 KB - PDF)
-
-**First published:** 05/12/2008 **Last updated:** 08/10/2010
-
-[View](/et/documents/overview/arixtra-epar-summary-public_et.pdf)
-
-ελληνικά (EL) (191.59 KB - PDF)
-
-**First published:** 05/12/2008 **Last updated:** 08/10/2010
-
-[View](/el/documents/overview/arixtra-epar-summary-public_el.pdf)
-
-français (FR) (72.02 KB - PDF)
-
-**First published:** 05/12/2008 **Last updated:** 08/10/2010
-
-[View](/fr/documents/overview/arixtra-epar-summary-public_fr.pdf)
-
-italiano (IT) (133.08 KB - PDF)
-
-**First published:** 05/12/2008 **Last updated:** 08/10/2010
-
-[View](/it/documents/overview/arixtra-epar-summary-public_it.pdf)
-
-latviešu (LV) (161.72 KB - PDF)
-
-**First published:** 05/12/2008 **Last updated:** 08/10/2010
-
-[View](/lv/documents/overview/arixtra-epar-summary-public_lv.pdf)
-
-lietuvių (LT) (158.42 KB - PDF)
-
-**First published:** 05/12/2008 **Last updated:** 08/10/2010
-
-[View](/lt/documents/overview/arixtra-epar-summary-public_lt.pdf)
-
-magyar (HU) (156.4 KB - PDF)
-
-**First published:** 05/12/2008 **Last updated:** 08/10/2010
-
-[View](/hu/documents/overview/arixtra-epar-summary-public_hu.pdf)
-
-Malti (MT) (169.92 KB - PDF)
-
-**First published:** 05/12/2008 **Last updated:** 08/10/2010
-
-[View](/mt/documents/overview/arixtra-epar-summary-public_mt.pdf)
-
-Nederlands (NL) (131.76 KB - PDF)
-
-**First published:** 05/12/2008 **Last updated:** 08/10/2010
-
-[View](/nl/documents/overview/arixtra-epar-summary-public_nl.pdf)
-
-polski (PL) (163.02 KB - PDF)
-
-**First published:** 05/12/2008 **Last updated:** 08/10/2010
-
-[View](/pl/documents/overview/arixtra-epar-summary-public_pl.pdf)
-
-português (PT) (131.96 KB - PDF)
-
-**First published:** 05/12/2008 **Last updated:** 08/10/2010
-
-[View](/pt/documents/overview/arixtra-epar-summary-public_pt.pdf)
-
-română (RO) (158.93 KB - PDF)
-
-**First published:** 05/12/2008 **Last updated:** 08/10/2010
-
-[View](/ro/documents/overview/arixtra-epar-summary-public_ro.pdf)
-
-slovenčina (SK) (98.73 KB - PDF)
-
-**First published:** 05/12/2008 **Last updated:** 08/10/2010
-
-[View](/sk/documents/overview/arixtra-epar-summary-public_sk.pdf)
-
-slovenščina (SL) (95.8 KB - PDF)
-
-**First published:** 05/12/2008 **Last updated:** 08/10/2010
-
-[View](/sl/documents/overview/arixtra-epar-summary-public_sl.pdf)
-
-suomi (FI) (71.98 KB - PDF)
-
-**First published:** 05/12/2008 **Last updated:** 08/10/2010
-
-[View](/fi/documents/overview/arixtra-epar-summary-public_fi.pdf)
-
-svenska (SV) (69.41 KB - PDF)
-
-**First published:** 05/12/2008 **Last updated:** 08/10/2010
-
-[View](/sv/documents/overview/arixtra-epar-summary-public_sv.pdf)
-
-Arixtra : EPAR - Risk management plan
-
-English (EN) (4.41 MB - PDF)
+[English Opens in a new window](/en/documents/rmp/arixtra-epar-risk-management-plan_en.pdf) (en) (PDF - 4.41 MB)
 
 **First published:** 18/08/2026
 
-[View](/en/documents/rmp/arixtra-epar-risk-management-plan_en.pdf)
-
 ## Product information
 
-Arixtra : EPAR - Product information
-
-English (EN) (952.37 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 07/05/2026
-
-[View](/en/documents/product-information/arixtra-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-905)
-
-български (BG) (1.22 MB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 07/05/2026
-
-[View](/bg/documents/product-information/arixtra-epar-product-information_bg.pdf)
-
-español (ES) (997.11 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 07/05/2026
-
-[View](/es/documents/product-information/arixtra-epar-product-information_es.pdf)
-
-čeština (CS) (1022.89 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 07/05/2026
-
-[View](/cs/documents/product-information/arixtra-epar-product-information_cs.pdf)
-
-dansk (DA) (926.09 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 07/05/2026
-
-[View](/da/documents/product-information/arixtra-epar-product-information_da.pdf)
-
-Deutsch (DE) (1.02 MB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 07/05/2026
-
-[View](/de/documents/product-information/arixtra-epar-product-information_de.pdf)
-
-eesti (ET) (986.98 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 07/05/2026
-
-[View](/et/documents/product-information/arixtra-epar-product-information_et.pdf)
-
-ελληνικά (EL) (1.43 MB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 07/05/2026
-
-[View](/el/documents/product-information/arixtra-epar-product-information_el.pdf)
-
-français (FR) (984.69 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 07/05/2026
-
-[View](/fr/documents/product-information/arixtra-epar-product-information_fr.pdf)
-
-hrvatski (HR) (1.06 MB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 07/05/2026
-
-[View](/hr/documents/product-information/arixtra-epar-product-information_hr.pdf)
-
-italiano (IT) (965.96 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 07/05/2026
-
-[View](/it/documents/product-information/arixtra-epar-product-information_it.pdf)
-
-latviešu (LV) (1.2 MB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 07/05/2026
-
-[View](/lv/documents/product-information/arixtra-epar-product-information_lv.pdf)
-
-lietuvių (LT) (1.07 MB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 07/05/2026
-
-[View](/lt/documents/product-information/arixtra-epar-product-information_lt.pdf)
-
-magyar (HU) (1.1 MB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 07/05/2026
-
-[View](/hu/documents/product-information/arixtra-epar-product-information_hu.pdf)
-
-Malti (MT) (1 MB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 07/05/2026
-
-[View](/mt/documents/product-information/arixtra-epar-product-information_mt.pdf)
-
-Nederlands (NL) (1.05 MB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 07/05/2026
-
-[View](/nl/documents/product-information/arixtra-epar-product-information_nl.pdf)
-
-polski (PL) (1.3 MB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 07/05/2026
-
-[View](/pl/documents/product-information/arixtra-epar-product-information_pl.pdf)
-
-português (PT) (1.09 MB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 07/05/2026
-
-[View](/pt/documents/product-information/arixtra-epar-product-information_pt.pdf)
-
-română (RO) (1.06 MB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 07/05/2026
-
-[View](/ro/documents/product-information/arixtra-epar-product-information_ro.pdf)
-
-slovenčina (SK) (1.08 MB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 07/05/2026
-
-[View](/sk/documents/product-information/arixtra-epar-product-information_sk.pdf)
-
-slovenščina (SL) (1.02 MB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 07/05/2026
-
-[View](/sl/documents/product-information/arixtra-epar-product-information_sl.pdf)
-
-suomi (FI) (1.01 MB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 07/05/2026
-
-[View](/fi/documents/product-information/arixtra-epar-product-information_fi.pdf)
-
-svenska (SV) (949.08 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 07/05/2026
-
-[View](/sv/documents/product-information/arixtra-epar-product-information_sv.pdf)
-
-Íslenska (IS) (976.37 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 07/05/2026
-
-[View](/is/documents/product-information/arixtra-epar-product-information_is.pdf)
-
-norsk (NO) (945.03 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 07/05/2026
-
-[View](/no/documents/product-information/arixtra-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000325156
-
-05/05/2026
+##### Arixtra : EPAR - Product information
+
+[English Opens in a new window](/en/documents/product-information/arixtra-epar-product-information_en.pdf) (en) (PDF - 1.31 MB)
+
+**First published:** 04/11/2008 **Last updated:** 16/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/arixtra-epar-product-information_bg.pdf) (bg) (PDF - 1.39 MB) **First published:** 04/11/2008 **Last updated:** 16/12/2026
+- [español Opens in a new window](/es/documents/product-information/arixtra-epar-product-information_es.pdf) (es) (PDF - 2.22 MB) **First published:** 04/11/2008 **Last updated:** 16/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/arixtra-epar-product-information_cs.pdf) (cs) (PDF - 1.3 MB) **First published:** 04/11/2008 **Last updated:** 16/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/arixtra-epar-product-information_da.pdf) (da) (PDF - 1.33 MB) **First published:** 04/11/2008 **Last updated:** 16/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/arixtra-epar-product-information_de.pdf) (de) (PDF - 1.36 MB) **First published:** 04/11/2008 **Last updated:** 16/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/arixtra-epar-product-information_et.pdf) (et) (PDF - 1.2 MB) **First published:** 04/11/2008 **Last updated:** 16/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/arixtra-epar-product-information_el.pdf) (el) (PDF - 1.67 MB) **First published:** 04/11/2008 **Last updated:** 16/12/2026
+- [français Opens in a new window](/fr/documents/product-information/arixtra-epar-product-information_fr.pdf) (fr) (PDF - 1.37 MB) **First published:** 04/11/2008 **Last updated:** 16/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/arixtra-epar-product-information_hr.pdf) (hr) (PDF - 1.44 MB) **First published:** 04/11/2008 **Last updated:** 16/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/arixtra-epar-product-information_it.pdf) (it) (PDF - 1.17 MB) **First published:** 04/11/2008 **Last updated:** 16/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/arixtra-epar-product-information_lv.pdf) (lv) (PDF - 1.46 MB) **First published:** 04/11/2008 **Last updated:** 16/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/arixtra-epar-product-information_lt.pdf) (lt) (PDF - 1.48 MB) **First published:** 04/11/2008 **Last updated:** 16/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/arixtra-epar-product-information_hu.pdf) (hu) (PDF - 1.45 MB) **First published:** 04/11/2008 **Last updated:** 16/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/arixtra-epar-product-information_mt.pdf) (mt) (PDF - 1.48 MB) **First published:** 04/11/2008 **Last updated:** 16/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/arixtra-epar-product-information_nl.pdf) (nl) (PDF - 1.35 MB) **First published:** 04/11/2008 **Last updated:** 16/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/arixtra-epar-product-information_pl.pdf) (pl) (PDF - 1.52 MB) **First published:** 04/11/2008 **Last updated:** 16/12/2026
+- [português Opens in a new window](/pt/documents/product-information/arixtra-epar-product-information_pt.pdf) (pt) (PDF - 1.26 MB) **First published:** 04/11/2008 **Last updated:** 16/12/2026
+- [română Opens in a new window](/ro/documents/product-information/arixtra-epar-product-information_ro.pdf) (ro) (PDF - 1.35 MB) **First published:** 04/11/2008 **Last updated:** 16/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/arixtra-epar-product-information_sk.pdf) (sk) (PDF - 2.45 MB) **First published:** 04/11/2008 **Last updated:** 16/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/arixtra-epar-product-information_sl.pdf) (sl) (PDF - 2.3 MB) **First published:** 04/11/2008 **Last updated:** 16/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/arixtra-epar-product-information_fi.pdf) (fi) (PDF - 1.29 MB) **First published:** 04/11/2008 **Last updated:** 16/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/arixtra-epar-product-information_sv.pdf) (sv) (PDF - 1.25 MB) **First published:** 04/11/2008 **Last updated:** 16/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/arixtra-epar-product-information_is.pdf) (is) (PDF - 1.26 MB) **First published:** 04/11/2008 **Last updated:** 16/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/arixtra-epar-product-information_no.pdf) (no) (PDF - 1.23 MB) **First published:** 04/11/2008 **Last updated:** 16/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000338143
+
+15/10/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
-Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -433,159 +208,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Arixtra : EPAR - All Authorised presentations
+##### Arixtra : EPAR - All Authorised presentations
 
-English (EN) (17.92 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 04/11/2008
-
-[View](/en/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-491)
-
-български (BG) (89.22 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_en.pdf) (en) (PDF - 17.92 KB)
 
 **First published:** 04/11/2008 **Last updated:** 04/11/2008
 
-[View](/bg/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (19.44 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 04/11/2008
-
-[View](/es/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (93.07 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 04/11/2008
-
-[View](/cs/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (20.93 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 04/11/2008
-
-[View](/da/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (19.7 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 04/11/2008
-
-[View](/de/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (18.77 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 04/11/2008
-
-[View](/et/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (83.06 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 04/11/2008
-
-[View](/el/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (19.89 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 04/11/2008
-
-[View](/fr/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (162.44 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 04/11/2008
-
-[View](/hr/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (17.97 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 04/11/2008
-
-[View](/it/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (88.8 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 04/11/2008
-
-[View](/lv/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (88.65 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 04/11/2008
-
-[View](/lt/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (86.82 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 04/11/2008
-
-[View](/hu/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (90.38 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 04/11/2008
-
-[View](/mt/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (19.15 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 04/11/2008
-
-[View](/nl/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (94.81 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 04/11/2008
-
-[View](/pl/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (18.8 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 04/11/2008
-
-[View](/pt/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (85.03 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 04/11/2008
-
-[View](/ro/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (90.55 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 04/11/2008
-
-[View](/sk/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (86.14 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 04/11/2008
-
-[View](/sl/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (19.75 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 04/11/2008
-
-[View](/fi/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (19.86 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 04/11/2008
-
-[View](/sv/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (113.51 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 04/11/2008
-
-[View](/is/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (135.06 KB - PDF)
-
-**First published:** 04/11/2008 **Last updated:** 04/11/2008
-
-[View](/no/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 89.22 KB) **First published:** 04/11/2008 **Last updated:** 04/11/2008
+- [español Opens in a new window](/es/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_es.pdf) (es) (PDF - 19.44 KB) **First published:** 04/11/2008 **Last updated:** 04/11/2008
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 93.07 KB) **First published:** 04/11/2008 **Last updated:** 04/11/2008
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_da.pdf) (da) (PDF - 20.93 KB) **First published:** 04/11/2008 **Last updated:** 04/11/2008
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_de.pdf) (de) (PDF - 19.7 KB) **First published:** 04/11/2008 **Last updated:** 04/11/2008
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_et.pdf) (et) (PDF - 18.77 KB) **First published:** 04/11/2008 **Last updated:** 04/11/2008
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_el.pdf) (el) (PDF - 83.06 KB) **First published:** 04/11/2008 **Last updated:** 04/11/2008
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 19.89 KB) **First published:** 04/11/2008 **Last updated:** 04/11/2008
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 162.44 KB) **First published:** 04/11/2008 **Last updated:** 04/11/2008
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_it.pdf) (it) (PDF - 17.97 KB) **First published:** 04/11/2008 **Last updated:** 04/11/2008
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 88.8 KB) **First published:** 04/11/2008 **Last updated:** 04/11/2008
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 88.65 KB) **First published:** 04/11/2008 **Last updated:** 04/11/2008
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 86.82 KB) **First published:** 04/11/2008 **Last updated:** 04/11/2008
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 90.38 KB) **First published:** 04/11/2008 **Last updated:** 04/11/2008
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 19.15 KB) **First published:** 04/11/2008 **Last updated:** 04/11/2008
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 94.81 KB) **First published:** 04/11/2008 **Last updated:** 04/11/2008
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 18.8 KB) **First published:** 04/11/2008 **Last updated:** 04/11/2008
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 85.03 KB) **First published:** 04/11/2008 **Last updated:** 04/11/2008
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 90.55 KB) **First published:** 04/11/2008 **Last updated:** 04/11/2008
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 86.14 KB) **First published:** 04/11/2008 **Last updated:** 04/11/2008
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 19.75 KB) **First published:** 04/11/2008 **Last updated:** 04/11/2008
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 19.86 KB) **First published:** 04/11/2008 **Last updated:** 04/11/2008
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_is.pdf) (is) (PDF - 113.51 KB) **First published:** 04/11/2008 **Last updated:** 04/11/2008
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/arixtra-epar-all-authorised-presentations_no.pdf) (no) (PDF - 135.06 KB) **First published:** 04/11/2008 **Last updated:** 04/11/2008
+
+Available translations: (24)
 
 ## Product details
 
@@ -596,7 +252,7 @@ norsk (NO) (135.06 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - fondaparinux sodium
 - **Therapeutic area (MeSH)**
-        - Venous Thrombosis
+    -   - Venous Thrombosis
         - Pulmonary Embolism
         - Myocardial Infarction
         - Angina, Unstable
@@ -634,13 +290,17 @@ Treatment of adults with acute deep-vein thrombosis (DVT) and treatment of acute
 - **EMA product number**
     - EMEA/H/C/000403
 - **Marketing authorisation holder**
-    - Viatris Healthcare Limited Damastown Industrial Park  Mulhuddart  Dublin 15  Dublin  Ireland
+    - Viatris Healthcare Limited Damastown Industrial Park  
+    Mulhuddart  
+    Dublin 15  
+    Dublin  
+    Ireland
 - **Opinion adopted**
     - 22/07/2010
 - **Marketing authorisation issued**
     - 20/03/2002
 - **Revision**
-    - 40
+    - 41
 
 ## Assessment history
 
@@ -650,265 +310,126 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Arixtra : EPAR - Procedural steps taken and scientific information after authorisation
+##### Arixtra : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (133.27 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/arixtra-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 150.77 KB)
 
-**First published:** 29/01/2026 **Last updated:** 07/05/2026
+**First published:** 29/01/2026 **Last updated:** 16/12/2026
 
-[View](/en/documents/procedural-steps-after/arixtra-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Arixtra : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Arixtra : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (266.92 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/arixtra-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 266.92 KB)
 
 **First published:** 06/05/2009 **Last updated:** 29/01/2026
 
-[View](/en/documents/procedural-steps-after/arixtra-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### Arixtra-H-C-PSUSA-00001467-201512 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Arixtra-H-C-PSUSA-00001467-201512 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/CHMP/493771/2016
 
-Reference Number: EMA/CHMP/493771/2016
-
-English (EN) (67.68 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/arixtra-h-c-psusa-00001467-201512-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 67.68 KB)
 
 **First published:** 08/11/2016 **Last updated:** 08/11/2016
 
-[View](/en/documents/scientific-conclusion/arixtra-h-c-psusa-00001467-201512-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
-
-Arixtra-H-C-403-II-45 : EPAR - Assessment Report - Variation
+##### Arixtra-H-C-403-II-45 : EPAR - Assessment Report - Variation
 
 Adopted
 
-English (EN) (413.95 KB - PDF)
+[English Opens in a new window](/en/documents/variation-report/arixtra-h-c-403-ii-45-epar-assessment-report-variation_en.pdf) (en) (PDF - 413.95 KB)
 
 **First published:** 08/10/2010 **Last updated:** 08/10/2010
 
-[View](/en/documents/variation-report/arixtra-h-c-403-ii-45-epar-assessment-report-variation_en.pdf)
+##### CHMP authorisation positive summary of opinion for Arixtra
 
-CHMP authorisation positive summary of opinion for Arixtra
+Adopted
 
-Adopted Reference Number: EMA/CHMP/429539/2010
+**Reference number:**EMA/CHMP/429539/2010
 
-English (EN) (54.72 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-authorisation-positive-summary-opinion-arixtra_en.pdf) (en) (PDF - 54.72 KB)
 
 **First published:** 23/07/2010 **Last updated:** 23/07/2010
 
-[View](/en/documents/smop/chmp-authorisation-positive-summary-opinion-arixtra_en.pdf)
-
-Arixtra-H-C-403-II-24 : EPAR - Scientific Discussion - Variation
+##### Arixtra-H-C-403-II-24 : EPAR - Scientific Discussion - Variation
 
 Adopted
 
-English (EN) (696.59 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-discussion-variation/arixtra-h-c-403-ii-24-epar-scientific-discussion-variation_en.pdf) (en) (PDF - 696.59 KB)
 
 **First published:** 20/11/2007 **Last updated:** 20/11/2007
 
-[View](/en/documents/scientific-discussion-variation/arixtra-h-c-403-ii-24-epar-scientific-discussion-variation_en.pdf)
-
-Arixtra-H-C-403-X-25 : EPAR - Scientific Discussion - Extension
+##### Arixtra-H-C-403-X-25 : EPAR - Scientific Discussion - Extension
 
 Adopted
 
-English (EN) (109.41 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-discussion-variation/arixtra-h-c-403-x-25-epar-scientific-discussion-extension_en.pdf) (en) (PDF - 109.41 KB)
 
 **First published:** 20/11/2007 **Last updated:** 20/11/2007
 
-[View](/en/documents/scientific-discussion-variation/arixtra-h-c-403-x-25-epar-scientific-discussion-extension_en.pdf)
+##### Arixtra : EPAR - Steps taken after authorisation when a cutoff date has been used
 
-Arixtra : EPAR - Steps taken after authorisation when a cutoff date has been used
-
-English (EN) (90.12 KB - PDF)
+[English Opens in a new window](/en/documents/steps-after-cutoff/arixtra-epar-steps-taken-after-authorisation-when-cutoff-date-has-been-used_en.pdf) (en) (PDF - 90.12 KB)
 
 **First published:** 04/11/2005 **Last updated:** 04/11/2005
 
-[View](/en/documents/steps-after-cutoff/arixtra-epar-steps-taken-after-authorisation-when-cutoff-date-has-been-used_en.pdf)
-
-Arixtra-H-C-403-II-12 : EPAR - Scientific Discussion - Variation
+##### Arixtra-H-C-403-II-12 : EPAR - Scientific Discussion - Variation
 
 Adopted
 
-English (EN) (251.14 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-discussion-variation/arixtra-h-c-403-ii-12-epar-scientific-discussion-variation_en.pdf) (en) (PDF - 251.14 KB)
 
 **First published:** 04/11/2005 **Last updated:** 04/11/2005
-
-[View](/en/documents/scientific-discussion-variation/arixtra-h-c-403-ii-12-epar-scientific-discussion-variation_en.pdf)
 
 ### Initial marketing authorisation documents
 
-Arixtra : EPAR - Procedural steps taken before authorisation
+##### Arixtra : EPAR - Procedural steps taken before authorisation
 
-English (EN) (92.13 KB - PDF)
-
-**First published:** 04/11/2005 **Last updated:** 04/11/2005
-
-[View](/en/documents/procedural-steps/arixtra-epar-procedural-steps-taken-authorisation_en.pdf)
-
-Arixtra : EPAR - Scientific Discussion
-
-English (EN) (692.26 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps/arixtra-epar-procedural-steps-taken-authorisation_en.pdf) (en) (PDF - 92.13 KB)
 
 **First published:** 04/11/2005 **Last updated:** 04/11/2005
 
-[View](/en/documents/scientific-discussion/arixtra-epar-scientific-discussion_en.pdf)
+##### Arixtra : EPAR - Scientific Discussion
+
+[English Opens in a new window](/en/documents/scientific-discussion/arixtra-epar-scientific-discussion_en.pdf) (en) (PDF - 692.26 KB)
+
+**First published:** 04/11/2005 **Last updated:** 04/11/2005
 
 ## Product information - with tracked changes
 
 The approved product information for this medicine is available below showing the changes since the previous procedure affecting the product information. The same document without tracked changes is above under 'Product information'.
 
-Arixtra : EPAR - Product information - tracked changes
-
-English (EN) (660.2 KB - DOCX)
-
-**First published:** 29/01/2026 **Last updated:** 07/05/2026
-
-[View](/en/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_en.docx)
-
-[Other languages (24)](#file-language-dropdown-178)
-
-български (BG) (606.87 KB - DOCX)
-
-**First published:** 29/01/2026 **Last updated:** 07/05/2026
-
-[View](/bg/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_bg.docx)
-
-español (ES) (884.97 KB - DOCX)
-
-**First published:** 29/01/2026 **Last updated:** 07/05/2026
-
-[View](/es/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_es.docx)
-
-čeština (CS) (556.86 KB - DOCX)
-
-**First published:** 29/01/2026 **Last updated:** 07/05/2026
-
-[View](/cs/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_cs.docx)
-
-dansk (DA) (567.08 KB - DOCX)
-
-**First published:** 29/01/2026 **Last updated:** 07/05/2026
-
-[View](/da/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_da.docx)
-
-Deutsch (DE) (670.33 KB - DOCX)
-
-**First published:** 29/01/2026 **Last updated:** 07/05/2026
-
-[View](/de/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_de.docx)
-
-eesti (ET) (501.46 KB - DOCX)
-
-**First published:** 29/01/2026 **Last updated:** 07/05/2026
-
-[View](/et/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_et.docx)
-
-ελληνικά (EL) (821.16 KB - DOCX)
-
-**First published:** 29/01/2026 **Last updated:** 07/05/2026
-
-[View](/el/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_el.docx)
-
-français (FR) (557.2 KB - DOCX)
-
-**First published:** 29/01/2026 **Last updated:** 07/05/2026
-
-[View](/fr/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_fr.docx)
-
-hrvatski (HR) (728.74 KB - DOCX)
-
-**First published:** 29/01/2026 **Last updated:** 07/05/2026
-
-[View](/hr/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_hr.docx)
-
-italiano (IT) (540.63 KB - DOCX)
-
-**First published:** 29/01/2026 **Last updated:** 07/05/2026
-
-[View](/it/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_it.docx)
-
-latviešu (LV) (677.03 KB - DOCX)
-
-**First published:** 29/01/2026 **Last updated:** 07/05/2026
-
-[View](/lv/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_lv.docx)
-
-lietuvių (LT) (625.43 KB - DOCX)
-
-**First published:** 29/01/2026 **Last updated:** 07/05/2026
-
-[View](/lt/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_lt.docx)
-
-magyar (HU) (721.3 KB - DOCX)
-
-**First published:** 29/01/2026 **Last updated:** 07/05/2026
-
-[View](/hu/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_hu.docx)
-
-Malti (MT) (601.56 KB - DOCX)
-
-**First published:** 29/01/2026 **Last updated:** 07/05/2026
-
-[View](/mt/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_mt.docx)
-
-Nederlands (NL) (723.95 KB - DOCX)
-
-**First published:** 29/01/2026 **Last updated:** 07/05/2026
-
-[View](/nl/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_nl.docx)
-
-polski (PL) (693.53 KB - DOCX)
-
-**First published:** 29/01/2026 **Last updated:** 07/05/2026
-
-[View](/pl/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_pl.docx)
-
-português (PT) (605.37 KB - DOCX)
-
-**First published:** 29/01/2026 **Last updated:** 07/05/2026
-
-[View](/pt/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_pt.docx)
-
-română (RO) (608.71 KB - DOCX)
-
-**First published:** 29/01/2026 **Last updated:** 07/05/2026
-
-[View](/ro/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_ro.docx)
-
-slovenčina (SK) (729.52 KB - DOCX)
-
-**First published:** 29/01/2026 **Last updated:** 07/05/2026
-
-[View](/sk/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_sk.docx)
-
-slovenščina (SL) (687.88 KB - DOCX)
-
-**First published:** 29/01/2026 **Last updated:** 07/05/2026
-
-[View](/sl/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_sl.docx)
-
-suomi (FI) (700.5 KB - DOCX)
-
-**First published:** 29/01/2026 **Last updated:** 07/05/2026
-
-[View](/fi/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_fi.docx)
-
-svenska (SV) (529.78 KB - DOCX)
-
-**First published:** 29/01/2026 **Last updated:** 07/05/2026
-
-[View](/sv/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_sv.docx)
-
-Íslenska (IS) (571.43 KB - DOCX)
-
-**First published:** 29/01/2026 **Last updated:** 07/05/2026
-
-[View](/is/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_is.docx)
-
-norsk (NO) (547.1 KB - DOCX)
-
-**First published:** 29/01/2026 **Last updated:** 07/05/2026
-
-[View](/no/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_no.docx)
+##### Arixtra : EPAR - Product information - tracked changes
+
+[English Opens in a new window](/en/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_en.docx) (en) (DOCX - 667.16 KB)
+
+**First published:** 29/01/2026 **Last updated:** 16/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_bg.docx) (bg) (DOCX - 609.32 KB) **First published:** 29/01/2026 **Last updated:** 16/12/2026
+- [español Opens in a new window](/es/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_es.docx) (es) (DOCX - 885.17 KB) **First published:** 29/01/2026 **Last updated:** 16/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_cs.docx) (cs) (DOCX - 564.8 KB) **First published:** 29/01/2026 **Last updated:** 16/12/2026
+- [dansk Opens in a new window](/da/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_da.docx) (da) (DOCX - 599.38 KB) **First published:** 29/01/2026 **Last updated:** 16/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_de.docx) (de) (DOCX - 683.45 KB) **First published:** 29/01/2026 **Last updated:** 16/12/2026
+- [eesti Opens in a new window](/et/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_et.docx) (et) (DOCX - 507.87 KB) **First published:** 29/01/2026 **Last updated:** 16/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_el.docx) (el) (DOCX - 841.87 KB) **First published:** 29/01/2026 **Last updated:** 16/12/2026
+- [français Opens in a new window](/fr/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_fr.docx) (fr) (DOCX - 564.77 KB) **First published:** 29/01/2026 **Last updated:** 16/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_hr.docx) (hr) (DOCX - 762.84 KB) **First published:** 29/01/2026 **Last updated:** 16/12/2026
+- [italiano Opens in a new window](/it/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_it.docx) (it) (DOCX - 548.43 KB) **First published:** 29/01/2026 **Last updated:** 16/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_lv.docx) (lv) (DOCX - 683.79 KB) **First published:** 29/01/2026 **Last updated:** 16/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_lt.docx) (lt) (DOCX - 633.55 KB) **First published:** 29/01/2026 **Last updated:** 16/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_hu.docx) (hu) (DOCX - 729.14 KB) **First published:** 29/01/2026 **Last updated:** 16/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_mt.docx) (mt) (DOCX - 614.28 KB) **First published:** 29/01/2026 **Last updated:** 16/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_nl.docx) (nl) (DOCX - 728.66 KB) **First published:** 29/01/2026 **Last updated:** 16/12/2026
+- [polski Opens in a new window](/pl/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_pl.docx) (pl) (DOCX - 696.77 KB) **First published:** 29/01/2026 **Last updated:** 16/12/2026
+- [português Opens in a new window](/pt/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_pt.docx) (pt) (DOCX - 625.39 KB) **First published:** 29/01/2026 **Last updated:** 16/12/2026
+- [română Opens in a new window](/ro/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_ro.docx) (ro) (DOCX - 622.24 KB) **First published:** 29/01/2026 **Last updated:** 16/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_sk.docx) (sk) (DOCX - 743.5 KB) **First published:** 29/01/2026 **Last updated:** 16/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_sl.docx) (sl) (DOCX - 704.89 KB) **First published:** 29/01/2026 **Last updated:** 16/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_fi.docx) (fi) (DOCX - 722.47 KB) **First published:** 29/01/2026 **Last updated:** 16/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_sv.docx) (sv) (DOCX - 556.49 KB) **First published:** 29/01/2026 **Last updated:** 16/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_is.docx) (is) (DOCX - 595.21 KB) **First published:** 29/01/2026 **Last updated:** 16/12/2026
+- [norsk Opens in a new window](/no/documents/product-information-tracked-changes/arixtra-epar-product-information-tracked-changes_no.docx) (no) (DOCX - 560.74 KB) **First published:** 29/01/2026 **Last updated:** 16/12/2026
+
+Available translations: (24)
 
 ## More information on Arixtra
 
@@ -917,6 +438,6 @@ norsk (NO) (547.1 KB - DOCX)
 
 **This page was last updated on**
 
-18/08/2026
+16/12/2026
 
 ## Share this page

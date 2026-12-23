@@ -1,30 +1,32 @@
 ---
-document_datetime: 2026-02-20 10:34:00
+document_datetime: 2026-12-18 12:56:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/kevzara.html
 document_name: kevzara.html
 version: success
-processing_time: 0.1129866
-conversion_datetime: 2026-02-21 12:39:49.202265
+processing_time: 0.1631335
+conversion_datetime: 2026-12-23 10:22:39.937461
 docling_version:
-  docling-serve: 1.13.0
-  docling-jobkit: 1.11.0
-  docling: 2.74.0
-  docling-core: 2.65.1
-  docling-ibm-models: 3.11.0
-  docling-parse: 5.3.2
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.3-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Kevzara
 
 [RSS](/en/individual-human-medicine.xml/65863)
 
-##### Authorised
+## Authorised
 
 This medicine is authorised for use in the European Union
 
-sarilumab Medicine Human Authorised
+sarilumab
+
+MedicineHumanAuthorised
 
 Page contents
 
@@ -57,7 +59,7 @@ Expand section
 
 Collapse section
 
-## How is Kevzara used?
+### How is Kevzara used?
 
 Kevzara can only be obtained with a prescription. Treatment should be started and supervised by a doctor experienced in diagnosing and treating the conditions for which the medicine is intended.
 
@@ -67,11 +69,11 @@ Treatment should be interrupted in patients who develop serious infections until
 
 For more information about using Kevzara, see the package leaflet or contact your doctor or pharmacist.
 
-## How does Kevzara work?
+### How does Kevzara work?
 
 The active substance in Kevzara, sarilumab, is a monoclonal antibody (a type of protein) which has been designed to attach to and block the receptor (target) for a molecule called interleukin-6. Interleukin-6 is involved in causing inflammation and is found at high levels in the joints of patients with rheumatoid arthritis, polyarticular juvenile idiopathic arthritis and polymyalgia rheumatica. By preventing interleukin-6 from attaching to its receptor, sarilumab reduces inflammation and other symptoms associated with these conditions.
 
-## What benefits of Kevzara have been shown in studies?
+### What benefits of Kevzara have been shown in studies?
 
 **Rheumatoid arthritis**
 
@@ -93,7 +95,7 @@ A main study involving 101 children aged 2 to 17 with active polyarticular juven
 
 Additional supportive data from these children, in whom DMARD treatment had not worked well enough, showed that around 77% of patients responded to treatment with Kevzara after 12 weeks (based on a standard juvenile idiopathic arthritis scale called JIA ACR70). After 48 weeks, 88% of patients had responded to Kevzara treatment. The study did not compare Kevzara with another medicine or placebo (a dummy treatment).
 
-## What are the risks associated with Kevzara?
+### What are the risks associated with Kevzara?
 
 For the full list of side effects and restrictions with Kevzara, see the package leaflet.
 
@@ -103,7 +105,7 @@ In children, the most common side effects with Kevzara (which may affect more th
 
 Kevzara must not be used in patients with active, severe infections.
 
-## Why is Kevzara approved?
+### Why is Kevzara approved?
 
 The European Medicines Agency decided that Kevzara's benefits are greater than its risks and that it can be authorised for use in the EU.
 
@@ -113,7 +115,7 @@ The cause of inflammation in polyarticular juvenile idiopathic arthritis is beli
 
 The safety profile of Kevzara was considered acceptable and in line with that of other similar medicines. Most side effects were mild to moderate in severity, and the more severe side effects were considered manageable with dose reduction or treatment interruption.
 
-## What measures are being taken to ensure the safe and effective use of Kevzara?
+### What measures are being taken to ensure the safe and effective use of Kevzara?
 
 The company that markets Kevzara will provide a card for patients, highlighting the risk of serious infections, neutropenia and intestinal perforation (a hole that develops in the wall of the gut) and listing the symptoms for which patients should seek immediate medical attention.
 
@@ -121,607 +123,98 @@ Recommendations and precautions to be followed by healthcare professionals and p
 
 As for all medicines, data on the use of Kevzara are continuously monitored. Suspected side effects reported with Kevzara are carefully evaluated and any necessary action taken to protect patients.
 
-## Other information about Kevzara
+### Other information about Kevzara
 
 Kevzara received a marketing authorisation valid throughout the EU on 23 June 2017.
 
-Kevzara : EPAR - Medicine overview
-
-Reference Number: EMA/595698/2024
-
-English (EN) (112.89 KB - PDF)
-
-**First published:** 29/06/2017
-
-**Last updated:** 31/01/2025
-
-[View](/en/documents/overview/kevzara-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-135)
-
-български (BG) (137.99 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-31/01/2025
-
-[View](/bg/documents/overview/kevzara-epar-medicine-overview_bg.pdf)
-
-español (ES) (117.04 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-31/01/2025
-
-[View](/es/documents/overview/kevzara-epar-medicine-overview_es.pdf)
-
-čeština (CS) (132.53 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-31/01/2025
-
-[View](/cs/documents/overview/kevzara-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (117.94 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-31/01/2025
-
-[View](/da/documents/overview/kevzara-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (118.93 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-31/01/2025
-
-[View](/de/documents/overview/kevzara-epar-medicine-overview_de.pdf)
-
-eesti keel (ET) (115.46 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-31/01/2025
-
-[View](/et/documents/overview/kevzara-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (143.41 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-31/01/2025
-
-[View](/el/documents/overview/kevzara-epar-medicine-overview_el.pdf)
-
-français (FR) (117.89 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-31/01/2025
-
-[View](/fr/documents/overview/kevzara-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (126.16 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-31/01/2025
-
-[View](/hr/documents/overview/kevzara-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (116.86 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-31/01/2025
-
-[View](/it/documents/overview/kevzara-epar-medicine-overview_it.pdf)
-
-latviešu valoda (LV) (134.61 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-31/01/2025
-
-[View](/lv/documents/overview/kevzara-epar-medicine-overview_lv.pdf)
-
-lietuvių kalba (LT) (131.13 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-31/01/2025
-
-[View](/lt/documents/overview/kevzara-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (126.22 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-31/01/2025
-
-[View](/hu/documents/overview/kevzara-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (132.58 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-31/01/2025
-
-[View](/mt/documents/overview/kevzara-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (118.29 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-31/01/2025
-
-[View](/nl/documents/overview/kevzara-epar-medicine-overview_nl.pdf)
-
-polski (PL) (132.81 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-31/01/2025
-
-[View](/pl/documents/overview/kevzara-epar-medicine-overview_pl.pdf)
-
-português (PT) (116.92 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-31/01/2025
-
-[View](/pt/documents/overview/kevzara-epar-medicine-overview_pt.pdf)
-
-română (RO) (130.63 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-31/01/2025
-
-[View](/ro/documents/overview/kevzara-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (130.19 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-31/01/2025
-
-[View](/sk/documents/overview/kevzara-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (126.68 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-31/01/2025
-
-[View](/sl/documents/overview/kevzara-epar-medicine-overview_sl.pdf)
-
-Suomi (FI) (117.84 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-31/01/2025
-
-[View](/fi/documents/overview/kevzara-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (117.61 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-31/01/2025
-
-[View](/sv/documents/overview/kevzara-epar-medicine-overview_sv.pdf)
-
-Kevzara : EPAR - Risk management plan
-
-English (EN) (1.3 MB - PDF)
-
-**First published:** 11/05/2022
-
-**Last updated:** 31/01/2025
-
-[View](/en/documents/rmp/kevzara-epar-risk-management-plan_en.pdf)
+##### Kevzara : EPAR - Medicine overview
+
+**Reference number:**EMA/595698/2024
+
+[English Opens in a new window](/en/documents/overview/kevzara-epar-medicine-overview_en.pdf) (en) (PDF - 112.89 KB)
+
+**First published:** 29/06/2017 **Last updated:** 31/01/2025
+
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/kevzara-epar-medicine-overview_bg.pdf) (bg) (PDF - 137.99 KB) **First published:** 29/06/2017 **Last updated:** 31/01/2025
+- [español Opens in a new window](/es/documents/overview/kevzara-epar-medicine-overview_es.pdf) (es) (PDF - 117.04 KB) **First published:** 29/06/2017 **Last updated:** 31/01/2025
+- [čeština Opens in a new window](/cs/documents/overview/kevzara-epar-medicine-overview_cs.pdf) (cs) (PDF - 132.53 KB) **First published:** 29/06/2017 **Last updated:** 31/01/2025
+- [dansk Opens in a new window](/da/documents/overview/kevzara-epar-medicine-overview_da.pdf) (da) (PDF - 117.94 KB) **First published:** 29/06/2017 **Last updated:** 31/01/2025
+- [Deutsch Opens in a new window](/de/documents/overview/kevzara-epar-medicine-overview_de.pdf) (de) (PDF - 118.93 KB) **First published:** 29/06/2017 **Last updated:** 31/01/2025
+- [eesti Opens in a new window](/et/documents/overview/kevzara-epar-medicine-overview_et.pdf) (et) (PDF - 115.46 KB) **First published:** 29/06/2017 **Last updated:** 31/01/2025
+- [ελληνικά Opens in a new window](/el/documents/overview/kevzara-epar-medicine-overview_el.pdf) (el) (PDF - 143.41 KB) **First published:** 29/06/2017 **Last updated:** 31/01/2025
+- [français Opens in a new window](/fr/documents/overview/kevzara-epar-medicine-overview_fr.pdf) (fr) (PDF - 117.89 KB) **First published:** 29/06/2017 **Last updated:** 31/01/2025
+- [hrvatski Opens in a new window](/hr/documents/overview/kevzara-epar-medicine-overview_hr.pdf) (hr) (PDF - 126.16 KB) **First published:** 29/06/2017 **Last updated:** 31/01/2025
+- [italiano Opens in a new window](/it/documents/overview/kevzara-epar-medicine-overview_it.pdf) (it) (PDF - 116.86 KB) **First published:** 29/06/2017 **Last updated:** 31/01/2025
+- [latviešu Opens in a new window](/lv/documents/overview/kevzara-epar-medicine-overview_lv.pdf) (lv) (PDF - 134.61 KB) **First published:** 29/06/2017 **Last updated:** 31/01/2025
+- [lietuvių Opens in a new window](/lt/documents/overview/kevzara-epar-medicine-overview_lt.pdf) (lt) (PDF - 131.13 KB) **First published:** 29/06/2017 **Last updated:** 31/01/2025
+- [magyar Opens in a new window](/hu/documents/overview/kevzara-epar-medicine-overview_hu.pdf) (hu) (PDF - 126.22 KB) **First published:** 29/06/2017 **Last updated:** 31/01/2025
+- [Malti Opens in a new window](/mt/documents/overview/kevzara-epar-medicine-overview_mt.pdf) (mt) (PDF - 132.58 KB) **First published:** 29/06/2017 **Last updated:** 31/01/2025
+- [Nederlands Opens in a new window](/nl/documents/overview/kevzara-epar-medicine-overview_nl.pdf) (nl) (PDF - 118.29 KB) **First published:** 29/06/2017 **Last updated:** 31/01/2025
+- [polski Opens in a new window](/pl/documents/overview/kevzara-epar-medicine-overview_pl.pdf) (pl) (PDF - 132.81 KB) **First published:** 29/06/2017 **Last updated:** 31/01/2025
+- [português Opens in a new window](/pt/documents/overview/kevzara-epar-medicine-overview_pt.pdf) (pt) (PDF - 116.92 KB) **First published:** 29/06/2017 **Last updated:** 31/01/2025
+- [română Opens in a new window](/ro/documents/overview/kevzara-epar-medicine-overview_ro.pdf) (ro) (PDF - 130.63 KB) **First published:** 29/06/2017 **Last updated:** 31/01/2025
+- [slovenčina Opens in a new window](/sk/documents/overview/kevzara-epar-medicine-overview_sk.pdf) (sk) (PDF - 130.19 KB) **First published:** 29/06/2017 **Last updated:** 31/01/2025
+- [slovenščina Opens in a new window](/sl/documents/overview/kevzara-epar-medicine-overview_sl.pdf) (sl) (PDF - 126.68 KB) **First published:** 29/06/2017 **Last updated:** 31/01/2025
+- [suomi Opens in a new window](/fi/documents/overview/kevzara-epar-medicine-overview_fi.pdf) (fi) (PDF - 117.84 KB) **First published:** 29/06/2017 **Last updated:** 31/01/2025
+- [svenska Opens in a new window](/sv/documents/overview/kevzara-epar-medicine-overview_sv.pdf) (sv) (PDF - 117.61 KB) **First published:** 29/06/2017 **Last updated:** 31/01/2025
+
+Available translations: (22)
+
+##### Kevzara : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/kevzara-epar-risk-management-plan_en.pdf) (en) (PDF - 1.76 MB)
+
+**First published:** 11/05/2022 **Last updated:** 18/12/2026
 
 ## Product information
 
-Kevzara : EPAR - Product Information
-
-English (EN) (2.02 MB - PDF)
-
-**First published:** 29/06/2017
-
-**Last updated:** 20/02/2026
-
-[View](/en/documents/product-information/kevzara-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-661)
-
-български (BG) (2.49 MB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/bg/documents/product-information/kevzara-epar-product-information_bg.pdf)
-
-español (ES) (1.83 MB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/es/documents/product-information/kevzara-epar-product-information_es.pdf)
-
-čeština (CS) (1.85 MB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/cs/documents/product-information/kevzara-epar-product-information_cs.pdf)
-
-dansk (DA) (2.21 MB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/da/documents/product-information/kevzara-epar-product-information_da.pdf)
-
-Deutsch (DE) (2.99 MB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/de/documents/product-information/kevzara-epar-product-information_de.pdf)
-
-eesti keel (ET) (1.79 MB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/et/documents/product-information/kevzara-epar-product-information_et.pdf)
-
-ελληνικά (EL) (2.62 MB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/el/documents/product-information/kevzara-epar-product-information_el.pdf)
-
-français (FR) (2.27 MB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/fr/documents/product-information/kevzara-epar-product-information_fr.pdf)
-
-hrvatski (HR) (2.05 MB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/hr/documents/product-information/kevzara-epar-product-information_hr.pdf)
-
-íslenska (IS) (1.79 MB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/is/documents/product-information/kevzara-epar-product-information_is.pdf)
-
-italiano (IT) (2.46 MB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/it/documents/product-information/kevzara-epar-product-information_it.pdf)
-
-latviešu valoda (LV) (1.76 MB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/lv/documents/product-information/kevzara-epar-product-information_lv.pdf)
-
-lietuvių kalba (LT) (2.05 MB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/lt/documents/product-information/kevzara-epar-product-information_lt.pdf)
-
-magyar (HU) (2.66 MB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/hu/documents/product-information/kevzara-epar-product-information_hu.pdf)
-
-Malti (MT) (2.31 MB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/mt/documents/product-information/kevzara-epar-product-information_mt.pdf)
-
-Nederlands (NL) (3.08 MB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/nl/documents/product-information/kevzara-epar-product-information_nl.pdf)
-
-norsk (NO) (2.21 MB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/no/documents/product-information/kevzara-epar-product-information_no.pdf)
-
-polski (PL) (2.32 MB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/pl/documents/product-information/kevzara-epar-product-information_pl.pdf)
-
-português (PT) (2.09 MB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/pt/documents/product-information/kevzara-epar-product-information_pt.pdf)
-
-română (RO) (2.86 MB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/ro/documents/product-information/kevzara-epar-product-information_ro.pdf)
-
-slovenčina (SK) (2.29 MB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/sk/documents/product-information/kevzara-epar-product-information_sk.pdf)
-
-slovenščina (SL) (2.09 MB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/sl/documents/product-information/kevzara-epar-product-information_sl.pdf)
-
-Suomi (FI) (3.55 MB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/fi/documents/product-information/kevzara-epar-product-information_fi.pdf)
-
-svenska (SV) (2.41 MB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/sv/documents/product-information/kevzara-epar-product-information_sv.pdf)
-
-**Latest procedure affecting product information:** VR/0000323506 19/02/2026
+##### Kevzara : EPAR - Product Information
+
+[English Opens in a new window](/en/documents/product-information/kevzara-epar-product-information_en.pdf) (en) (PDF - 2.02 MB)
+
+**First published:** 29/06/2017 **Last updated:** 20/02/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/kevzara-epar-product-information_bg.pdf) (bg) (PDF - 2.49 MB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [español Opens in a new window](/es/documents/product-information/kevzara-epar-product-information_es.pdf) (es) (PDF - 1.83 MB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [čeština Opens in a new window](/cs/documents/product-information/kevzara-epar-product-information_cs.pdf) (cs) (PDF - 1.85 MB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [dansk Opens in a new window](/da/documents/product-information/kevzara-epar-product-information_da.pdf) (da) (PDF - 2.21 MB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/kevzara-epar-product-information_de.pdf) (de) (PDF - 2.99 MB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [eesti Opens in a new window](/et/documents/product-information/kevzara-epar-product-information_et.pdf) (et) (PDF - 1.79 MB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/kevzara-epar-product-information_el.pdf) (el) (PDF - 2.62 MB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [français Opens in a new window](/fr/documents/product-information/kevzara-epar-product-information_fr.pdf) (fr) (PDF - 2.27 MB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/kevzara-epar-product-information_hr.pdf) (hr) (PDF - 2.05 MB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [italiano Opens in a new window](/it/documents/product-information/kevzara-epar-product-information_it.pdf) (it) (PDF - 2.46 MB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/kevzara-epar-product-information_lv.pdf) (lv) (PDF - 1.76 MB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/kevzara-epar-product-information_lt.pdf) (lt) (PDF - 2.05 MB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [magyar Opens in a new window](/hu/documents/product-information/kevzara-epar-product-information_hu.pdf) (hu) (PDF - 2.66 MB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [Malti Opens in a new window](/mt/documents/product-information/kevzara-epar-product-information_mt.pdf) (mt) (PDF - 2.31 MB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/kevzara-epar-product-information_nl.pdf) (nl) (PDF - 3.08 MB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [polski Opens in a new window](/pl/documents/product-information/kevzara-epar-product-information_pl.pdf) (pl) (PDF - 2.32 MB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [português Opens in a new window](/pt/documents/product-information/kevzara-epar-product-information_pt.pdf) (pt) (PDF - 2.09 MB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [română Opens in a new window](/ro/documents/product-information/kevzara-epar-product-information_ro.pdf) (ro) (PDF - 2.86 MB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/kevzara-epar-product-information_sk.pdf) (sk) (PDF - 2.29 MB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/kevzara-epar-product-information_sl.pdf) (sl) (PDF - 2.09 MB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [suomi Opens in a new window](/fi/documents/product-information/kevzara-epar-product-information_fi.pdf) (fi) (PDF - 3.55 MB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [svenska Opens in a new window](/sv/documents/product-information/kevzara-epar-product-information_sv.pdf) (sv) (PDF - 2.41 MB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/kevzara-epar-product-information_is.pdf) (is) (PDF - 1.79 MB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [norsk Opens in a new window](/no/documents/product-information/kevzara-epar-product-information_no.pdf) (no) (PDF - 2.21 MB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000323506
+
+19/02/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** . Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -731,309 +224,53 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Kevzara : EPAR - All Authorised presentations
-
-English (EN) (84.84 KB - PDF)
-
-**First published:** 29/06/2017
-
-**Last updated:** 20/02/2026
-
-[View](/en/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-149)
-
-български (BG) (76.48 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/bg/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (116.11 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/es/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (96.26 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/cs/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (70.82 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/da/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (67.86 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/de/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_de.pdf)
-
-eesti keel (ET) (43.98 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/et/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (103.62 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/el/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (82.63 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/fr/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (91.89 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/hr/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_hr.pdf)
-
-íslenska (IS) (70.57 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/is/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_is.pdf)
-
-italiano (IT) (79.06 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/it/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_it.pdf)
-
-latviešu valoda (LV) (85.55 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/lv/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių kalba (LT) (79.34 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/lt/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (59.69 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/hu/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (91.18 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/mt/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (79.53 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/nl/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_nl.pdf)
-
-norsk (NO) (102.97 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/no/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_no.pdf)
-
-polski (PL) (83.67 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/pl/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (51.56 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/pt/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (108.49 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/ro/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (87.89 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/sk/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (80.19 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/sl/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_sl.pdf)
-
-Suomi (FI) (74.49 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/fi/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (82.19 KB - PDF)
-
-**First published:**
-
-29/06/2017
-
-**Last updated:**
-
-20/02/2026
-
-[View](/sv/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_sv.pdf)
+##### Kevzara : EPAR - All Authorised presentations
+
+[English Opens in a new window](/en/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_en.pdf) (en) (PDF - 84.84 KB)
+
+**First published:** 29/06/2017 **Last updated:** 20/02/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 76.48 KB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [español Opens in a new window](/es/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_es.pdf) (es) (PDF - 116.11 KB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 96.26 KB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_da.pdf) (da) (PDF - 70.82 KB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_de.pdf) (de) (PDF - 67.86 KB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_et.pdf) (et) (PDF - 43.98 KB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_el.pdf) (el) (PDF - 103.62 KB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 82.63 KB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 91.89 KB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_it.pdf) (it) (PDF - 79.06 KB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 85.55 KB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 79.34 KB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 59.69 KB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 91.18 KB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 79.53 KB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 83.67 KB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 51.56 KB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 108.49 KB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 87.89 KB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 80.19 KB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 74.49 KB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 82.19 KB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_is.pdf) (is) (PDF - 70.57 KB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/kevzara-epar-all-authorised-presentations_no.pdf) (no) (PDF - 102.97 KB) **First published:** 29/06/2017 **Last updated:** 20/02/2026
+
+Available translations: (24)
 
 ## Product details
 
-Name of medicine Kevzara Active substance sarilumab International non-proprietary name (INN) or common name sarilumab Therapeutic area (MeSH) Arthritis, Rheumatoid Anatomical therapeutic chemical (ATC) code L04AC14
+- **Name of medicine**
+    - Kevzara
+- **Active substance**
+    - sarilumab
+- **International non-proprietary name (INN) or common name**
+    - sarilumab
+- **Therapeutic area (MeSH)**
+    - Arthritis, Rheumatoid
+- **Anatomical therapeutic chemical (ATC) code**
+    - L04AC14
 
 ### Pharmacotherapeutic group
 
@@ -1041,7 +278,13 @@ Immunosuppressants
 
 ### Therapeutic indication
 
-**Rheumatoid arthritis** Kevzara in combination with methotrexate (MTX) is indicated for the treatment of moderately to severely active rheumatoid arthritis (RA) in adult patients who have responded inadequately to, or who are intolerant to one or more disease modifying anti rheumatic drugs (DMARDs). Kevzara can be given as monotherapy in case of intolerance to MTX or when treatment with MTX is inappropriate. **Polymyalgia rheumatica** Kevzara is indicated for the treatment of polymyalgia rheumatica (PMR) in adult patients who have had an inadequate response to corticosteroids or who experience a relapse during corticosteroid taper.
+**Rheumatoid arthritis**
+
+Kevzara in combination with methotrexate (MTX) is indicated for the treatment of moderately to severely active rheumatoid arthritis (RA) in adult patients who have responded inadequately to, or who are intolerant to one or more disease modifying anti rheumatic drugs (DMARDs). Kevzara can be given as monotherapy in case of intolerance to MTX or when treatment with MTX is inappropriate.
+
+**Polymyalgia rheumatica**
+
+Kevzara is indicated for the treatment of polymyalgia rheumatica (PMR) in adult patients who have had an inadequate response to corticosteroids or who experience a relapse during corticosteroid taper.
 
 **Polyarticular juvenile idiopathic arthritis**
 
@@ -1049,19 +292,20 @@ Kevzara is indicated for the treatment of active polyarticular juvenile idiopath
 
 ## Authorisation details
 
-EMA product number EMEA/H/C/004254
-
-Additional monitoring
-
-This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821) .
-
-Marketing authorisation holder
-
-Sanofi Winthrop Industrie
-
-82 Avenue Raspail
-
-Opinion adopted 21/04/2017 Marketing authorisation issued 23/06/2017 Revision 16
+- **EMA product number**
+    - EMEA/H/C/004254
+- **Additional monitoring**
+    - This medicine is under additional monitoring, meaning that it is monitored even more intensively than other medicines. For more information, see Medicines under [additional monitoring](/node/68821).
+- **Marketing authorisation holder**
+    - Sanofi Winthrop Industrie 82 Avenue Raspail  
+    94250 Gentilly  
+    FRANCE
+- **Opinion adopted**
+    - 21/04/2017
+- **Marketing authorisation issued**
+    - 23/06/2017
+- **Revision**
+    - 17
 
 ## Assessment history
 
@@ -1069,158 +313,134 @@ Expand section
 
 Collapse section
 
-## Changes since initial authorisation of medicine
+### Changes since initial authorisation of medicine
 
-Kevzara : EPAR - Procedural steps taken and scientific information after authorisation
+##### Kevzara : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (148.61 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/kevzara-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 178.04 KB)
 
-**First published:** 28/03/2025
+**First published:** 28/03/2025 **Last updated:** 18/12/2026
 
-**Last updated:** 20/02/2026
+##### Kevzara : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-[View](/en/documents/procedural-steps-after/kevzara-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+[English Opens in a new window](/en/documents/procedural-steps-after/kevzara-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 126.06 KB)
 
-Kevzara : EPAR - Procedural steps taken and scientific information after authorisation (archive)
+**First published:** 26/09/2017 **Last updated:** 28/03/2025
 
-English (EN) (126.06 KB - PDF)
-
-**First published:** 26/09/2017
-
-**Last updated:** 28/03/2025
-
-[View](/en/documents/procedural-steps-after/kevzara-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
-
-Kevzara-H-C-004254-X-0043-G : EPAR - Assessment report - Variation
+##### Kevzara-H-C-004254-X-0043-G : EPAR - Assessment report - Variation
 
 Adopted
 
-Reference Number: EMA/572171/2024
+**Reference number:**EMA/572171/2024
 
-English (EN) (2.93 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/kevzara-h-c-004254-x-0043-g-epar-assessment-report-variation_en.pdf) (en) (PDF - 2.93 MB)
 
 **First published:** 31/01/2025
 
-[View](/en/documents/variation-report/kevzara-h-c-004254-x-0043-g-epar-assessment-report-variation_en.pdf)
-
-Kevzara-H-C-004254-II-0044 : EPAR - Assessment report - Variation
+##### Kevzara-H-C-004254-II-0044 : EPAR - Assessment report - Variation
 
 Adopted
 
-Reference Number: EMA/509012/2024
+**Reference number:**EMA/509012/2024
 
-English (EN) (3.4 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/kevzara-h-c-004254-ii-0044-epar-assessment-report-variation_en.pdf) (en) (PDF - 3.4 MB)
 
 **First published:** 05/12/2024
 
-[View](/en/documents/variation-report/kevzara-h-c-004254-ii-0044-epar-assessment-report-variation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Kevzara (X-43-G)
 
-CHMP post-authorisation summary of positive opinion for Kevzara (X-43-G)
+**Reference number:**EMA/CHMP/506746/2024
 
-Reference Number: EMA/CHMP/506746/2024
-
-English (EN) (91.14 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-kevzara-x-43-g_en.pdf) (en) (PDF - 91.14 KB)
 
 **First published:** 15/11/2024
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-kevzara-x-43-g_en.pdf)
-
-CHMP post-authorisation summary of positive opinion for Kevzara (II-44)
+##### CHMP post-authorisation summary of positive opinion for Kevzara (II-44)
 
 Adopted
 
-Reference Number: EMA/CHMP/453178/2024
+**Reference number:**EMA/CHMP/453178/2024
 
-English (EN) (93.63 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-kevzara-ii-44_en.pdf) (en) (PDF - 93.63 KB)
 
 **First published:** 18/10/2024
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-kevzara-ii-44_en.pdf)
-
-Kevzara-H-C-PSUSA-00010609-202101: Scientific conclusions and grounds for the variation to the terms of the marketing authorisation(s)
+##### Kevzara-H-C-PSUSA-00010609-202101: Scientific conclusions and grounds for the variation to the terms of the marketing authorisation(s)
 
 Adopted
 
-Reference Number: EMA/689654/2021
+**Reference number:**EMA/689654/2021
 
-English (EN) (125.19 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/kevzara-h-c-psusa-00010609-202101-scientific-conclusions-grounds-variation-terms-marketing-authorisations_en.pdf) (en) (PDF - 125.19 KB)
 
 **First published:** 16/12/2021
 
-[View](/en/documents/scientific-conclusion/kevzara-h-c-psusa-00010609-202101-scientific-conclusions-and-grounds-variation-terms-marketing-authorisations_en.pdf)
+##### Kevzara-H-C-PSUSA-00010609-202001: Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Kevzara-H-C-PSUSA-00010609-202001: Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/635403/2020
 
-Reference Number: EMA/635403/2020
-
-English (EN) (129.17 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/kevzara-h-c-psusa-00010609-202001-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 129.17 KB)
 
 **First published:** 30/11/2020
 
-[View](/en/documents/scientific-conclusion/kevzara-h-c-psusa-00010609-202001-scientific-conclusions-and-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Kevzara-H-C-PSUSA-00010609-201907: Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Kevzara-H-C-PSUSA-00010609-201907: Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/246971/2020
 
-Reference Number: EMA/246971/2020
-
-English (EN) (130.94 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/kevzara-h-c-psusa-00010609-201907-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 130.94 KB)
 
 **First published:** 12/05/2020
 
-[View](/en/documents/scientific-conclusion/kevzara-h-c-psusa-00010609-201907-scientific-conclusions-and-grounds-variation-terms-marketing-authorisation_en.pdf)
+### Initial marketing authorisation documents
 
-## Initial marketing authorisation documents
-
-Kevzara : EPAR - Public assessment report
+##### Kevzara : EPAR - Public assessment report
 
 Adopted
 
-Reference Number: EMA/292840/2017
+**Reference number:**EMA/292840/2017
 
-English (EN) (7.39 MB - PDF)
+[English Opens in a new window](/en/documents/assessment-report/kevzara-epar-public-assessment-report_en.pdf) (en) (PDF - 7.39 MB)
 
-**First published:** 29/06/2017
+**First published:** 29/06/2017 **Last updated:** 29/06/2017
 
-**Last updated:** 29/06/2017
-
-[View](/en/documents/assessment-report/kevzara-epar-public-assessment-report_en.pdf)
-
-CHMP summary of positive opinion for Kevzara
+##### CHMP summary of positive opinion for Kevzara
 
 Adopted
 
-Reference Number: EMA/243800/2017
+**Reference number:**EMA/243800/2017
 
-English (EN) (73.46 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-kevzara_en.pdf) (en) (PDF - 73.46 KB)
 
-**First published:** 21/04/2017
+**First published:** 21/04/2017 **Last updated:** 21/04/2017
 
-**Last updated:** 21/04/2017
+## News on Kevzara
 
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-kevzara_en.pdf)
+[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 11-14 November 2024](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-11-14-november-2024)
 
-#### News on Kevzara
+15/11/2024
 
-[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 11-14 November 2024](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-11-14-november-2024) 15/11/2024
+[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 14-17 October 2024](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-14-17-october-2024)
 
-[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 14-17 October 2024](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-14-17-october-2024) 18/10/2024
+18/10/2024
 
-[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 18-21 April 2017](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-18-21-april-2017) 21/04/2017
+[Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 18-21 April 2017](/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-18-21-april-2017)
 
-#### More information on Kevzara
+21/04/2017
 
-- [EMEA-001045-PIP01-10-M03 - paediatric investigation plan](/en/medicines/human/paediatric-investigation-plans/emea-001045-pip01-10-m03)
+## More information on Kevzara
+
+- [EMA/PE/0000184035 - paediatric investigation plan](/en/medicines/human/paediatric-investigation-plans/ema-pe-0000184035)
 - [EMEA-001045-PIP02-18 - paediatric investigation plan](/en/medicines/human/paediatric-investigation-plans/emea-001045-pip02-18)
 - [EMEA-001045-PIP04-18 - paediatric investigation plan](/en/medicines/human/paediatric-investigation-plans/emea-001045-pip04-18)
 - [Kevzara - supply shortage](/en/medicines/human/shortages/kevzara)
 - [Kevzara - direct healthcare professional communication (DHPC)](/en/medicines/dhpc/kevzara)
 
-#### Topics
+## Topics
 
-- [Medicines](https://www.ema.europa.eu/en/search?f%5B0%5D=ema_search_topics%3A61)
+- [Medicines](https://www.ema.europa.eu/en/search?f%5B0%5D=topics%3A61)
 
-**This page was last updated on** 20/02/2026
+**This page was last updated on**
+
+18/12/2026
 
 ## Share this page
-
-[Back to top](#main-content)

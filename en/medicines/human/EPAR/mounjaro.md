@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-10-08 13:48:00
+document_datetime: 2026-12-16 17:15:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/mounjaro.html
 document_name: mounjaro.html
 version: success
-processing_time: 0.2414248
-conversion_datetime: 2026-10-10 14:00:44.528615
+processing_time: 0.2170008
+conversion_datetime: 2026-12-23 10:24:50.513354
 docling_version:
-  docling-serve: 1.36.0
-  docling-jobkit: 3.8.1
-  docling: 2.137.0
-  docling-core: 2.101.1
-  docling-ibm-models: 4.0.3
-  docling-parse: 7.22.2
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.1-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Mounjaro
 
@@ -26,7 +26,7 @@ This medicine is authorised for use in the European Union
 
 tirzepatide
 
-Medicine Human Authorised
+MedicineHumanAuthorised
 
 Page contents
 
@@ -50,7 +50,7 @@ Page contents
 
 Mounjaro is a medicine used together with diet and physical activity to treat adults, adolescents and children aged 10 years and above who have type 2 diabetes which is not satisfactorily controlled. It can be used on its own in patients who cannot take metformin (another diabetes medicine) or as an 'add-on' to other diabetes medicines.
 
-Mounjaro is also used together with diet and physical activity to help adults to lose weight and keep their weight under control. It is used in adults who have obesity with a body mass index (BMI) of 30 kg/m 2 or more, or who are overweight with a BMI between 27 and 30 kg/m 2 and have weight-related health problems such as diabetes, abnormally high levels of fat in the blood, high blood pressure or obstructive sleep apnoea (frequent interruption of breathing during sleep). BMI is a measure of your weight in relation to your height.
+Mounjaro is also used together with diet and physical activity to help adults to lose weight and keep their weight under control. It is used in adults who have obesity with a body mass index (BMI) of 30 kg/m2 or more, or who are overweight with a BMI between 27 and 30 kg/m2 and have weight-related health problems such as diabetes, abnormally high levels of fat in the blood, high blood pressure or obstructive sleep apnoea (frequent interruption of breathing during sleep). BMI is a measure of your weight in relation to your height.
 
 Mounjaro contains the active substance tirzepatide.
 
@@ -110,324 +110,94 @@ As for all medicines, data on the use of Mounjaro are continuously monitored. Su
 
 Mounjaro received a marketing authorisation valid throughout the EU on 15 September 2022.
 
-Mounjaro : EPAR - Medicine Overview
+##### Mounjaro : EPAR - Medicine Overview
 
-Reference Number: EMADOC-1829012207-38696
+**Reference number:**EMADOC-1829012207-38696
 
-English (EN) (125.37 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 18/08/2026
-
-[View](/en/documents/overview/mounjaro-epar-medicine-overview_en.pdf)
-
-[Other languages (22)](#file-language-dropdown-546)
-
-български (BG) (141.96 KB - PDF)
+[English Opens in a new window](/en/documents/overview/mounjaro-epar-medicine-overview_en.pdf) (en) (PDF - 125.37 KB)
 
 **First published:** 25/11/2022 **Last updated:** 18/08/2026
 
-[View](/bg/documents/overview/mounjaro-epar-medicine-overview_bg.pdf)
-
-español (ES) (117.98 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 18/08/2026
-
-[View](/es/documents/overview/mounjaro-epar-medicine-overview_es.pdf)
-
-čeština (CS) (131.53 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 18/08/2026
-
-[View](/cs/documents/overview/mounjaro-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (116.47 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 18/08/2026
-
-[View](/da/documents/overview/mounjaro-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (120.92 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 18/08/2026
-
-[View](/de/documents/overview/mounjaro-epar-medicine-overview_de.pdf)
-
-eesti (ET) (114.79 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 18/08/2026
-
-[View](/et/documents/overview/mounjaro-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (144.07 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 18/08/2026
-
-[View](/el/documents/overview/mounjaro-epar-medicine-overview_el.pdf)
-
-français (FR) (118.53 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 18/08/2026
-
-[View](/fr/documents/overview/mounjaro-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (140.33 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 18/08/2026
-
-[View](/hr/documents/overview/mounjaro-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (116.73 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 18/08/2026
-
-[View](/it/documents/overview/mounjaro-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (166.54 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 18/08/2026
-
-[View](/lv/documents/overview/mounjaro-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (141.56 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 18/08/2026
-
-[View](/lt/documents/overview/mounjaro-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (141.11 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 18/08/2026
-
-[View](/hu/documents/overview/mounjaro-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (152.64 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 18/08/2026
-
-[View](/mt/documents/overview/mounjaro-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (117.62 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 18/08/2026
-
-[View](/nl/documents/overview/mounjaro-epar-medicine-overview_nl.pdf)
-
-polski (PL) (156.3 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 18/08/2026
-
-[View](/pl/documents/overview/mounjaro-epar-medicine-overview_pl.pdf)
-
-português (PT) (118.02 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 18/08/2026
-
-[View](/pt/documents/overview/mounjaro-epar-medicine-overview_pt.pdf)
-
-română (RO) (140.06 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 18/08/2026
-
-[View](/ro/documents/overview/mounjaro-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (143.58 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 18/08/2026
-
-[View](/sk/documents/overview/mounjaro-epar-medicine-overview_sk.pdf)
-
-slovenščina (SL) (139.8 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 18/08/2026
-
-[View](/sl/documents/overview/mounjaro-epar-medicine-overview_sl.pdf)
-
-suomi (FI) (114.88 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 18/08/2026
-
-[View](/fi/documents/overview/mounjaro-epar-medicine-overview_fi.pdf)
-
-svenska (SV) (115.83 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 18/08/2026
-
-[View](/sv/documents/overview/mounjaro-epar-medicine-overview_sv.pdf)
-
-Mounjaro : EPAR - Risk management plan
-
-English (EN) (2.13 MB - PDF)
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/mounjaro-epar-medicine-overview_bg.pdf) (bg) (PDF - 141.96 KB) **First published:** 25/11/2022 **Last updated:** 18/08/2026
+- [español Opens in a new window](/es/documents/overview/mounjaro-epar-medicine-overview_es.pdf) (es) (PDF - 117.98 KB) **First published:** 25/11/2022 **Last updated:** 18/08/2026
+- [čeština Opens in a new window](/cs/documents/overview/mounjaro-epar-medicine-overview_cs.pdf) (cs) (PDF - 131.53 KB) **First published:** 25/11/2022 **Last updated:** 18/08/2026
+- [dansk Opens in a new window](/da/documents/overview/mounjaro-epar-medicine-overview_da.pdf) (da) (PDF - 116.47 KB) **First published:** 25/11/2022 **Last updated:** 18/08/2026
+- [Deutsch Opens in a new window](/de/documents/overview/mounjaro-epar-medicine-overview_de.pdf) (de) (PDF - 120.92 KB) **First published:** 25/11/2022 **Last updated:** 18/08/2026
+- [eesti Opens in a new window](/et/documents/overview/mounjaro-epar-medicine-overview_et.pdf) (et) (PDF - 114.79 KB) **First published:** 25/11/2022 **Last updated:** 18/08/2026
+- [ελληνικά Opens in a new window](/el/documents/overview/mounjaro-epar-medicine-overview_el.pdf) (el) (PDF - 144.07 KB) **First published:** 25/11/2022 **Last updated:** 18/08/2026
+- [français Opens in a new window](/fr/documents/overview/mounjaro-epar-medicine-overview_fr.pdf) (fr) (PDF - 118.53 KB) **First published:** 25/11/2022 **Last updated:** 18/08/2026
+- [hrvatski Opens in a new window](/hr/documents/overview/mounjaro-epar-medicine-overview_hr.pdf) (hr) (PDF - 140.33 KB) **First published:** 25/11/2022 **Last updated:** 18/08/2026
+- [italiano Opens in a new window](/it/documents/overview/mounjaro-epar-medicine-overview_it.pdf) (it) (PDF - 116.73 KB) **First published:** 25/11/2022 **Last updated:** 18/08/2026
+- [latviešu Opens in a new window](/lv/documents/overview/mounjaro-epar-medicine-overview_lv.pdf) (lv) (PDF - 166.54 KB) **First published:** 25/11/2022 **Last updated:** 18/08/2026
+- [lietuvių Opens in a new window](/lt/documents/overview/mounjaro-epar-medicine-overview_lt.pdf) (lt) (PDF - 141.56 KB) **First published:** 25/11/2022 **Last updated:** 18/08/2026
+- [magyar Opens in a new window](/hu/documents/overview/mounjaro-epar-medicine-overview_hu.pdf) (hu) (PDF - 141.11 KB) **First published:** 25/11/2022 **Last updated:** 18/08/2026
+- [Malti Opens in a new window](/mt/documents/overview/mounjaro-epar-medicine-overview_mt.pdf) (mt) (PDF - 152.64 KB) **First published:** 25/11/2022 **Last updated:** 18/08/2026
+- [Nederlands Opens in a new window](/nl/documents/overview/mounjaro-epar-medicine-overview_nl.pdf) (nl) (PDF - 117.62 KB) **First published:** 25/11/2022 **Last updated:** 18/08/2026
+- [polski Opens in a new window](/pl/documents/overview/mounjaro-epar-medicine-overview_pl.pdf) (pl) (PDF - 156.3 KB) **First published:** 25/11/2022 **Last updated:** 18/08/2026
+- [português Opens in a new window](/pt/documents/overview/mounjaro-epar-medicine-overview_pt.pdf) (pt) (PDF - 118.02 KB) **First published:** 25/11/2022 **Last updated:** 18/08/2026
+- [română Opens in a new window](/ro/documents/overview/mounjaro-epar-medicine-overview_ro.pdf) (ro) (PDF - 140.06 KB) **First published:** 25/11/2022 **Last updated:** 18/08/2026
+- [slovenčina Opens in a new window](/sk/documents/overview/mounjaro-epar-medicine-overview_sk.pdf) (sk) (PDF - 143.58 KB) **First published:** 25/11/2022 **Last updated:** 18/08/2026
+- [slovenščina Opens in a new window](/sl/documents/overview/mounjaro-epar-medicine-overview_sl.pdf) (sl) (PDF - 139.8 KB) **First published:** 25/11/2022 **Last updated:** 18/08/2026
+- [suomi Opens in a new window](/fi/documents/overview/mounjaro-epar-medicine-overview_fi.pdf) (fi) (PDF - 114.88 KB) **First published:** 25/11/2022 **Last updated:** 18/08/2026
+- [svenska Opens in a new window](/sv/documents/overview/mounjaro-epar-medicine-overview_sv.pdf) (sv) (PDF - 115.83 KB) **First published:** 25/11/2022 **Last updated:** 18/08/2026
+
+Available translations: (22)
+
+##### Mounjaro : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/mounjaro-epar-risk-management-plan_en.pdf) (en) (PDF - 2.13 MB)
 
 **First published:** 08/10/2026
 
-[View](/en/documents/rmp/mounjaro-epar-risk-management-plan_en.pdf)
-
 ## Product information
 
-Mounjaro : EPAR - Product Information
-
-English (EN) (3.5 MB - PDF)
-
-**First published:** 17/06/2024 **Last updated:** 21/09/2026
-
-[View](/en/documents/product-information/mounjaro-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-80)
-
-български (BG) (4.34 MB - PDF)
-
-**First published:** 17/06/2024 **Last updated:** 28/08/2026
-
-[View](/bg/documents/product-information/mounjaro-epar-product-information_bg.pdf)
-
-español (ES) (4.41 MB - PDF)
-
-**First published:** 17/06/2024 **Last updated:** 28/08/2026
-
-[View](/es/documents/product-information/mounjaro-epar-product-information_es.pdf)
-
-čeština (CS) (3.95 MB - PDF)
-
-**First published:** 17/06/2024 **Last updated:** 21/09/2026
-
-[View](/cs/documents/product-information/mounjaro-epar-product-information_cs.pdf)
-
-dansk (DA) (4.09 MB - PDF)
-
-**First published:** 17/06/2024 **Last updated:** 21/09/2026
-
-[View](/da/documents/product-information/mounjaro-epar-product-information_da.pdf)
-
-Deutsch (DE) (3.96 MB - PDF)
-
-**First published:** 17/06/2024 **Last updated:** 21/09/2026
-
-[View](/de/documents/product-information/mounjaro-epar-product-information_de.pdf)
-
-eesti (ET) (2.76 MB - PDF)
-
-**First published:** 17/06/2024 **Last updated:** 28/08/2026
-
-[View](/et/documents/product-information/mounjaro-epar-product-information_et.pdf)
-
-ελληνικά (EL) (4.21 MB - PDF)
-
-**First published:** 17/06/2024 **Last updated:** 28/08/2026
-
-[View](/el/documents/product-information/mounjaro-epar-product-information_el.pdf)
-
-français (FR) (3.07 MB - PDF)
-
-**First published:** 17/06/2024 **Last updated:** 28/08/2026
-
-[View](/fr/documents/product-information/mounjaro-epar-product-information_fr.pdf)
-
-hrvatski (HR) (4.65 MB - PDF)
-
-**First published:** 17/06/2024 **Last updated:** 28/08/2026
-
-[View](/hr/documents/product-information/mounjaro-epar-product-information_hr.pdf)
-
-italiano (IT) (3.14 MB - PDF)
-
-**First published:** 17/06/2024 **Last updated:** 21/09/2026
-
-[View](/it/documents/product-information/mounjaro-epar-product-information_it.pdf)
-
-latviešu (LV) (3.73 MB - PDF)
-
-**First published:** 17/06/2024 **Last updated:** 28/08/2026
-
-[View](/lv/documents/product-information/mounjaro-epar-product-information_lv.pdf)
-
-lietuvių (LT) (4.19 MB - PDF)
-
-**First published:** 17/06/2024 **Last updated:** 28/08/2026
-
-[View](/lt/documents/product-information/mounjaro-epar-product-information_lt.pdf)
-
-magyar (HU) (3.88 MB - PDF)
-
-**First published:** 17/06/2024 **Last updated:** 28/08/2026
-
-[View](/hu/documents/product-information/mounjaro-epar-product-information_hu.pdf)
-
-Malti (MT) (3.32 MB - PDF)
-
-**First published:** 17/06/2024 **Last updated:** 28/08/2026
-
-[View](/mt/documents/product-information/mounjaro-epar-product-information_mt.pdf)
-
-Nederlands (NL) (3.89 MB - PDF)
-
-**First published:** 17/06/2024 **Last updated:** 28/08/2026
-
-[View](/nl/documents/product-information/mounjaro-epar-product-information_nl.pdf)
-
-polski (PL) (4.58 MB - PDF)
-
-**First published:** 17/06/2024 **Last updated:** 28/08/2026
-
-[View](/pl/documents/product-information/mounjaro-epar-product-information_pl.pdf)
-
-português (PT) (4.19 MB - PDF)
-
-**First published:** 17/06/2024 **Last updated:** 28/08/2026
-
-[View](/pt/documents/product-information/mounjaro-epar-product-information_pt.pdf)
-
-română (RO) (3.27 MB - PDF)
-
-**First published:** 17/06/2024 **Last updated:** 28/08/2026
-
-[View](/ro/documents/product-information/mounjaro-epar-product-information_ro.pdf)
-
-slovenčina (SK) (4.17 MB - PDF)
-
-**First published:** 17/06/2024 **Last updated:** 28/08/2026
-
-[View](/sk/documents/product-information/mounjaro-epar-product-information_sk.pdf)
-
-slovenščina (SL) (3.11 MB - PDF)
-
-**First published:** 17/06/2024 **Last updated:** 28/08/2026
-
-[View](/sl/documents/product-information/mounjaro-epar-product-information_sl.pdf)
-
-suomi (FI) (4.12 MB - PDF)
-
-**First published:** 17/06/2024 **Last updated:** 28/08/2026
-
-[View](/fi/documents/product-information/mounjaro-epar-product-information_fi.pdf)
-
-svenska (SV) (3.42 MB - PDF)
-
-**First published:** 17/06/2024 **Last updated:** 28/08/2026
-
-[View](/sv/documents/product-information/mounjaro-epar-product-information_sv.pdf)
-
-Íslenska (IS) (3.85 MB - PDF)
-
-**First published:** 17/06/2024 **Last updated:** 28/08/2026
-
-[View](/is/documents/product-information/mounjaro-epar-product-information_is.pdf)
-
-norsk (NO) (3.63 MB - PDF)
-
-**First published:** 17/06/2024 **Last updated:** 28/08/2026
-
-[View](/no/documents/product-information/mounjaro-epar-product-information_no.pdf)
-
-**Latest procedure affecting product information:** VR/0000369537
-
-21/09/2026
+##### Mounjaro : EPAR - Product Information
+
+[English Opens in a new window](/en/documents/product-information/mounjaro-epar-product-information_en.pdf) (en) (PDF - 3.49 MB)
+
+**First published:** 17/06/2024 **Last updated:** 16/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/mounjaro-epar-product-information_bg.pdf) (bg) (PDF - 4.42 MB) **First published:** 17/06/2024 **Last updated:** 16/12/2026
+- [español Opens in a new window](/es/documents/product-information/mounjaro-epar-product-information_es.pdf) (es) (PDF - 3.99 MB) **First published:** 17/06/2024 **Last updated:** 16/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information/mounjaro-epar-product-information_cs.pdf) (cs) (PDF - 3.92 MB) **First published:** 17/06/2024 **Last updated:** 16/12/2026
+- [dansk Opens in a new window](/da/documents/product-information/mounjaro-epar-product-information_da.pdf) (da) (PDF - 4.04 MB) **First published:** 17/06/2024 **Last updated:** 16/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/mounjaro-epar-product-information_de.pdf) (de) (PDF - 4.03 MB) **First published:** 17/06/2024 **Last updated:** 16/12/2026
+- [eesti Opens in a new window](/et/documents/product-information/mounjaro-epar-product-information_et.pdf) (et) (PDF - 3.95 MB) **First published:** 17/06/2024 **Last updated:** 16/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/mounjaro-epar-product-information_el.pdf) (el) (PDF - 4.22 MB) **First published:** 17/06/2024 **Last updated:** 16/12/2026
+- [français Opens in a new window](/fr/documents/product-information/mounjaro-epar-product-information_fr.pdf) (fr) (PDF - 3.52 MB) **First published:** 17/06/2024 **Last updated:** 16/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/mounjaro-epar-product-information_hr.pdf) (hr) (PDF - 4.3 MB) **First published:** 17/06/2024 **Last updated:** 16/12/2026
+- [italiano Opens in a new window](/it/documents/product-information/mounjaro-epar-product-information_it.pdf) (it) (PDF - 3.91 MB) **First published:** 17/06/2024 **Last updated:** 16/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/mounjaro-epar-product-information_lv.pdf) (lv) (PDF - 3.74 MB) **First published:** 17/06/2024 **Last updated:** 16/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/mounjaro-epar-product-information_lt.pdf) (lt) (PDF - 4.15 MB) **First published:** 17/06/2024 **Last updated:** 16/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information/mounjaro-epar-product-information_hu.pdf) (hu) (PDF - 3.84 MB) **First published:** 17/06/2024 **Last updated:** 16/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information/mounjaro-epar-product-information_mt.pdf) (mt) (PDF - 4.07 MB) **First published:** 17/06/2024 **Last updated:** 16/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/mounjaro-epar-product-information_nl.pdf) (nl) (PDF - 3.84 MB) **First published:** 17/06/2024 **Last updated:** 16/12/2026
+- [polski Opens in a new window](/pl/documents/product-information/mounjaro-epar-product-information_pl.pdf) (pl) (PDF - 4.09 MB) **First published:** 17/06/2024 **Last updated:** 16/12/2026
+- [português Opens in a new window](/pt/documents/product-information/mounjaro-epar-product-information_pt.pdf) (pt) (PDF - 4.22 MB) **First published:** 17/06/2024 **Last updated:** 16/12/2026
+- [română Opens in a new window](/ro/documents/product-information/mounjaro-epar-product-information_ro.pdf) (ro) (PDF - 3.97 MB) **First published:** 17/06/2024 **Last updated:** 16/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/mounjaro-epar-product-information_sk.pdf) (sk) (PDF - 4.13 MB) **First published:** 17/06/2024 **Last updated:** 16/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/mounjaro-epar-product-information_sl.pdf) (sl) (PDF - 3.75 MB) **First published:** 17/06/2024 **Last updated:** 16/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information/mounjaro-epar-product-information_fi.pdf) (fi) (PDF - 4.1 MB) **First published:** 17/06/2024 **Last updated:** 16/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information/mounjaro-epar-product-information_sv.pdf) (sv) (PDF - 3.4 MB) **First published:** 17/06/2024 **Last updated:** 16/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/mounjaro-epar-product-information_is.pdf) (is) (PDF - 3.83 MB) **First published:** 17/06/2024 **Last updated:** 16/12/2026
+- [norsk Opens in a new window](/no/documents/product-information/mounjaro-epar-product-information_no.pdf) (no) (PDF - 3.62 MB) **First published:** 17/06/2024 **Last updated:** 16/12/2026
+
+Available translations: (24)
+
+**Latest procedure affecting product information:**VR/0000340438
+
+11/12/2026
 
 icon globe
 
 <!-- image -->
 
-This medicine's product information is available in all **official EU languages** .  
-Select 'available languages' to access the language you need.
+This medicine's product information is available in all **official EU languages**.  
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -437,159 +207,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Mounjaro : EPAR - All authorised presentations
+##### Mounjaro : EPAR - All authorised presentations
 
-English (EN) (75.81 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 29/05/2024
-
-[View](/en/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-641)
-
-български (BG) (104.49 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_en.pdf) (en) (PDF - 75.81 KB)
 
 **First published:** 25/11/2022 **Last updated:** 29/05/2024
 
-[View](/bg/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (346.31 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 29/05/2024
-
-[View](/es/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (99.3 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 29/05/2024
-
-[View](/cs/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (86.21 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 29/05/2024
-
-[View](/da/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (117.9 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 29/05/2024
-
-[View](/de/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (120.16 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 29/05/2024
-
-[View](/et/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (121.79 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 29/05/2024
-
-[View](/el/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (123.16 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 29/05/2024
-
-[View](/fr/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (371.86 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 29/05/2024
-
-[View](/hr/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (117.47 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 29/05/2024
-
-[View](/it/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (133.91 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 29/05/2024
-
-[View](/lv/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (152.51 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 29/05/2024
-
-[View](/lt/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (139.41 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 29/05/2024
-
-[View](/hu/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (384.02 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 29/05/2024
-
-[View](/mt/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (350.1 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 29/05/2024
-
-[View](/nl/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (162.27 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 29/05/2024
-
-[View](/pl/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (386.96 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 29/05/2024
-
-[View](/pt/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (128.23 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 29/05/2024
-
-[View](/ro/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (139.69 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 29/05/2024
-
-[View](/sk/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (464.75 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 29/05/2024
-
-[View](/sl/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (343.03 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 29/05/2024
-
-[View](/fi/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (367.75 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 29/05/2024
-
-[View](/sv/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (87.47 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 29/05/2024
-
-[View](/is/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (349.51 KB - PDF)
-
-**First published:** 25/11/2022 **Last updated:** 29/05/2024
-
-[View](/no/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 104.49 KB) **First published:** 25/11/2022 **Last updated:** 29/05/2024
+- [español Opens in a new window](/es/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_es.pdf) (es) (PDF - 346.31 KB) **First published:** 25/11/2022 **Last updated:** 29/05/2024
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 99.3 KB) **First published:** 25/11/2022 **Last updated:** 29/05/2024
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_da.pdf) (da) (PDF - 86.21 KB) **First published:** 25/11/2022 **Last updated:** 29/05/2024
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_de.pdf) (de) (PDF - 117.9 KB) **First published:** 25/11/2022 **Last updated:** 29/05/2024
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_et.pdf) (et) (PDF - 120.16 KB) **First published:** 25/11/2022 **Last updated:** 29/05/2024
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_el.pdf) (el) (PDF - 121.79 KB) **First published:** 25/11/2022 **Last updated:** 29/05/2024
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 123.16 KB) **First published:** 25/11/2022 **Last updated:** 29/05/2024
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 371.86 KB) **First published:** 25/11/2022 **Last updated:** 29/05/2024
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_it.pdf) (it) (PDF - 117.47 KB) **First published:** 25/11/2022 **Last updated:** 29/05/2024
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 133.91 KB) **First published:** 25/11/2022 **Last updated:** 29/05/2024
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 152.51 KB) **First published:** 25/11/2022 **Last updated:** 29/05/2024
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 139.41 KB) **First published:** 25/11/2022 **Last updated:** 29/05/2024
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 384.02 KB) **First published:** 25/11/2022 **Last updated:** 29/05/2024
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 350.1 KB) **First published:** 25/11/2022 **Last updated:** 29/05/2024
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 162.27 KB) **First published:** 25/11/2022 **Last updated:** 29/05/2024
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 386.96 KB) **First published:** 25/11/2022 **Last updated:** 29/05/2024
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 128.23 KB) **First published:** 25/11/2022 **Last updated:** 29/05/2024
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 139.69 KB) **First published:** 25/11/2022 **Last updated:** 29/05/2024
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 464.75 KB) **First published:** 25/11/2022 **Last updated:** 29/05/2024
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 343.03 KB) **First published:** 25/11/2022 **Last updated:** 29/05/2024
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 367.75 KB) **First published:** 25/11/2022 **Last updated:** 29/05/2024
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_is.pdf) (is) (PDF - 87.47 KB) **First published:** 25/11/2022 **Last updated:** 29/05/2024
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/mounjaro-epar-all-authorised-presentations_no.pdf) (no) (PDF - 349.51 KB) **First published:** 25/11/2022 **Last updated:** 29/05/2024
+
+Available translations: (24)
 
 ## Product details
 
@@ -600,7 +251,7 @@ norsk (NO) (349.51 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - tirzepatide
 - **Therapeutic area (MeSH)**
-        - Diabetes Mellitus, Type 2
+    -   - Diabetes Mellitus, Type 2
         - Obesity
         - Overweight
 - **Anatomical therapeutic chemical (ATC) code**
@@ -625,8 +276,8 @@ For study results with respect to combinations, effects on glycaemic control and
 
 Mounjaro is indicated as an adjunct to a reduced-calorie diet and increased physical activity for weight management, including weight loss and weight maintenance, in adults with an initial Body Mass Index (BMI) of
 
-- ≥ 30 kg/m 2 (obesity) or
-- ≥ 27 kg/m2 to &lt; 30 kg/m 2 (overweight) in the presence of at least one weight-related comorbid condition (e.g., hypertension, dyslipidaemia, obstructive sleep apnoea, cardiovascular disease, prediabetes, or type 2 diabetes mellitus).
+- ≥ 30 kg/m2 (obesity) or
+- ≥ 27 kg/m2 to &lt; 30 kg/m2 (overweight) in the presence of at least one weight-related comorbid condition (e.g., hypertension, dyslipidaemia, obstructive sleep apnoea, cardiovascular disease, prediabetes, or type 2 diabetes mellitus).
 
 For trial results with respect to obstructive sleep apnoea (OSA) and heart failure with preserved ejection fraction (HFpEF), see section 5.1.
 
@@ -635,13 +286,15 @@ For trial results with respect to obstructive sleep apnoea (OSA) and heart failu
 - **EMA product number**
     - EMEA/H/C/005620
 - **Marketing authorisation holder**
-    - Eli Lilly Nederland B.V. Orteliuslaan 1000  3528 BD Utrecht  Netherlands
+    - Eli Lilly Nederland B.V. Orteliuslaan 1000  
+    3528 BD Utrecht  
+    Netherlands
 - **Opinion adopted**
     - 21/07/2022
 - **Marketing authorisation issued**
     - 15/09/2022
 - **Revision**
-    - 22
+    - 23
 
 ## Assessment history
 
@@ -651,133 +304,119 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Mounjaro : EPAR - Procedural steps taken and scientific information after authorisation
+##### Mounjaro : EPAR - Procedural steps taken and scientific information after authorisation
 
-English (EN) (219.78 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/mounjaro-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 236.92 KB)
 
-**First published:** 15/04/2025 **Last updated:** 21/09/2026
+**First published:** 15/04/2025 **Last updated:** 16/12/2026
 
-[View](/en/documents/procedural-steps-after/mounjaro-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
+##### Mounjaro : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-Mounjaro : EPAR - Procedural steps taken and scientific information after authorisation (archive)
-
-English (EN) (236.97 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/mounjaro-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 236.97 KB)
 
 **First published:** 23/02/2023 **Last updated:** 26/02/2026
 
-[View](/en/documents/procedural-steps-after/mounjaro-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### Mounjaro-H-C-005620-VR-0000310637 : EPAR - Assessment report - Variation
 
-Mounjaro-H-C-005620-VR-0000310637 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMADOC-1700519818-2639821
+**Reference number:**EMADOC-1700519818-2639821
 
-English (EN) (6.29 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/mounjaro-h-c-005620-vr-0000310637-epar-assessment-report-variation_en.pdf) (en) (PDF - 6.29 MB)
 
 **First published:** 08/10/2026
 
-[View](/en/documents/variation-report/mounjaro-h-c-005620-vr-0000310637-epar-assessment-report-variation_en.pdf)
+##### Mounjaro-H-C-005620-II-0038 : EPAR - Assessment report - Variation
 
-Mounjaro-H-C-005620-II-0038 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/39652/2026
+**Reference number:**EMA/39652/2026
 
-English (EN) (3.73 MB - PDF)
-
-**First published:** 18/08/2026
-
-[View](/en/documents/variation-report/mounjaro-h-c-005620-ii-0038-epar-assessment-report-variation_en.pdf)
-
-Mounjaro-VR-0000281937 : EPAR - Assessment report - Variation
-
-Reference Number: EMADOC-1700519818-2704504
-
-English (EN) (9.82 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/mounjaro-h-c-005620-ii-0038-epar-assessment-report-variation_en.pdf) (en) (PDF - 3.73 MB)
 
 **First published:** 18/08/2026
 
-[View](/en/documents/variation-report/mounjaro-vr-0000281937-epar-assessment-report-variation_en.pdf)
+##### Mounjaro-VR-0000281937 : EPAR - Assessment report - Variation
 
-Mounjaro-H-C-PSUSA-00011019-202405 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMADOC-1700519818-2704504
 
-Reference Number: EMA/101887/2025
+[English Opens in a new window](/en/documents/variation-report/mounjaro-vr-0000281937-epar-assessment-report-variation_en.pdf) (en) (PDF - 9.82 MB)
 
-English (EN) (131.58 KB - PDF)
+**First published:** 18/08/2026
+
+##### Mounjaro-H-C-PSUSA-00011019-202405 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+
+**Reference number:**EMA/101887/2025
+
+[English Opens in a new window](/en/documents/scientific-conclusion/mounjaro-h-c-psusa-00011019-202405-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 131.58 KB)
 
 **First published:** 20/03/2025
 
-[View](/en/documents/scientific-conclusion/mounjaro-h-c-psusa-00011019-202405-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Mounjaro-H-C-005620-II-0027 : EPAR - Assessment report - Variation
 
-Mounjaro-H-C-005620-II-0027 : EPAR - Assessment report - Variation
+Adopted
 
-Adopted Reference Number: EMA/14848/2025
+**Reference number:**EMA/14848/2025
 
-English (EN) (7.87 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/mounjaro-h-c-005620-ii-0027-epar-assessment-report-variation_en.pdf) (en) (PDF - 7.87 MB)
 
 **First published:** 06/02/2025
 
-[View](/en/documents/variation-report/mounjaro-h-c-005620-ii-0027-epar-assessment-report-variation_en.pdf)
+##### Mounjaro-H-C-PSUSA-00011019-202311 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Mounjaro-H-C-PSUSA-00011019-202311 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/495656/2024
 
-Reference Number: EMA/495656/2024
-
-English (EN) (131.84 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/mounjaro-h-c-psusa-00011019-202311-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 131.84 KB)
 
 **First published:** 23/10/2024
 
-[View](/en/documents/scientific-conclusion/mounjaro-h-c-psusa-00011019-202311-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### Mounjaro-H-C-005620-II-0007 : EPAR - Assessment report - Variation
 
-Mounjaro-H-C-005620-II-0007 : EPAR - Assessment report - Variation
+**Reference number:**EMA/539700/2023
 
-Reference Number: EMA/539700/2023
-
-English (EN) (5.83 MB - PDF)
+[English Opens in a new window](/en/documents/variation-report/mounjaro-h-c-005620-ii-0007-epar-assessment-report-variation_en.pdf) (en) (PDF - 5.83 MB)
 
 **First published:** 06/03/2024
 
-[View](/en/documents/variation-report/mounjaro-h-c-005620-ii-0007-epar-assessment-report-variation_en.pdf)
+##### Mounjaro-H-C-PSUSA-00011019-202211 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
 
-Mounjaro-H-C-PSUSA-00011019-202211 : EPAR - Scientific conclusions and grounds for the variation to the terms of the marketing authorisation
+**Reference number:**EMA/342202/2023
 
-Reference Number: EMA/342202/2023
-
-English (EN) (150.01 KB - PDF)
+[English Opens in a new window](/en/documents/scientific-conclusion/mounjaro-h-c-psusa-00011019-202211-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf) (en) (PDF - 150.01 KB)
 
 **First published:** 21/02/2024
 
-[View](/en/documents/scientific-conclusion/mounjaro-h-c-psusa-00011019-202211-epar-scientific-conclusions-grounds-variation-terms-marketing-authorisation_en.pdf)
+##### CHMP post-authorisation summary of positive opinion for Mounjaro (II-07)
 
-CHMP post-authorisation summary of positive opinion for Mounjaro (II-07)
+Adopted
 
-Adopted Reference Number: EMA/CHMP/488959/2023
+**Reference number:**EMA/CHMP/488959/2023
 
-English (EN) (168.43 KB - PDF)
+[English Opens in a new window](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-mounjaro-ii-07_en.pdf) (en) (PDF - 168.43 KB)
 
 **First published:** 10/11/2023
 
-[View](/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-mounjaro-ii-07_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Mounjaro : EPAR - Public assessment report
+##### Mounjaro : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/791310/2022
+Adopted
 
-English (EN) (9.14 MB - PDF)
+**Reference number:**EMA/791310/2022
+
+[English Opens in a new window](/en/documents/assessment-report/mounjaro-epar-public-assessment-report_en.pdf) (en) (PDF - 9.14 MB)
 
 **First published:** 25/11/2022
 
-[View](/en/documents/assessment-report/mounjaro-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Mounjaro
 
-CHMP summary of positive opinion for Mounjaro
+Adopted
 
-Adopted Reference Number: EMA/CHMP/648485/2022
+**Reference number:**EMA/CHMP/648485/2022
 
-English (EN) (168.58 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-mounjaro_en.pdf) (en) (PDF - 168.58 KB)
 
 **First published:** 22/07/2022
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-mounjaro_en.pdf)
 
 ## News on Mounjaro
 
@@ -809,195 +448,73 @@ English (EN) (168.58 KB - PDF)
 
 The approved product information for this medicine is available below showing the changes since the previous procedure affecting the product information. The same document without tracked changes is above under 'Product information'.
 
-Mounjaro : EPAR - Product information - tracked changes
-
-English (EN) (4.61 MB - DOCX)
-
-**First published:** 06/11/2025 **Last updated:** 28/08/2026
-
-[View](/en/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_en.docx)
-
-[Other languages (24)](#file-language-dropdown-708)
-
-български (BG) (4.1 MB - DOCX)
-
-**First published:** 06/11/2025 **Last updated:** 28/08/2026
-
-[View](/bg/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_bg.docx)
-
-español (ES) (4.06 MB - DOCX)
-
-**First published:** 06/11/2025 **Last updated:** 28/08/2026
-
-[View](/es/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_es.docx)
-
-čeština (CS) (4.14 MB - DOCX)
-
-**First published:** 06/11/2025 **Last updated:** 28/08/2026
-
-[View](/cs/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_cs.docx)
-
-dansk (DA) (4.17 MB - DOCX)
-
-**First published:** 06/11/2025 **Last updated:** 28/08/2026
-
-[View](/da/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_da.docx)
-
-Deutsch (DE) (3.85 MB - DOCX)
-
-**First published:** 06/11/2025 **Last updated:** 28/08/2026
-
-[View](/de/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_de.docx)
-
-eesti (ET) (4.54 MB - DOCX)
-
-**First published:** 06/11/2025 **Last updated:** 28/08/2026
-
-[View](/et/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_et.docx)
-
-ελληνικά (EL) (4.45 MB - DOCX)
-
-**First published:** 06/11/2025 **Last updated:** 28/08/2026
-
-[View](/el/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_el.docx)
-
-français (FR) (4.94 MB - DOCX)
-
-**First published:** 06/11/2025 **Last updated:** 28/08/2026
-
-[View](/fr/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_fr.docx)
-
-hrvatski (HR) (5.17 MB - DOCX)
-
-**First published:** 06/11/2025 **Last updated:** 28/08/2026
-
-[View](/hr/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_hr.docx)
-
-italiano (IT) (4.32 MB - DOCX)
-
-**First published:** 06/11/2025 **Last updated:** 28/08/2026
-
-[View](/it/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_it.docx)
-
-latviešu (LV) (4.88 MB - DOCX)
-
-**First published:** 06/11/2025 **Last updated:** 28/08/2026
-
-[View](/lv/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_lv.docx)
-
-lietuvių (LT) (4.86 MB - DOCX)
-
-**First published:** 06/11/2025 **Last updated:** 28/08/2026
-
-[View](/lt/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_lt.docx)
-
-magyar (HU) (3.83 MB - DOCX)
-
-**First published:** 06/11/2025 **Last updated:** 28/08/2026
-
-[View](/hu/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_hu.docx)
-
-Malti (MT) (4.61 MB - DOCX)
-
-**First published:** 06/11/2025 **Last updated:** 28/08/2026
-
-[View](/mt/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_mt.docx)
-
-Nederlands (NL) (4.18 MB - DOCX)
-
-**First published:** 06/11/2025 **Last updated:** 28/08/2026
-
-[View](/nl/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_nl.docx)
-
-polski (PL) (4.53 MB - DOCX)
-
-**First published:** 06/11/2025 **Last updated:** 28/08/2026
-
-[View](/pl/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_pl.docx)
-
-português (PT) (4.29 MB - DOCX)
-
-**First published:** 06/11/2025 **Last updated:** 08/10/2026
-
-[View](/pt/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_pt.docx)
-
-română (RO) (6.56 MB - DOCX)
-
-**First published:** 06/11/2025 **Last updated:** 28/08/2026
-
-[View](/ro/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_ro.docx)
-
-slovenčina (SK) (4.55 MB - DOCX)
-
-**First published:** 06/11/2025 **Last updated:** 28/08/2026
-
-[View](/sk/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_sk.docx)
-
-slovenščina (SL) (5.2 MB - DOCX)
-
-**First published:** 06/11/2025 **Last updated:** 28/08/2026
-
-[View](/sl/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_sl.docx)
-
-suomi (FI) (4.24 MB - DOCX)
-
-**First published:** 06/11/2025 **Last updated:** 28/08/2026
-
-[View](/fi/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_fi.docx)
-
-svenska (SV) (4.42 MB - DOCX)
-
-**First published:** 06/11/2025 **Last updated:** 28/08/2026
-
-[View](/sv/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_sv.docx)
-
-Íslenska (IS) (4.8 MB - DOCX)
-
-**First published:** 06/11/2025 **Last updated:** 28/08/2026
-
-[View](/is/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_is.docx)
-
-norsk (NO) (4.59 MB - DOCX)
-
-**First published:** 06/11/2025 **Last updated:** 28/08/2026
-
-[View](/no/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_no.docx)
+##### Mounjaro : EPAR - Product information - tracked changes
+
+[English Opens in a new window](/en/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_en.docx) (en) (DOCX - 4.68 MB)
+
+**First published:** 06/11/2025 **Last updated:** 16/12/2026
+
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_bg.docx) (bg) (DOCX - 4.16 MB) **First published:** 06/11/2025 **Last updated:** 16/12/2026
+- [español Opens in a new window](/es/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_es.docx) (es) (DOCX - 3.48 MB) **First published:** 06/11/2025 **Last updated:** 16/12/2026
+- [čeština Opens in a new window](/cs/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_cs.docx) (cs) (DOCX - 4.16 MB) **First published:** 06/11/2025 **Last updated:** 16/12/2026
+- [dansk Opens in a new window](/da/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_da.docx) (da) (DOCX - 4.18 MB) **First published:** 06/11/2025 **Last updated:** 16/12/2026
+- [Deutsch Opens in a new window](/de/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_de.docx) (de) (DOCX - 3.87 MB) **First published:** 06/11/2025 **Last updated:** 16/12/2026
+- [eesti Opens in a new window](/et/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_et.docx) (et) (DOCX - 4.98 MB) **First published:** 06/11/2025 **Last updated:** 16/12/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_el.docx) (el) (DOCX - 4.5 MB) **First published:** 06/11/2025 **Last updated:** 16/12/2026
+- [français Opens in a new window](/fr/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_fr.docx) (fr) (DOCX - 4.02 MB) **First published:** 06/11/2025 **Last updated:** 16/12/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_hr.docx) (hr) (DOCX - 5.21 MB) **First published:** 06/11/2025 **Last updated:** 16/12/2026
+- [italiano Opens in a new window](/it/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_it.docx) (it) (DOCX - 4.37 MB) **First published:** 06/11/2025 **Last updated:** 16/12/2026
+- [latviešu Opens in a new window](/lv/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_lv.docx) (lv) (DOCX - 4.89 MB) **First published:** 06/11/2025 **Last updated:** 16/12/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_lt.docx) (lt) (DOCX - 4.87 MB) **First published:** 06/11/2025 **Last updated:** 16/12/2026
+- [magyar Opens in a new window](/hu/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_hu.docx) (hu) (DOCX - 3.81 MB) **First published:** 06/11/2025 **Last updated:** 16/12/2026
+- [Malti Opens in a new window](/mt/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_mt.docx) (mt) (DOCX - 4.06 MB) **First published:** 06/11/2025 **Last updated:** 16/12/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_nl.docx) (nl) (DOCX - 4.21 MB) **First published:** 06/11/2025 **Last updated:** 16/12/2026
+- [polski Opens in a new window](/pl/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_pl.docx) (pl) (DOCX - 4.48 MB) **First published:** 06/11/2025 **Last updated:** 16/12/2026
+- [português Opens in a new window](/pt/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_pt.docx) (pt) (DOCX - 4.31 MB) **First published:** 06/11/2025 **Last updated:** 16/12/2026
+- [română Opens in a new window](/ro/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_ro.docx) (ro) (DOCX - 6.42 MB) **First published:** 06/11/2025 **Last updated:** 16/12/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_sk.docx) (sk) (DOCX - 4.58 MB) **First published:** 06/11/2025 **Last updated:** 16/12/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_sl.docx) (sl) (DOCX - 5.1 MB) **First published:** 06/11/2025 **Last updated:** 16/12/2026
+- [suomi Opens in a new window](/fi/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_fi.docx) (fi) (DOCX - 4.16 MB) **First published:** 06/11/2025 **Last updated:** 16/12/2026
+- [svenska Opens in a new window](/sv/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_sv.docx) (sv) (DOCX - 4.43 MB) **First published:** 06/11/2025 **Last updated:** 16/12/2026
+- [Íslenska Opens in a new window](/is/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_is.docx) (is) (DOCX - 4.81 MB) **First published:** 06/11/2025 **Last updated:** 16/12/2026
+- [norsk Opens in a new window](/no/documents/product-information-tracked-changes/mounjaro-epar-product-information-tracked-changes_no.docx) (no) (DOCX - 4.61 MB) **First published:** 06/11/2025 **Last updated:** 16/12/2026
+
+Available translations: (24)
 
 ## Related documents
 
-Questions and answers on the outcome of assessment on use of Mounjaro in treatment of heart failure with preserved ejection fraction in adults with obesity
+##### Questions and answers on the outcome of assessment on use of Mounjaro in treatment of heart failure with preserved ejection fraction in adults with obesity
 
-Reference Number: EMA/18704/2026
+**Reference number:**EMA/18704/2026
 
-English (EN) (142.63 KB - PDF)
+[English Opens in a new window](/en/documents/medicine-qa/questions-answers-outcome-assessment-use-mounjaro-treatment-heart-failure-preserved-ejection-fraction-adults-obesity_en.pdf) (en) (PDF - 142.63 KB)
 
 **First published:** 30/01/2026
 
-[View](/en/documents/medicine-qa/questions-answers-outcome-assessment-use-mounjaro-treatment-heart-failure-preserved-ejection-fraction-adults-obesity_en.pdf)
+##### Questions and answers on the outcome of assessment on use of Mounjaro in treatment of obstructive sleep apnoea
 
-Questions and answers on the outcome of assessment on use of Mounjaro in treatment of obstructive sleep apnoea
+**Reference number:**EMA/576853/2024
 
-Reference Number: EMA/576853/2024
-
-English (EN) (127.64 KB - PDF)
+[English Opens in a new window](/en/documents/medicine-qa/questions-answers-outcome-assessment-use-mounjaro-treatment-obstructive-sleep-apnoea_en.pdf) (en) (PDF - 127.64 KB)
 
 **First published:** 13/12/2024
 
-[View](/en/documents/medicine-qa/questions-answers-outcome-assessment-use-mounjaro-treatment-obstructive-sleep-apnoea_en.pdf)
+##### Outcome of assessment on use of Mounjaro to reduce the risk of serious events affecting the heart and blood circulation
 
-Outcome of assessment on use of Mounjaro to reduce the risk of serious events affecting the heart and blood circulation
+**Reference number:**EMA/140483/2026
 
-Reference Number: EMA/140483/2026
-
-English (EN) (127.93 KB - PDF)
+[English Opens in a new window](/en/documents/medicine-qa/outcome-assessment-use-mounjaro-reduce-risk-serious-events-affecting-heart-blood-circulation_en.pdf) (en) (PDF - 127.93 KB)
 
 **First published:** 26/06/2026
 
-[View](/en/documents/medicine-qa/outcome-assessment-use-mounjaro-reduce-risk-serious-events-affecting-heart-blood-circulation_en.pdf)
-
 ## More information on Mounjaro
 
-- [EMEA-002360-PIP02-22-M02 - paediatric investigation plan](/en/medicines/human/paediatric-investigation-plans/emea-002360-pip02-22-m02)
+- [EMA/PE/0000245851 - paediatric investigation plan](/en/medicines/human/paediatric-investigation-plans/ema-pe-0000245851)
+- [Real-World Evaluation of the Natural History and Long-Term Clinical Effects of GLP-1 and GLP-1/GIP Therapies in Spanish Adults Living With Obesity: REFLECT Spain - post-authorisation study](https://catalogues.ema.europa.eu/study/1000001169)
+- [Real-World Evaluation of the Natural History and Long-Term Clinical Effects of Weight-Loss Drug Therapies in UK Adults Living With Obesity: REFLECT UK - post-authorisation study](https://catalogues.ema.europa.eu/study/1000001168)
+- [Real-World Evaluation of the Natural History and Long-Term Clinical Effects of GLP-1 and GLP-1/GIP Therapies in US Adults Living With Obesity: REFLECT US - post-authorisation study](https://catalogues.ema.europa.eu/study/1000001167)
 - [NN2211-8841 Database Linkage Study to Evaluate the Risk of Medullary Thyroid Carcinoma - post-authorisation study](https://catalogues.ema.europa.eu/study/1000001037)
 - [A Post-Marketing Safety Study of Mounjaro® (Tirzepatide) in Chinese Participants who are Overweight or have Obesity with or without Type 2 Diabetes Mellitus in a Real-World Setting - post-authorisation study](https://catalogues.ema.europa.eu/study/1000000461)
 - [Body weight and waist circumference change in midlife women treated with tirzepatide by menopausal status: an observational study in UK primary care - post-authorisation study](https://catalogues.ema.europa.eu/study/1000000983)
@@ -1007,6 +524,6 @@ English (EN) (127.93 KB - PDF)
 
 **This page was last updated on**
 
-08/10/2026
+16/12/2026
 
 ## Share this page

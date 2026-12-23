@@ -1,20 +1,20 @@
 ---
-document_datetime: 2026-11-18 16:25:00
+document_datetime: 2026-12-21 15:36:00
 document_pages: 1
 document_pathfilename: www.ema.europa.eu/en/medicines/human/EPAR/fymskina.html
 document_name: fymskina.html
 version: success
-processing_time: 0.3939411
-conversion_datetime: 2026-11-20 19:15:47.430092
+processing_time: 0.1740583
+conversion_datetime: 2026-12-23 10:21:03.242271
 docling_version:
-  docling-serve: 1.38.2
-  docling-jobkit: 3.9.1
-  docling: 2.151.1
-  docling-core: 2.108.0
-  docling-ibm-models: 4.0.4
-  docling-parse: 7.27.0
+  docling-serve: 1.43.0
+  docling-jobkit: 3.11.0
+  docling: 2.159.1
+  docling-core: 2.110.0
+  docling-ibm-models: 4.0.6
+  docling-parse: 7.29.1
   python: cpython-313 (3.13.11)
-  plaform: macOS-26.7.3-arm64-arm-64bit-Mach-O
+  platform: macOS-26.7.4-arm64-arm-64bit-Mach-O
 ---
 # Fymskina
 
@@ -48,11 +48,12 @@ Page contents
 
 Fymskina is a medicine used to treat:
 
-- moderate-to-severe plaque psoriasis (a disease causing red, scaly patches on the skin). It is used in adults and children above the age of 6 years whose condition has not improved with or who cannot use other systemic (whole-body) psoriasis treatments, such as ciclosporin, methotrexate or PUVA (psoralen ultraviolet A). PUVA is a type of treatment where the patient receives a medicine called psoralen, before being exposed to ultraviolet light;
+- moderate-to-severe plaque psoriasis (a disease causing red, scaly patches on the skin). It is used in adults and children from the age of 6 years whose condition has not improved with or who cannot use other systemic (whole-body) psoriasis treatments, such as ciclosporin, methotrexate or PUVA (psoralen ultraviolet A). PUVA is a type of treatment where the patient receives a medicine called psoralen, before being exposed to ultraviolet light;
 - active psoriatic arthritis (inflammation of the joints associated with psoriasis) in adults, when the condition has not improved enough with other treatments called disease-modifying anti-rheumatic drugs (DMARDs). Fymskina may be used alone or combined with methotrexate (a DMARD);
-- moderately to severely active Crohn's disease (a disease-causing inflammation of the gut) in adults and children weighing at least 40 kg whose condition has not improved enough with other treatments for Crohn's disease or who cannot receive such treatments.
+- moderately to severely active Crohn's disease (a disease-causing inflammation of the gut) in adults and children weighing at least 40 kg whose condition has not improved enough with other treatments for Crohn's disease or who cannot receive such treatments;
+- moderately to severely active ulcerative colitis (inflammation of the large intestine causing ulceration and bleeding) in adults whose condition has not improved enough with other treatments for ulcerative colitis or who cannot receive such treatments.
 
-Fymskina contains the active substance ustekinumab and is a biological medicine. It is a 'biosimilar medicine'; this means that Fymskina is highly similar to another biological medicine (the 'reference medicine') that is already authorised in the EU. The reference medicine for Fymskina is Stelara. For more information on biosimilar medicines, see [here](https://www.ema.europa.eu/en/human-regulatory/overview/biosimilar-medicines).
+Fymskina contains the active substance ustekinumab and is a biological medicine. It is a 'biosimilar medicine'; this means that Fymskina is highly similar to another biological medicine (the 'reference medicine') that is already authorised in the EU. The reference medicine for Fymskina is Stelara.
 
 Expand section
 
@@ -64,7 +65,7 @@ Fymskina can only be obtained with a prescription and should be given under the 
 
 In plaque psoriasis and psoriatic arthritis, Fymskina is injected under the skin. The first injection is followed by a further injection 4 weeks later, and then an injection every 12 weeks.
 
-In Crohn's disease, treatment is started with a Fymskina infusion (drip) into a vein over at least 1 hour. Eight weeks after the first infusion, Fymskina is injected under the skin. Patients then continue with Fymskina injected under the skin every 8 or 12 weeks depending on how well the treatment is working.
+In Crohn's disease and ulcerative colitis, treatment is started with a Fymskina infusion (drip) into a vein over at least 1 hour. Eight weeks after the first infusion, Fymskina is injected under the skin. Patients then continue with Fymskina injected under the skin every 8 or 12 weeks depending on how well the treatment is working.
 
 Patients or their caregivers may inject Fymskina under the skin once they have been trained, if their doctor thinks that this is appropriate.
 
@@ -72,7 +73,7 @@ For more information about using Fymskina, see the package leaflet or contact yo
 
 ### How does Fymskina work?
 
-The active substance in Fymskina, ustekinumab, is a monoclonal antibody, a type of protein that has been designed to recognise and attach to a specific target in the body. Ustekinumab attaches to 2 messenger molecules in the immune system called interleukin 12 and interleukin 23. Both are involved in inflammation and other processes that are important in psoriasis, psoriatic arthritis and Crohn's disease. By blocking their activity, ustekinumab reduces the activity of the immune system and the symptoms of the disease.
+The active substance in Fymskina, ustekinumab, is a monoclonal antibody, a type of protein that has been designed to recognise and attach to a specific target in the body. Ustekinumab attaches to 2 messenger molecules in the immune system called interleukin 12 (IL-12) and interleukin 23 (IL-23). Both are involved in inflammation and other processes that are important in psoriasis, psoriatic arthritis, Crohn's disease and ulcerative colitis. By attaching to IL-12 and IL-23 and blocking their activity, ustekinumab reduces the activity of the immune system and the symptoms of the disease.
 
 ### What benefits of Fymskina have been shown in studies?
 
@@ -110,301 +111,83 @@ As for all medicines, data on the use of Fymskina are continuously monitored. Su
 
 Fymskina received a marketing authorisation valid throughout the EU on 25 September 2024.
 
-Fymskina : EPAR - Medicine overview
-
-Reference Number: DOC-1829012207-67901
-
-English (EN) (149.53 KB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 07/09/2026
-
-[View](/en/documents/overview/fymskina-epar-medicine-overview_en.pdf)
-
-[Other languages (20)](#file-language-dropdown-192)
-
-български (BG) (164.37 KB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 07/09/2026
-
-[View](/bg/documents/overview/fymskina-epar-medicine-overview_bg.pdf)
-
-español (ES) (147.6 KB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 07/09/2026
-
-[View](/es/documents/overview/fymskina-epar-medicine-overview_es.pdf)
-
-čeština (CS) (161.74 KB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 07/09/2026
-
-[View](/cs/documents/overview/fymskina-epar-medicine-overview_cs.pdf)
-
-dansk (DA) (144.14 KB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 07/09/2026
-
-[View](/da/documents/overview/fymskina-epar-medicine-overview_da.pdf)
-
-Deutsch (DE) (148.62 KB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 07/09/2026
-
-[View](/de/documents/overview/fymskina-epar-medicine-overview_de.pdf)
-
-eesti (ET) (142.06 KB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 07/09/2026
-
-[View](/et/documents/overview/fymskina-epar-medicine-overview_et.pdf)
-
-ελληνικά (EL) (164.6 KB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 07/09/2026
-
-[View](/el/documents/overview/fymskina-epar-medicine-overview_el.pdf)
-
-français (FR) (146.32 KB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 07/09/2026
-
-[View](/fr/documents/overview/fymskina-epar-medicine-overview_fr.pdf)
-
-hrvatski (HR) (160.66 KB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 07/09/2026
-
-[View](/hr/documents/overview/fymskina-epar-medicine-overview_hr.pdf)
-
-italiano (IT) (144.24 KB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 07/09/2026
-
-[View](/it/documents/overview/fymskina-epar-medicine-overview_it.pdf)
-
-latviešu (LV) (158.55 KB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 07/09/2026
-
-[View](/lv/documents/overview/fymskina-epar-medicine-overview_lv.pdf)
-
-lietuvių (LT) (162.07 KB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 07/09/2026
-
-[View](/lt/documents/overview/fymskina-epar-medicine-overview_lt.pdf)
-
-magyar (HU) (163.06 KB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 07/09/2026
-
-[View](/hu/documents/overview/fymskina-epar-medicine-overview_hu.pdf)
-
-Malti (MT) (164.48 KB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 07/09/2026
-
-[View](/mt/documents/overview/fymskina-epar-medicine-overview_mt.pdf)
-
-Nederlands (NL) (145.37 KB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 07/09/2026
-
-[View](/nl/documents/overview/fymskina-epar-medicine-overview_nl.pdf)
-
-polski (PL) (164.55 KB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 07/09/2026
-
-[View](/pl/documents/overview/fymskina-epar-medicine-overview_pl.pdf)
-
-português (PT) (145.49 KB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 07/09/2026
-
-[View](/pt/documents/overview/fymskina-epar-medicine-overview_pt.pdf)
-
-română (RO) (159.61 KB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 07/09/2026
-
-[View](/ro/documents/overview/fymskina-epar-medicine-overview_ro.pdf)
-
-slovenčina (SK) (162.47 KB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 07/09/2026
-
-[View](/sk/documents/overview/fymskina-epar-medicine-overview_sk.pdf)
-
-suomi (FI) (141.77 KB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 07/09/2026
-
-[View](/fi/documents/overview/fymskina-epar-medicine-overview_fi.pdf)
-
-Fymskina : EPAR - Risk management plan
-
-English (EN) (710.27 KB - PDF)
+##### Fymskina : EPAR - Medicine overview
+
+**Reference number:**EMADOC-1829012207-81353
+
+[English Opens in a new window](/en/documents/overview/fymskina-epar-medicine-overview_en.pdf) (en) (PDF - 150.86 KB)
+
+**First published:** 07/10/2024 **Last updated:** 21/12/2026
+
+Available translations: (22)
+
+- [български Opens in a new window](/bg/documents/overview/fymskina-epar-medicine-overview_bg.pdf) (bg) (PDF - 166.18 KB) **First published:** 07/10/2024 **Last updated:** 21/12/2026
+- [español Opens in a new window](/es/documents/overview/fymskina-epar-medicine-overview_es.pdf) (es) (PDF - 148.44 KB) **First published:** 07/10/2024 **Last updated:** 21/12/2026
+- [čeština Opens in a new window](/cs/documents/overview/fymskina-epar-medicine-overview_cs.pdf) (cs) (PDF - 163.03 KB) **First published:** 07/10/2024 **Last updated:** 21/12/2026
+- [dansk Opens in a new window](/da/documents/overview/fymskina-epar-medicine-overview_da.pdf) (da) (PDF - 145.58 KB) **First published:** 07/10/2024 **Last updated:** 21/12/2026
+- [Deutsch Opens in a new window](/de/documents/overview/fymskina-epar-medicine-overview_de.pdf) (de) (PDF - 149.75 KB) **First published:** 07/10/2024 **Last updated:** 21/12/2026
+- [eesti Opens in a new window](/et/documents/overview/fymskina-epar-medicine-overview_et.pdf) (et) (PDF - 143.31 KB) **First published:** 07/10/2024 **Last updated:** 21/12/2026
+- [ελληνικά Opens in a new window](/el/documents/overview/fymskina-epar-medicine-overview_el.pdf) (el) (PDF - 166.09 KB) **First published:** 07/10/2024 **Last updated:** 21/12/2026
+- [français Opens in a new window](/fr/documents/overview/fymskina-epar-medicine-overview_fr.pdf) (fr) (PDF - 147.81 KB) **First published:** 07/10/2024 **Last updated:** 21/12/2026
+- [hrvatski Opens in a new window](/hr/documents/overview/fymskina-epar-medicine-overview_hr.pdf) (hr) (PDF - 161.41 KB) **First published:** 07/10/2024 **Last updated:** 21/12/2026
+- [italiano Opens in a new window](/it/documents/overview/fymskina-epar-medicine-overview_it.pdf) (it) (PDF - 145.36 KB) **First published:** 07/10/2024 **Last updated:** 21/12/2026
+- [latviešu Opens in a new window](/lv/documents/overview/fymskina-epar-medicine-overview_lv.pdf) (lv) (PDF - 171.53 KB) **First published:** 07/10/2024 **Last updated:** 21/12/2026
+- [lietuvių Opens in a new window](/lt/documents/overview/fymskina-epar-medicine-overview_lt.pdf) (lt) (PDF - 162.98 KB) **First published:** 07/10/2024 **Last updated:** 21/12/2026
+- [magyar Opens in a new window](/hu/documents/overview/fymskina-epar-medicine-overview_hu.pdf) (hu) (PDF - 164.3 KB) **First published:** 07/10/2024 **Last updated:** 21/12/2026
+- [Malti Opens in a new window](/mt/documents/overview/fymskina-epar-medicine-overview_mt.pdf) (mt) (PDF - 166.25 KB) **First published:** 07/10/2024 **Last updated:** 21/12/2026
+- [Nederlands Opens in a new window](/nl/documents/overview/fymskina-epar-medicine-overview_nl.pdf) (nl) (PDF - 146.47 KB) **First published:** 07/10/2024 **Last updated:** 21/12/2026
+- [polski Opens in a new window](/pl/documents/overview/fymskina-epar-medicine-overview_pl.pdf) (pl) (PDF - 165.69 KB) **First published:** 07/10/2024 **Last updated:** 21/12/2026
+- [português Opens in a new window](/pt/documents/overview/fymskina-epar-medicine-overview_pt.pdf) (pt) (PDF - 146.76 KB) **First published:** 07/10/2024 **Last updated:** 21/12/2026
+- [română Opens in a new window](/ro/documents/overview/fymskina-epar-medicine-overview_ro.pdf) (ro) (PDF - 160.64 KB) **First published:** 07/10/2024 **Last updated:** 21/12/2026
+- [slovenčina Opens in a new window](/sk/documents/overview/fymskina-epar-medicine-overview_sk.pdf) (sk) (PDF - 163.67 KB) **First published:** 07/10/2024 **Last updated:** 21/12/2026
+- [slovenščina Opens in a new window](/sl/documents/overview/fymskina-epar-medicine-overview_sl.pdf) (sl) (PDF - 161.14 KB) **First published:** 07/10/2024 **Last updated:** 21/12/2026
+- [suomi Opens in a new window](/fi/documents/overview/fymskina-epar-medicine-overview_fi.pdf) (fi) (PDF - 143.34 KB) **First published:** 07/10/2024 **Last updated:** 21/12/2026
+- [svenska Opens in a new window](/sv/documents/overview/fymskina-epar-medicine-overview_sv.pdf) (sv) (PDF - 144.6 KB) **First published:** 07/10/2024 **Last updated:** 21/12/2026
+
+Available translations: (22)
+
+##### Fymskina : EPAR - Risk management plan
+
+[English Opens in a new window](/en/documents/rmp/fymskina-epar-risk-management-plan_en.pdf) (en) (PDF - 710.27 KB)
 
 **First published:** 07/10/2024 **Last updated:** 18/11/2026
-
-[View](/en/documents/rmp/fymskina-epar-risk-management-plan_en.pdf)
 
 ## Product information
 
-Fymskina : EPAR - Product information
+##### Fymskina : EPAR - Product information
 
-English (EN) (1.07 MB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 18/11/2026
-
-[View](/en/documents/product-information/fymskina-epar-product-information_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-922)
-
-български (BG) (1.66 MB - PDF)
+[English Opens in a new window](/en/documents/product-information/fymskina-epar-product-information_en.pdf) (en) (PDF - 1.07 MB)
 
 **First published:** 07/10/2024 **Last updated:** 18/11/2026
 
-[View](/bg/documents/product-information/fymskina-epar-product-information_bg.pdf)
-
-español (ES) (1.36 MB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 18/11/2026
-
-[View](/es/documents/product-information/fymskina-epar-product-information_es.pdf)
-
-čeština (CS) (1.6 MB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 18/11/2026
-
-[View](/cs/documents/product-information/fymskina-epar-product-information_cs.pdf)
-
-dansk (DA) (1.34 MB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 18/11/2026
-
-[View](/da/documents/product-information/fymskina-epar-product-information_da.pdf)
-
-Deutsch (DE) (1.5 MB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 18/11/2026
-
-[View](/de/documents/product-information/fymskina-epar-product-information_de.pdf)
-
-eesti (ET) (1.37 MB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 18/11/2026
-
-[View](/et/documents/product-information/fymskina-epar-product-information_et.pdf)
-
-ελληνικά (EL) (1.67 MB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 18/11/2026
-
-[View](/el/documents/product-information/fymskina-epar-product-information_el.pdf)
-
-français (FR) (1.5 MB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 18/11/2026
-
-[View](/fr/documents/product-information/fymskina-epar-product-information_fr.pdf)
-
-hrvatski (HR) (1.53 MB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 18/11/2026
-
-[View](/hr/documents/product-information/fymskina-epar-product-information_hr.pdf)
-
-italiano (IT) (1.47 MB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 18/11/2026
-
-[View](/it/documents/product-information/fymskina-epar-product-information_it.pdf)
-
-latviešu (LV) (1.57 MB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 18/11/2026
-
-[View](/lv/documents/product-information/fymskina-epar-product-information_lv.pdf)
-
-lietuvių (LT) (1.63 MB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 18/11/2026
-
-[View](/lt/documents/product-information/fymskina-epar-product-information_lt.pdf)
-
-magyar (HU) (1.62 MB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 18/11/2026
-
-[View](/hu/documents/product-information/fymskina-epar-product-information_hu.pdf)
-
-Malti (MT) (1.65 MB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 18/11/2026
-
-[View](/mt/documents/product-information/fymskina-epar-product-information_mt.pdf)
-
-Nederlands (NL) (1.47 MB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 18/11/2026
-
-[View](/nl/documents/product-information/fymskina-epar-product-information_nl.pdf)
-
-polski (PL) (1.69 MB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 18/11/2026
-
-[View](/pl/documents/product-information/fymskina-epar-product-information_pl.pdf)
-
-português (PT) (1.43 MB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 18/11/2026
-
-[View](/pt/documents/product-information/fymskina-epar-product-information_pt.pdf)
-
-română (RO) (1.61 MB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 18/11/2026
-
-[View](/ro/documents/product-information/fymskina-epar-product-information_ro.pdf)
-
-slovenčina (SK) (1.62 MB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 18/11/2026
-
-[View](/sk/documents/product-information/fymskina-epar-product-information_sk.pdf)
-
-slovenščina (SL) (1.56 MB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 18/11/2026
-
-[View](/sl/documents/product-information/fymskina-epar-product-information_sl.pdf)
-
-suomi (FI) (1.47 MB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 18/11/2026
-
-[View](/fi/documents/product-information/fymskina-epar-product-information_fi.pdf)
-
-svenska (SV) (1.54 MB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 18/11/2026
-
-[View](/sv/documents/product-information/fymskina-epar-product-information_sv.pdf)
-
-Íslenska (IS) (1.39 MB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 18/11/2026
-
-[View](/is/documents/product-information/fymskina-epar-product-information_is.pdf)
-
-norsk (NO) (1.52 MB - PDF)
-
-**First published:** 07/10/2024 **Last updated:** 18/11/2026
-
-[View](/no/documents/product-information/fymskina-epar-product-information_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information/fymskina-epar-product-information_bg.pdf) (bg) (PDF - 1.66 MB) **First published:** 07/10/2024 **Last updated:** 18/11/2026
+- [español Opens in a new window](/es/documents/product-information/fymskina-epar-product-information_es.pdf) (es) (PDF - 1.36 MB) **First published:** 07/10/2024 **Last updated:** 18/11/2026
+- [čeština Opens in a new window](/cs/documents/product-information/fymskina-epar-product-information_cs.pdf) (cs) (PDF - 1.6 MB) **First published:** 07/10/2024 **Last updated:** 18/11/2026
+- [dansk Opens in a new window](/da/documents/product-information/fymskina-epar-product-information_da.pdf) (da) (PDF - 1.34 MB) **First published:** 07/10/2024 **Last updated:** 18/11/2026
+- [Deutsch Opens in a new window](/de/documents/product-information/fymskina-epar-product-information_de.pdf) (de) (PDF - 1.5 MB) **First published:** 07/10/2024 **Last updated:** 18/11/2026
+- [eesti Opens in a new window](/et/documents/product-information/fymskina-epar-product-information_et.pdf) (et) (PDF - 1.37 MB) **First published:** 07/10/2024 **Last updated:** 18/11/2026
+- [ελληνικά Opens in a new window](/el/documents/product-information/fymskina-epar-product-information_el.pdf) (el) (PDF - 1.67 MB) **First published:** 07/10/2024 **Last updated:** 18/11/2026
+- [français Opens in a new window](/fr/documents/product-information/fymskina-epar-product-information_fr.pdf) (fr) (PDF - 1.5 MB) **First published:** 07/10/2024 **Last updated:** 18/11/2026
+- [hrvatski Opens in a new window](/hr/documents/product-information/fymskina-epar-product-information_hr.pdf) (hr) (PDF - 1.53 MB) **First published:** 07/10/2024 **Last updated:** 18/11/2026
+- [italiano Opens in a new window](/it/documents/product-information/fymskina-epar-product-information_it.pdf) (it) (PDF - 1.47 MB) **First published:** 07/10/2024 **Last updated:** 18/11/2026
+- [latviešu Opens in a new window](/lv/documents/product-information/fymskina-epar-product-information_lv.pdf) (lv) (PDF - 1.57 MB) **First published:** 07/10/2024 **Last updated:** 18/11/2026
+- [lietuvių Opens in a new window](/lt/documents/product-information/fymskina-epar-product-information_lt.pdf) (lt) (PDF - 1.63 MB) **First published:** 07/10/2024 **Last updated:** 18/11/2026
+- [magyar Opens in a new window](/hu/documents/product-information/fymskina-epar-product-information_hu.pdf) (hu) (PDF - 1.62 MB) **First published:** 07/10/2024 **Last updated:** 18/11/2026
+- [Malti Opens in a new window](/mt/documents/product-information/fymskina-epar-product-information_mt.pdf) (mt) (PDF - 1.65 MB) **First published:** 07/10/2024 **Last updated:** 18/11/2026
+- [Nederlands Opens in a new window](/nl/documents/product-information/fymskina-epar-product-information_nl.pdf) (nl) (PDF - 1.47 MB) **First published:** 07/10/2024 **Last updated:** 18/11/2026
+- [polski Opens in a new window](/pl/documents/product-information/fymskina-epar-product-information_pl.pdf) (pl) (PDF - 1.69 MB) **First published:** 07/10/2024 **Last updated:** 18/11/2026
+- [português Opens in a new window](/pt/documents/product-information/fymskina-epar-product-information_pt.pdf) (pt) (PDF - 1.43 MB) **First published:** 07/10/2024 **Last updated:** 18/11/2026
+- [română Opens in a new window](/ro/documents/product-information/fymskina-epar-product-information_ro.pdf) (ro) (PDF - 1.61 MB) **First published:** 07/10/2024 **Last updated:** 18/11/2026
+- [slovenčina Opens in a new window](/sk/documents/product-information/fymskina-epar-product-information_sk.pdf) (sk) (PDF - 1.62 MB) **First published:** 07/10/2024 **Last updated:** 18/11/2026
+- [slovenščina Opens in a new window](/sl/documents/product-information/fymskina-epar-product-information_sl.pdf) (sl) (PDF - 1.56 MB) **First published:** 07/10/2024 **Last updated:** 18/11/2026
+- [suomi Opens in a new window](/fi/documents/product-information/fymskina-epar-product-information_fi.pdf) (fi) (PDF - 1.47 MB) **First published:** 07/10/2024 **Last updated:** 18/11/2026
+- [svenska Opens in a new window](/sv/documents/product-information/fymskina-epar-product-information_sv.pdf) (sv) (PDF - 1.54 MB) **First published:** 07/10/2024 **Last updated:** 18/11/2026
+- [Íslenska Opens in a new window](/is/documents/product-information/fymskina-epar-product-information_is.pdf) (is) (PDF - 1.39 MB) **First published:** 07/10/2024 **Last updated:** 18/11/2026
+- [norsk Opens in a new window](/no/documents/product-information/fymskina-epar-product-information_no.pdf) (no) (PDF - 1.52 MB) **First published:** 07/10/2024 **Last updated:** 18/11/2026
+
+Available translations: (24)
 
 **Latest procedure affecting product information:**VR/0000362273
 
@@ -415,7 +198,7 @@ icon globe
 <!-- image -->
 
 This medicine's product information is available in all **official EU languages**.  
-Select 'available languages' to access the language you need.
+Select 'available translations' to access the language you need.
 
 Product information documents contain:
 
@@ -425,159 +208,40 @@ Product information documents contain:
 - labelling (annex IIIA);
 - package leaflet (annex IIIB).
 
-Fymskina : EPAR - All authorised presentations
+##### Fymskina : EPAR - All authorised presentations
 
-English (EN) (24.5 KB - PDF)
-
-**First published:** 07/10/2024
-
-[View](/en/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_en.pdf)
-
-[Other languages (24)](#file-language-dropdown-58)
-
-български (BG) (50.4 KB - PDF)
+[English Opens in a new window](/en/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_en.pdf) (en) (PDF - 24.5 KB)
 
 **First published:** 07/10/2024
 
-[View](/bg/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_bg.pdf)
-
-español (ES) (24.54 KB - PDF)
-
-**First published:** 07/10/2024
-
-[View](/es/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_es.pdf)
-
-čeština (CS) (44.74 KB - PDF)
-
-**First published:** 07/10/2024
-
-[View](/cs/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_cs.pdf)
-
-dansk (DA) (24.55 KB - PDF)
-
-**First published:** 07/10/2024
-
-[View](/da/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_da.pdf)
-
-Deutsch (DE) (24.59 KB - PDF)
-
-**First published:** 07/10/2024
-
-[View](/de/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_de.pdf)
-
-eesti (ET) (24.43 KB - PDF)
-
-**First published:** 07/10/2024
-
-[View](/et/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_et.pdf)
-
-ελληνικά (EL) (48.33 KB - PDF)
-
-**First published:** 07/10/2024
-
-[View](/el/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_el.pdf)
-
-français (FR) (24.68 KB - PDF)
-
-**First published:** 07/10/2024
-
-[View](/fr/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_fr.pdf)
-
-hrvatski (HR) (43.67 KB - PDF)
-
-**First published:** 07/10/2024
-
-[View](/hr/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_hr.pdf)
-
-italiano (IT) (24.79 KB - PDF)
-
-**First published:** 07/10/2024
-
-[View](/it/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_it.pdf)
-
-latviešu (LV) (48.04 KB - PDF)
-
-**First published:** 07/10/2024
-
-[View](/lv/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_lv.pdf)
-
-lietuvių (LT) (43.31 KB - PDF)
-
-**First published:** 07/10/2024
-
-[View](/lt/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_lt.pdf)
-
-magyar (HU) (44.07 KB - PDF)
-
-**First published:** 07/10/2024
-
-[View](/hu/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_hu.pdf)
-
-Malti (MT) (47.72 KB - PDF)
-
-**First published:** 07/10/2024
-
-[View](/mt/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_mt.pdf)
-
-Nederlands (NL) (24.96 KB - PDF)
-
-**First published:** 07/10/2024
-
-[View](/nl/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_nl.pdf)
-
-polski (PL) (47.74 KB - PDF)
-
-**First published:** 07/10/2024
-
-[View](/pl/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_pl.pdf)
-
-português (PT) (17.95 KB - PDF)
-
-**First published:** 07/10/2024
-
-[View](/pt/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_pt.pdf)
-
-română (RO) (47.07 KB - PDF)
-
-**First published:** 07/10/2024
-
-[View](/ro/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_ro.pdf)
-
-slovenčina (SK) (45.37 KB - PDF)
-
-**First published:** 07/10/2024
-
-[View](/sk/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_sk.pdf)
-
-slovenščina (SL) (26.63 KB - PDF)
-
-**First published:** 07/10/2024
-
-[View](/sl/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_sl.pdf)
-
-suomi (FI) (24.14 KB - PDF)
-
-**First published:** 07/10/2024
-
-[View](/fi/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_fi.pdf)
-
-svenska (SV) (24.59 KB - PDF)
-
-**First published:** 07/10/2024
-
-[View](/sv/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_sv.pdf)
-
-Íslenska (IS) (24.34 KB - PDF)
-
-**First published:** 07/10/2024
-
-[View](/is/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_is.pdf)
-
-norsk (NO) (24.53 KB - PDF)
-
-**First published:** 07/10/2024
-
-[View](/no/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_no.pdf)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_bg.pdf) (bg) (PDF - 50.4 KB) **First published:** 07/10/2024
+- [español Opens in a new window](/es/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_es.pdf) (es) (PDF - 24.54 KB) **First published:** 07/10/2024
+- [čeština Opens in a new window](/cs/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_cs.pdf) (cs) (PDF - 44.74 KB) **First published:** 07/10/2024
+- [dansk Opens in a new window](/da/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_da.pdf) (da) (PDF - 24.55 KB) **First published:** 07/10/2024
+- [Deutsch Opens in a new window](/de/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_de.pdf) (de) (PDF - 24.59 KB) **First published:** 07/10/2024
+- [eesti Opens in a new window](/et/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_et.pdf) (et) (PDF - 24.43 KB) **First published:** 07/10/2024
+- [ελληνικά Opens in a new window](/el/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_el.pdf) (el) (PDF - 48.33 KB) **First published:** 07/10/2024
+- [français Opens in a new window](/fr/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_fr.pdf) (fr) (PDF - 24.68 KB) **First published:** 07/10/2024
+- [hrvatski Opens in a new window](/hr/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_hr.pdf) (hr) (PDF - 43.67 KB) **First published:** 07/10/2024
+- [italiano Opens in a new window](/it/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_it.pdf) (it) (PDF - 24.79 KB) **First published:** 07/10/2024
+- [latviešu Opens in a new window](/lv/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_lv.pdf) (lv) (PDF - 48.04 KB) **First published:** 07/10/2024
+- [lietuvių Opens in a new window](/lt/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_lt.pdf) (lt) (PDF - 43.31 KB) **First published:** 07/10/2024
+- [magyar Opens in a new window](/hu/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_hu.pdf) (hu) (PDF - 44.07 KB) **First published:** 07/10/2024
+- [Malti Opens in a new window](/mt/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_mt.pdf) (mt) (PDF - 47.72 KB) **First published:** 07/10/2024
+- [Nederlands Opens in a new window](/nl/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_nl.pdf) (nl) (PDF - 24.96 KB) **First published:** 07/10/2024
+- [polski Opens in a new window](/pl/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_pl.pdf) (pl) (PDF - 47.74 KB) **First published:** 07/10/2024
+- [português Opens in a new window](/pt/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_pt.pdf) (pt) (PDF - 17.95 KB) **First published:** 07/10/2024
+- [română Opens in a new window](/ro/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_ro.pdf) (ro) (PDF - 47.07 KB) **First published:** 07/10/2024
+- [slovenčina Opens in a new window](/sk/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_sk.pdf) (sk) (PDF - 45.37 KB) **First published:** 07/10/2024
+- [slovenščina Opens in a new window](/sl/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_sl.pdf) (sl) (PDF - 26.63 KB) **First published:** 07/10/2024
+- [suomi Opens in a new window](/fi/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_fi.pdf) (fi) (PDF - 24.14 KB) **First published:** 07/10/2024
+- [svenska Opens in a new window](/sv/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_sv.pdf) (sv) (PDF - 24.59 KB) **First published:** 07/10/2024
+- [Íslenska Opens in a new window](/is/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_is.pdf) (is) (PDF - 24.34 KB) **First published:** 07/10/2024
+- [norsk Opens in a new window](/no/documents/all-authorised-presentations/fymskina-epar-all-authorised-presentations_no.pdf) (no) (PDF - 24.53 KB) **First published:** 07/10/2024
+
+Available translations: (24)
 
 ## Product details
 
@@ -588,7 +252,7 @@ norsk (NO) (24.53 KB - PDF)
 - **International non-proprietary name (INN) or common name**
     - ustekinumab
 - **Therapeutic area (MeSH)**
-        - Crohn Disease
+    -   - Crohn Disease
         - Psoriasis
         - Arthritis, Psoriatic
 - **Anatomical therapeutic chemical (ATC) code**
@@ -632,9 +296,9 @@ Fymskina, alone or in combination with MTX, is indicated for the treatment of ac
     - This is a biosimilar medicine, which is a biological medicine highly similar to another already approved biological medicine called the 'reference medicine'. For more information, see [Biosimilar medicines](/node/68323).
 - **Marketing authorisation holder**
     - Formycon AG Fraunhoferstrasse 15  
-Martinsried 82152  
-Planegg  
-Germany
+    Martinsried 82152  
+    Planegg  
+    Germany
 - **Opinion adopted**
     - 25/07/2024
 - **Marketing authorisation issued**
@@ -650,43 +314,39 @@ Collapse section
 
 ### Changes since initial authorisation of medicine
 
-Fymskina : EPAR - Procedural steps taken and scientific information after authorisation (archive)
+##### Fymskina : EPAR - Procedural steps taken and scientific information after authorisation (archive)
 
-English (EN) (141.28 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/fymskina-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf) (en) (PDF - 141.28 KB)
 
 **First published:** 19/03/2025
 
-[View](/en/documents/procedural-steps-after/fymskina-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf)
+##### Fymskina : EPAR - Procedural steps taken and scientific information after authorisation
 
-Fymskina : EPAR - Procedural steps taken and scientific information after authorisation
-
-English (EN) (172.97 KB - PDF)
+[English Opens in a new window](/en/documents/procedural-steps-after/fymskina-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf) (en) (PDF - 172.97 KB)
 
 **First published:** 03/03/2025 **Last updated:** 18/11/2026
 
-[View](/en/documents/procedural-steps-after/fymskina-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf)
-
 ### Initial marketing authorisation documents
 
-Fymskina : EPAR - Public assessment report
+##### Fymskina : EPAR - Public assessment report
 
-Adopted Reference Number: EMA/378464/2024
+Adopted
 
-English (EN) (8.1 MB - PDF)
+**Reference number:**EMA/378464/2024
+
+[English Opens in a new window](/en/documents/assessment-report/fymskina-epar-public-assessment-report_en.pdf) (en) (PDF - 8.1 MB)
 
 **First published:** 07/10/2024
 
-[View](/en/documents/assessment-report/fymskina-epar-public-assessment-report_en.pdf)
+##### CHMP summary of positive opinion for Fymskina
 
-CHMP summary of positive opinion for Fymskina
+Adopted
 
-Adopted Reference Number: EMA/CHMP/294338/2024
+**Reference number:**EMA/CHMP/294338/2024
 
-English (EN) (153.54 KB - PDF)
+[English Opens in a new window](/en/documents/smop-initial/chmp-summary-positive-opinion-fymskina_en.pdf) (en) (PDF - 153.54 KB)
 
 **First published:** 26/07/2024
-
-[View](/en/documents/smop-initial/chmp-summary-positive-opinion-fymskina_en.pdf)
 
 ## News on Fymskina
 
@@ -698,162 +358,43 @@ English (EN) (153.54 KB - PDF)
 
 The approved product information for this medicine is available below showing the changes since the previous procedure affecting the product information. The same document without tracked changes is above under 'Product information'.
 
-Fymskina : EPAR - Product information - tracked changes
+##### Fymskina : EPAR - Product information - tracked changes
 
-English (EN) (602.91 KB - DOCX)
-
-**First published:** 10/07/2025
-
-[View](/en/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_en.docx)
-
-[Other languages (24)](#file-language-dropdown-821)
-
-български (BG) (739.06 KB - DOCX)
+[English Opens in a new window](/en/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_en.docx) (en) (DOCX - 602.91 KB)
 
 **First published:** 10/07/2025
 
-[View](/bg/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_bg.docx)
-
-español (ES) (414.41 KB - DOCX)
-
-**First published:** 10/07/2025
-
-[View](/es/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_es.docx)
-
-čeština (CS) (598.3 KB - DOCX)
-
-**First published:** 10/07/2025
-
-[View](/cs/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_cs.docx)
-
-dansk (DA) (411.95 KB - DOCX)
-
-**First published:** 10/07/2025
-
-[View](/da/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_da.docx)
-
-Deutsch (DE) (514.94 KB - DOCX)
-
-**First published:** 10/07/2025
-
-[View](/de/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_de.docx)
-
-eesti (ET) (463.46 KB - DOCX)
-
-**First published:** 10/07/2025
-
-[View](/et/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_et.docx)
-
-ελληνικά (EL) (445.43 KB - DOCX)
-
-**First published:** 10/07/2025
-
-[View](/el/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_el.docx)
-
-français (FR) (531.72 KB - DOCX)
-
-**First published:** 10/07/2025
-
-[View](/fr/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_fr.docx)
-
-hrvatski (HR) (508.71 KB - DOCX)
-
-**First published:** 10/07/2025
-
-[View](/hr/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_hr.docx)
-
-italiano (IT) (505.34 KB - DOCX)
-
-**First published:** 10/07/2025
-
-[View](/it/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_it.docx)
-
-latviešu (LV) (537.11 KB - DOCX)
-
-**First published:** 10/07/2025
-
-[View](/lv/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_lv.docx)
-
-lietuvių (LT) (513.81 KB - DOCX)
-
-**First published:** 10/07/2025
-
-[View](/lt/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_lt.docx)
-
-magyar (HU) (510.16 KB - DOCX)
-
-**First published:** 10/07/2025
-
-[View](/hu/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_hu.docx)
-
-Malti (MT) (461.17 KB - DOCX)
-
-**First published:** 10/07/2025
-
-[View](/mt/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_mt.docx)
-
-Nederlands (NL) (500.74 KB - DOCX)
-
-**First published:** 10/07/2025
-
-[View](/nl/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_nl.docx)
-
-polski (PL) (525.01 KB - DOCX)
-
-**First published:** 10/07/2025
-
-[View](/pl/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_pl.docx)
-
-português (PT) (492.89 KB - DOCX)
-
-**First published:** 10/07/2025
-
-[View](/pt/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_pt.docx)
-
-română (RO) (467.03 KB - DOCX)
-
-**First published:** 10/07/2025
-
-[View](/ro/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_ro.docx)
-
-slovenčina (SK) (515.47 KB - DOCX)
-
-**First published:** 10/07/2025
-
-[View](/sk/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_sk.docx)
-
-slovenščina (SL) (645.08 KB - DOCX)
-
-**First published:** 10/07/2025
-
-[View](/sl/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_sl.docx)
-
-suomi (FI) (497.74 KB - DOCX)
-
-**First published:** 10/07/2025
-
-[View](/fi/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_fi.docx)
-
-svenska (SV) (584.15 KB - DOCX)
-
-**First published:** 10/07/2025
-
-[View](/sv/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_sv.docx)
-
-Íslenska (IS) (436.99 KB - DOCX)
-
-**First published:** 10/07/2025
-
-[View](/is/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_is.docx)
-
-norsk (NO) (749.1 KB - DOCX)
-
-**First published:** 10/07/2025
-
-[View](/no/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_no.docx)
+Available translations: (24)
+
+- [български Opens in a new window](/bg/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_bg.docx) (bg) (DOCX - 739.06 KB) **First published:** 10/07/2025
+- [español Opens in a new window](/es/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_es.docx) (es) (DOCX - 414.41 KB) **First published:** 10/07/2025
+- [čeština Opens in a new window](/cs/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_cs.docx) (cs) (DOCX - 598.3 KB) **First published:** 10/07/2025
+- [dansk Opens in a new window](/da/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_da.docx) (da) (DOCX - 411.95 KB) **First published:** 10/07/2025
+- [Deutsch Opens in a new window](/de/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_de.docx) (de) (DOCX - 514.94 KB) **First published:** 10/07/2025
+- [eesti Opens in a new window](/et/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_et.docx) (et) (DOCX - 463.46 KB) **First published:** 10/07/2025
+- [ελληνικά Opens in a new window](/el/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_el.docx) (el) (DOCX - 445.43 KB) **First published:** 10/07/2025
+- [français Opens in a new window](/fr/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_fr.docx) (fr) (DOCX - 531.72 KB) **First published:** 10/07/2025
+- [hrvatski Opens in a new window](/hr/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_hr.docx) (hr) (DOCX - 508.71 KB) **First published:** 10/07/2025
+- [italiano Opens in a new window](/it/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_it.docx) (it) (DOCX - 505.34 KB) **First published:** 10/07/2025
+- [latviešu Opens in a new window](/lv/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_lv.docx) (lv) (DOCX - 537.11 KB) **First published:** 10/07/2025
+- [lietuvių Opens in a new window](/lt/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_lt.docx) (lt) (DOCX - 513.81 KB) **First published:** 10/07/2025
+- [magyar Opens in a new window](/hu/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_hu.docx) (hu) (DOCX - 510.16 KB) **First published:** 10/07/2025
+- [Malti Opens in a new window](/mt/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_mt.docx) (mt) (DOCX - 461.17 KB) **First published:** 10/07/2025
+- [Nederlands Opens in a new window](/nl/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_nl.docx) (nl) (DOCX - 500.74 KB) **First published:** 10/07/2025
+- [polski Opens in a new window](/pl/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_pl.docx) (pl) (DOCX - 525.01 KB) **First published:** 10/07/2025
+- [português Opens in a new window](/pt/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_pt.docx) (pt) (DOCX - 492.89 KB) **First published:** 10/07/2025
+- [română Opens in a new window](/ro/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_ro.docx) (ro) (DOCX - 467.03 KB) **First published:** 10/07/2025
+- [slovenčina Opens in a new window](/sk/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_sk.docx) (sk) (DOCX - 515.47 KB) **First published:** 10/07/2025
+- [slovenščina Opens in a new window](/sl/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_sl.docx) (sl) (DOCX - 645.08 KB) **First published:** 10/07/2025
+- [suomi Opens in a new window](/fi/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_fi.docx) (fi) (DOCX - 497.74 KB) **First published:** 10/07/2025
+- [svenska Opens in a new window](/sv/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_sv.docx) (sv) (DOCX - 584.15 KB) **First published:** 10/07/2025
+- [Íslenska Opens in a new window](/is/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_is.docx) (is) (DOCX - 436.99 KB) **First published:** 10/07/2025
+- [norsk Opens in a new window](/no/documents/product-information-tracked-changes/fymskina-epar-product-information-tracked-changes_no.docx) (no) (DOCX - 749.1 KB) **First published:** 10/07/2025
+
+Available translations: (24)
 
 **This page was last updated on**
 
-18/11/2026
+21/12/2026
 
 ## Share this page
